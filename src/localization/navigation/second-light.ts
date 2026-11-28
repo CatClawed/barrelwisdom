@@ -149,7 +149,7 @@ export const sc: NavItem[] = [
     url: "/second-light/items/sc"
   },
   {
-    name: "モンスター",
+    name: "魔物",
     url: "/second-light/demons/sc"
   },
   {

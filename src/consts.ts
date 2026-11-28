@@ -1,10 +1,11 @@
-import { reslerianaRWData } from '@app/_content/schemas/resleriana-red-white_schema';
-import { totoriData } from '@app/_content/schemas/totori_schema';
-import { yumiaData } from '@app/_content/schemas/yumia_schema';
 import { eschaData } from '@app/_content/schemas/escha_schema';
 import { firisData } from '@app/_content/schemas/firis_schema';
+import { reslerianaRWData } from '@app/_content/schemas/resleriana-red-white_schema';
+import { secondLightData } from '@app/_content/schemas/second-light_schema';
 import { shallieData } from '@app/_content/schemas/shallie_schema';
 import { sophie2Data } from '@app/_content/schemas/sophie2_schema';
+import { totoriData } from '@app/_content/schemas/totori_schema';
+import { yumiaData } from '@app/_content/schemas/yumia_schema';
 
 export const SITE_TITLE = 'Barrel Wisdom';
 export const SITE_DESCRIPTION = 'The source for all things Atelier.';
@@ -14,10 +15,12 @@ export const gameData = [
   ...totoriData,
   ...eschaData,
   ...shallieData,
-  ...sophie2Data,
   ...firisData,
-  ...yumiaData,
+  ...sophie2Data,
   ...reslerianaRWData,
+  ...yumiaData,
+  // Blue Reflection
+  ...secondLightData,
 ]
 
 export interface PathConfig {
@@ -27,6 +30,7 @@ export interface PathConfig {
   detailPath?: boolean;
   mainClass?: string;
   collection?: string;
+  filter?: (item: any) => boolean;
 }
 
 export const pathData: PathConfig[] = [
@@ -58,12 +62,7 @@ export const pathData: PathConfig[] = [
   { game: 'firis', section: 'shops', detailPath: false, mainClass: "medium-page" },
   { game: 'firis', section: 'catalysts', detailPath: false, collection: 'items' },
   { game: 'firis', section: 'recipe-ideas', detailPath: false, collection: 'items' },
-  //
-  // { game: 'ryza2', section: 'items' },
-  // { game: 'ryza2', section: 'traits' },
-  // { game: 'ryza2', section: 'monsters' },
-  // { game: 'ryza2', section: 'effects' },
-  //
+
   { game: 'sophie2', section: 'items' },
   { game: 'sophie2', section: 'traits' },
   { game: 'sophie2', section: 'monsters' },
@@ -72,7 +71,7 @@ export const pathData: PathConfig[] = [
   { game: 'sophie2', section: 'major-gathering', detailPath: false, mainClass: "medium-page" },
   { game: 'sophie2', section: 'seeds', detailPath: false, mainClass: "medium-page" },
   { game: 'sophie2', section: 'locations', listPath: false },
-  //
+
   { game: 'resleriana-red-white', section: 'items' },
   { game: 'resleriana-red-white', section: 'traits' },
   { game: 'resleriana-red-white', section: 'monsters' },
@@ -84,6 +83,19 @@ export const pathData: PathConfig[] = [
   { game: 'yumia', section: 'traits' },
   { game: 'yumia', section: 'monsters' },
   { game: 'yumia', section: 'effects' },
+
+  { game: 'second-light', section: 'fragments-and-dates', detailPath: false },
+  { game: 'second-light', section: 'skills', detailPath: false, collection: 'characters', mainClass: "medium-page" },
+  { game: 'second-light', section: 'items' },
+  { game: 'second-light', section: 'demons' },
+  { game: 'second-light', section: 'facilities' },
+  { game: 'second-light', section: 'units', detailPath: false, mainClass: "medium-page" },
+  {
+    game: 'second-light',
+    section: 'locations',
+    listPath: false,
+    filter: (item) => Array.isArray(item.data.areas),
+  },
 ]
 
 

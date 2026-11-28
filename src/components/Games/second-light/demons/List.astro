@@ -1,0 +1,36 @@
+---
+import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+import MonsterList from '@components/Games/_common/List/MonsterList.astro';
+import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
+
+const { items, lang, title, game, section } = Astro.props;
+const sortedItems = [...items].sort(
+  (a, b) => (a.data.index ?? 0) - (b.data.index ?? 0),
+);
+---
+
+<PaneListWrapper title={title} section={section} game={game} lang={lang}>
+  <div class="filters" slot="filters">
+    <TextFilter gridSize={12} lang={lang} />
+  </div>
+  {sortedItems.map((item, index) => (
+    <MonsterList
+      item={item}
+      img={`/media/games/${game}/${section}/${item.id}.webp?v=1`}
+      game={game}
+      section={section}
+      lang={lang}
+      index={index}
+      data-id={item.id}
+      data-search={item.data.name?.[lang] ?? item.id}
+    />
+  ))}
+</PaneListWrapper>
+
+<script>
+  import { initListFilters } from '@app/utils/filter-controller';
+  import { initPaneController } from '@app/utils/detail-pane-controller';
+
+  initListFilters({});
+  initPaneController();
+</script>

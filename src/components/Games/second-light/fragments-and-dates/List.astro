@@ -1,0 +1,355 @@
+---
+import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
+import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
+import Popover from '@components/Games/_common/Popover.astro';
+import { getCollection } from 'astro:content';
+import { fragments_translation } from '@app/localization/translations/br';
+import { character_translation, location_translation } from '@app/localization/translations/common-strings';
+
+const { items, lang, title, game } = Astro.props;
+items.sort((a, b) => a.data.index - b.data.index);
+
+const characters = await getCollection('second-light_characters');
+const charOptions = characters
+  .filter((c) => c.id !== 'fragment' && c.id !== 'ao')
+  .sort((a, b) => a.data.index - b.data.index)
+  .map((c) => ({ id: c.id, label: c.data.name[lang] }));
+
+const locationSet = new Set<string>();
+items.forEach((evt) => {
+  const loc = evt.data.location?.[lang];
+  if (loc) locationSet.add(loc);
+});
+const locationOptions = [...locationSet]
+  .sort((a, b) => a.localeCompare(b, lang))
+  .map((loc) => ({ id: loc, label: loc }));
+---
+
+<h1>{title}</h1>
+<p>Dates give one of two possible fragments. The first listed will always be from two top choices; the second will always be two bottom choices. A handful of fragments come from DLC and a choice you make later in the game.</p>
+<p><b>Note:</b> There may be inaccuracies for anything labelled as DLC.</p>
+
+<div class="filters">
+  <TextFilter gridSize={12} lang={lang} />
+  <Dropdown
+    name="character"
+    options={charOptions}
+    placeholder={character_translation[lang]}
+    gridSpan={4}
+    lang={lang}
+  />
+  <Dropdown
+    name="location"
+    options={locationOptions}
+    placeholder={location_translation[lang]}
+    gridSpan={4}
+    lang={lang}
+  />
+</div>
+
+<ul class="list" id="item-list" data-lang={lang} data-game={game}>
+  {
+    items.map((evt) => {
+      const d = evt.data;
+      const charName = d.character?.name?.[lang] ?? '';
+      const locName = d.location?.[lang] ?? '';
+      const fragmentSearchText = d.fragment
+        .flatMap((f: any) => [f.name?.[lang], f.eff?.[lang], f.desc?.[lang]])
+        .filter(Boolean)
+        .join(' ');
+      const searchText = `${charName} ${locName} ${fragmentSearchText}`;
+
+      return (
+        <li
+          class="list-container"
+          data-search={searchText}
+          data-character={d.character?.id ?? '-1'}
+          data-location={locName || '-1'}
+        >
+          <div class="card">
+            {(d.character || d.isDLC) && (
+              <h4 class="card-title">
+                {charName}
+                {d.isDLC && <> DLC</>}
+                {locName && ` - ${locName}`}
+              </h4>
+            )}
+            {!d.character && !d.isDLC && locName && (
+              <h4 class="card-title">{locName}</h4>
+            )}
+
+            <table class="tbl">
+              <tbody>
+                <tr>
+                  <th>{fragments_translation[lang]}</th>
+                </tr>
+                {d.fragment.length === 2 ? (
+                  <>
+                    <tr>
+                      <td>
+                        <svg class="small-icon" aria-label="Top choices">
+                          <use href="/spritesheets/main.svg?v=1#fa-arrow-up" />
+                        </svg>
+                        <svg class="small-icon" aria-label="Top choices">
+                          <use href="/spritesheets/main.svg?v=1#fa-arrow-up" />
+                        </svg>{' '}
+                        {d.fragment[0].name[lang]}
+                        <br />
+                        <Popover title={d.fragment[0].eff[lang]} cls="dotted-link">
+                          <span slot="trigger">
+                            {d.fragment[0].eff[lang]}
+                          </span>
+                          <p>{d.fragment[0].desc[lang]}</p>
+                          {d.fragment[0].actTag0 && (
+                            <ul>
+                              <li>
+                                {d.fragment[0].actTag0}
+                                {d.fragment[0].min1_0 && (
+                                  <ul>
+                                    <li>
+                                      Value 1: {d.fragment[0].min1_0}
+                                      {d.fragment[0].min1_0 !==
+                                        d.fragment[0].max1_0 &&
+                                        ` - ${d.fragment[0].max1_0}`}
+                                    </li>
+                                    {d.fragment[0].min2_0 && (
+                                      <li>
+                                        Value 2: {d.fragment[0].min2_0}
+                                        {d.fragment[0].min2_0 !==
+                                          d.fragment[0].max2_0 &&
+                                          ` - ${d.fragment[0].max2_0}`}
+                                      </li>
+                                    )}
+                                  </ul>
+                                )}
+                              </li>
+                              {d.fragment[0].actTag1 && (
+                                <li>
+                                  {d.fragment[0].actTag1}
+                                  {d.fragment[0].min1_1 && (
+                                    <ul>
+                                      <li>
+                                        Value 1: {d.fragment[0].min1_1}
+                                        {d.fragment[0].min1_1 !==
+                                          d.fragment[0].max1_1 &&
+                                          ` - ${d.fragment[0].max1_1}`}
+                                      </li>
+                                    </ul>
+                                  )}
+                                </li>
+                              )}
+                            </ul>
+                          )}
+                        </Popover>
+                        <br />
+                        Size: {d.fragment[0].size} | Gear: {d.fragment[0].gear}
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <svg class="small-icon" aria-label="Bottom choices">
+                          <use href="/spritesheets/main.svg?v=1#fa-arrow-down" />
+                        </svg>
+                        <svg class="small-icon" aria-label="Bottom choices">
+                          <use href="/spritesheets/main.svg?v=1#fa-arrow-down" />
+                        </svg>{' '}
+                        {d.fragment[1].name[lang]}
+                        <br />
+                        <Popover title={d.fragment[1].eff[lang]} cls="dotted-link">
+                          <span slot="trigger">
+                            {d.fragment[1].eff[lang]}
+                          </span>
+                          <p>{d.fragment[1].desc[lang]}</p>
+                          {d.fragment[1].actTag0 && (
+                            <ul>
+                              <li>
+                                {d.fragment[1].actTag0}
+                                {d.fragment[1].min1_0 && (
+                                  <ul>
+                                    <li>
+                                      Value 1: {d.fragment[1].min1_0}
+                                      {d.fragment[1].min1_0 !==
+                                        d.fragment[1].max1_0 &&
+                                        ` - ${d.fragment[1].max1_0}`}
+                                    </li>
+                                    {d.fragment[1].min2_0 && (
+                                      <li>
+                                        Value 2: {d.fragment[1].min2_0}
+                                        {d.fragment[1].min2_0 !==
+                                          d.fragment[1].max2_0 &&
+                                          ` - ${d.fragment[1].max2_0}`}
+                                      </li>
+                                    )}
+                                  </ul>
+                                )}
+                              </li>
+                              {d.fragment[1].actTag1 && (
+                                <li>
+                                  {d.fragment[1].actTag1}
+                                  {d.fragment[1].min1_1 && (
+                                    <ul>
+                                      <li>
+                                        Value 1: {d.fragment[1].min1_1}
+                                        {d.fragment[1].min1_1 !==
+                                          d.fragment[1].max1_1 &&
+                                          ` - ${d.fragment[1].max1_1}`}
+                                      </li>
+                                    </ul>
+                                  )}
+                                </li>
+                              )}
+                            </ul>
+                          )}
+                        </Popover>
+                        <br />
+                        Size: {d.fragment[1].size} | Gear: {d.fragment[1].gear}
+                      </td>
+                    </tr>
+                  </>
+                ) : (
+                  d.fragment.map((frag: any) => (
+                    <tr>
+                      <td>
+                        {frag.name[lang]}
+                        <br />
+                        <Popover title={frag.eff[lang]} cls="dotted-link">
+                          <span slot="trigger">
+                            {frag.eff[lang]}
+                          </span>
+                          <p>{frag.desc[lang]}</p>
+                          {frag.actTag0 && (
+                            <ul>
+                              <li>
+                                {frag.actTag0}
+                                {frag.min1_0 && (
+                                  <ul>
+                                    <li>
+                                      Value 1: {frag.min1_0}
+                                      {frag.min1_0 !== frag.max1_0 &&
+                                        ` - ${frag.max1_0}`}
+                                    </li>
+                                    {frag.min2_0 && (
+                                      <li>
+                                        Value 2: {frag.min2_0}
+                                        {frag.min2_0 !== frag.max2_0 &&
+                                          ` - ${frag.max2_0}`}
+                                      </li>
+                                    )}
+                                  </ul>
+                                )}
+                              </li>
+                              {frag.actTag1 && (
+                                <li>
+                                  {frag.actTag1}
+                                  {frag.min1_1 && (
+                                    <ul>
+                                      <li>
+                                        Value 1: {frag.min1_1}
+                                        {frag.min1_1 !== frag.max1_1 &&
+                                          ` - ${frag.max1_1}`}
+                                      </li>
+                                    </ul>
+                                  )}
+                                </li>
+                              )}
+                            </ul>
+                          )}
+                        </Popover>
+                        <br />
+                        Size: {frag.size} | Gear: {frag.gear}
+                      </td>
+                    </tr>
+                  ))
+                )}
+              </tbody>
+            </table>
+
+            {d.choices && d.choices.length > 0 && (
+              <table class="tbl choices-table">
+                <tbody>
+                  <tr>
+                    <th class="choices-header">
+                      Choices
+                      <button class="chevron-button" aria-label="Toggle choices">
+                        <svg class="small-icon">
+                          <use href="/spritesheets/main.svg?v=1#fa-chevron-up" />
+                        </svg>
+                      </button>
+                    </th>
+                  </tr>
+                  {[0, 1, 2].map((row) => (
+                    <tr class="choice-row" hidden>
+                      <td>
+                        <ul>
+                          {d.choices[row * 2] && (
+                            <li>{d.choices[row * 2].choice[lang]}</li>
+                          )}
+                          {d.choices[row * 2 + 1] && (
+                            <li>{d.choices[row * 2 + 1].choice[lang]}</li>
+                          )}
+                        </ul>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            )}
+          </div>
+        </li>
+      );
+    })
+  }
+</ul>
+
+<script>
+  import { initListFilters } from '@app/utils/filter-controller';
+  initListFilters({
+    filters: [
+      { type: 'select', key: 'character', elementId: 'character' },
+      { type: 'select', key: 'location', elementId: 'location' },
+    ],
+  });
+
+  document.querySelectorAll<HTMLElement>('.choices-table').forEach((table) => {
+    const btn = table.querySelector<HTMLButtonElement>('.chevron-button');
+    const rows = table.querySelectorAll<HTMLTableRowElement>('.choice-row');
+    const useEl = btn?.querySelector('use');
+    let expanded = false;
+
+    btn?.addEventListener('click', (e) => {
+      e.preventDefault();
+      expanded = !expanded;
+      rows.forEach((r) => (r.hidden = !expanded));
+      useEl?.setAttribute(
+        'href',
+        expanded
+          ? '/spritesheets/main.svg?v=1#fa-chevron-down'
+          : '/spritesheets/main.svg?v=1#fa-chevron-up',
+      );
+    });
+  });
+</script>
+
+<style>
+  .card {
+    height: min-content;
+  }
+  .choices-header {
+    position: relative;
+  }
+  .chevron-button {
+    position: absolute;
+    right: 0.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.25rem;
+    color: inherit;
+  }
+  .chevron-button .small-icon {
+    width: 1em;
+    height: 1em;
+  }
+</style>

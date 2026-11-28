@@ -1,0 +1,69 @@
+---
+import { skills_translation } from '@app/localization/translations/br';
+
+const { items, lang, title, game } = Astro.props;
+const characters = [...items].sort((a, b) => {
+  if (a.id === 'fragment') return -1;
+  if (b.id === 'fragment') return 1;
+  return (a.data.index ?? Number.MAX_SAFE_INTEGER) - (b.data.index ?? Number.MAX_SAFE_INTEGER);
+});
+const skillsCharacters = characters.filter((character) => character.data.skill_set?.length);
+---
+
+<h1>{title ?? skills_translation[lang]}</h1>
+<div>
+  <div class="table-of-contents">
+    <ol>
+      {skillsCharacters.map((character) => (
+        <li>
+          <a href={`/${game}/skills/${lang}#${character.id}`}>
+            {character.data.name?.[lang] ?? character.id}
+          </a>
+        </li>
+      ))}
+    </ol>
+  </div>
+
+  {skillsCharacters.map((character) => (
+    <section>
+      <h2 id={character.id}>{character.data.name?.[lang] ?? character.id}</h2>
+      <table class="tbl borders">
+        <tbody>
+          {character.data.skill_set.map((data) => (
+            <tr>
+              <td><b>{data.name?.[lang]}</b></td>
+              <td>
+                [{data.range ?? ''}]<br />
+                {data.desc && <p>{data.desc[lang]}</p>}
+                <div style="column-count: 2; margin-bottom: 1rem;">
+                  {data.ether && <><b>Ether: </b>{data.ether}<br /></>}
+                  {data.ether_rec && <><b>Ether Recovery: </b>{data.ether_rec}<br /></>}
+                  {data.level && <><b>Gear: </b>{data.level}<br /></>}
+                  {data.knockback && <><b>Knockback: </b>{data.knockback}<br /></>}
+                </div>
+
+                {data.actTag0 && (
+                  <>
+                    {data.actTag0}{data.attTag0 && ` / ${data.attTag0}`}
+                    <ul>
+                      {data.min_1_0 && <li>Value 1: {data.min_1_0}{data.max_1_0 && ` - ${data.max_1_0}`}</li>}
+                      {data.min_2_0 && <li>Value 2: {data.min_2_0}{data.max_2_0 && ` - ${data.max_2_0}`}</li>}
+                    </ul>
+                  </>
+                )}
+                {data.actTag1 && (
+                  <>
+                    {data.actTag1}{data.attTag1 && ` / ${data.attTag1}`}
+                    <ul>
+                      {data.min_1_1 && <li>Value 1: {data.min_1_1}{data.max_1_1 && ` - ${data.max_1_1}`}</li>}
+                    </ul>
+                  </>
+                )}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+  ))}
+</div>

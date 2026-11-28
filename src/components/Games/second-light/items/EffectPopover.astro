@@ -1,0 +1,45 @@
+---
+import Popover from '@components/Games/_common/Popover.astro';
+
+const { effect, lang } = Astro.props;
+---
+
+{effect && (
+  <Popover title={effect.name?.[lang]} cls="dotted-link">
+    <span slot="trigger">{effect.name?.[lang]}</span>
+    {effect.desc?.[lang] && <p>{effect.desc[lang]}</p>}
+    {effect.actTag0 && (
+      <ul>
+        <li>
+          {effect.actTag0}{effect.attTag0 && ` / ${effect.attTag0}`}
+          {(effect.min_1_0 || effect.min_2_0) && (
+            <ul>
+              {effect.min_1_0 && (
+                <li>
+                  Value 1: {effect.min_1_0}{effect.max_1_0 && ` - ${effect.max_1_0}`}
+                </li>
+              )}
+              {effect.min_2_0 && (
+                <li>
+                  Value 2: {effect.min_2_0}{effect.max_2_0 && ` - ${effect.max_2_0}`}
+                </li>
+              )}
+            </ul>
+          )}
+        </li>
+        {effect.actTag1 && (
+          <li>
+            {effect.actTag1}{effect.attTag1 && ` / ${effect.attTag1}`}
+            {effect.min_1_1 && (
+              <ul>
+                <li>
+                  Value 1: {effect.min_1_1}{effect.max_1_1 && ` - ${effect.max_1_1}`}
+                </li>
+              </ul>
+            )}
+          </li>
+        )}
+      </ul>
+    )}
+  </Popover>
+)}

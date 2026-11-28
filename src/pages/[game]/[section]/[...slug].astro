@@ -18,11 +18,13 @@ export async function buildsectionPaths(
     detailPath = true,
     mainClass,
     collection,
+    filter,
   } of configs) {
     const collectionName = collection
       ? `${game}_${collection}`
       : `${game}_${section}`;
-    const items = await getCollection(collectionName as any);
+    const collectionItems = await getCollection(collectionName as any);
+    const items = filter ? collectionItems.filter(filter) : collectionItems;
     const langs = LanguageData.languages[game];
 
     if (listPath) {

@@ -1,0 +1,1 @@
+{"index":144,"fragment":[{"index":278,"size":1,"gear":1,"name":{"en":"Warm Guidance","ja":"あたたかな導き","sc":"温暖的引导","tc":"溫暖的引導"},"eff":{"en":"EXP Up","ja":"経験値上昇","sc":"经验值提升","tc":"經驗值提升"},"desc":{"en":"Increases party's EXP gain.","ja":"パーティ全体の取得経験値が上昇する","sc":"全队获得的经验值将提升","tc":"全隊獲得的經驗值將提升"},"actTag0":"ACT_EQUIP_BONUS_EXP","min1_0":"10","max1_0":"10"}],"isDLC":true}

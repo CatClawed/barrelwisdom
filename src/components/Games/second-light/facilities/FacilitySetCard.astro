@@ -1,0 +1,17 @@
+---
+const { item, lang, game = 'second-light' } = Astro.props;
+---
+
+<div class="card">
+  <h4>{item.effect?.name?.[lang]}</h4>
+  <p>{item.effect?.desc?.[lang]}</p>
+  <ul>
+    {item.facilities?.map((facility: any) => (
+      <li>
+        <a href={`/${game}/facilities/${facility.id}/${lang}`}>
+          {facility.name?.[lang]}
+        </a>
+      </li>
+    ))}
+  </ul>
+</div>

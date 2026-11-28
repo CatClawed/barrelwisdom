@@ -1,0 +1,84 @@
+---
+import { item_translation, location_translation } from '@app/localization/translations/common-strings';
+import { demons_translation } from '@app/localization/translations/br';
+
+const { item: location, lang, game = 'second-light' } = Astro.props;
+const areas = location.areas ?? [];
+const areaId = (area: any, index: number) => area.id ?? `${location.id}-area-${index + 1}`;
+const areaName = (area: any) => area.name?.[lang] ?? location.name?.[lang];
+---
+
+<h1>{location.name?.[lang]}</h1>
+
+<nav class="table-of-contents" aria-label="Areas">
+  <ol>
+    {areas.map((area: any, index: number) => (
+      <li><a href={`#${areaId(area, index)}`}>{areaName(area)}</a></li>
+    ))}
+  </ol>
+</nav>
+
+{areas.map((area: any, index: number) => (
+  <section id={areaId(area, index)}>
+    <h2>{areaName(area)}</h2>
+    {area.map && (
+      <img
+        src={area.map}
+        alt={areaName(area)}
+        style="padding-bottom: 1rem; aspect-ratio: 890 / 761; width: 890px;"
+      />
+    )}
+    {(area.items?.length > 0 || area.demons?.length > 0) && (
+      <table class="tbl borders">
+        <tbody>
+          <tr>
+            {area.items?.length > 0 && (
+              <th style="width: 50%;">{item_translation[lang]}</th>
+            )}
+            {area.demons?.length > 0 && (
+              <th style="width: 50%;">{demons_translation[lang]}</th>
+            )}
+          </tr>
+          <tr>
+            {area.items?.length > 0 && (
+              <td>
+                <ul class="hide-bullets">
+                  {area.items.map((entry: any) => (
+                    <li>
+                      <a href={`/${game}/items/${entry.id}/${lang}`}>
+                        {entry.name?.[lang]}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </td>
+            )}
+            {area.demons?.length > 0 && (
+              <td>
+                <ul class="hide-bullets">
+                  {area.demons.map((entry: any) => (
+                    <li>
+                      {entry.demon && (
+                        <a href={`/${game}/demons/${entry.demon.id}/${lang}`}>
+                          {entry.demon.name?.[lang]}
+                        </a>
+                      )}
+                      {entry.once && <span> x1</span>}
+                    </li>
+                  ))}
+                </ul>
+              </td>
+            )}
+          </tr>
+        </tbody>
+      </table>
+    )}
+  </section>
+))}
+
+<style>
+  .hide-bullets {
+    list-style: none;
+    padding-left: 0;
+  }
+</style>

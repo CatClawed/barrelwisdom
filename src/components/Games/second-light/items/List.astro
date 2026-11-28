@@ -1,0 +1,90 @@
+---
+import { getCollection } from 'astro:content';
+import Badge from '@components/Games/_common/Badge.astro';
+import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
+import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
+import ItemList from '@components/Games/_common/List/ItemList.astro';
+import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+import { category_translation } from '@app/localization/translations/common-strings';
+
+const { items, lang, title, game, section } = Astro.props;
+const categories = await getCollection(`${game}_categories`);
+const categoryOptions = categories
+  .map((category) => ({
+    id: category.id,
+    label: category.data.name[lang],
+  }))
+  .sort((a, b) => a.label.localeCompare(b.label, lang));
+const itemTypes = ['Materials', 'Use', 'Craft', 'Key Items'];
+const typeOptions = itemTypes.map((type) => ({ id: type, label: type }));
+const sortedItems = [...items].sort((a, b) =>
+  (a.data.index ?? Number.MAX_SAFE_INTEGER) -
+  (b.data.index ?? Number.MAX_SAFE_INTEGER),
+);
+---
+
+<PaneListWrapper title={title} section={section} game={game} lang={lang}>
+  <div class="filters" slot="filters">
+    <TextFilter gridSize={12} lang={lang} />
+    <Dropdown
+      options={categoryOptions}
+      name="category"
+      placeholder={category_translation[lang]}
+      lang={lang}
+    />
+    <Dropdown options={typeOptions} name="type" placeholder="Type" lang={lang} />
+  </div>
+
+  {sortedItems.map((entry, index) => {
+    const item = entry.data;
+    const categoriesForItem = item.category ?? [];
+    const searchText = [
+      item.name?.[lang],
+      item.desc?.[lang],
+      item.note,
+      ...categoriesForItem.map((category) => category.name?.[lang]),
+    ]
+      .filter(Boolean)
+      .join(' ');
+
+    return (
+      <ItemList
+        item={entry}
+        img={`/media/games/${game}/${section}/${entry.id}.webp?v=1`}
+        index={index}
+        section={section}
+        lang={lang}
+        game={game}
+        data-id={entry.id}
+        data-search={searchText}
+        data-category={categoriesForItem.map((category) => category.id).join(',')}
+        data-type={item.itemtype ?? ''}
+      >
+        {item.isDLC && <Badge slot="title-matter" text="DLC" />}
+        <ul class="item-categories two-column">
+          {categoriesForItem.map((category) => <li>{category.name?.[lang]}</li>)}
+        </ul>
+      </ItemList>
+    );
+  })}
+</PaneListWrapper>
+
+<script>
+  import { initListFilters } from '@app/utils/filter-controller';
+  import { initPaneController } from '@app/utils/detail-pane-controller';
+
+  initListFilters({
+    filters: [
+      { type: 'select', key: 'category', elementId: 'category' },
+      { type: 'select', key: 'type', elementId: 'type' },
+    ],
+  });
+  initPaneController();
+</script>
+
+<style>
+  .item-categories {
+    list-style: none;
+    padding-left: 0;
+  }
+</style>
