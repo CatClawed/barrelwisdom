@@ -11,7 +11,7 @@ import {
   shop_translation,
   trait_translation,
 } from './common-strings';
-import { demons_translation, facilities_translation, fragments_dates_translation, skills_translation, units_translation } from './br';
+import { demons_translation, facilities_translation, fragment_effects_translation, fragments_dates_translation, missions_translation, skills_translation, units_translation } from './br';
 import { recipe_tree_translation } from './rw';
 import { monster_translation as yumia_monster_translation } from './yumia';
 
@@ -33,8 +33,10 @@ const commonSectionLabels: Record<string, Translation> = {
   'fragments-and-dates': fragments_dates_translation,
   skills: skills_translation,
   demons: demons_translation,
+  'fragment-effects': fragment_effects_translation,
   facilities: facilities_translation,
   units: units_translation,
+  missions: missions_translation,
 };
 
 const gameSectionLabelOverrides: Record<

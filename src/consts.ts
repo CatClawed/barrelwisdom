@@ -1,4 +1,5 @@
 import { eschaData } from '@app/_content/schemas/escha_schema';
+import { blueReflectionData } from '@app/_content/schemas/bluereflection_schema';
 import { firisData } from '@app/_content/schemas/firis_schema';
 import { reslerianaRWData } from '@app/_content/schemas/resleriana-red-white_schema';
 import { secondLightData } from '@app/_content/schemas/second-light_schema';
@@ -20,6 +21,7 @@ export const gameData = [
   ...reslerianaRWData,
   ...yumiaData,
   // Blue Reflection
+  ...blueReflectionData,
   ...secondLightData,
 ]
 
@@ -83,6 +85,12 @@ export const pathData: PathConfig[] = [
   { game: 'yumia', section: 'traits' },
   { game: 'yumia', section: 'monsters' },
   { game: 'yumia', section: 'effects' },
+
+  { game: 'bluereflection', section: 'missions', collection: 'missions', detailPath: false, mainClass: "medium-page" },
+  { game: 'bluereflection', section: 'items' },
+  { game: 'bluereflection', section: 'demons' },
+  { game: 'bluereflection', section: 'fragment-effects', collection: 'fragment-effects', detailPath: false, mainClass: "medium-page" },
+  { game: 'bluereflection', section: 'skills', collection: 'skills', detailPath: false, mainClass: "medium-page" },
 
   { game: 'second-light', section: 'fragments-and-dates', detailPath: false },
   { game: 'second-light', section: 'skills', detailPath: false, collection: 'characters', mainClass: "medium-page" },

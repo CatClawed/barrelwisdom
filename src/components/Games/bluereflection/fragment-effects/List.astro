@@ -1,0 +1,43 @@
+---
+import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
+
+const { items, lang, title, game } = Astro.props;
+const sortedItems = [...items].sort((a, b) =>
+  a.data.name?.[lang]?.localeCompare(b.data.name?.[lang] ?? '', lang),
+);
+---
+
+<h1>{title}</h1>
+<p>See <a href={`/${game}/fragment-episodes`}>Fragment Episodes</a> for acquisition data.</p>
+<div class="filters">
+  <TextFilter gridSize={12} lang={lang} />
+</div>
+<ul class="list" id="item-list" data-lang={lang} data-game={game} data-section="fragment-effects">
+  {sortedItems.map((entry) => (
+    <li class="list-container" id={entry.id} data-id={entry.id} data-search={`${entry.data.name?.[lang] ?? ''} ${entry.data.effect?.[lang] ?? ''}`}>
+      <div class="card">
+        <h4 class="card-title">{entry.data.name?.[lang]}</h4>
+        <p>{entry.data.effect?.[lang]}</p>
+        {entry.data.upgrades?.length > 0 && (
+          <>
+            <b>Upgrade:</b>
+            <ul>
+              {entry.data.upgrades.map((upgrade: any) => (
+                <li>
+                  <a href={`/${game}/items/${upgrade.item.id}/${lang}`}>
+                    {upgrade.item.name?.[lang]}
+                  </a>{' '}x{upgrade.num}
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
+      </div>
+    </li>
+  ))}
+</ul>
+
+<script>
+  import { initListFilters } from '@app/utils/filter-controller';
+  initListFilters({});
+</script>

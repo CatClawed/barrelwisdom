@@ -26,6 +26,10 @@ export const demons_translation = {
     "tc": "魔物"
 };
 
+export const fragment_effects_translation = {
+    "en": "Fragment Effects"
+};
+
 export const facilities_translation = {
     "en": "Facilities",
     "ja": "学校開発",
@@ -52,4 +56,8 @@ export const skills_translation = {
     "ja": "スキル",
     "sc": "技能",
     "tc": "技能"
+};
+
+export const missions_translation = {
+    "en": "Missions"
 };

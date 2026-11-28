@@ -21,10 +21,13 @@ const blog = defineCollection({
 
 const collections: any = { blog };
 
-for (const { game, type, schema } of gameData) {
+for (const collectionData of gameData) {
+  const { game, type, schema } = collectionData;
+  const folder = 'folder' in collectionData ? collectionData.folder : type;
+  const singleFile = 'singleFile' in collectionData && collectionData.singleFile;
   collections[`${game}_${type}`] = defineCollection({
     loader: glob({
-      pattern: `${game}/${type}/**/*.json`,
+      pattern: singleFile ? `${game}/${type}.json` : `${game}/${folder}/**/*.json`,
       base: './src/_content/data',
       generateId: ({entry}) => path.parse(entry).name
     }),

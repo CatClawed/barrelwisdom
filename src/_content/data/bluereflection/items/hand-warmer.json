@@ -1,0 +1,1 @@
+{"id":"hand-warmer","index":64,"name":{"en":"Hand Warmer"},"desc":{"en":"Warms hands. Or anything, really."},"effect":{"en":"Temp Attack Up +8%"},"acquisition":{"en":"Auto: Chapter 3-2"},"kind":"Usable","ingredient_set":[{"item":{"id":"wings-of-glass","name":{"en":"Wings of Glass"}},"num":1},{"item":{"id":"burned-horseshoe","name":{"en":"Burned Horseshoe"}},"num":2}]}

@@ -1,0 +1,1 @@
+{"id":"strength-in-isolation-1","name":{"en":"Strength in Isolation +1"},"effect":{"en":"Skill Power +(2 * 3 * (4 - # Supp))%"},"upgrades":[{"item":{"id":"burning-slime","name":{"en":"Burning Slime"}},"num":2},{"item":{"id":"red-sap","name":{"en":"Red Sap"}},"num":1}]}

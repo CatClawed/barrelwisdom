@@ -1,0 +1,1 @@
+{"id":"strength-in-numbers-1","name":{"en":"Strength in Numbers +1"},"effect":{"en":"Skill Power +(2 * 3 * # Supp)%"},"upgrades":[{"item":{"id":"petal-ashes","name":{"en":"Petal Ashes"}},"num":2},{"item":{"id":"ensnaring-root","name":{"en":"Ensnaring Root"}},"num":2}]}

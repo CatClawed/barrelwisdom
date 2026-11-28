@@ -1,0 +1,73 @@
+---
+const { items, lang, title } = Astro.props;
+const skillsByCharacter = items[0]?.data ?? {};
+const characters = [
+  { id: 'hinako', name: 'Hinako', data: skillsByCharacter.Hinako },
+  { id: 'yuzu', name: 'Yuzu', data: skillsByCharacter.Yuzu },
+  { id: 'lime', name: 'Lime', data: skillsByCharacter.Lime },
+].filter((character) => character.data);
+---
+
+<h1>{title}</h1>
+<nav class="table-of-contents" aria-label="Characters">
+  <ol>
+    {characters.map((character) => (
+      <li><a href={`#${character.id}`}>{character.name}</a></li>
+    ))}
+  </ol>
+</nav>
+
+{characters.map(({ id, name, data }) => (
+  <section>
+    <h2 id={id}>{name}</h2>
+    <h3>Level Up</h3>
+    <table class="tbl-min borders">
+      <tbody>
+        <tr><th>Name</th><th>Description</th></tr>
+        {data.levelUp.map((skill: any) => (
+          <tr>
+            <td>
+              <b>{skill.name?.[lang]}</b> (LV{skill.lvl})
+              {skill.isRankUp && <><br />Rank Up</>}
+            </td>
+            <td>
+              {skill.effect?.[lang]}<br />
+              <span style="margin-right: 1.5rem;"><b>MP: </b>{skill.mp}</span>
+              <span style="margin-right: 1.5rem;"><b>WT: </b>{skill.wt}</span>
+              <span style="margin-right: 1.5rem;"><b>Slots: </b>{skill.slots}</span>
+              <span><b>Range: </b>{skill.rng?.[lang]}</span>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+
+    <h3>Points</h3>
+    <table class="tbl-min borders">
+      <tbody>
+        <tr>
+          <th>Name</th><th>Description</th><th>A</th><th>D</th><th>S</th><th>T</th>
+        </tr>
+        {data.adst.map((skill: any) => (
+          <tr>
+            <td>
+              <b>{skill.name?.[lang]}</b>
+              {skill.isRankUp && <><br />Rank Up</>}
+            </td>
+            <td>
+              {skill.effect?.[lang]}<br />
+              <span style="margin-right: 1.5rem;"><b>MP: </b>{skill.mp}</span>
+              <span style="margin-right: 1.5rem;"><b>WT: </b>{skill.wt}</span>
+              <span style="margin-right: 1.5rem;"><b>Slots: </b>{skill.slots}</span>
+              <span><b>Range: </b>{skill.rng?.[lang]}</span>
+            </td>
+            <td style="background-color: rgba(227, 143, 183, 0.3);">{skill.atk}</td>
+            <td style="background-color: rgba(151, 191, 230, 0.3);">{skill.dfn}</td>
+            <td style="background-color: rgba(120, 226, 159, 0.3);">{skill.sup}</td>
+            <td style="background-color: rgba(205, 197, 116, 0.3);">{skill.tec}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </section>
+))}

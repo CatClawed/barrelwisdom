@@ -1,0 +1,1 @@
+{"id":"reflect-drink","index":45,"name":{"en":"Reflect Drink"},"desc":{"en":"A sweet juice containing Ether."},"effect":{"en":"Temp MP Up +40"},"acquisition":{"en":"Auto: Chapter 3-2"},"kind":"Usable","ingredient_set":[{"item":{"id":"clean-bubble","name":{"en":"Clean Bubble"}},"num":2},{"item":{"id":"burning-slime","name":{"en":"Burning Slime"}},"num":1}]}

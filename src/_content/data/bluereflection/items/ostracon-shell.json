@@ -1,0 +1,1 @@
+{"id":"ostracon-shell","index":138,"name":{"en":"Ostracon Shell"},"desc":{"en":"Part of an Automaton's body."},"kind":"Crafting","demons":[{"id":"acceptor","index":29,"name":{"en":"Acceptor"},"race":{"en":"Automaton"}},{"id":"admirator","index":30,"name":{"en":"Admirator"},"race":{"en":"Automaton"}},{"id":"truster","index":31,"name":{"en":"Truster"},"race":{"en":"Automaton"}}]}
