@@ -11,6 +11,7 @@ const globalItems = await getNavForGame('global');
     {navItems.map((n: NavItem) => {
       const isExpandable = !!n.children;
       const Tag = isExpandable ? 'button' : 'a';
+      const navKey = (n.url ?? n.children?.[0]?.url ?? n.name).replace(/\/[a-z]{2}$/, '');
 
       const props = {
         class: isExpandable ? 'sidebar-item expand-toggle' : 'sidebar-item',
@@ -23,7 +24,11 @@ const globalItems = await getNavForGame('global');
       };
 
       return (
-        <div class="nav-group" data-expand={n.expand ? 'true' : 'false'}>
+        <div
+          class="nav-group"
+          data-expand={n.expand ? 'true' : 'false'}
+          data-nav-key={isExpandable ? navKey : undefined}
+        >
           <Tag {...props}>
             {n.svg ? (
               <>
@@ -81,10 +86,47 @@ const globalItems = await getNavForGame('global');
     </div>
   </nav>
 </aside>
-<script>
+<script is:inline>
   const sidebar = document.getElementById('sidebar');
   const wrapper = document.getElementsByClassName('layout-wrapper')[0];
   const toggleBtn = document.getElementById('hamburger');
+
+  const game = window.location.pathname.split('/').filter(Boolean)[0] ?? 'default';
+  const storageKey = `barrelwisdom:sidebar:${game}`;
+  const navGroups = Array.from(
+    sidebar?.querySelectorAll('.nav-group[data-nav-key]') ?? [],
+  );
+  let savedState = JSON.parse('{}');
+
+  try {
+    savedState = JSON.parse(sessionStorage.getItem(storageKey) ?? '{}');
+  } catch {
+    savedState = {};
+  }
+
+  /** @param {Element} group @param {boolean} expanded */
+  const setExpanded = (group, expanded) => {
+    group.setAttribute('data-expand', String(expanded));
+    group.querySelector('.expand-toggle')?.setAttribute('aria-expanded', String(expanded));
+  };
+
+  for (const group of navGroups) {
+    const key = group.getAttribute('data-nav-key');
+    if (key && Object.hasOwn(savedState, key)) setExpanded(group, savedState[key]);
+  }
+
+  const saveState = () => {
+    const state = JSON.parse('{}');
+    for (const group of navGroups) {
+      const key = group.getAttribute('data-nav-key');
+      if (key) state[key] = group.getAttribute('data-expand') === 'true';
+    }
+    try {
+      sessionStorage.setItem(storageKey, JSON.stringify(state));
+    } catch {
+      // Keep the sidebar usable if session storage is unavailable.
+    }
+  };
 
   toggleBtn?.addEventListener('click', () => {
     sidebar?.classList.toggle('hidden');
@@ -97,6 +139,7 @@ const globalItems = await getNavForGame('global');
       const isexpand = parent?.getAttribute('data-expand') === 'true';
       parent?.setAttribute('data-expand', (!isexpand).toString());
       btn.setAttribute('aria-expanded', (!isexpand).toString());
+      saveState();
     });
   });
 </script>

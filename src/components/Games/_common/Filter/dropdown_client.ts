@@ -1,6 +1,17 @@
 import { onCompositionSafeInput } from "@app/utils/composition-safe-input";
 
 const RESET_VALUE = '-1';
+const SVG_NS = 'http://www.w3.org/2000/svg';
+
+function createIcon(href: string, className?: string): SVGSVGElement {
+  const svg = document.createElementNS(SVG_NS, 'svg');
+  if (className) svg.setAttribute('class', className);
+
+  const use = document.createElementNS(SVG_NS, 'use');
+  use.setAttribute('href', href);
+  svg.appendChild(use);
+  return svg;
+}
 
 function enhance(root: HTMLElement) {
   if (root.dataset.enhanced === 'true') return;
@@ -10,12 +21,14 @@ function enhance(root: HTMLElement) {
   const select = root.querySelector<HTMLSelectElement>('.ss-native')!;
   const options = Array.from(select.options).filter((o) => o.value !== '');
 
-  const trigger = document.createElement('button');
-  trigger.type = 'button';
-  trigger.className = 'ss-trigger';
-  trigger.setAttribute('aria-haspopup', 'listbox');
-  trigger.setAttribute('aria-expanded', 'false');
-  root.appendChild(trigger);
+  const trigger = root.querySelector<HTMLButtonElement>('.ss-trigger') ?? document.createElement('button');
+  if (!trigger.isConnected) {
+    trigger.type = 'button';
+    trigger.className = 'ss-trigger';
+    trigger.setAttribute('aria-haspopup', 'listbox');
+    trigger.setAttribute('aria-expanded', 'false');
+    root.appendChild(trigger);
+  }
 
   const fieldName = root.dataset.name ?? '';
 
@@ -29,11 +42,28 @@ function enhance(root: HTMLElement) {
           ? fieldName   // show placeholder value when reset option is selected
           : opt.textContent;
 
-      trigger.innerHTML = `
-        ${icon ? `<svg><use href="${icon}"></use></svg>` : ''}
-        <span class="ss-label">${labelText}</span>
-        <svg class="ss-caret" viewBox="0 0 12 8" width="10" height="8"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-      `;
+      const children: Node[] = [];
+      if (icon) children.push(createIcon(icon));
+
+      const label = document.createElement('span');
+      label.className = 'ss-label';
+      label.textContent = labelText ?? '';
+      children.push(label);
+
+      const caret = document.createElementNS(SVG_NS, 'svg');
+      caret.setAttribute('class', 'ss-caret');
+      caret.setAttribute('viewBox', '0 0 12 8');
+      caret.setAttribute('width', '10');
+      caret.setAttribute('height', '8');
+      const path = document.createElementNS(SVG_NS, 'path');
+      path.setAttribute('d', 'M1 1l5 5 5-5');
+      path.setAttribute('fill', 'none');
+      path.setAttribute('stroke', 'currentColor');
+      path.setAttribute('stroke-width', '1.5');
+      caret.appendChild(path);
+      children.push(caret);
+
+      trigger.replaceChildren(...children);
     }
   renderTrigger();
 
@@ -89,16 +119,29 @@ function enhance(root: HTMLElement) {
     const matches = options.filter((o) => o.value === '-1' || o.textContent!.toLowerCase().includes(t));
       activeIndex = -1;
 
-    listbox!.innerHTML = matches.length
-       ? matches
-           .map((o, i) => `
-             <li class="ss-option${i === activeIndex ? ' is-active' : ''}" role="option" aria-selected="${o.value === select.value}" data-value="${o.value}">
-               ${o.dataset.icon ? `<svg><use href="${o.dataset.icon}"></use></svg>` : ''}
-               <span>${o.textContent}</span>
-             </li>`
-           )
-           .join('')
-       : `<li class="ss-empty">No matches</li>`;
+    const optionElements = matches.map((option) => {
+      const li = document.createElement('li');
+      li.className = 'ss-option';
+      li.setAttribute('role', 'option');
+      li.setAttribute('aria-selected', String(option.value === select.value));
+      li.dataset.value = option.value;
+
+      if (option.dataset.icon) li.appendChild(createIcon(option.dataset.icon));
+
+      const label = document.createElement('span');
+      label.textContent = option.textContent ?? '';
+      li.appendChild(label);
+      return li;
+    });
+
+    if (optionElements.length) {
+      listbox!.replaceChildren(...optionElements);
+    } else {
+      const empty = document.createElement('li');
+      empty.className = 'ss-empty';
+      empty.textContent = 'No matches';
+      listbox!.replaceChildren(empty);
+    }
 
      listbox!.querySelectorAll<HTMLLIElement>('.ss-option').forEach((li) => {
        li.addEventListener('mousedown', (e) => {

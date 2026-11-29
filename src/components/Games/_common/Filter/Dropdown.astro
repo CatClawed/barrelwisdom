@@ -27,9 +27,18 @@ const {
 
 let options2 = sortByLocale(options, lang, (item) => item.label);
 options2.splice(0, 0, { id: '-1', label: '--' });
+const selectedOption = options2.find((option) => option.id === selected);
+const triggerLabel = selected === '-1' ? placeholder : selectedOption?.label ?? placeholder;
 ---
 
 <div class={`searchable-select grid-${gridSpan}`} data-name={placeholder}>
+  <button type="button" class="ss-trigger" aria-haspopup="listbox" aria-expanded="false">
+    {selectedOption?.icon && <svg><use href={selectedOption.icon} /></svg>}
+    <span class="ss-label">{triggerLabel}</span>
+    <svg class="ss-caret" viewBox="0 0 12 8" width="10" height="8">
+      <path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" />
+    </svg>
+  </button>
   <select name={name} id={id} class="ss-native" autocomplete="off">
     <option value="" disabled selected={!selected}>{placeholder}</option>
     {
@@ -64,7 +73,7 @@ options2.splice(0, 0, { id: '-1', label: '--' });
     background: var(--ss-bg, white);
     font-size: inherit;
   }
-  .searchable-select.is-enhanced .ss-native {
+  .js .searchable-select .ss-native {
     position: absolute;
     opacity: 0;
     pointer-events: none;
@@ -74,7 +83,7 @@ options2.splice(0, 0, { id: '-1', label: '--' });
   }
 
   .ss-trigger {
-    display: flex;
+    display: none;
     align-items: center;
     width: 100%;
     border: 1px solid var(--ss-border, #ccc);
@@ -83,6 +92,9 @@ options2.splice(0, 0, { id: '-1', label: '--' });
     cursor: pointer;
     user-select: none;
     font: inherit;
+  }
+  .js .searchable-select .ss-trigger {
+    display: flex;
   }
   .ss-trigger:focus-within {
     outline: 2px solid var(--ss-focus, #3b82f6);
@@ -124,7 +136,7 @@ options2.splice(0, 0, { id: '-1', label: '--' });
   .ss-listbox {
     position: absolute;
     z-index: var(--ss-z, 20);
-    top: calc(100% + 0.25rem);
+    /* top: calc(100% + 0.25rem); */
     left: 0;
     right: 0;
     max-height: var(--ss-list-max-height, 280px);

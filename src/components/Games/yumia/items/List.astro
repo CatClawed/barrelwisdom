@@ -21,13 +21,19 @@ const categories = categoriesEntry?.data ?? [];
 const [materialsEntry] = await getCollection('yumia_materials');
 const materials = materialsEntry?.data ?? [];
 
-const categoryOptions = categories.map((cat: any) => ({
-  id: items
-    .flatMap((item: any) => item.cats ?? [])
-    .find((category: any) => category.name?.en === cat.name?.en)?.id,
-  label: cat.name[lang],
-  icon: `/spritesheets/${game}.svg?v=1#${category_to_icon[cat.id]}`,
-}));
+const itemCategories = items.flatMap((item: any) => item.cats ?? []);
+const categoryOptions = categories.flatMap((cat: any) => {
+  const categoryId = itemCategories.find(
+    (category: any) => category.name?.en === cat.name?.en,
+  )?.id;
+  if (categoryId == null) return [];
+
+  return [{
+    id: String(categoryId),
+    label: cat.name[lang],
+    icon: `/spritesheets/${game}.svg?v=1#${category_to_icon[categoryId]}`,
+  }];
+});
 
 const materialOptions = materials.map((o) => ({
   id: o.id,
