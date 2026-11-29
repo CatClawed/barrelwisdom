@@ -1,0 +1,41 @@
+---
+import Badge from '@components/Games/_common/Badge.astro';
+import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
+import ItemList from '@components/Games/_common/List/ItemList.astro';
+import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+
+const { items, lang, title, game, section } = Astro.props;
+const sortedItems = [...items].sort((a, b) =>
+  (a.index ?? Number.MAX_SAFE_INTEGER) -
+  (b.index ?? Number.MAX_SAFE_INTEGER),
+);
+---
+
+<PaneListWrapper title={title} section={section} game={game} lang={lang}>
+  <div class="filters" slot="filters">
+    <TextFilter gridSize={12} lang={lang} />
+  </div>
+
+  {sortedItems.map((entry, index) => (
+    <ItemList
+      item={entry}
+      img={`/media/games/${game}/${section}/${entry.id}.webp?v=1`}
+      index={index}
+      section={section}
+      lang={lang}
+      game={game}
+      data-id={entry.id}
+      data-search={entry.name?.[lang] ?? entry.id}
+    >
+      {entry.isDLC && <Badge slot="title-matter" text="DLC" />}
+    </ItemList>
+  ))}
+</PaneListWrapper>
+
+<script>
+  import { initListFilters } from '@app/utils/filter-controller';
+  import { initPaneController } from '@app/utils/detail-pane-controller';
+
+  initListFilters({});
+  initPaneController();
+</script>

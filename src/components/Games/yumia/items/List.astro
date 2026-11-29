@@ -1,11 +1,4 @@
 ---
-import { getCollection } from 'astro:content';
-import ItemAttributeList from './ItemAttributeList.astro';
-import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
-import ItemList from '@components/Games/_common/List/ItemList.astro';
-import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
-import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
-import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import {
   category_to_icon,
   element_map,
@@ -13,25 +6,44 @@ import {
 import { category_translation } from '@app/localization/translations/common-strings';
 import { material_translation } from '@app/localization/translations/yumia';
 import Badge from '@components/Games/_common/Badge.astro';
+import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
+import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
+import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
+import ItemList from '@components/Games/_common/List/ItemList.astro';
+import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+import { getCollection } from 'astro:content';
+import ItemAttributeList from './ItemAttributeList.astro';
 
 const { items, lang, title, game, section } = Astro.props;
 
-const categories = await getCollection('yumia_categories');
-const materials = await getCollection('yumia_materials');
+const [categoriesEntry] = await getCollection('yumia_categories');
+const categories = categoriesEntry?.data ?? [];
+const [materialsEntry] = await getCollection('yumia_materials');
+const materials = materialsEntry?.data ?? [];
 
-const categoryOptions = categories.map((cat) => ({
-  id: cat.id,
-  label: cat.data.name[lang],
-  icon: `/spritesheets/${game}.svg?v=1#${category_to_icon[cat.id]}`,
-}));
+const itemCategories = items.flatMap((item: any) => item.cats ?? []);
+const categoryOptions = categories.flatMap((cat: any) => {
+  const categoryId = itemCategories.find(
+    (category: any) => category.name?.en === cat.name?.en,
+  )?.id;
+  if (categoryId == null) return [];
+
+  return [{
+    id: String(categoryId),
+    label: cat.name[lang],
+    icon: `/spritesheets/${game}.svg?v=1#${category_to_icon[categoryId]}`,
+  }];
+});
 
 const materialOptions = materials.map((o) => ({
   id: o.id,
-  label: o.data.name[lang],
+  label: o.name[lang],
   icon: `/spritesheets/${game}.svg?v=1#material-${o.id}`,
 }));
 
-items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
+items.sort((a, b) =>
+  String(a.id).localeCompare(String(b.id), undefined, { numeric: true }),
+);
 ---
 
 <PaneListWrapper title={title} section={section} game={game} lang={lang}>
@@ -75,52 +87,48 @@ items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
       ]}
     />
   </div>
-  {
-    items.map((i, index) => (
-      <ItemList
-        item={i}
-        cls="shrink-text"
-        img={
-          i.data.cats[0].id != 38
-            ? `/media/games/${game}/${section}/${i.id}.webp`
-            : undefined
-        }
-        index={index}
-        section={section}
+  {items.map((i, index) => (
+    <ItemList
+      item={i}
+      cls="shrink-text"
+      img={
+        i.cats[0].id != 38
+          ? `/media/games/${game}/${section}/${i.id}.webp`
+          : undefined
+      }
+      index={index}
+      section={section}
+      lang={lang}
+      game={game}
+      data-id={i.id}
+      data-search={i.name[lang]}
+      data-category={i.cats.map((c) => c.id).join(',')}
+      data-material={i.mats?.map((c) => c.id).join(',')}
+      data-elements={[
+        i.fire && 'fire',
+        i.ice && 'ice',
+        i.bolt && 'bolt',
+        i.air && 'air',
+      ]
+        .filter(Boolean)
+        .join(',')}
+      data-kind={i.kind}
+    >
+      {i.isDLC && <Badge slot="title-matter" text="DLC" />}
+      <ItemAttributeList
+        cats={i.cats}
+        mats={i.mats}
+        resonance={i.resonance}
+        fire={i.fire}
+        ice={i.ice}
+        bolt={i.bolt}
+        air={i.air}
         lang={lang}
+        mode="list"
         game={game}
-        data-id={i.id}
-        data-search={i.data.name[lang]}
-        data-category={i.data.cats.map((c) => c.id).join(',')}
-        data-material={i.data.mats?.map((c) => c.id).join(',')}
-        data-elements={[
-          i.data.fire && 'fire',
-          i.data.ice && 'ice',
-          i.data.bolt && 'bolt',
-          i.data.air && 'air',
-        ]
-          .filter(Boolean)
-          .join(',')}
-        data-kind={i.data.kind}
-      >
-        {i.data.isDLC && (
-          <Badge slot="title-matter" text="DLC" />
-        )}
-        <ItemAttributeList
-          cats={i.data.cats}
-          mats={i.data.mats}
-          resonance={i.data.resonance}
-          fire={i.data.fire}
-          ice={i.data.ice}
-          bolt={i.data.bolt}
-          air={i.data.air}
-          lang={lang}
-          mode="list"
-          game={game}
-        />
-      </ItemList>
-    ))
-  }
+      />
+    </ItemList>
+  ))}
 </PaneListWrapper>
 <script>
   import { initListFilters } from '@app/utils/filter-controller';
@@ -129,7 +137,13 @@ items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
     filters: [
       { type: 'select', key: 'category', elementId: 'category' },
       { type: 'select', key: 'material', elementId: 'material' },
-      { type: 'buttons', key: 'elements', groupName: 'elements', mode: 'all', excludeFullMatch: false },
+      {
+        type: 'buttons',
+        key: 'elements',
+        groupName: 'elements',
+        mode: 'all',
+        excludeFullMatch: false,
+      },
       { type: 'buttons', key: 'kind', groupName: 'kind', mode: 'any' },
     ],
   });

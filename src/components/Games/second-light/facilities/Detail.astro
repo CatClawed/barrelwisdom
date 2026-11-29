@@ -1,0 +1,82 @@
+---
+import { effect_translation, ingredient_translation } from '@app/localization/translations/common-strings';
+import Badge from '@components/Games/_common/Badge.astro';
+import EffectPopover from '@components/Games/second-light/items/EffectPopover.astro';
+
+const { item, lang, game = 'second-light', section = 'facilities' } = Astro.props;
+---
+
+<div class="card">
+  <div class="card-title">
+    <h4>{item.name?.[lang]}</h4>
+    {item.isDLC && <Badge text="DLC" />}
+  </div>
+
+  <div class="image-desc-display">
+    <img
+      class="card-item-display"
+      src={`/media/games/${game}/${section}/${item.id}.webp?v=1`}
+      alt={item.name?.[lang] ?? item.id}
+      style="aspect-ratio: 1; width: 253px;"
+    />
+    <p>{item.desc?.[lang]}</p>
+    {item.char && (
+      <img
+        src={`/media/games/${game}/characters/${item.char}.webp?v=1`}
+        alt=""
+        style="aspect-ratio: 189 / 150; width: 189px; min-width: 100px;"
+      />
+    )}
+  </div>
+
+  {item.facilityeffline_set?.length > 0 && (
+    <table class="tbl">
+      <tbody>
+        <tr><th colspan="2">{effect_translation[lang]}</th></tr>
+        {item.facilityeffline_set.map((line: any) => (
+          <tr>
+            <td>{line.line}</td>
+            <td>
+              <ul>
+                {line.effectdata?.map((entry: any) => (
+                  <li>
+                    <EffectPopover effect={entry.effect} lang={lang} />
+                  </li>
+                ))}
+              </ul>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )}
+
+  {item.facilitying_set?.length > 0 && (
+    <table class="tbl">
+      <tbody>
+        <tr><th colspan="2">{ingredient_translation[lang]}</th></tr>
+        {item.facilitying_set.map((line: any) => (
+          <tr>
+            <td>{line.level}</td>
+            <td>
+              <ul>
+                {line.data?.map((entry: any) => (
+                  <li>
+                    {entry.item && (
+                      <a href={`/${game}/items/${entry.item.id}/${lang}`}>
+                        {entry.item.name?.[lang]}
+                      </a>
+                    )}
+                    {entry.category?.name?.[lang]}
+                    {` x${entry.num ?? 1}`}
+                    {entry.effect?.name?.[lang] && ` (${entry.effect.name[lang]})`}
+                  </li>
+                ))}
+              </ul>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )}
+</div>

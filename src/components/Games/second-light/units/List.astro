@@ -1,0 +1,25 @@
+---
+const { items, lang, title } = Astro.props;
+const sortedUnits = [...items].sort(
+  (a, b) => (a.index ?? 0) - (b.index ?? 0),
+);
+---
+
+<h1>{title}</h1>
+{sortedUnits.map((unit) => (
+  <div class="card" style="margin-left: auto; margin-right: auto; margin-bottom: 1em;">
+    <h4>{unit.name?.[lang]}</h4>
+    <p>{unit.desc?.[lang]}</p>
+    <div class="flex">
+      {[unit.char1, unit.char2, unit.char3, unit.char4]
+        .filter(Boolean)
+        .map((character) => (
+          <img
+            src={`/media/games/second-light/characters/${character}.webp?v=1`}
+            alt=""
+            style="max-width: 25%; aspect-ratio: 189 / 150; width: 189px;"
+          />
+        ))}
+    </div>
+  </div>
+))}

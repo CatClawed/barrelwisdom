@@ -1,0 +1,134 @@
+---
+import { item_translation, location_translation } from '@app/localization/translations/common-strings';
+import Badge from '@components/Games/_common/Badge.astro';
+
+const { item, lang, game = 'second-light', section = 'demons' } = Astro.props;
+
+const stats = [
+  { label: 'Vitality', value: item.vit ?? 0 },
+  { label: 'Attack', value: item.atk ?? 0 },
+  { label: 'Defense', value: item.dfn ?? 0 },
+];
+const resistances = [
+  { key: 'slash', label: 'Slash' },
+  { key: 'pierce', label: 'Pierce' },
+  { key: 'shock', label: 'Shock' },
+  { key: 'tremor', label: 'Tremor' },
+  { key: 'warp', label: 'Warp' },
+];
+---
+
+<div class="card">
+  <div class="card-title">
+    <h3>{item.name?.[lang]}</h3>
+    {item.isDLC && <Badge text="DLC" />}
+  </div>
+
+  <div class="image-desc-display">
+    <img
+      src={`/media/games/${game}/${section}/${item.id}.webp?v=1`}
+      alt={item.name?.[lang] ?? item.id}
+      style="aspect-ratio: 1; width: 256px;"
+    />
+    <p>{item.desc?.[lang]}</p>
+    {item.char && (
+      <img
+        src={`/media/games/${game}/characters/${item.char}.webp?v=1`}
+        alt=""
+        style="aspect-ratio: 189 / 150; width: 189px; min-width: 100px;"
+      />
+    )}
+  </div>
+
+  <div class="grid">
+    <div class="grid-6">
+      {item.region_set?.length > 0 && (
+        <>
+          <b>{location_translation[lang]}</b>
+          <ul>
+            {item.region_set.map((location: any) => (
+              <li>
+                <a href={`/${game}/locations/${location.id}/${lang}`}>
+                  {location.name?.[lang]}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      {item.drops?.length > 0 && (
+        <>
+          <b>{item_translation[lang]}</b>
+          <ul>
+            {item.drops.map((drop: any) => (
+              <li>
+                <a href={`/${game}/items/${drop.id}/${lang}`}>
+                  {drop.name?.[lang]}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+    </div>
+
+    <div class="grid-6">
+      <table class="tbl-transparent">
+        <tbody>
+          {stats.map((stat) => (
+            <tr>
+              <td style="padding: 0;"><b>{stat.label}:</b></td>
+              <td style="padding: 0 0 0 0.5em;">
+                {Array.from({ length: Math.max(0, Math.min(5, stat.value)) }, () => (
+                  <svg class="small-icon" aria-hidden="true">
+                    <use href="/spritesheets/bluereflection.svg?v=1#fa-square" />
+                  </svg>
+                ))}
+                {Array.from({ length: Math.max(0, 5 - stat.value) }, () => (
+                  <svg class="small-icon" aria-hidden="true">
+                    <use href="/spritesheets/bluereflection.svg?v=1#fa-empty-square" />
+                  </svg>
+                ))}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <table class="tbl-transparent">
+    <tbody>
+      <tr>
+        {resistances.map((resistance) => (
+          <td style="text-align: center; padding-bottom: 0; width: 20%;">
+            <img
+              src={`/media/games/${game}/icons/${resistance.key}.webp`}
+              alt={`${resistance.label} attribute`}
+              style="max-width: 120px; width: 100%; aspect-ratio: 1;"
+            />
+          </td>
+        ))}
+      </tr>
+      <tr>
+        {resistances.map((resistance) => {
+          const value = item[resistance.key];
+          return (
+            <td style="text-align: center; padding: 0;">
+              {value === 'HALF' && (
+                <svg style="width: 1.7em; height: 1.7em;" aria-label="Resisted">
+                  <use href="/spritesheets/main.svg?v=1#fa-arrow-down" />
+                </svg>
+              )}
+              {value === 'WEAK' && (
+                <svg style="width: 1.7em; height: 1.7em;" aria-label="Weak">
+                  <use href="/spritesheets/main.svg?v=1#fa-arrow-up" />
+                </svg>
+              )}
+            </td>
+          );
+        })}
+      </tr>
+    </tbody>
+  </table>
+</div>

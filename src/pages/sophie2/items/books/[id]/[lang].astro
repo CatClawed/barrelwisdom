@@ -1,17 +1,21 @@
 ---
-import MainLayout from '@layouts/MainLayout.astro';
-import BookDetail from '@components/Games/sophie2/items/books/Detail.astro';
 import { LanguageData } from '@app/localization/localization';
+import BookDetail from '@components/Games/sophie2/items/books/Detail.astro';
+import MainLayout from '@layouts/MainLayout.astro';
 import { getCollection } from 'astro:content';
 
 export async function getStaticPaths() {
-  const books = await getCollection('sophie2_recipe-books');
+  const [booksEntry] = await getCollection('sophie2_recipe-books');
+  const books = (booksEntry?.data ?? []) as Array<{
+    id: string;
+    name?: Record<string, string | undefined>;
+  }>;
   const langs = LanguageData.languages.sophie2;
 
   return books.flatMap((item) =>
-    langs.map((lang) => ({
-      params: { id: item.id, lang },
-      props: { item, lang },
+    (langs as string[]).map((lang) => ({
+    params: { id: item.id, lang },
+    props: { item, lang },
     })),
   );
 }
@@ -19,9 +23,9 @@ export async function getStaticPaths() {
 const { item, lang } = Astro.props;
 ---
 
-<MainLayout title={item.data.name?.[lang]} mainClass="small-page">
+<MainLayout title={item.name?.[lang]} mainClass="small-page">
   <BookDetail
-    item={item.data}
+    item={item}
     lang={lang}
     mode="detail"
     game="sophie2"

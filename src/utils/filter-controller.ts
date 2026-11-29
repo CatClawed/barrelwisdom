@@ -1,7 +1,6 @@
 import { localeIncludes } from '@app/utils/collator';
 import { onCompositionSafeInput } from './composition-safe-input';
 
-
 interface ColorFilter {
   type: 'color';
   keyL: string;
@@ -39,7 +38,7 @@ export function initListFilters(opts: ListFilterOptions) {
     filters = [],
   } = opts;
 
-  const lang = document.getElementById('item-list')!.dataset.lang;
+  const lang = document.getElementById('item-list')!.dataset.lang ?? 'en';
   const searchInput = document.getElementById(searchInputId) as HTMLInputElement | null;
   const selectEls = new Map<string, HTMLSelectElement>();
   const activeState = new Map<string, string[]>();
@@ -124,11 +123,16 @@ export function initListFilters(opts: ListFilterOptions) {
 
   // we're hijacking quick search
   document.addEventListener('keydown', (e) => {
-    if (e.target.tagName !== 'INPUT' && e.target.tagName !== 'TEXTAREA') {
-      if (e.key === '/') {
-        e.preventDefault();
-        document.getElementById('filter')?.focus();
-      }
+    if (
+      e.target instanceof HTMLInputElement ||
+      e.target instanceof HTMLTextAreaElement
+    ) {
+      return;
+    }
+
+    if (e.key === '/') {
+      e.preventDefault();
+      document.getElementById('filter')?.focus();
     }
   });
 

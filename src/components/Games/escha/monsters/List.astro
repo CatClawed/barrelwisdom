@@ -1,11 +1,11 @@
 ---
-import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
-import MonsterList from '@components/Games/_common/List/MonsterList.astro';
-import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import Badge from '@components/Games/_common/Badge.astro';
+import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
+import MonsterList from '@components/Games/_common/List/MonsterList.astro';
+import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
 const { items, lang, title, game, section } = Astro.props;
 
-items.sort((a, b) => a.data.index - b.data.index);
+items.sort((a, b) => a.index - b.index);
 ---
 
 <PaneListWrapper
@@ -28,12 +28,12 @@ items.sort((a, b) => a.data.index - b.data.index);
         lang={lang}
         index={index}
         data-id={i.id}
-        data-search={i.data.name[lang]}
+        data-search={i.name[lang]}
         data-ind={i.index}
       >
-        <span>{i.data.race[lang]}</span>
-        {i.data.isDLC && <Badge text="DLC" />}
-        {i.data.isDX && <Badge text="DX" />}
+        <span>{i.race[lang]}</span>
+        {i.isDLC && <Badge text="DLC" />}
+        {i.isDX && <Badge text="DX" />}
       </MonsterList>
     ))
   }

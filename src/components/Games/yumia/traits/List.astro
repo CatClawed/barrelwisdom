@@ -1,12 +1,17 @@
 ---
-import Detail from './Detail.astro';
 import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
-import { traitFilterButtonsFor, traitFilterValues } from '@components/Games/_common/trait-filter-config';
+import {
+  traitFilterButtonsFor,
+  traitFilterValues,
+} from '@components/Games/_common/trait-filter-config';
+import Detail from './Detail.astro';
 
 const { items, lang, title, game, section } = Astro.props;
 
-items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
+items.sort((a, b) =>
+  String(a.id).localeCompare(String(b.id), undefined, { numeric: true }),
+);
 ---
 
 <h1>{title}</h1>
@@ -25,24 +30,16 @@ items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
   data-game={game}
   data-section={section}
 >
-  {
-    items.map((i, index) => (
-      <li
-        class="list-container"
-        data-id={i.id}
-        data-search={`${i.data.name[lang].toLowerCase()} ^ ${i.data.desc1[lang].toLowerCase()} ${i.data.desc2?.[lang]?.toLowerCase() ?? ''}`}
-        data-traits={traitFilterValues(i.data, game)}
-      >
-        <Detail
-          item={i.data}
-          lang={lang}
-          mode="list"
-          game={game}
-          section={section}
-        />
-      </li>
-    ))
-  }
+  {items.map((i, index) => (
+    <li
+      class="list-container"
+      data-id={i.id}
+      data-search={`${i.name[lang].toLowerCase()} ^ ${i.desc1[lang].toLowerCase()} ${i.desc2?.[lang]?.toLowerCase() ?? ''}`}
+      data-traits={traitFilterValues(i, game)}
+    >
+      <Detail item={i} lang={lang} mode="list" game={game} section={section} />
+    </li>
+  ))}
 </ul>
 <dialog id="map-modal" class="map-modal">
   <div id="modal-content"></div>
@@ -52,10 +49,16 @@ items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
   import { initModalMapController } from '@app/utils/modal-map-controller';
   initListFilters({
     filters: [
-      { type: 'buttons', key: 'traits', groupName: 'traits', mode: 'all', excludeFullMatch: true },
+      {
+        type: 'buttons',
+        key: 'traits',
+        groupName: 'traits',
+        mode: 'all',
+        excludeFullMatch: true,
+      },
     ],
   });
-  initModalMapController({ game: 'yumia', section: 'traits' });
+  initModalMapController({ id: 'item-list', game: 'yumia', section: 'traits' });
 </script>
 <style>
   .map-modal {

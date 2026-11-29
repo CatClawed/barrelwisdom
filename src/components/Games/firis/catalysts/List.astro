@@ -1,16 +1,14 @@
 ---
-import { getCollection } from 'astro:content';
-import ItemAttributeList from '@components/Games/firis/items/ItemAttributeList.astro';
-import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
-import ItemList from '@components/Games/_common/List/ItemList.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
-import { category_translation } from '@app/localization/translations/common-strings';
+import ItemList from '@components/Games/_common/List/ItemList.astro';
+import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+import ItemAttributeList from '@components/Games/firis/items/ItemAttributeList.astro';
 
 const { items, lang, title, game, section } = Astro.props;
 
 const final = items
-  .filter((i) => i.data.catalyst !== undefined)
-  .sort((a, b) => a.data.index - b.data.index);
+  .filter((i) => i.catalyst !== undefined)
+  .sort((a, b) => a.index - b.index);
 ---
 
 <PaneListWrapper title={title} section={section} game={game} lang={lang}>
@@ -28,19 +26,19 @@ const final = items
         game={game}
         data-id={i.id}
         data-pane-section="items"
-        data-search={`${i.data.name[lang].toLowerCase()}
-            ${i.data.categories
+        data-search={`${i.name[lang].toLowerCase()}
+            ${i.categories
               .map((c) => c.name[lang].toLowerCase())
               .join(' ')}
-            ${i.data.catalyst.action[lang].map((a) => a.toLowerCase()).join(' ')}
+            ${i.catalyst.action[lang].map((a) => a.toLowerCase()).join(' ')}
           `}
       >
         <span slot="title-matter">
-          {i.data.catalyst.size} x {i.data.catalyst.size}
+          {i.catalyst.size} x {i.catalyst.size}
         </span>
         <ItemAttributeList
-          cats={i.data.categories}
-          catalyst={i.data.catalyst}
+          cats={i.categories}
+          catalyst={i.catalyst}
           lang={lang}
           game={game}
         />

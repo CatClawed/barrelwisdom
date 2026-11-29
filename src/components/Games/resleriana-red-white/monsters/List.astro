@@ -1,13 +1,12 @@
 ---
-import { getCollection } from 'astro:content';
-import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
-import MonsterList from '@components/Games/_common/List/MonsterList.astro';
+import Badge from '@components/Games/_common/Badge.astro';
 import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
-import Badge from '@components/Games/_common/Badge.astro';
+import MonsterList from '@components/Games/_common/List/MonsterList.astro';
+import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
 const { items, lang, title, game, section } = Astro.props;
 
-items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
+items.sort((a, b) => String(a.id).localeCompare(String(b.id), undefined, { numeric: true }));
 ---
 
 <PaneListWrapper
@@ -22,7 +21,7 @@ items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
     <FilterButton
       svg={`${game}.svg?v=1`}
       name="kinds"
-      gridSpan="4"
+      gridSpan={4}
       singleOnly={true}
       list={[
         { filterKey: 'small', icon: 'enemy-small' },
@@ -41,13 +40,13 @@ items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
         lang={lang}
         index={index}
         data-id={i.id}
-        data-search={i.data.name[lang]}
+        data-search={i.name[lang]}
         data-ind={i.index}
         data-kinds={
-          i.data.index < 500 ? 'small' : i.data.index < 1000 ? 'large' : 'boss'
+          i.index < 500 ? 'small' : i.index < 1000 ? 'large' : 'boss'
         }
       >
-        {i.data.dlc && <Badge text="DLC" />}
+        {i.dlc && <Badge text="DLC" />}
       </MonsterList>
     ))
   }

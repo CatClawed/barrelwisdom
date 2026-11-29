@@ -1,0 +1,32 @@
+---
+import EffectList from '@components/Games/_common/List/EffectList.astro';
+import Detail from './Detail.astro';
+
+const { items, lang, title, game, section } = Astro.props;
+const sortedItems = [...items].sort(
+  (a, b) => (a.index ?? Number.MAX_SAFE_INTEGER) - (b.index ?? Number.MAX_SAFE_INTEGER),
+);
+---
+
+<EffectList
+  items={sortedItems}
+  lang={lang}
+  title={title}
+  game={game}
+  section={section}
+  DetailComponent={Detail}
+  getSearchText={(item: any, language: string) =>
+    [
+      item.name?.[language],
+      item.desc?.[language],
+      item.effect?.[language],
+      item.acquisition?.[language],
+      item.kind,
+      ...(item.missions ?? []).map((mission: any) => mission.name?.[language]),
+      ...(item.locations ?? []).map((location: any) => location.name?.[language]),
+      ...(item.demons ?? []).map((demon: any) => demon.name?.[language]),
+      ...(item.ingredient_set ?? []).map((ingredient: any) => ingredient.item.name?.[language]),
+    ]
+      .filter(Boolean)
+      .join(' ')}
+/>

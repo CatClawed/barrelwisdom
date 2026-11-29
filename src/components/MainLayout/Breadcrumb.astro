@@ -1,10 +1,8 @@
 ---
-import { parseUrl } from '@app/utils/navigation';
-import {
-  defaultBreadcrumbs,
-} from '@app/localization/breadcrumbs';
+import { defaultBreadcrumbs } from '@app/localization/breadcrumbs';
 import { gameNames } from '@app/localization/game-names';
 import { getSectionLabel } from '@app/localization/translations/section-labels';
+import { parseUrl } from '@app/utils/navigation';
 
 interface Breadcrumb {
   label: string;
@@ -53,25 +51,23 @@ if (!isBlog && gameId === 'default') return;
 const current = title || crumbs[crumbs.length - 1].label;
 ---
 
-{
-  (title || isBlog) && (
-    <nav aria-label="breadcrumb">
-      <ol class="breadcrumb">
+{(title || isBlog) && (
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item">
+        <a href="/">Home</a>
+      </li>
+      {crumbs.map((crumb) => (
         <li class="breadcrumb-item">
-          <a href="/">Home</a>
+          <a href={crumb.url}>{crumb.label}</a>
         </li>
-        {crumbs.map((crumb) => (
-          <li class="breadcrumb-item">
-            <a href={crumb.url}>{crumb.label}</a>
-          </li>
-        ))}
-        <li class="breadcrumb-item active" aria-current="page">
-          {current}
-        </li>
-      </ol>
-    </nav>
-  )
-}
+      ))}
+      <li class="breadcrumb-item active" aria-current="page">
+        {current}
+      </li>
+    </ol>
+  </nav>
+)}
 
 <style>
   .breadcrumb {

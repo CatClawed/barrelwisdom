@@ -1,0 +1,68 @@
+---
+const { item, lang, mode, game, section } = Astro.props;
+---
+
+<div class={mode === 'list' || mode === 'detail' ? 'card' : undefined}>
+  <div class="card-title">
+    {mode === 'list' ? (
+      <a href={`/${game}/${section}/${item.id}/${lang}`}>
+        <h3>{item.name?.[lang]}</h3>
+      </a>
+    ) : (
+      <h3>{item.name?.[lang]}</h3>
+    )}
+    {item.race?.[lang] && <b class="card-icon-position">{item.race[lang]}</b>}
+  </div>
+
+  {mode !== 'list' && item.flavor?.[lang] && <p>{item.flavor[lang]}</p>}
+
+  {item.locations?.length > 0 && (
+    <>
+      <b>Locations:</b>
+      <ul>
+        {item.locations.map((location: any) => <li>{location.name?.[lang]}</li>)}
+      </ul>
+    </>
+  )}
+
+  {item.item_set?.length > 0 && (
+    <>
+      <b>Items:</b>
+      <ul>
+        {item.item_set.map((drop: any) => (
+          <li>
+            <a href={`/${game}/items/${drop.id}/${lang}`}>
+              {drop.name?.[lang]}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  <table class="tbl" style="padding: 0; text-align: center;">
+    <tbody>
+      <tr><td>HP</td><td>ATK</td><td>DEF</td><td>AGI</td><td>LUK</td></tr>
+      <tr>
+        <td>{item.hp}</td><td>{item.atk}</td><td>{item.dfn}</td>
+        <td>{item.agi}</td><td>{item.luk}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <table class="tbl" style="padding: 0; text-align: center;">
+    <tbody>
+      <tr>
+        <td style="width: 25%;">Slash</td>
+        <td style="width: 25%;">Impact</td>
+        <td style="width: 25%;">Pierce</td>
+        <td style="width: 25%;">Heart</td>
+      </tr>
+      <tr>
+        {[item.slash, item.impact, item.pierce, item.heart].map((resistance) => (
+          <td style="width: 25%;">{resistance || '-'}</td>
+        ))}
+      </tr>
+    </tbody>
+  </table>
+</div>

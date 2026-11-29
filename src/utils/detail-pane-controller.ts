@@ -60,11 +60,12 @@ export async function initPaneController({
       const response = await fetch(`/${game}/${paneSection}/${id}/${lang}`);
       const doc = parser.parseFromString(await response.text(), 'text/html');
       const cardEl = doc.querySelector('.card');
+      const mapWrapper = doc.querySelector('.a26-map-wrapper');
       cardEl?.classList.remove('card');
 
       pane.insertAdjacentHTML(
         'beforeend',
-        `<div class="content-area">${cardEl?.outerHTML ?? ''}</div>`,
+        `<div class="content-area">${cardEl?.outerHTML ?? ''}${mapWrapper?.outerHTML ?? ''}</div>`,
       );
       initMap?.(pane.querySelector('.a26-map[data-points]'));
       initSearchableSelects(pane);

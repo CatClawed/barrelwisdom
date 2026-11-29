@@ -1,7 +1,7 @@
 ---
 import {
-  colorNames,
-  colorHex,
+colorHex,
+colorNames,
 } from '@components/Games/resleriana-red-white/rw_constants';
 
 interface Props {
@@ -156,8 +156,8 @@ const colorKeys = ['red', 'blue', 'green', 'yellow', 'purple'];
 </style>
 
 <script>
-  const colorSvgL = document.getElementById('color-svg-l') as SVGElement;
-  const colorSvgR = document.getElementById('color-svg-r') as SVGElement;
+  const colorSvgL = document.querySelector<SVGElement>('#color-svg-l')!;
+  const colorSvgR = document.querySelector<SVGElement>('#color-svg-r')!;
   const menuL = document.getElementById('color-menu-l') as HTMLUListElement;
   const menuR = document.getElementById('color-menu-r') as HTMLUListElement;
   const btnL = document.getElementById('color-btn-l') as HTMLButtonElement;

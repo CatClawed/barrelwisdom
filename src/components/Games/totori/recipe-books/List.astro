@@ -1,13 +1,12 @@
 ---
-import ItemList from '@components/Games/_common/List/ItemList.astro';
-import { getCollection } from 'astro:content';
-import StandardData from './StandardData.astro';
 import Badge from '@components/Games/_common/Badge.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
+import ItemList from '@components/Games/_common/List/ItemList.astro';
+import StandardData from './StandardData.astro';
 
 const { items, lang, title, game, section } = Astro.props;
 
-items.sort((a, b) => a.data.index - b.data.index);
+items.sort((a, b) => a.index - b.index);
 ---
 
 <h1>{title}</h1>
@@ -32,15 +31,15 @@ items.sort((a, b) => a.data.index - b.data.index);
           lang={lang}
           game={game}
           data-id={i.id}
-          data-search={`${i.data.name[lang].toLowerCase()} ^ ${i.data.items.map((it) => it.name[lang].toLowerCase())}`}
+          data-search={`${i.name[lang].toLowerCase()} ^ ${i.items.map((it) => it.name[lang].toLowerCase())}`}
         >
-          {i.data.isDLC && (
+          {i.isDLC && (
             <Badge slot="title-matter" text="DLC" />
           )}
-          {i.data.isDX && (
+          {i.isDX && (
             <Badge slot="title-matter" text="DX" />
           )}
-          <StandardData book={i.data} lang={lang} game={game} />
+          <StandardData book={i} lang={lang} game={game} />
         </ItemList>
       ))
     }

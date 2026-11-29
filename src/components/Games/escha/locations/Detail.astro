@@ -1,12 +1,12 @@
 ---
 import {
-  item_translation,
-  monster_translation,
+item_translation,
+monster_translation,
 } from '@app/localization/translations/common-strings';
 
 const { item, lang, game } = Astro.props as any;
 const areas = item.areas ?? [];
-const relics = item.relic_set ?? [];
+const relics = item.relics ?? [];
 const strongMonsters = item.strong ?? [];
 ---
 

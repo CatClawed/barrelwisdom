@@ -1,17 +1,14 @@
 ---
-import { getCollection } from 'astro:content';
-import ItemAttributeList from '@components/Games/firis/items/ItemAttributeList.astro';
-import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
-import { category_translation } from '@app/localization/translations/common-strings';
-import RecipeIdeas from '@components/Games/firis/items/RecipeIdeas.astro';
 import ItemList from '@components/Games/_common/List/ItemList.astro';
+import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+import RecipeIdeas from '@components/Games/firis/items/RecipeIdeas.astro';
 
 const { items, lang, title, game, section } = Astro.props;
 
 const final = items
-  .filter((i) => i.data.ideas !== undefined)
-  .sort((a, b) => a.data.index - b.data.index);
+  .filter((i) => i.ideas !== undefined)
+  .sort((a, b) => a.index - b.index);
 ---
 
 <PaneListWrapper title={title} section={section} game={game} lang={lang}>
@@ -28,11 +25,11 @@ const final = items
         lang={lang}
         game={game}
         data-id={i.id}
-        data-search={i.data.name[lang].toLowerCase()}
+        data-search={i.name[lang].toLowerCase()}
         data-pane-section="items"
       >
         <RecipeIdeas
-          ideas={i.data.ideas}
+          ideas={i.ideas}
           lang={lang}
           game={game}
           hideTranslation={true}

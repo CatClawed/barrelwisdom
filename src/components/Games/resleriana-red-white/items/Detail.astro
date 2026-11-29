@@ -1,27 +1,25 @@
 ---
-import { colorHex } from '@components/Games/resleriana-red-white/rw_constants';
+import {
+effect_translation,
+location_translation,
+monster_translation,
+permalink_translation,
+recipebook_singular_translation,
+shop_translation,
+trait_translation
+} from '@app/localization/translations/common-strings';
+import Badge from '@components/Games/_common/Badge.astro';
 import Popover from '@components/Games/_common/Popover.astro';
 import Tree from '@components/Games/resleriana-red-white/items/Tree.astro';
+import { colorHex } from '@components/Games/resleriana-red-white/rw_constants';
 import ItemAttributeList from './ItemAttributeList.astro';
-import Badge from '@components/Games/_common/Badge.astro';
-import {
-  stat_translation,
-  monster_translation,
-  item_translation,
-  location_translation,
-  effect_translation,
-  trait_translation,
-  shop_translation,
-  recipebook_singular_translation,
-  permalink_translation,
-} from '@app/localization/translations/common-strings';
 
 import {
-  item_mix_translation,
-  required_ing_translation,
-  synthesis_recipe_translation,
-  orders_translation,
-  recipe_tree_singular_translation,
+item_mix_translation,
+orders_translation,
+recipe_tree_singular_translation,
+required_ing_translation,
+synthesis_recipe_translation,
 } from '@app/localization/translations/rw';
 
 const { item, lang, mode, game, section } = Astro.props;

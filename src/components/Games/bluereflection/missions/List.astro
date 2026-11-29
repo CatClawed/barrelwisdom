@@ -1,0 +1,44 @@
+---
+const { items, lang, title } = Astro.props;
+const missions = items;
+---
+
+<h1>{title}</h1>
+{
+  missions.map((mission: any) => (
+    <div
+      id={mission.id}
+      class="card"
+      style="margin-left: auto; margin-right: auto; margin-bottom: 1em;"
+    >
+      <div class="flex">
+        <h4>{mission.name?.[lang]}</h4>
+        <div>
+          <b>{mission.character?.[lang]}</b>
+          {mission.chapter && <><br /><b>Ch.{mission.chapter}</b></>}
+        </div>
+      </div>
+
+      {(mission.reward?.[lang] || mission.points) && <b>Reward:</b>}
+      {(mission.reward?.[lang] || mission.points) && (
+        <ul>
+          {mission.points > 0 && <li>{mission.points} points</li>}
+          {mission.reward?.[lang] && <li>{mission.reward[lang]}</li>}
+        </ul>
+      )}
+
+      {mission.location?.[lang] && <p>{mission.location[lang]}</p>}
+      {mission.details?.[lang] && <b>Details:</b>}
+      {mission.details?.[lang] && <div set:html={mission.details[lang]} />}
+    </div>
+  ))
+}
+
+<style>
+  .flex {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    justify-content: space-between;
+  }
+</style>

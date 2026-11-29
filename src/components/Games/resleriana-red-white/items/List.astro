@@ -1,26 +1,31 @@
 ---
-import { getCollection } from 'astro:content';
-import ItemAttributeList from './ItemAttributeList.astro';
+import { category_translation } from '@app/localization/translations/common-strings';
 import Badge from '@components/Games/_common/Badge.astro';
-import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
-import ItemList from '@components/Games/_common/List/ItemList.astro';
 import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
 import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
-import { category_translation } from '@app/localization/translations/common-strings';
+import ItemList from '@components/Games/_common/List/ItemList.astro';
+import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+import type { CollectionKey } from 'astro:content';
+import { getCollection } from 'astro:content';
 import ColorPicker from './ColorPicker.astro';
+import ItemAttributeList from './ItemAttributeList.astro';
 
 const { items, lang, title, game, section } = Astro.props;
 
-const categories = await getCollection(`${game}_categories`);
+const [categoriesEntry] = await getCollection(`${game}_categories` as CollectionKey);
+const categories = (categoriesEntry?.data ?? []).map((category: any, index: number) => ({
+  ...category,
+  id: index + 1,
+}));
 
 const categoryOptions = categories.map((cat) => ({
   id: cat.id,
-  label: cat.data.name[lang],
+  label: cat.name[lang],
   icon: `/spritesheets/${game}.svg?v=1#category-${cat.id}`,
 }));
 
-items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
+items.sort((a, b) => String(a.id).localeCompare(String(b.id), undefined, { numeric: true }));
 ---
 
 <PaneListWrapper title={title} section={section} game={game} lang={lang}>
@@ -37,7 +42,7 @@ items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
       svg={`${game}.svg?v=1`}
       name="kind"
       singleOnly={true}
-      gridSpan="8"
+      gridSpan={8}
       list={[
         { filterKey: 'guide-ingredients', icon: 'guide-ingredients' },
         { filterKey: 'category-41', icon: 'category-41' },
@@ -63,21 +68,21 @@ items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
         lang={lang}
         game={game}
         data-id={i.id}
-        data-search={i.data.name[lang]}
-        data-category={i.data.categories.map((c) => c.id).join(',')}
-        data-kind={i.data.icon}
-        data-color-r={i.data.colors?.map((c) => c.r).join(',')}
-        data-color-l={i.data.colors?.map((c) => c.l).join(',')}
+        data-search={i.name[lang]}
+        data-category={i.categories.map((c) => c.id).join(',')}
+        data-kind={i.icon}
+        data-color-r={i.colors?.map((c) => c.r).join(',')}
+        data-color-l={i.colors?.map((c) => c.l).join(',')}
       >
-        {i.data.dlc && (
+        {i.dlc && (
           <Badge slot="title-matter" text="DLC" />
         )}
         <svg slot="title-matter" class="medium-icon">
-          <use href={`/spritesheets/${game}.svg?v=1#${i.data.icon}`} />
+          <use href={`/spritesheets/${game}.svg?v=1#${i.icon}`} />
         </svg>
         <ItemAttributeList
-          cats={i.data.categories}
-          colors={i.data.colors}
+          cats={i.categories}
+          colors={i.colors}
           lang={lang}
           game={game}
         />

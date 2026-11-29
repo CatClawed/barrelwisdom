@@ -1,0 +1,67 @@
+---
+const { item, lang, mode, game, section } = Astro.props;
+const isList = mode === 'list';
+---
+
+<div class={isList || mode === 'detail' ? 'card' : undefined}>
+  <div class="card-title">
+    {isList ? (
+      <a href={`/${game}/${section}/${item.id}/${lang}`}><h3>{item.name?.[lang]}</h3></a>
+    ) : (
+      <h3>{item.name?.[lang]}</h3>
+    )}
+    {item.kind && <b class="card-icon-position">{item.kind}</b>}
+  </div>
+  {item.desc?.[lang] && <p>{item.desc[lang]}</p>}
+
+  {item.effect?.[lang] && <p><b>Effect: </b>{item.effect[lang]}</p>}
+  {item.acquisition?.[lang] && <p><b>Acquisition: </b>{item.acquisition[lang]}</p>}
+
+  {item.missions?.length > 0 && (
+    <>
+      <b>Missions:</b>
+      <ul>
+        {item.missions.map((mission: any) => (
+          <li>
+            <a href={`/${game}/missions/${lang}#${mission.id}`}>
+              {mission.name?.[lang]}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  {item.locations?.length > 0 && (
+    <>
+      <b>Locations:</b>
+      <ul>{item.locations.map((location: any) => <li>{location.name?.[lang]}</li>)}</ul>
+    </>
+  )}
+
+  {item.demons?.length > 0 && (
+    <>
+      <b>Demons:</b>
+      <ul>
+        {item.demons.map((demon: any) => (
+          <li><a href={`/${game}/demons/${demon.id}/${lang}`}>{demon.name?.[lang]}</a></li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  {item.ingredient_set?.length > 0 && (
+    <>
+      <b>Craft:</b>
+      <ul>
+        {item.ingredient_set.map((ingredient: any) => (
+          <li>
+            <a href={`/${game}/items/${ingredient.item.id}/${lang}`}>
+              {ingredient.item.name?.[lang]}
+            </a>{' '}x{ingredient.num}
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
+</div>

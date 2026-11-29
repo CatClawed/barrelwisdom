@@ -1,11 +1,11 @@
 ---
-import Detail from './Detail.astro';
 import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import { traitFilterButtonsFor, traitFilterValues } from '@components/Games/_common/trait-filter-config';
+import Detail from './Detail.astro';
 
 const { items, lang, title, game, section } = Astro.props;
-items.sort((a, b) => a.data.index - b.data.index);
+items.sort((a, b) => a.index - b.index);
 ---
 
 <h1>{title}</h1>
@@ -30,11 +30,11 @@ items.sort((a, b) => a.data.index - b.data.index);
       <li
         class="list-container"
         data-id={i.id}
-        data-search={`${i.data.name[lang].toLowerCase()} ^ ${i.data.desc[lang].toLowerCase()} _ ${i.data.combo1 ? i.data.combo1.name[lang].toLowerCase() : ''} x ${i.data.combo2 ? i.data.combo2.name[lang].toLowerCase() : ''}`}
-        data-traits={traitFilterValues(i.data, game)}
+        data-search={`${i.name[lang].toLowerCase()} ^ ${i.desc[lang].toLowerCase()} _ ${i.combo1 ? i.combo1.name[lang].toLowerCase() : ''} x ${i.combo2 ? i.combo2.name[lang].toLowerCase() : ''}`}
+        data-traits={traitFilterValues(i, game)}
       >
         <Detail
-          item={i.data}
+          item={i}
           lang={lang}
           mode="list"
           game={game}

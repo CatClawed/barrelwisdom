@@ -1,8 +1,8 @@
-import { gameData } from './consts';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { defineCollection } from 'astro:content';
-import path from 'path';
+import path from 'node:path';
+import { gameData } from './consts';
 
 const blog = defineCollection({
 	loader: glob({ base: './src/_content/posts', pattern: '**/*.{md,mdx}' }),
@@ -21,15 +21,18 @@ const blog = defineCollection({
 
 const collections: any = { blog };
 
-for (const { game, type, schema } of gameData) {
+for (const collectionData of gameData) {
+  const { game, type, schema } = collectionData;
+  const file = ('file' in collectionData && collectionData.file) || `${game}/${type}.json`;
+  const rootObject = 'rootObject' in collectionData && collectionData.rootObject;
   collections[`${game}_${type}`] = defineCollection({
     loader: glob({
-      pattern: `${game}/${type}/**/*.json`,
+      pattern: file,
       base: './src/_content/data',
-      generateId: ({entry}) => path.parse(entry).name
+      generateId: ({ entry }) => path.parse(entry).name,
     }),
-    schema: schema
-  })
+    schema: rootObject ? schema : z.array(schema),
+  });
 }
 
 export { collections };

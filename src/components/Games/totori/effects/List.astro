@@ -1,9 +1,9 @@
 ---
-import Detail from './Detail.astro';
 import EffectList from '@components/Games/_common/List/EffectList.astro';
+import Detail from './Detail.astro';
 
 const { items, lang, title, game, section } = Astro.props;
-items.sort((a, b) => a.data.index - b.data.index);
+items.sort((a, b) => a.index - b.index);
 ---
 
 <EffectList

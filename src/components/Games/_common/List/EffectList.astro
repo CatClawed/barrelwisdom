@@ -23,14 +23,14 @@ const {
   data-game={game}
   data-section={section}
 >
-  {items.map((entry: any) => (
+  {items.map((item: any) => (
     <li
       class="list-container"
-      data-id={entry.id}
-      data-search={getSearchText(entry.data, lang)}
+      data-id={item.id}
+      data-search={getSearchText(item, lang)}
     >
       <DetailComponent
-        item={entry.data}
+        item={item}
         lang={lang}
         mode="list"
         game={game}

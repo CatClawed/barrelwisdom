@@ -3,7 +3,7 @@ interface Props {
   title?: string;
   href?: string;
   cls?: string;
-  restrainWidth: boolean;
+  restrainWidth?: boolean;
 }
 const { title, href, cls = '', restrainWidth = false } = Astro.props;
 ---

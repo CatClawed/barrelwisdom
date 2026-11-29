@@ -1,45 +1,60 @@
 ---
-import ItemAttributeList from './ItemAttributeList.astro';
 import Popover from '@app/components/Games/_common/Popover.astro';
 import Map from '@app/components/Games/yumia/map/Map.astro';
 import { element_map } from '@app/components/Games/yumia/yumia_constants';
-import { outer_translation, sp_translation, comfort_translation, material_translation, inner_translation } from '@app/localization/translations/yumia';
-import { stat_translation, details_translation, quality_translation, monster_translation, effect_translation, item_translation } from '@app/localization/translations/common-strings';
+import {
+  details_translation,
+  effect_translation,
+  item_translation,
+  monster_translation,
+  quality_translation,
+  stat_translation,
+} from '@app/localization/translations/common-strings';
+import {
+  comfort_translation,
+  inner_translation,
+  material_translation,
+  outer_translation,
+  sp_translation,
+} from '@app/localization/translations/yumia';
 import Badge from '@components/Games/_common/Badge.astro';
+import ItemAttributeList from './ItemAttributeList.astro';
 const { item, lang, mode, game, section } = Astro.props;
 
 const level0 = item.recipe?.level[0];
-const activeElements = level0 ? [
-  { id: 'fire', active: level0.fire },
-  { id: 'ice', active: level0.ice },
-  { id: 'bolt', active: level0.bolt },
-  { id: 'air', active: level0.air },
-].filter((el) => el.active) : [];
+const activeElements = level0
+  ? [
+      { id: 'fire', active: level0.fire },
+      { id: 'ice', active: level0.ice },
+      { id: 'bolt', active: level0.bolt },
+      { id: 'air', active: level0.air },
+    ].filter((el) => el.active)
+  : [];
 ---
+
 <div class={mode === 'detail' ? `card` : undefined}>
-  <div class="card-title"><h3>{item.name[lang]}</h3> {item.isDLC && <Badge text="DLC" />}</div>
+  <div class="card-title">
+    <h3>{item.name[lang]}</h3>
+    {item.isDLC && <Badge text="DLC" />}
+  </div>
 
   <div class="image-desc-display">
-    {
-      item.cats[0].id != 38 && (
-        <img
-          src={`/media/games/${game}/${section}/${item.id}.webp`}
-          alt={item.name[lang]}
-        />
-      )
-    }
+    {item.cats[0].id != 38 && (
+      <img
+        src={`/media/games/${game}/${section}/${item.id}.webp`}
+        alt={item.name[lang]}
+      />
+    )}
 
     {item.desc && <p>{item.desc[lang]}</p>}
   </div>
 
-  {
-    item.quest && (
-      <p>
-        {item.quest.extra && <b>{item.quest.extra[lang]} </b>}
-        {item.quest.name[lang]}
-      </p>
-    )
-  }
+  {item.quest && (
+    <p>
+      {item.quest.extra && <b>{item.quest.extra[lang]} </b>}
+      {item.quest.name[lang]}
+    </p>
+  )}
 
   <ItemAttributeList
     cats={item.cats}
@@ -55,47 +70,47 @@ const activeElements = level0 ? [
     game={game}
   />
 
-  {
-    (item.atk || item.dfn || item.spd) && (
-      <>
-        <b>Stats:</b>
-        <ul>
-          {item.atk && (
-            <li>
-              <b>{stat_translation['atk'][lang]}: </b>
-              {item.atk}
-            </li>
-          )}
-          {item.dfn && (
-            <li>
-              <b>{stat_translation['dfn'][lang]}: </b>
-              {item.dfn}
-            </li>
-          )}
-          {item.spd && (
-            <li>
-              <b>{stat_translation['spd'][lang]}: </b>
-              {item.spd}
-            </li>
-          )}
-        </ul>
-      </>
-    )
-  }
+  {(item.atk || item.dfn || item.spd) && (
+    <>
+      <b>Stats:</b>
+      <ul>
+        {item.atk && (
+          <li>
+            <b>{stat_translation['atk'][lang]}: </b>
+            {item.atk}
+          </li>
+        )}
+        {item.dfn && (
+          <li>
+            <b>{stat_translation['dfn'][lang]}: </b>
+            {item.dfn}
+          </li>
+        )}
+        {item.spd && (
+          <li>
+            <b>{stat_translation['spd'][lang]}: </b>
+            {item.spd}
+          </li>
+        )}
+      </ul>
+    </>
+  )}
   {(item.mons?.length > 0 || item.rare?.length > 0) && (
-    <b>{monster_translation[lang]}</b>
-    <ul>
-      {item.mons?.map((mon) => (
-        <li>
-          <a href={`/${game}/monsters/${mon.id}/${lang}`}>{mon.name[lang]}</a>
-        </li>
-      ))}
-      {item.rare?.map((mon) => (
-        <li>
-          <a href={`/${game}/monsters/${mon.id}/${lang}`}>{mon.name[lang]}</a>
-        </li>
-      ))}
-    </ul>
+    <>
+      <b>{monster_translation[lang]}</b>
+      <ul>
+        {item.mons?.map((mon) => (
+          <li>
+            <a href={`/${game}/monsters/${mon.id}/${lang}`}>{mon.name[lang]}</a>
+          </li>
+        ))}
+        {item.rare?.map((mon) => (
+          <li>
+            <a href={`/${game}/monsters/${mon.id}/${lang}`}>{mon.name[lang]}</a>
+          </li>
+        ))}
+      </ul>
+    </>
   )}
   {item.material && (
     <>
@@ -141,18 +156,29 @@ const activeElements = level0 ? [
                       title={e.eff.name[lang]}
                       href={`/${game}/effects/${e.eff.id}/${lang}`}
                     >
-                      <span slot="trigger">{e.eff.name[lang]} {e.lv}</span>
+                      <span slot="trigger">
+                        {e.eff.name[lang]} {e.lv}
+                      </span>
 
                       {!e.eff.desc2 ? (
                         <p>{e.eff.desc1[lang]}</p>
                       ) : (
                         <>
-                          <p><b>{inner_translation[lang]}: </b>{e.eff.desc1[lang]}</p>
-                          <p><b>{outer_translation[lang]}: </b>{e.eff.desc2[lang]}</p>
+                          <p>
+                            <b>{inner_translation[lang]}: </b>
+                            {e.eff.desc1[lang]}
+                          </p>
+                          <p>
+                            <b>{outer_translation[lang]}: </b>
+                            {e.eff.desc2[lang]}
+                          </p>
                         </>
                       )}
 
-                      <p><b>Max: </b>{e.eff.max_level}</p>
+                      <p>
+                        <b>Max: </b>
+                        {e.eff.max_level}
+                      </p>
 
                       <a href={`/${game}/effects/${e.eff.id}/${lang}`}>
                         {details_translation[lang]}
@@ -167,68 +193,86 @@ const activeElements = level0 ? [
       </tbody>
     </table>
   )}
-  {
-    item.recipe && (
-    <ul>
-      <li><b>Amount Made:</b> {item.recipe.num}</li>
-      <li><b>{sp_translation[lang]}</b> {item.recipe.sp}</li>
-    </ul>
+  {item.recipe && (
+    <>
+      <ul>
+        <li>
+          <b>Amount Made:</b> {item.recipe.num}
+        </li>
+        <li>
+          <b>{sp_translation[lang]}</b> {item.recipe.sp}
+        </li>
+      </ul>
 
-    <table class="tbl">
-      <thead>
-        <tr>
-          <th style="width: 50%;">{item_translation[lang]}</th>
-          <th style="width: 50%;">{effect_translation[lang]}</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>
-            <ul>
-              {item.recipe.recipe.map((ing: any) => (
-                <li>
-                  {ing.item ? (
-                    <a href={`/${game}/items/${ing.item.id}/${lang}`}>{ing.item.name[lang]}</a>
-                  ) : (
-                    <a href={`/${game}/categories/${ing.cat.id}/${lang}`}>{ing.cat.name[lang]}</a>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </td>
-          <td>
-            <ul>
-              {item.recipe.recipe.map((ing: any) => (
-                ing.eff && (
+      <table class="tbl">
+        <thead>
+          <tr>
+            <th style="width: 50%;">{item_translation[lang]}</th>
+            <th style="width: 50%;">{effect_translation[lang]}</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <ul>
+                {item.recipe.recipe.map((ing: any) => (
                   <li>
-                    <Popover
-                      title={ing.eff.name[lang]}
-                      href={`/${game}/effects/${ing.eff.id}/${lang}`}
-                    >
-                      <span slot="trigger">{ing.eff.name[lang]}</span>
-                      {!ing.eff.desc2 ? (
-                        <p>{ing.eff.desc1[lang]}</p>
-                      ) : (
-                        <>
-                          <p><b>{inner_translation[lang]}: </b>{ing.eff.desc1[lang]}</p>
-                          <p><b>{outer_translation[lang]}: </b>{ing.eff.desc2[lang]}</p>
-                        </>
-                      )}
-
-                      <p><b>Max: </b>{ing.eff.max_level}</p>
-
-                      <a href={`/${game}/effects/${ing.eff.id}/${lang}`}>
-                        {details_translation[lang]}
+                    {ing.item ? (
+                      <a href={`/${game}/items/${ing.item.id}/${lang}`}>
+                        {ing.item.name[lang]}
                       </a>
-                    </Popover>
+                    ) : (
+                      <a href={`/${game}/categories/${ing.cat.id}/${lang}`}>
+                        {ing.cat.name[lang]}
+                      </a>
+                    )}
                   </li>
-                )
-              ))}
-            </ul>
-          </td>
-        </tr>
-      </tbody>
-    </table>
+                ))}
+              </ul>
+            </td>
+            <td>
+              <ul>
+                {item.recipe.recipe.map(
+                  (ing: any) =>
+                    ing.eff && (
+                      <li>
+                        <Popover
+                          title={ing.eff.name[lang]}
+                          href={`/${game}/effects/${ing.eff.id}/${lang}`}
+                        >
+                          <span slot="trigger">{ing.eff.name[lang]}</span>
+                          {!ing.eff.desc2 ? (
+                            <p>{ing.eff.desc1[lang]}</p>
+                          ) : (
+                            <>
+                              <p>
+                                <b>{inner_translation[lang]}: </b>
+                                {ing.eff.desc1[lang]}
+                              </p>
+                              <p>
+                                <b>{outer_translation[lang]}: </b>
+                                {ing.eff.desc2[lang]}
+                              </p>
+                            </>
+                          )}
+
+                          <p>
+                            <b>Max: </b>
+                            {ing.eff.max_level}
+                          </p>
+
+                          <a href={`/${game}/effects/${ing.eff.id}/${lang}`}>
+                            {details_translation[lang]}
+                          </a>
+                        </Popover>
+                      </li>
+                    ),
+                )}
+              </ul>
+            </td>
+          </tr>
+        </tbody>
+      </table>
 
       <table class="tbl">
         <tr>
@@ -254,8 +298,8 @@ const activeElements = level0 ? [
           </tr>
         ))}
       </table>
-    )
-  }
+    </>
+  )}
 </div>
 <Map data={item.location} />
 <style lang="scss">
@@ -263,10 +307,10 @@ const activeElements = level0 ? [
   .display-map-icon {
     display: flex;
     align-items: center;
-    >b {
+    > b {
       padding-right: 0.2rem;
     }
-    >svg {
+    > svg {
       width: 2rem;
       aspect-ratio: 1;
     }

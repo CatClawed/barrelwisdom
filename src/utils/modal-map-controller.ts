@@ -8,11 +8,12 @@ interface ModalMapControllerOptions {
 }
 
 export async function initModalMapController({
+  id,
   game,
   section,
   triggerSelector = '.show-map-btn',
 }: ModalMapControllerOptions) {
-  const list = document.getElementById('item-list')!;
+  const list = document.getElementById(id)!;
   const lang = list.dataset.lang!;
   const modal = document.getElementById('map-modal') as HTMLDialogElement;
   const modalContent = document.getElementById('modal-content')!;

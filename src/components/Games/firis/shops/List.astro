@@ -1,9 +1,4 @@
 ---
-import {
-  level_translation,
-  trait_translation,
-} from '@app/localization/translations/common-strings';
-
 const { items, lang, title, game, section } = Astro.props;
 ---
 
@@ -13,8 +8,8 @@ const { items, lang, title, game, section } = Astro.props;
     {
       items.map((shop) => (
         <li>
-          <a href={`/${game}/${section}/${lang}#${shop.data.id}`}>
-            {shop.data.name[lang]}
+          <a href={`/${game}/${section}/${lang}#${shop.id}`}>
+            {shop.name[lang]}
           </a>
         </li>
       ))
@@ -25,11 +20,11 @@ const { items, lang, title, game, section } = Astro.props;
 {
   items.map((shop) => (
     <div class="card" style="max-width: 1000px; margin-top: 2em;">
-      <h4 class="card-title" id={shop.data.id}>
-        {shop.data.name[lang]}
+      <h4 class="card-title" id={shop.id}>
+        {shop.name[lang]}
       </h4>
       <ul class="two-column-list">
-        {shop.data.shopslots.map((slot) => (
+        {shop.shopslots.map((slot) => (
           <li>
             <a href={`/${game}/items/${slot.item.id}/${lang}`}>
               {slot.item.name[lang]}

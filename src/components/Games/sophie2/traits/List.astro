@@ -6,7 +6,7 @@ import Detail from './Detail.astro';
 
 const { items, lang, title, game, section } = Astro.props;
 
-items.sort((a, b) => a.data.index - b.data.index);
+items.sort((a, b) => a.index - b.index);
 ---
 
 <h1>{title}</h1>
@@ -27,7 +27,7 @@ items.sort((a, b) => a.data.index - b.data.index);
   data-section={section}
 >
   {items.map((entry: any) => {
-    const trait = entry.data;
+    const trait = entry;
     const searchText = [
       trait.name?.[lang],
       trait.desc?.[lang],

@@ -1,22 +1,26 @@
 ---
-import { getCollection } from 'astro:content';
-import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
-import MonsterList from '@components/Games/_common/List/MonsterList.astro';
-import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
-import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
 import { race_translation } from '@app/localization/translations/common-strings';
 import Badge from '@components/Games/_common/Badge.astro';
+import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
+import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
+import MonsterList from '@components/Games/_common/List/MonsterList.astro';
+import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+import { getCollection } from 'astro:content';
 
 const { items, lang, title, game, section } = Astro.props;
-const races = await getCollection('firis_races');
+const [racesEntry] = await getCollection('firis_races');
+const races = (racesEntry?.data ?? []).map((race: any) => ({
+  ...race,
+  id: race.name?.en?.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+}));
 
 const raceOptions = races.map((race) => ({
   id: race.id,
-  label: race.data.name[lang],
-  icon: `/spritesheets/${game}.svg?v=1#race-${race.data.icon}`,
+  label: race.name[lang],
+  icon: `/spritesheets/${game}.svg?v=1#race-${race.icon}`,
 }));
 
-items.sort((a, b) => a.data.index - b.data.index);
+items.sort((a, b) => a.index - b.index);
 ---
 
 <PaneListWrapper
@@ -45,13 +49,13 @@ items.sort((a, b) => a.data.index - b.data.index);
         lang={lang}
         index={index}
         data-id={i.id}
-        data-search={i.data.name[lang]}
+        data-search={i.name[lang]}
         data-ind={i.index}
-        data-race={i.data.kind}
+        data-race={i.kind}
       >
-        {i.data.isDX && <Badge text="DX" />}
+        {i.isDX && <Badge text="DX" />}
         <svg class="large-icon">
-          <use href={`/spritesheets/${game}.svg?v=1#race-${i.data.kind}`} />
+          <use href={`/spritesheets/${game}.svg?v=1#race-${i.kind}`} />
         </svg>
       </MonsterList>
     ))
