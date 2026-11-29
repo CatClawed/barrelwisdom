@@ -1,12 +1,15 @@
 ---
-import MainLayout from '@layouts/MainLayout.astro';
-import BookDetail from '@components/Games/sophie2/items/books/Detail.astro';
 import { LanguageData } from '@app/localization/localization';
+import BookDetail from '@components/Games/sophie2/items/books/Detail.astro';
+import MainLayout from '@layouts/MainLayout.astro';
 import { getCollection } from 'astro:content';
 
 export async function getStaticPaths() {
   const [booksEntry] = await getCollection('sophie2_recipe-books');
-  const books = booksEntry?.data ?? [];
+  const books = (booksEntry?.data ?? []) as Array<{
+    id: string;
+    name?: Record<string, string | undefined>;
+  }>;
   const langs = LanguageData.languages.sophie2;
 
   return books.flatMap((item) =>

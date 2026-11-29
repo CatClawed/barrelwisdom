@@ -1,10 +1,10 @@
 ---
-import { getCollection } from 'astro:content';
-import MainLayout from '@layouts/MainLayout.astro';
-import EffectList from '@components/Games/_common/List/EffectList.astro';
-import FacilitySetCard from '@components/Games/second-light/facilities/FacilitySetCard.astro';
 import { LanguageData } from '@app/localization/localization';
 import { facility_sets_translation } from '@app/localization/translations/br';
+import EffectList from '@components/Games/_common/List/EffectList.astro';
+import FacilitySetCard from '@components/Games/second-light/facilities/FacilitySetCard.astro';
+import MainLayout from '@layouts/MainLayout.astro';
+import { getCollection } from 'astro:content';
 
 export function getStaticPaths() {
   return (LanguageData.languages['second-light'] as string[]).map((lang) => ({

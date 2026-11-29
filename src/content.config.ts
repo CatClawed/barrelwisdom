@@ -1,8 +1,8 @@
-import { gameData } from './consts';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { defineCollection } from 'astro:content';
 import path from 'node:path';
+import { gameData } from './consts';
 
 const blog = defineCollection({
 	loader: glob({ base: './src/_content/posts', pattern: '**/*.{md,mdx}' }),

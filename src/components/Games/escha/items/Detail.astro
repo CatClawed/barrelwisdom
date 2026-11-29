@@ -1,20 +1,20 @@
 ---
 import Popover from '@app/components/Games/_common/Popover.astro';
-import ItemAttributeList from './ItemAttributeList.astro';
 import { itemElements } from '@app/components/Games/escha/escha_constants';
 import {
-  character_translation,
-  details_translation,
-  effect_translation,
-  ingredient_translation,
-  shop_translation,
-  location_translation,
-  monster_translation,
-  properties_translation,
-  recipebook_singular_translation,
-  stat_translation,
-  trait_translation,
+character_translation,
+details_translation,
+effect_translation,
+ingredient_translation,
+location_translation,
+monster_translation,
+properties_translation,
+recipebook_singular_translation,
+shop_translation,
+stat_translation,
+trait_translation,
 } from '@app/localization/translations/common-strings';
+import ItemAttributeList from './ItemAttributeList.astro';
 
 const { item, lang, mode, game, section } = Astro.props as any;
 const stats = item.stats?.[0];

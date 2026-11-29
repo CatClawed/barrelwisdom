@@ -1,11 +1,11 @@
 ---
-import { getCollection } from 'astro:content';
-import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
-import MonsterList from '@components/Games/_common/List/MonsterList.astro';
+import { race_translation } from '@app/localization/translations/common-strings';
+import Badge from '@components/Games/_common/Badge.astro';
 import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
-import Badge from '@components/Games/_common/Badge.astro';
-import { race_translation } from '@app/localization/translations/common-strings';
+import MonsterList from '@components/Games/_common/List/MonsterList.astro';
+import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+import { getCollection } from 'astro:content';
 
 const { items, lang, title, game, section } = Astro.props;
 
@@ -18,7 +18,9 @@ const raceOptions = races.map((race) => ({
   icon: `/spritesheets/${game}.svg?v=1#race-${race.id}`,
 }));
 
-items.sort((a, b) => String(a.id).localeCompare(String(b.id), undefined, { numeric: true }));
+items.sort((a, b) =>
+  String(a.id).localeCompare(String(b.id), undefined, { numeric: true }),
+);
 ---
 
 <PaneListWrapper
@@ -37,26 +39,24 @@ items.sort((a, b) => String(a.id).localeCompare(String(b.id), undefined, { numer
       lang={lang}
     />
   </div>
-  {
-    items.map((i, index) => (
-      <MonsterList
-        item={i}
-        img={`/media/games/${game}/${section}/${i.id}.webp`}
-        game={game}
-        section={section}
-        lang={lang}
-        index={index}
-        data-id={i.id}
-        data-search={i.name[lang]}
-        data-race={i.race.id}
-      >
-        {i.isDLC && <Badge text="DLC" />}
-        <svg>
-          <use href={`/spritesheets/${game}.svg?v=1#race-${i.race.id}`} />
-        </svg>
-      </MonsterList>
-    ))
-  }
+  {items.map((i, index) => (
+    <MonsterList
+      item={i}
+      img={`/media/games/${game}/${section}/${i.id}.webp`}
+      game={game}
+      section={section}
+      lang={lang}
+      index={index}
+      data-id={i.id}
+      data-search={i.name[lang]}
+      data-race={i.race.id}
+    >
+      {i.isDLC && <Badge text="DLC" />}
+      <svg>
+        <use href={`/spritesheets/${game}.svg?v=1#race-${i.race.id}`} />
+      </svg>
+    </MonsterList>
+  ))}
 </PaneListWrapper>
 <script>
   import { initListFilters } from '@app/utils/filter-controller';

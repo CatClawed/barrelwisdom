@@ -214,7 +214,7 @@ export const regionDataSchema = z.object({
   id: z.string(),
   name: languageSchema.optional(),
   areas: z.array(areaDataSchema).optional(),
-  relic_set: z.array(relicSchema).optional(),
+  relics: z.array(relicSchema).optional(),
   strong: z.array(monsterSchema).optional(),
   note: z.string().optional(),
   grade: z.string().optional(),

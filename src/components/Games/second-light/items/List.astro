@@ -1,12 +1,12 @@
 ---
-import { getCollection } from 'astro:content';
+import { category_translation } from '@app/localization/translations/common-strings';
 import Badge from '@components/Games/_common/Badge.astro';
 import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import ItemList from '@components/Games/_common/List/ItemList.astro';
 import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
-import { category_translation } from '@app/localization/translations/common-strings';
 import type { CollectionKey } from 'astro:content';
+import { getCollection } from 'astro:content';
 
 const { items, lang, title, game, section } = Astro.props;
 const [categoriesEntry] = await getCollection(`${game}_categories` as CollectionKey);

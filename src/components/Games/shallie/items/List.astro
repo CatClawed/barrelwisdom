@@ -1,12 +1,12 @@
 ---
+import { itemElements } from '@app/components/Games/escha/escha_constants';
 import { category_translation, level_translation } from '@app/localization/translations/common-strings';
 import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
 import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
+import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import ItemList from '@components/Games/_common/List/ItemList.astro';
 import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
-import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import ItemAttributeList from './ItemAttributeList.astro';
-import { itemElements } from '@app/components/Games/escha/escha_constants';
 
 const { items, lang, title, game, section } = Astro.props;
 const categories = new Map<string, { id: string; label: string; icon?: string }>();

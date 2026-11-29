@@ -1,10 +1,10 @@
 ---
-import { element_map } from '@components/Games/yumia/yumia_constants';
+import Map from '@app/components/Games/yumia/map/Map.astro';
 import {
   stat_translation,
   trait_translation,
 } from '@app/localization/translations/common-strings';
-import Map from '@app/components/Games/yumia/map/Map.astro';
+import { element_map } from '@components/Games/yumia/yumia_constants';
 
 const { item, lang, mode, game, section } = Astro.props;
 
@@ -42,69 +42,65 @@ const arrows = {
 
   <div class="grid">
     <div class="grid-6">
-      {
-        (item.drop || item.rare || item.trait) && (
-          <>
-            <b>Drops:</b>
-            <ul>
-              {item.drop && (
-                <li>
-                  <a href={`/${game}/items/${item.drop.id}/${lang}`}>
-                    {item.drop.name[lang]}
-                  </a>
-                </li>
-              )}
-              {item.rare && (
-                <li>
-                  <a href={`/${game}/items/${item.rare.id}/${lang}`}>
-                    {item.rare.name[lang]}
-                  </a>{' '}
-                  (Rare)
-                </li>
-              )}
-              {item.trait && (
-                <li>
-                  <a href={`/${game}/traits/${item.trait.id}/${lang}`}>
-                    {item.trait.name[lang]}
-                  </a>{' '}
-                  ({trait_translation[lang]})
-                </li>
-              )}
-            </ul>
-          </>
-        )
-      }
+      {(item.drop || item.rare || item.trait) && (
+        <>
+          <b>Drops:</b>
+          <ul>
+            {item.drop && (
+              <li>
+                <a href={`/${game}/items/${item.drop.id}/${lang}`}>
+                  {item.drop.name[lang]}
+                </a>
+              </li>
+            )}
+            {item.rare && (
+              <li>
+                <a href={`/${game}/items/${item.rare.id}/${lang}`}>
+                  {item.rare.name[lang]}
+                </a>{' '}
+                (Rare)
+              </li>
+            )}
+            {item.trait && (
+              <li>
+                <a href={`/${game}/traits/${item.trait.id}/${lang}`}>
+                  {item.trait.name[lang]}
+                </a>{' '}
+                ({trait_translation[lang]})
+              </li>
+            )}
+          </ul>
+        </>
+      )}
     </div>
 
     <div class="grid-6">
       <table class="table-item-data tbl-transparent">
         <tbody>
-          {
-            [
-              { label: stat_translation['hp'][lang], val: item.hp },
-              { label: stat_translation['atk'][lang], val: item.atk },
-              { label: stat_translation['dfn'][lang], val: item.dfn },
-              { label: stat_translation['spd'][lang], val: item.spd },
-            ].map((stat) => (
-              <tr>
-                <td style="padding:0;">
-                  <b>{stat.label}</b>
-                </td>
-                <td style="padding:0; padding-left:0.5em;">
-                  {stars(stat.val).filled.map(() => (
-                    <svg class="standard-stat-star">
-                      <use href="/spritesheets/main.svg?v=1#fa-star" />
-                    </svg>
-                  ))}
-                  {stars(stat.val).empty.map(() => (
-                    <svg class="standard-stat-star" style="fill:black;">
-                      <use href="/spritesheets/main.svg?v=1#fa-star" />
-                    </svg>
-                  ))}
-                </td>
-              </tr>
-            ))
-          }
+          {[
+            { label: stat_translation['hp'][lang], val: item.hp },
+            { label: stat_translation['atk'][lang], val: item.atk },
+            { label: stat_translation['dfn'][lang], val: item.dfn },
+            { label: stat_translation['spd'][lang], val: item.spd },
+          ].map((stat) => (
+            <tr>
+              <td style="padding:0;">
+                <b>{stat.label}</b>
+              </td>
+              <td style="padding:0; padding-left:0.5em;">
+                {stars(stat.val).filled.map(() => (
+                  <svg class="standard-stat-star">
+                    <use href="/spritesheets/main.svg?v=1#fa-star" />
+                  </svg>
+                ))}
+                {stars(stat.val).empty.map(() => (
+                  <svg class="standard-stat-star" style="fill:black;">
+                    <use href="/spritesheets/main.svg?v=1#fa-star" />
+                  </svg>
+                ))}
+              </td>
+            </tr>
+          ))}
         </tbody>
       </table>
     </div>
@@ -123,32 +119,28 @@ const arrows = {
             ></use>
           </svg>
         </td>
-        {
-          elements.map((e) => (
-            <td>
-              <svg
-                class="colored-icon"
-                style={`background-color:${item[e] ? element_map[e] : element_map['none']};`}
-              >
-                <use href={`/spritesheets/${game}.svg?v=1#${e}`} />
-              </svg>
-            </td>
-          ))
-        }
+        {elements.map((e) => (
+          <td>
+            <svg
+              class="colored-icon"
+              style={`background-color:${item[e] ? element_map[e] : element_map['none']};`}
+            >
+              <use href={`/spritesheets/${game}.svg?v=1#${e}`} />
+            </svg>
+          </td>
+        ))}
       </tr>
       <tr>
         <td>{item.break_hits}</td>
-        {
-          elements.map((e) => (
-            <td>
-              {item[e] && (
-                <svg>
-                  <use href={`/spritesheets/main.svg?v=1#${arrows[item[e]]}`} />
-                </svg>
-              )}
-            </td>
-          ))
-        }
+        {elements.map((e) => (
+          <td>
+            {item[e] && (
+              <svg>
+                <use href={`/spritesheets/main.svg?v=1#${arrows[item[e]]}`} />
+              </svg>
+            )}
+          </td>
+        ))}
       </tr>
     </tbody>
   </table>

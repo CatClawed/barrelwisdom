@@ -1,11 +1,11 @@
 ---
-import { getCollection } from 'astro:content';
-import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
-import MonsterList from '@components/Games/_common/List/MonsterList.astro';
-import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
-import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
 import { race_translation } from '@app/localization/translations/common-strings';
 import Badge from '@components/Games/_common/Badge.astro';
+import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
+import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
+import MonsterList from '@components/Games/_common/List/MonsterList.astro';
+import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+import { getCollection } from 'astro:content';
 
 const { items, lang, title, game, section } = Astro.props;
 const [racesEntry] = await getCollection('firis_races');

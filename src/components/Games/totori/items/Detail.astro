@@ -1,18 +1,18 @@
 ---
+import {
+  character_translation,
+  effect_translation,
+  ingredient_translation,
+  level_translation,
+  location_translation,
+  monster_translation,
+  permalink_translation,
+  recipebook_singular_translation,
+  trait_translation,
+} from '@app/localization/translations/common-strings';
+import Badge from '@components/Games/_common/Badge.astro';
 import Popover from '@components/Games/_common/Popover.astro';
 import ItemAttributeList from './ItemAttributeList.astro';
-import Badge from '@components/Games/_common/Badge.astro';
-import {
-  monster_translation,
-  location_translation,
-  effect_translation,
-  trait_translation,
-  recipebook_singular_translation,
-  permalink_translation,
-  level_translation,
-  character_translation,
-  ingredient_translation,
-} from '@app/localization/translations/common-strings';
 
 const { item, lang, mode, game, section } = Astro.props;
 ---

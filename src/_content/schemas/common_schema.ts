@@ -2,13 +2,11 @@ import { z } from 'astro/zod';
 import { LanguageData } from '@app/localization/localization';
 
 const langKeys = Object.keys(LanguageData.language_codes);
-
-export const languageSchema = z.object(
-  langKeys.reduce((acc, lang) => {
-    acc[lang] = z.string().optional();
-    return acc;
-  }, {} as Record<string, z.ZodString>)
+const languageFields = Object.fromEntries(
+  langKeys.map((lang) => [lang, z.string().optional()]),
 );
+
+export const languageSchema = z.object(languageFields);
 
 export const nameLinkSchema = z.object({
   id: z.coerce.string(),
@@ -18,7 +16,7 @@ export const nameLinkSchema = z.object({
 });
 
 export function indexedDescriptions(count: number = 4, strings: string[]=["desc", "char"]) {
-  const fields: Record<string, z.ZodOptional<z.ZodString>> = {};
+  const fields: Record<string, ReturnType<typeof languageSchema.optional>> = {};
   for (let i = 1; i <= count; i++) {
     for (let s of strings) {
       fields[`${s}${i}`] = languageSchema.optional()

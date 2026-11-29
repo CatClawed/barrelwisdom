@@ -1,10 +1,9 @@
 ---
-import { getCollection } from 'astro:content';
-import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
-import MonsterList from '@components/Games/_common/List/MonsterList.astro';
+import Badge from '@components/Games/_common/Badge.astro';
 import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
-import Badge from '@components/Games/_common/Badge.astro';
+import MonsterList from '@components/Games/_common/List/MonsterList.astro';
+import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
 const { items, lang, title, game, section } = Astro.props;
 
 items.sort((a, b) => String(a.id).localeCompare(String(b.id), undefined, { numeric: true }));
@@ -22,7 +21,7 @@ items.sort((a, b) => String(a.id).localeCompare(String(b.id), undefined, { numer
     <FilterButton
       svg={`${game}.svg?v=1`}
       name="kinds"
-      gridSpan="4"
+      gridSpan={4}
       singleOnly={true}
       list={[
         { filterKey: 'small', icon: 'enemy-small' },

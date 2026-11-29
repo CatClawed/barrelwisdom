@@ -1,11 +1,8 @@
 ---
-import { getCollection } from 'astro:content';
-import ItemAttributeList from '@components/Games/firis/items/ItemAttributeList.astro';
-import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
-import { category_translation } from '@app/localization/translations/common-strings';
-import RecipeIdeas from '@components/Games/firis/items/RecipeIdeas.astro';
 import ItemList from '@components/Games/_common/List/ItemList.astro';
+import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+import RecipeIdeas from '@components/Games/firis/items/RecipeIdeas.astro';
 
 const { items, lang, title, game, section } = Astro.props;
 

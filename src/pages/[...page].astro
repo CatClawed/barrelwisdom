@@ -1,7 +1,7 @@
 ---
-import { getCollection } from 'astro:content';
 import { POSTS_PER_PAGE } from '@app/consts';
 import BlogList from '@components/Blog/BlogList.astro';
+import { getCollection } from 'astro:content';
 
 export async function getStaticPaths({ paginate }: any) {
   const allPosts = await getCollection('blog');

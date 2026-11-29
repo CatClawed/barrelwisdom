@@ -1,6 +1,5 @@
 ---
 import Popover from '@app/components/Games/_common/Popover.astro';
-import ItemAttributeList from './ItemAttributeList.astro';
 import { itemElements } from '@app/components/Games/escha/escha_constants';
 import {
   character_translation,
@@ -13,13 +12,17 @@ import {
   recipebook_singular_translation,
   stat_translation,
 } from '@app/localization/translations/common-strings';
+import ItemAttributeList from './ItemAttributeList.astro';
 
 const { item, lang, mode, game, section } = Astro.props as any;
 const stats = item.stats?.[0];
-const elementGroups = item.effectlines?.map((line: any) => ({
-  ...line,
-  ...itemElements.find((element) => element.id === line.elem),
-})).filter((line: any) => line.id) ?? [];
+const elementGroups =
+  item.effectlines
+    ?.map((line: any) => ({
+      ...line,
+      ...itemElements.find((element) => element.id === line.elem),
+    }))
+    .filter((line: any) => line.id) ?? [];
 const statRows = [
   { key: 'hp', label: 'HP' },
   { key: 'mp', label: 'MP' },
@@ -49,12 +52,19 @@ const statRows = [
       {item.book.map((book: any, index: number) => (
         <span>
           {index > 0 && ', '}
-          <a href={`/${game}/recipe-books/${book.id}/${lang}`}>{book.name[lang]}</a>
+          <a href={`/${game}/recipe-books/${book.id}/${lang}`}>
+            {book.name[lang]}
+          </a>
         </span>
       ))}
     </p>
   )}
-  {item.size !== undefined && <p><b>Size: </b>{item.size}</p>}
+  {item.size !== undefined && (
+    <p>
+      <b>Size: </b>
+      {item.size}
+    </p>
+  )}
 
   <ItemAttributeList
     cats={item.categories}
@@ -74,7 +84,11 @@ const statRows = [
       <b>Disassembles to:</b>
       <ul>
         {item.disassembles_to.map((result: any) => (
-          <li><a href={`/${game}/items/${result.id}/${lang}`}>{result.name[lang]}</a></li>
+          <li>
+            <a href={`/${game}/items/${result.id}/${lang}`}>
+              {result.name[lang]}
+            </a>
+          </li>
         ))}
       </ul>
     </>
@@ -84,7 +98,11 @@ const statRows = [
       <b>Disassembled from:</b>
       <ul>
         {item.disassembled_by.map((source: any) => (
-          <li><a href={`/${game}/items/${source.id}/${lang}`}>{source.name[lang]}</a></li>
+          <li>
+            <a href={`/${game}/items/${source.id}/${lang}`}>
+              {source.name[lang]}
+            </a>
+          </li>
         ))}
       </ul>
     </>
@@ -96,7 +114,9 @@ const statRows = [
       <ul>
         {item.locations.map((location: any) => (
           <li>
-            <a href={`/${game}/locations/${location.parent}/${lang}#${location.id}`}>
+            <a
+              href={`/${game}/locations/${location.parent}/${lang}#${location.id}`}
+            >
               {location.name[lang]}
             </a>
           </li>
@@ -109,7 +129,11 @@ const statRows = [
       <b>{monster_translation[lang]}</b>
       <ul>
         {item.monsters.map((monster: any) => (
-          <li><a href={`/${game}/monsters/${monster.id}/${lang}`}>{monster.name[lang]}</a></li>
+          <li>
+            <a href={`/${game}/monsters/${monster.id}/${lang}`}>
+              {monster.name[lang]}
+            </a>
+          </li>
         ))}
       </ul>
     </>
@@ -138,34 +162,46 @@ const statRows = [
   )}
   {item.ingredients?.length > 0 && (
     <table class="tbl">
-      <thead><tr><th>{ingredient_translation[lang]}</th></tr></thead>
+      <thead>
+        <tr>
+          <th>{ingredient_translation[lang]}</th>
+        </tr>
+      </thead>
       <tbody>
-        <tr><td>
-          <ul>
-            {item.ingredients.map((ingredient: any) => (
-              <li>
-                {ingredient.item && (
-                  <a href={`/${game}/items/${ingredient.item.id}/${lang}`}>
-                    {ingredient.item.name[lang]}
-                  </a>
-                )}
-                {ingredient.category && (
-                  <a href={`/${game}/categories/${ingredient.category.id}/${lang}`}>
-                    {ingredient.category.name[lang]}
-                  </a>
-                )}
-                {ingredient.num !== undefined && <> x{ingredient.num}</>}
-              </li>
-            ))}
-          </ul>
-        </td></tr>
+        <tr>
+          <td>
+            <ul>
+              {item.ingredients.map((ingredient: any) => (
+                <li>
+                  {ingredient.item && (
+                    <a href={`/${game}/items/${ingredient.item.id}/${lang}`}>
+                      {ingredient.item.name[lang]}
+                    </a>
+                  )}
+                  {ingredient.category && (
+                    <a
+                      href={`/${game}/categories/${ingredient.category.id}/${lang}`}
+                    >
+                      {ingredient.category.name[lang]}
+                    </a>
+                  )}
+                  {ingredient.num !== undefined && <> x{ingredient.num}</>}
+                </li>
+              ))}
+            </ul>
+          </td>
+        </tr>
       </tbody>
     </table>
   )}
 
   {elementGroups.length > 0 && (
     <table class="tbl">
-      <thead><tr><th colspan="2">{effect_translation[lang]}</th></tr></thead>
+      <thead>
+        <tr>
+          <th colspan="2">{effect_translation[lang]}</th>
+        </tr>
+      </thead>
       <tbody>
         {elementGroups.map((line: any) => (
           <tr>
@@ -175,7 +211,9 @@ const statRows = [
                 style={`background-color:${line.hidden ? 'gray' : line.color};`}
                 aria-label={line.elem}
               >
-                <use href={`/spritesheets/${game}.svg?v=1#element-${line.elem}`} />
+                <use
+                  href={`/spritesheets/${game}.svg?v=1#element-${line.elem}`}
+                />
               </svg>
             </td>
             <td>
@@ -192,13 +230,20 @@ const statRows = [
                           restrainWidth={true}
                         >
                           <span slot="trigger">{effect.effect.name[lang]}</span>
-                          {effect.effect.desc?.[lang] && <p>{effect.effect.desc[lang]}</p>}
-                          <a href={`/${game}/effects/${effect.effect.id}/${lang}`}>
+                          {effect.effect.desc?.[lang] && (
+                            <p>{effect.effect.desc[lang]}</p>
+                          )}
+                          <a
+                            href={`/${game}/effects/${effect.effect.id}/${lang}`}
+                          >
                             {details_translation[lang]}
                           </a>
                         </Popover>
                       )}
-                      <span> ({effect.min_elem ?? ''}-{effect.max_elem ?? ''})</span>
+                      <span>
+                        {' '}
+                        ({effect.min_elem ?? ''}-{effect.max_elem ?? ''})
+                      </span>
                       <div class="effect-bar">
                         <div
                           class="elemental-bar"
@@ -218,11 +263,17 @@ const statRows = [
 
   {stats && (
     <table class="tbl item-stats">
-      <thead><tr><th colspan="2">Stats</th></tr></thead>
+      <thead>
+        <tr>
+          <th colspan="2">Stats</th>
+        </tr>
+      </thead>
       <tbody>
         {statRows.map((stat) => (
           <tr>
-            <td><b>{stat.label}</b></td>
+            <td>
+              <b>{stat.label}</b>
+            </td>
             <td>{stats[stat.key] ?? 0}</td>
           </tr>
         ))}
@@ -232,16 +283,24 @@ const statRows = [
 
   {item.chars?.length > 0 && (
     <table class="tbl">
-      <thead><tr><th>{character_translation[lang]}</th></tr></thead>
-      <tbody><tr><td>
-        {item.chars.map((character: string) => (
-          <img
-            src={`/media/games/${game}/equip/equip-${character}.webp?v=1`}
-            alt={`Can equip: ${character}`}
-            style="aspect-ratio: 111/44; width: 111px;"
-          />
-        ))}
-      </td></tr></tbody>
+      <thead>
+        <tr>
+          <th>{character_translation[lang]}</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            {item.chars.map((character: string) => (
+              <img
+                src={`/media/games/${game}/equip/equip-${character}.webp?v=1`}
+                alt={`Can equip: ${character}`}
+                style="aspect-ratio: 111/44; width: 111px;"
+              />
+            ))}
+          </td>
+        </tr>
+      </tbody>
     </table>
   )}
 </div>

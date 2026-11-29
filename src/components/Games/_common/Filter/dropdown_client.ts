@@ -111,7 +111,9 @@ function enhance(root: HTMLElement) {
   }
 
   function onKeydown(e: KeyboardEvent) {
-    const items = listbox?.querySelectorAll<HTMLLIElement>('.ss-option') ?? [];
+    const items = Array.from(
+      listbox?.querySelectorAll<HTMLLIElement>('.ss-option') ?? [],
+    );
     if (items.length === 0) return;
 
       if (e.key === 'ArrowDown') {
@@ -130,7 +132,7 @@ function enhance(root: HTMLElement) {
     }
   }
 
-  function updateActive(items: NodeListOf<HTMLLIElement>) {
+  function updateActive(items: HTMLLIElement[]) {
     items.forEach((li, i) => li.classList.toggle('is-active', i === activeIndex));
     items[activeIndex]?.scrollIntoView({ block: 'nearest' });
   }

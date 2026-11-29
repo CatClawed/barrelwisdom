@@ -1,10 +1,10 @@
 ---
-import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
-import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
-import Popover from '@components/Games/_common/Popover.astro';
-import { getCollection } from 'astro:content';
 import { fragments_translation } from '@app/localization/translations/br';
 import { character_translation, location_translation } from '@app/localization/translations/common-strings';
+import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
+import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
+import Popover from '@components/Games/_common/Popover.astro';
+import { getCollection } from 'astro:content';
 
 const { items, lang, title, game } = Astro.props;
 items.sort((a, b) => a.index - b.index);
