@@ -4,7 +4,7 @@ import MonsterList from '@components/Games/_common/List/MonsterList.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 const { items, lang, title, game, section } = Astro.props;
 
-items.sort((a, b) => a.data.index - b.data.index);
+items.sort((a, b) => a.index - b.index);
 ---
 
 <PaneListWrapper
@@ -27,11 +27,11 @@ items.sort((a, b) => a.data.index - b.data.index);
         lang={lang}
         index={index}
         data-id={i.id}
-        data-search={i.data.name[lang]}
+        data-search={i.name[lang]}
         data-ind={i.index}
       >
-        <svg class="large-icon" aria-label={i.data.kind}>
-          <use href={`/spritesheets/${game}.svg?v=1#race-${i.data.kind}`} />
+        <svg class="large-icon" aria-label={i.kind}>
+          <use href={`/spritesheets/${game}.svg?v=1#race-${i.kind}`} />
         </svg>
       </MonsterList>
     ))

@@ -102,7 +102,7 @@ export const pathData: PathConfig[] = [
     game: 'second-light',
     section: 'locations',
     listPath: false,
-    filter: (item) => Array.isArray(item.data.areas),
+    filter: (item) => Array.isArray(item.areas),
   },
 ]
 
@@ -112,7 +112,6 @@ export const generateCategories: string[] = [
   'escha',
   'shallie',
   'firis',
-  //'ryza2',
   'sophie2',
   'resleriana-red-white',
   'yumia',

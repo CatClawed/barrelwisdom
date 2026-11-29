@@ -11,7 +11,7 @@ import { itemElements } from '@app/components/Games/escha/escha_constants';
 const { items, lang, title, game, section } = Astro.props;
 const categories = new Map<string, { id: string; label: string; icon?: string }>();
 for (const item of items) {
-  for (const category of item.data.categories ?? []) {
+  for (const category of item.categories ?? []) {
     const label = category.name[lang];
     if (label && !categories.has(category.id)) {
       categories.set(category.id, {
@@ -25,7 +25,7 @@ for (const item of items) {
   }
 }
 const categoryOptions = [...categories.values()];
-items.sort((a, b) => (a.data.index ?? 0) - (b.data.index ?? 0));
+items.sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
 ---
 
 <PaneListWrapper title={title} section={section} game={game} lang={lang}>
@@ -49,7 +49,7 @@ items.sort((a, b) => (a.data.index ?? 0) - (b.data.index ?? 0));
   </div>
 
   {items.map((entry, index) => {
-    const item = entry.data;
+    const item = entry;
     const searchText = [
       item.name[lang],
       item.desc?.[lang],

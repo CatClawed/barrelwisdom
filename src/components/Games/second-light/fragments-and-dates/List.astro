@@ -7,17 +7,18 @@ import { fragments_translation } from '@app/localization/translations/br';
 import { character_translation, location_translation } from '@app/localization/translations/common-strings';
 
 const { items, lang, title, game } = Astro.props;
-items.sort((a, b) => a.data.index - b.data.index);
+items.sort((a, b) => a.index - b.index);
 
-const characters = await getCollection('second-light_characters');
+const [charactersEntry] = await getCollection('second-light_characters');
+const characters = charactersEntry?.data ?? [];
 const charOptions = characters
   .filter((c) => c.id !== 'fragment' && c.id !== 'ao')
-  .sort((a, b) => a.data.index - b.data.index)
-  .map((c) => ({ id: c.id, label: c.data.name[lang] }));
+  .sort((a, b) => a.index - b.index)
+  .map((c) => ({ id: c.id, label: c.name[lang] }));
 
 const locationSet = new Set<string>();
 items.forEach((evt) => {
-  const loc = evt.data.location?.[lang];
+  const loc = evt.location?.[lang];
   if (loc) locationSet.add(loc);
 });
 const locationOptions = [...locationSet]
@@ -50,7 +51,7 @@ const locationOptions = [...locationSet]
 <ul class="list" id="item-list" data-lang={lang} data-game={game}>
   {
     items.map((evt) => {
-      const d = evt.data;
+      const d = evt;
       const charName = d.character?.name?.[lang] ?? '';
       const locName = d.location?.[lang] ?? '';
       const fragmentSearchText = d.fragment

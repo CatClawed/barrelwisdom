@@ -4,20 +4,22 @@ import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import ItemList from '@components/Games/_common/List/ItemList.astro';
 import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+import type { CollectionKey } from 'astro:content';
 import { getCollection } from 'astro:content';
 import ItemAttributeList from './ItemAttributeList.astro';
 
 const { items, lang, title, game, section } = Astro.props;
 
-const categories = await getCollection(`${game}_categories`);
+const [categoriesEntry] = await getCollection(`${game}_categories` as CollectionKey);
+const categories = categoriesEntry?.data ?? [];
 
 const categoryOptions = categories.map((cat) => ({
   id: cat.id,
-  label: cat.data.name[lang],
+  label: cat.name[lang],
   icon: `/spritesheets/${game}.svg?v=1#category-${cat.id}`,
 }));
 
-items.sort((a, b) => a.data.index - b.data.index);
+items.sort((a, b) => a.index - b.index);
 ---
 
 <PaneListWrapper title={title} section={section} game={game} lang={lang}>
@@ -40,10 +42,10 @@ items.sort((a, b) => a.data.index - b.data.index);
         lang={lang}
         game={game}
         data-id={i.id}
-        data-search={i.data.name[lang]}
-        data-category={i.data.categories.map((c) => c.id).join(',')}
+        data-search={i.name[lang]}
+        data-category={i.categories.map((c) => c.id).join(',')}
       >
-        <ItemAttributeList cats={i.data.categories} lang={lang} game={game} />
+        <ItemAttributeList cats={i.categories} lang={lang} game={game} />
       </ItemList>
     ))
   }

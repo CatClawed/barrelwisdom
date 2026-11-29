@@ -173,8 +173,8 @@ export const treesSchema = z.object({
 });
 
 export const reslerianaRWData = [
-  { game: 'resleriana-red-white', type: 'shops',  schema: shopSchema },
-  { game: 'resleriana-red-white', type: 'recipe-trees',  schema: treesSchema },
+  { game: 'resleriana-red-white', type: 'shops', schema: shopSchema },
+  { game: 'resleriana-red-white', type: 'recipe-trees', schema: treesSchema },
   { game: 'resleriana-red-white', type: 'effects',  schema: effectSchema },
   { game: 'resleriana-red-white', type: 'items', schema: itemSchema },
   { game: 'resleriana-red-white', type: 'categories', schema: categorySchema },

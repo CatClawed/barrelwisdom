@@ -25,7 +25,7 @@ const filterButtons = [
   { filterKey: 'elvira', icon: 'race-elvira' },
 ];
 
-items.sort((a, b) => a.data.index - b.data.index);
+items.sort((a, b) => a.index - b.index);
 ---
 
 <PaneListWrapper
@@ -54,12 +54,12 @@ items.sort((a, b) => a.data.index - b.data.index);
       lang={lang}
       index={index}
       data-id={i.id}
-      data-search={i.data.name[lang]}
+      data-search={i.name[lang]}
       data-ind={i.index}
-      data-kind={i.data.kind}
+      data-kind={i.kind}
     >
       <svg class="large-icon">
-        <use href={`/spritesheets/${game}.svg?v=1#race-${i.data.kind}`} />
+        <use href={`/spritesheets/${game}.svg?v=1#race-${i.kind}`} />
       </svg>
     </MonsterList>
   ))}

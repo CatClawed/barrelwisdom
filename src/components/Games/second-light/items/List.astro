@@ -6,20 +6,22 @@ import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import ItemList from '@components/Games/_common/List/ItemList.astro';
 import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
 import { category_translation } from '@app/localization/translations/common-strings';
+import type { CollectionKey } from 'astro:content';
 
 const { items, lang, title, game, section } = Astro.props;
-const categories = await getCollection(`${game}_categories`);
+const [categoriesEntry] = await getCollection(`${game}_categories` as CollectionKey);
+const categories = categoriesEntry?.data ?? [];
 const categoryOptions = categories
   .map((category) => ({
     id: category.id,
-    label: category.data.name[lang],
+    label: category.name[lang],
   }))
   .sort((a, b) => a.label.localeCompare(b.label, lang));
 const itemTypes = ['Materials', 'Use', 'Craft', 'Key Items'];
 const typeOptions = itemTypes.map((type) => ({ id: type, label: type }));
 const sortedItems = [...items].sort((a, b) =>
-  (a.data.index ?? Number.MAX_SAFE_INTEGER) -
-  (b.data.index ?? Number.MAX_SAFE_INTEGER),
+  (a.index ?? Number.MAX_SAFE_INTEGER) -
+  (b.index ?? Number.MAX_SAFE_INTEGER),
 );
 ---
 
@@ -36,7 +38,7 @@ const sortedItems = [...items].sort((a, b) =>
   </div>
 
   {sortedItems.map((entry, index) => {
-    const item = entry.data;
+    const item = entry;
     const categoriesForItem = item.category ?? [];
     const searchText = [
       item.name?.[lang],

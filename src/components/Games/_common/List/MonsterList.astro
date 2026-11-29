@@ -8,14 +8,14 @@ const { img, game, index, section, lang, item, cls, ...attr } = Astro.props;
       <img
         class="item-image-display"
         src={img}
-        alt={item.data.name[lang]}
+        alt={item.name[lang]}
         loading={index < 25 ? 'eager' : 'lazy'}
       />
     )
   }
   <div class="card monster-display card-title">
     <a class="pane-trigger" href={`/${game}/${section}/${item.id}/${lang}`}>
-      <h3>{item.data.name[lang]}</h3>
+      <h3>{item.name[lang]}</h3>
     </a>
     <slot />
   </div>

@@ -1,1 +1,0 @@
-{"id":"jewel-seed","index":40,"name":{"en":"Jewel Seed"},"desc":{"en":"Increases a ring's vitality."},"effect":{"en":"Temp HP Up +20%"},"acquisition":{"en":"Auto: Chapter 3-2"},"kind":"Usable","ingredient_set":[{"item":{"id":"impatience","name":{"en":"Impatience"}},"num":1},{"item":{"id":"cooling-gel","name":{"en":"Cooling Gel"}},"num":2}]}

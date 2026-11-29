@@ -1,1 +1,0 @@
-{"id":"fragment-fighter-1","name":{"en":"Fragment Fighter +1"},"effect":{"en":"Skill Power +(2 * 3 * # Frag)%"},"upgrades":[{"item":{"id":"fluttering-petals","name":{"en":"Fluttering Petals"}},"num":2},{"item":{"id":"decomposing-enzyme","name":{"en":"Decomposing Enzyme"}},"num":2}]}

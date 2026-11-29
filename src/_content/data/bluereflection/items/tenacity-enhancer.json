@@ -1,1 +1,0 @@
-{"id":"tenacity-enhancer","index":42,"name":{"en":"Tenacity Enhancer"},"desc":{"en":"Increases a shield's tenacity."},"effect":{"en":"Temp Defense Up +8%"},"acquisition":{"en":"Auto: Chapter 3-2"},"kind":"Usable","ingredient_set":[{"item":{"id":"lava-stone","name":{"en":"Lava Stone"}},"num":1},{"item":{"id":"ensnaring-root","name":{"en":"Ensnaring Root"}},"num":1}]}

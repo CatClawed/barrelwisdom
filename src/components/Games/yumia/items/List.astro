@@ -16,22 +16,24 @@ import Badge from '@components/Games/_common/Badge.astro';
 
 const { items, lang, title, game, section } = Astro.props;
 
-const categories = await getCollection('yumia_categories');
-const materials = await getCollection('yumia_materials');
+const [categoriesEntry] = await getCollection('yumia_categories');
+const categories = categoriesEntry?.data ?? [];
+const [materialsEntry] = await getCollection('yumia_materials');
+const materials = materialsEntry?.data ?? [];
 
-const categoryOptions = categories.map((cat) => ({
-  id: cat.id,
-  label: cat.data.name[lang],
+const categoryOptions = categories.map((cat: any) => ({
+  id: items.flatMap((item: any) => item.cats ?? []).find((category: any) => category.name?.en === cat.name?.en)?.id,
+  label: cat.name[lang],
   icon: `/spritesheets/${game}.svg?v=1#${category_to_icon[cat.id]}`,
 }));
 
 const materialOptions = materials.map((o) => ({
   id: o.id,
-  label: o.data.name[lang],
+  label: o.name[lang],
   icon: `/spritesheets/${game}.svg?v=1#material-${o.id}`,
 }));
 
-items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
+items.sort((a, b) => String(a.id).localeCompare(String(b.id), undefined, { numeric: true }));
 ---
 
 <PaneListWrapper title={title} section={section} game={game} lang={lang}>
@@ -81,7 +83,7 @@ items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
         item={i}
         cls="shrink-text"
         img={
-          i.data.cats[0].id != 38
+          i.cats[0].id != 38
             ? `/media/games/${game}/${section}/${i.id}.webp`
             : undefined
         }
@@ -90,30 +92,30 @@ items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
         lang={lang}
         game={game}
         data-id={i.id}
-        data-search={i.data.name[lang]}
-        data-category={i.data.cats.map((c) => c.id).join(',')}
-        data-material={i.data.mats?.map((c) => c.id).join(',')}
+        data-search={i.name[lang]}
+        data-category={i.cats.map((c) => c.id).join(',')}
+        data-material={i.mats?.map((c) => c.id).join(',')}
         data-elements={[
-          i.data.fire && 'fire',
-          i.data.ice && 'ice',
-          i.data.bolt && 'bolt',
-          i.data.air && 'air',
+          i.fire && 'fire',
+          i.ice && 'ice',
+          i.bolt && 'bolt',
+          i.air && 'air',
         ]
           .filter(Boolean)
           .join(',')}
-        data-kind={i.data.kind}
+        data-kind={i.kind}
       >
-        {i.data.isDLC && (
+        {i.isDLC && (
           <Badge slot="title-matter" text="DLC" />
         )}
         <ItemAttributeList
-          cats={i.data.cats}
-          mats={i.data.mats}
-          resonance={i.data.resonance}
-          fire={i.data.fire}
-          ice={i.data.ice}
-          bolt={i.data.bolt}
-          air={i.data.air}
+          cats={i.cats}
+          mats={i.mats}
+          resonance={i.resonance}
+          fire={i.fire}
+          ice={i.ice}
+          bolt={i.bolt}
+          air={i.air}
           lang={lang}
           mode="list"
           game={game}

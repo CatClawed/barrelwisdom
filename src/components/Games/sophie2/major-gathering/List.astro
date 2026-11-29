@@ -2,7 +2,7 @@
 import TextFilter from '@app/components/Games/_common/Filter/TextFilter.astro';
 
 const { items, lang, title, game } = Astro.props;
-const major = items[0]?.data ?? {};
+const major = items[0] ?? {};
 
 const tools = [
   { key: 'sickle', id: 'sickle', label: 'Sickle', icon: 'tool-sickle' },

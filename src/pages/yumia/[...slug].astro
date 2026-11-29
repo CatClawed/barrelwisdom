@@ -31,31 +31,31 @@ export const memory_vial_translation: Record<string, string> = {
 export async function getStaticPaths() {
   const paths: any[] = [];
 
-  const items = await getCollection(`yumia_maps` as any);
+  const [mapsEntry] = await getCollection('yumia_maps');
+  const maps = mapsEntry?.data ?? {};
   const langs = LanguageData.languages['yumia'];
 
-  items.forEach((item) => {
-    const itemId = (item as any).id;
+  Object.entries(maps).forEach(([mapId, data]) => {
     (langs as string[]).forEach((lang) => {
       paths.push({
-        params: { slug: `${itemId}/${lang}` },
-        props: { item, lang },
+        params: { slug: `${mapId}/${lang}` },
+        props: { mapId, data, lang },
       });
     });
   });
   return paths;
 }
-const { item, lang } = Astro.props;
+const { mapId, data, lang } = Astro.props;
 
 const title =
-  item.id === 'memory-vial-locations'
+  mapId === 'memory-vial-locations'
     ? memory_vial_translation[lang]
     : treasure_trove_translation[lang];
 
 const description =
   lang !== 'en'
     ? ''
-    : item.id === 'memory-vial-locations'
+    : mapId === 'memory-vial-locations'
       ? 'Need help with Pioneering in Sivash? Want to just collect them all? This map shows all non-story vials.'
       : 'A map to ease your suffering. There are 50 Treasure Troves and 50 keys.';
 ---
@@ -63,5 +63,5 @@ const description =
 <MainLayout title={title} description={description} mainClass="medium-page">
   <h1>{title}</h1>
   <p>{description}</p>
-  <Map data={item.data} tracker={true} />
+  <Map data={data} tracker={true} />
 </MainLayout>

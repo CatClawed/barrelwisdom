@@ -6,7 +6,7 @@ import { traitFilterButtonsFor, traitFilterValues } from '@components/Games/_com
 
 const { items, lang, title, game, section } = Astro.props;
 
-items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
+items.sort((a, b) => String(a.id).localeCompare(String(b.id), undefined, { numeric: true }));
 ---
 
 <h1>{title}</h1>
@@ -30,11 +30,11 @@ items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
       <li
         class="list-container"
         data-id={i.id}
-        data-search={`${i.data.name[lang].toLowerCase()} ^ ${i.data.desc1[lang].toLowerCase()} ${i.data.desc2?.[lang]?.toLowerCase() ?? ''}`}
-        data-traits={traitFilterValues(i.data, game)}
+        data-search={`${i.name[lang].toLowerCase()} ^ ${i.desc1[lang].toLowerCase()} ${i.desc2?.[lang]?.toLowerCase() ?? ''}`}
+        data-traits={traitFilterValues(i, game)}
       >
         <Detail
-          item={i.data}
+          item={i}
           lang={lang}
           mode="list"
           game={game}

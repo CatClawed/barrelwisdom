@@ -1,1 +1,0 @@
-{"id":"fragment-fighter-3","name":{"en":"Fragment Fighter +3"},"effect":{"en":"Skill Power +(2 * 5 * # Frag)%"},"upgrades":[{"item":{"id":"memory-of-hate","name":{"en":"Memory of Hate"}},"num":1},{"item":{"id":"nullifying-powder","name":{"en":"Nullifying Powder"}},"num":1},{"item":{"id":"delicate-hem","name":{"en":"Delicate Hem"}},"num":2}]}

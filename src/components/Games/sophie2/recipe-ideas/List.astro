@@ -12,20 +12,20 @@ const groups = [
 
 const recipeGroups = groups.map((group) => {
   const entries = items
-    .filter((entry) => entry.data.char?.id === group.character)
+    .filter((entry) => entry.char?.id === group.character)
     .sort(
       (a, b) =>
-        a.data.row - b.data.row ||
-        a.data.col - b.data.col,
+        a.row - b.row ||
+        a.col - b.col,
     );
-  const firstRow = entries[0]?.data.row ?? 1;
-  const lastRow = entries.at(-1)?.data.row ?? firstRow;
+  const firstRow = entries[0]?.row ?? 1;
+  const lastRow = entries.at(-1)?.row ?? firstRow;
   const rows = Array.from({ length: lastRow - firstRow + 1 }, (_, rowIndex) => {
     const row = firstRow + rowIndex;
     return Array.from({ length: columns }, (_, columnIndex) =>
       entries.find(
         (entry) =>
-          entry.data.row === row && entry.data.col === columnIndex + 1,
+          entry.row === row && entry.col === columnIndex + 1,
       ),
     );
   });
@@ -95,15 +95,15 @@ const initialTab = groups.some((group) => group.id === normalizedTab)
           row.map((entry) =>
             entry ? (
               <Popover
-                title={entry.data.item.name[lang]}
+                title={entry.item.name[lang]}
                 cls="recipe-cell-trigger"
                 restrainWidth={false}
               >
                 <span slot="trigger" class="recipe-cell">
                   <img
                     class="recipe-item-image"
-                    src={`/media/games/${game}/items/${entry.data.item.id}.webp?v=1`}
-                    alt={entry.data.item.name[lang]}
+                    src={`/media/games/${game}/items/${entry.item.id}.webp?v=1`}
+                    alt={entry.item.name[lang]}
                     loading="lazy"
                   />
                   <svg
@@ -119,36 +119,36 @@ const initialTab = groups.some((group) => group.id === normalizedTab)
                     <path d="M114.709 7.04498L190.839 38.5791L222.373 114.709L190.839 190.839L114.709 222.373L38.5791 190.839L7.04499 114.709L38.5791 38.5791L114.709 7.04498Z" fill="#F0FAF4" />
                     <path d="M31.75 31.75L114.5 32.5817L197.25 31.75L196.418 114.5L197.25 197.25L114.5 196.418L31.75 197.25L32.5817 114.5L31.75 31.75Z" fill="#F0FAF4" />
                   </svg>
-                  {entry.data.hor && <span class="recipe-connection horizontal" />}
-                  {entry.data.ver && <span class="recipe-connection vertical" />}
+                  {entry.hor && <span class="recipe-connection horizontal" />}
+                  {entry.ver && <span class="recipe-connection vertical" />}
                 </span>
 
                 {
-                  entry.data.item.ideas?.map((idea) => (
+                  entry.item.ideas?.map((idea) => (
                     <p set:html={idea.text?.[lang] ?? ''} />
                   ))
                 }
                 {
-                  entry.data.item.book?.[0] && (
+                  entry.item.book?.[0] && (
                     <>
                       <p>
                         <b>Book: </b>
-                        <a href={`/sophie2/items/books/${entry.data.item.book[0].id}/${lang}`}>
-                          {entry.data.item.book[0].name?.[lang]}
+                        <a href={`/sophie2/items/books/${entry.item.book[0].id}/${lang}`}>
+                          {entry.item.book[0].name?.[lang]}
                         </a>
                       </p>
                       <p>
                         <b>Acquisition: </b>
-                        {entry.data.item.book[0].shop?.name?.[lang]}
-                        {entry.data.item.book[0].note}
-                        {entry.data.item.book[0].chest?.[0]?.region?.[lang]}
-                        {entry.data.item.book[0].chest?.[0]?.subregion && ' > '}
-                        {entry.data.item.book[0].chest?.[0]?.subregion?.[lang]}
+                        {entry.item.book[0].shop?.name?.[lang]}
+                        {entry.item.book[0].note}
+                        {entry.item.book[0].chest?.[0]?.region?.[lang]}
+                        {entry.item.book[0].chest?.[0]?.subregion && ' > '}
+                        {entry.item.book[0].chest?.[0]?.subregion?.[lang]}
                       </p>
                     </>
                   )
                 }
-                <a href={`/${game}/items/${entry.data.item.id}/${lang}`}>
+                <a href={`/${game}/items/${entry.item.id}/${lang}`}>
                   Item Info
                 </a>
               </Popover>

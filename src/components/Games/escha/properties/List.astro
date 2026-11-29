@@ -5,7 +5,7 @@ import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import { traitFilterButtonsFor, traitFilterValues } from '@components/Games/_common/trait-filter-config';
 
 const { items, lang, title, game, section } = Astro.props;
-items.sort((a, b) => (a.data.index ?? 0) - (b.data.index ?? 0));
+items.sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
 ---
 
 <h1>{title}</h1>
@@ -30,11 +30,11 @@ items.sort((a, b) => (a.data.index ?? 0) - (b.data.index ?? 0));
       <li
         class="list-container"
         data-id={i.id}
-        data-search={`${i.data.name[lang].toLowerCase()} ^ ${i.data.desc?.[lang]?.toLowerCase() ?? ''}`}
-        data-traits={traitFilterValues(i.data, game)}
+        data-search={`${i.name[lang].toLowerCase()} ^ ${i.desc?.[lang]?.toLowerCase() ?? ''}`}
+        data-traits={traitFilterValues(i, game)}
       >
         <Detail
-          item={i.data}
+          item={i}
           lang={lang}
           mode="list"
           game={game}

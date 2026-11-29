@@ -1,7 +1,7 @@
 ---
 const { items, lang, title } = Astro.props;
 const sortedUnits = [...items].sort(
-  (a, b) => (a.data.index ?? 0) - (b.data.index ?? 0),
+  (a, b) => (a.index ?? 0) - (b.index ?? 0),
 );
 ---
 

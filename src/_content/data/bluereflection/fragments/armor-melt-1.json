@@ -1,1 +1,0 @@
-{"id":"armor-melt-1","name":{"en":"Armor Melt +1"},"effect":{"en":"Debuff DEF -15, dur 5.0"},"upgrades":[{"item":{"id":"self-control","name":{"en":"Self-Control"}},"num":1},{"item":{"id":"clear-armor","name":{"en":"Clear Armor"}},"num":2},{"item":{"id":"creeping-leaf-veins","name":{"en":"Creeping Leaf Veins"}},"num":2}]}

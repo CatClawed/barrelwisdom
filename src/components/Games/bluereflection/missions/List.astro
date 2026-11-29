@@ -1,8 +1,6 @@
 ---
 const { items, lang, title } = Astro.props;
-const missions = items.flatMap((entry: any) =>
-  Array.isArray(entry.data) ? entry.data : [],
-);
+const missions = items;
 ---
 
 <h1>{title}</h1>

@@ -175,5 +175,5 @@ export const yumiaData = [
   { game: 'yumia', type: 'monsters', schema: monsterSchema },
   { game: 'yumia', type: 'races', schema: nameLinkSchema },
   { game: 'yumia', type: 'traits', schema: traitSchema },
-  { game: 'yumia', type: 'maps',   schema: coordSchema2 },
+  { game: 'yumia', type: 'maps', schema: z.record(z.string(), coordSchema2), rootObject: true },
 ]

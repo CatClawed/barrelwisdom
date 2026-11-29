@@ -2,7 +2,7 @@
 import { seed_translation } from '@app/localization/translations/common-strings';
 
 const { items, lang, game } = Astro.props;
-const seeds = items.sort((a, b) => a.data.index - b.data.index);
+const seeds = items.sort((a, b) => a.index - b.index);
 const seedGroups = [seeds.slice(0, 2), seeds.slice(2, 4), seeds.slice(4)];
 ---
 
@@ -32,7 +32,7 @@ const seedGroups = [seeds.slice(0, 2), seeds.slice(2, 4), seeds.slice(4)];
             {group.map((seed) => (
               <th>
                 <a href={`/${game}/items/${seed.id}/${lang}`}>
-                  {seed.data.name[lang]}
+                  {seed.name[lang]}
                 </a>
               </th>
             ))}
@@ -41,7 +41,7 @@ const seedGroups = [seeds.slice(0, 2), seeds.slice(2, 4), seeds.slice(4)];
             {group.map((seed) => (
               <td>
                 <ul>
-                  {seed.data.items?.map((item) => (
+                  {seed.items?.map((item) => (
                     <li>
                       <a href={`/${game}/items/${item.id}/${lang}`}>
                         {item.name[lang]}

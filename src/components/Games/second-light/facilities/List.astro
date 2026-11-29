@@ -6,8 +6,8 @@ import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astr
 
 const { items, lang, title, game, section } = Astro.props;
 const sortedItems = [...items].sort((a, b) =>
-  (a.data.index ?? Number.MAX_SAFE_INTEGER) -
-  (b.data.index ?? Number.MAX_SAFE_INTEGER),
+  (a.index ?? Number.MAX_SAFE_INTEGER) -
+  (b.index ?? Number.MAX_SAFE_INTEGER),
 );
 ---
 
@@ -25,9 +25,9 @@ const sortedItems = [...items].sort((a, b) =>
       lang={lang}
       game={game}
       data-id={entry.id}
-      data-search={entry.data.name?.[lang] ?? entry.id}
+      data-search={entry.name?.[lang] ?? entry.id}
     >
-      {entry.data.isDLC && <Badge slot="title-matter" text="DLC" />}
+      {entry.isDLC && <Badge slot="title-matter" text="DLC" />}
     </ItemList>
   ))}
 </PaneListWrapper>

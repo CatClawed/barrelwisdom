@@ -9,15 +9,16 @@ import { race_translation } from '@app/localization/translations/common-strings'
 
 const { items, lang, title, game, section } = Astro.props;
 
-const races = await getCollection('yumia_races');
+const [racesEntry] = await getCollection('yumia_races');
+const races = racesEntry?.data ?? [];
 
 const raceOptions = races.map((race) => ({
   id: race.id,
-  label: race.data.name[lang],
+  label: race.name[lang],
   icon: `/spritesheets/${game}.svg?v=1#race-${race.id}`,
 }));
 
-items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
+items.sort((a, b) => String(a.id).localeCompare(String(b.id), undefined, { numeric: true }));
 ---
 
 <PaneListWrapper
@@ -46,12 +47,12 @@ items.sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
         lang={lang}
         index={index}
         data-id={i.id}
-        data-search={i.data.name[lang]}
-        data-race={i.data.race.id}
+        data-search={i.name[lang]}
+        data-race={i.race.id}
       >
-        {i.data.isDLC && <Badge text="DLC" />}
+        {i.isDLC && <Badge text="DLC" />}
         <svg>
-          <use href={`/spritesheets/${game}.svg?v=1#race-${i.data.race.id}`} />
+          <use href={`/spritesheets/${game}.svg?v=1#race-${i.race.id}`} />
         </svg>
       </MonsterList>
     ))

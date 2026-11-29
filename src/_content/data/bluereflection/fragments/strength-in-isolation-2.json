@@ -1,1 +1,0 @@
-{"id":"strength-in-isolation-2","name":{"en":"Strength in Isolation +2"},"effect":{"en":"Skill Power +(2 * 5 * (4 - # Supp))%"},"upgrades":[{"item":{"id":"white-wedge","name":{"en":"White Wedge"}},"num":2},{"item":{"id":"sooty-moss","name":{"en":"Sooty Moss"}},"num":3}]}

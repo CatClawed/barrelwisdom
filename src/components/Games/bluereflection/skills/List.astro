@@ -1,6 +1,6 @@
 ---
 const { items, lang, title } = Astro.props;
-const skillsByCharacter = items[0]?.data ?? {};
+const skillsByCharacter = items[0] ?? {};
 const characters = [
   { id: 'hinako', name: 'Hinako', data: skillsByCharacter.Hinako },
   { id: 'yuzu', name: 'Yuzu', data: skillsByCharacter.Yuzu },

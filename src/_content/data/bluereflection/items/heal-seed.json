@@ -1,1 +1,0 @@
-{"id":"heal-seed","index":39,"name":{"en":"Heal Seed"},"desc":{"en":"A seed that increases vitality."},"effect":{"en":"Temp HP Up +15%"},"acquisition":{"en":"Auto: Chapter 3-2"},"kind":"Usable","ingredient_set":[{"item":{"id":"fragrant-powder","name":{"en":"Fragrant Powder"}},"num":2},{"item":{"id":"hardened-bark","name":{"en":"Hardened Bark"}},"num":1}]}

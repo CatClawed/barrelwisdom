@@ -1,16 +1,33 @@
 ---
+import { type PathConfig, pathData } from '@app/consts';
+import { LanguageData } from '@app/localization/localization';
+import { getSectionLabel } from '@app/localization/translations/section-labels';
 import MainLayout from '@layouts/MainLayout.astro';
 import type { GetStaticPathsResult } from 'astro';
-import { LanguageData } from '@app/localization/localization';
+import type { CollectionKey } from 'astro:content';
 import { getCollection } from 'astro:content';
 import { getComponentRegistry } from './path-builder';
-import { getSectionLabel } from '@app/localization/translations/section-labels';
-import { pathData, PathConfig } from '@app/consts';
+
+type RouteProps =
+  | {
+      mode: 'list';
+      lang: string;
+      items: any[];
+      mainClass?: string;
+      listPath: boolean;
+    }
+  | {
+      mode: 'detail';
+      lang: string;
+      item: any;
+      mainClass?: string;
+      listPath: boolean;
+    };
 
 export async function buildsectionPaths(
   configs: PathConfig[],
 ): Promise<GetStaticPathsResult> {
-  const paths: any[] = [];
+  const paths: GetStaticPathsResult = [];
   for (const {
     game,
     section,
@@ -23,18 +40,21 @@ export async function buildsectionPaths(
     const collectionName = collection
       ? `${game}_${collection}`
       : `${game}_${section}`;
-    const collectionItems = await getCollection(collectionName as any);
+    const collectionEntries = await getCollection(collectionName as CollectionKey);
+    const collectionItems = collectionEntries.flatMap((entry) =>
+      Array.isArray(entry.data) ? entry.data : [entry.data],
+    );
     const items = filter ? collectionItems.filter(filter) : collectionItems;
     const langs = LanguageData.languages[game];
 
     if (listPath) {
-      (langs as string[]).forEach((lang) => {
+      langs.forEach((lang) => {
         paths.push({
           params: { game, section: section, slug: lang },
           props: {
             mode: 'list',
             lang,
-            allItems: items,
+            items,
             game,
             mainClass,
             listPath,
@@ -45,13 +65,14 @@ export async function buildsectionPaths(
     }
 
     if (detailPath) {
-      (items as any[]).forEach((item) => {
-        (langs as string[]).forEach((lang) => {
+      items.forEach((item, index) => {
+        langs.forEach((lang) => {
+          const itemId = item.id ?? item.index ?? index + 1;
           paths.push({
             params: {
               game,
               section: section,
-              slug: `${item.id}/${lang}`,
+              slug: `${itemId}/${lang}`,
             },
             props: {
               mode: 'detail',
@@ -75,8 +96,20 @@ export async function getStaticPaths() {
 }
 
 const { game, section } = Astro.params;
-const { mode, item, lang, allItems, mainClass, listPath, detailPath } =
-  Astro.props;
+if (!game || !section) {
+  throw new Error('Expected both game and section route parameters.');
+}
+
+const routeProps = Astro.props as RouteProps;
+const { lang, mainClass, listPath } = routeProps;
+
+function localizedText(value: unknown, language: string): string {
+  if (typeof value === 'string') return value;
+  if (!value || typeof value !== 'object') return '';
+
+  const translated = (value as Record<string, unknown>)[language];
+  return typeof translated === 'string' ? translated : '';
+}
 
 const registry = await getComponentRegistry();
 const ListComponent = registry[game][section].list;
@@ -87,43 +120,29 @@ const title: string | undefined = listPath
 ---
 
 {
-  mode === 'list' ? (
+  routeProps.mode === 'list' ? (
     <MainLayout title={title} mainClass={mainClass}>
       <ListComponent
-        items={allItems}
+        items={routeProps.items}
         lang={lang}
         title={title}
         game={game}
         section={section}
       />
     </MainLayout>
-  ) : mode === 'detail' ? (
+  ) : (
     <MainLayout
-      title={item.data.name[lang]}
-      description={
-        item.data.desc
-          ? item.data.desc[lang]
-          : item.data.desc1
-            ? item.data.desc1[lang]
-            : ''
-      }
+      title={localizedText(routeProps.item.name, lang)}
+      description={localizedText(routeProps.item.desc, lang) || localizedText(routeProps.item.desc1, lang)}
       mainClass={mainClass}
     >
       <DetailComponent
-        item={item.data}
+        item={routeProps.item}
         lang={lang}
-        mode={mode}
+        mode={routeProps.mode}
         game={game}
         section={section}
       />
     </MainLayout>
-  ) : (
-    <DetailComponent
-      item={item.data}
-      lang={lang}
-      mode={mode}
-      game={game}
-      section={section}
-    />
   )
 }

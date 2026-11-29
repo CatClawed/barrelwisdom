@@ -284,6 +284,6 @@ export const sophie2Data = [
   { game: 'sophie2', type: 'recipe-books', schema: bookSchema },
   { game: 'sophie2', type: 'items', schema: itemSchema },
   { game: 'sophie2', type: 'recipe-ideas', schema: recipeIdeaSchema },
-  { game: 'sophie2', type: 'major-gathering', schema: majorGatherSchema },
+  { game: 'sophie2', type: 'major-gathering', schema: majorGatherSchema, rootObject: true },
   { game: 'sophie2', type: 'seeds', schema: seedSchema },
 ];

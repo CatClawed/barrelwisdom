@@ -50,7 +50,7 @@ export const itemSchema = z.object({
   demons: z.array(demonSimpleSchema).optional(),
 });
 
-export const missionEntrySchema = z.object({
+export const missionSchema = z.object({
   id: z.string(),
   name: languageSchema,
   character: languageSchema,
@@ -61,8 +61,6 @@ export const missionEntrySchema = z.object({
   chapter: z.number(),
   location: languageSchema.optional(),
 });
-
-export const missionSchema = z.array(missionEntrySchema);
 
 export const fragmentEffectSchema = z.object({
   id: z.string(),
@@ -98,7 +96,7 @@ export const skillsSchema = z.record(z.string(), skillCharacterSchema);
 export const blueReflectionData = [
   { game: 'bluereflection', type: 'demons', schema: demonSchema },
   { game: 'bluereflection', type: 'items', schema: itemSchema },
-  { game: 'bluereflection', type: 'missions', schema: missionSchema, singleFile: true },
-  { game: 'bluereflection', type: 'fragment-effects', folder: 'fragments', schema: fragmentEffectSchema },
-  { game: 'bluereflection', type: 'skills', schema: skillsSchema, singleFile: true },
+  { game: 'bluereflection', type: 'missions', schema: missionSchema },
+  { game: 'bluereflection', type: 'fragment-effects', file: 'bluereflection/fragments.json', schema: fragmentEffectSchema },
+  { game: 'bluereflection', type: 'skills', schema: skillsSchema, rootObject: true },
 ];

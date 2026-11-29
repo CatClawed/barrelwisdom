@@ -1,1 +1,0 @@
-{"id":"strength-in-isolation-3","name":{"en":"Strength in Isolation +3"},"effect":{"en":"Skill Power +(2 * 6 * (4 - # Supp))%"},"upgrades":[{"item":{"id":"roiling-hatred","name":{"en":"Roiling Hatred"}},"num":3},{"item":{"id":"memory-of-hate","name":{"en":"Memory of Hate"}},"num":1},{"item":{"id":"ostracon-shell","name":{"en":"Ostracon Shell"}},"num":1}]}

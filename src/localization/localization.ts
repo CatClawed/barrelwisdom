@@ -7,7 +7,12 @@ export interface NavItem {
   external?: boolean;
 }
 
-export const LanguageData: Record<string, Record<string,string[]|string>> = {
+interface LanguageConfig {
+  languages: Record<string, string[]>;
+  language_codes: Record<string, string>;
+}
+
+export const LanguageData: LanguageConfig = {
     languages: {
       "totori":         ["en", "ja"],
       "escha":          ["en", "ja"],

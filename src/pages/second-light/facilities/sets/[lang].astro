@@ -7,14 +7,15 @@ import { LanguageData } from '@app/localization/localization';
 import { facility_sets_translation } from '@app/localization/translations/br';
 
 export function getStaticPaths() {
-  return LanguageData.languages['second-light'].map((lang) => ({
+  return (LanguageData.languages['second-light'] as string[]).map((lang) => ({
     params: { lang },
     props: { lang },
   }));
 }
 
 const { lang } = Astro.props;
-const items = await getCollection('second-light_facility-sets');
+const [itemsEntry] = await getCollection('second-light_facility-sets');
+const items = itemsEntry?.data ?? [];
 const title = facility_sets_translation[lang];
 ---
 

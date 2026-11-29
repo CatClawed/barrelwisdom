@@ -5,9 +5,9 @@ const { items, lang, title, game } = Astro.props;
 const characters = [...items].sort((a, b) => {
   if (a.id === 'fragment') return -1;
   if (b.id === 'fragment') return 1;
-  return (a.data.index ?? Number.MAX_SAFE_INTEGER) - (b.data.index ?? Number.MAX_SAFE_INTEGER);
+  return (a.index ?? Number.MAX_SAFE_INTEGER) - (b.index ?? Number.MAX_SAFE_INTEGER);
 });
-const skillsCharacters = characters.filter((character) => character.data.skill_set?.length);
+const skillsCharacters = characters.filter((character) => character.skill_set?.length);
 ---
 
 <h1>{title ?? skills_translation[lang]}</h1>
@@ -17,7 +17,7 @@ const skillsCharacters = characters.filter((character) => character.data.skill_s
       {skillsCharacters.map((character) => (
         <li>
           <a href={`/${game}/skills/${lang}#${character.id}`}>
-            {character.data.name?.[lang] ?? character.id}
+            {character.name?.[lang] ?? character.id}
           </a>
         </li>
       ))}
@@ -26,10 +26,10 @@ const skillsCharacters = characters.filter((character) => character.data.skill_s
 
   {skillsCharacters.map((character) => (
     <section>
-      <h2 id={character.id}>{character.data.name?.[lang] ?? character.id}</h2>
+      <h2 id={character.id}>{character.name?.[lang] ?? character.id}</h2>
       <table class="tbl borders">
         <tbody>
-          {character.data.skill_set.map((data) => (
+          {character.skill_set.map((data) => (
             <tr>
               <td><b>{data.name?.[lang]}</b></td>
               <td>

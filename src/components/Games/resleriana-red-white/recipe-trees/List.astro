@@ -10,8 +10,8 @@ const { items, lang, title, game, section } = Astro.props;
     {
       items.map((tree) => (
         <li>
-          <a href={`/${game}/recipe-trees/${lang}#${tree.data.name[lang]}`}>
-            {tree.data.name[lang]}
+          <a href={`/${game}/recipe-trees/${lang}#${tree.name[lang]}`}>
+            {tree.name[lang]}
           </a>
         </li>
       ))
@@ -20,7 +20,7 @@ const { items, lang, title, game, section } = Astro.props;
 </div>
 {
   items.map((tree) => (
-      <h2 id={tree.data.name[lang]}>{tree.data.name[lang]}</h2>
-      <Tree tree={tree.data.nodes} lang={lang} game={game} />
+      <h2 id={tree.name[lang]}>{tree.name[lang]}</h2>
+      <Tree tree={tree.nodes} lang={lang} game={game} />
   ))
 }

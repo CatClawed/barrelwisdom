@@ -1,1 +1,0 @@
-{"id":"resurrect-seed","index":41,"name":{"en":"Resurrect Seed"},"desc":{"en":"A seed that maximizes vitality."},"effect":{"en":"Temp HP Up +25%"},"kind":"Usable","ingredient_set":[{"item":{"id":"dry-bud","name":{"en":"Dry Bud"}},"num":2},{"item":{"id":"moss-dew","name":{"en":"Moss Dew"}},"num":1}],"missions":[{"id":"challengers-wanted","name":{"en":"Challengers Wanted"}}]}

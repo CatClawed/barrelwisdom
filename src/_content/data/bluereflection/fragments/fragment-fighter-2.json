@@ -1,1 +1,0 @@
-{"id":"fragment-fighter-2","name":{"en":"Fragment Fighter +2"},"effect":{"en":"Skill Power +(2 * 4 * # Frag)%"},"upgrades":[{"item":{"id":"sharp-horn","name":{"en":"Sharp Horn"}},"num":1},{"item":{"id":"outrage","name":{"en":"Outrage"}},"num":3}]}

@@ -4,7 +4,7 @@ import EffectList from '@components/Games/_common/List/EffectList.astro';
 
 const { items, lang, title, game, section } = Astro.props;
 const sortedItems = [...items].sort(
-  (a, b) => (a.data.index ?? Number.MAX_SAFE_INTEGER) - (b.data.index ?? Number.MAX_SAFE_INTEGER),
+  (a, b) => (a.index ?? Number.MAX_SAFE_INTEGER) - (b.index ?? Number.MAX_SAFE_INTEGER),
 );
 ---
 

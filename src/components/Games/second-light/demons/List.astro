@@ -5,7 +5,7 @@ import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 
 const { items, lang, title, game, section } = Astro.props;
 const sortedItems = [...items].sort(
-  (a, b) => (a.data.index ?? 0) - (b.data.index ?? 0),
+  (a, b) => (a.index ?? 0) - (b.index ?? 0),
 );
 ---
 
@@ -22,7 +22,7 @@ const sortedItems = [...items].sort(
       lang={lang}
       index={index}
       data-id={item.id}
-      data-search={item.data.name?.[lang] ?? item.id}
+      data-search={item.name?.[lang] ?? item.id}
     />
   ))}
 </PaneListWrapper>
