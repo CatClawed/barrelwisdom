@@ -97,6 +97,18 @@ const synthTypeLabel = (type: string, lang: string) => {
     <p>{item.desc[lang]}</p>
   </div>
 
+  <ItemAttributeList
+    cats={item.categories}
+    fire={item.fire}
+    ice={item.ice}
+    bolt={item.bolt}
+    air={item.air}
+    elemValue={item.elemValue}
+    lang={lang}
+    game={game}
+    mode={mode}
+  />
+
   {item.traits?.length > 0 && (
     <>
       <b>{trait_translation[lang]}</b>
@@ -138,18 +150,6 @@ const synthTypeLabel = (type: string, lang: string) => {
       ))}
     </ul>
   )}
-
-  <ItemAttributeList
-    cats={item.categories}
-    fire={item.fire}
-    ice={item.ice}
-    bolt={item.bolt}
-    air={item.air}
-    elemValue={item.elemValue}
-    lang={lang}
-    game={game}
-    mode={mode}
-  />
 
   {item.skilltree && (
     <p class="skilltree-indicator">
