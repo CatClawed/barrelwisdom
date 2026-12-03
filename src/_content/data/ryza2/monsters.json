@@ -4068,7 +4068,7 @@
     "atk": 1,
     "def": 1,
     "spd": 1,
-    "raceIcon": "race-knight",
+    "raceIcon": "race-sheep",
     "size": "size-small"
   },
   {
@@ -4151,7 +4151,7 @@
     "atk": 1,
     "def": 1,
     "spd": 1,
-    "raceIcon": "race-knight",
+    "raceIcon": "race-sheep",
     "size": "size-small"
   },
   {
@@ -4234,7 +4234,7 @@
     "atk": 2,
     "def": 2,
     "spd": 2,
-    "raceIcon": "race-knight",
+    "raceIcon": "race-sheep",
     "size": "size-small"
   },
   {
@@ -4309,7 +4309,7 @@
     "atk": 3,
     "def": 3,
     "spd": 3,
-    "raceIcon": "race-knight",
+    "raceIcon": "race-sheep",
     "size": "size-small"
   },
   {
@@ -4395,7 +4395,7 @@
     "atk": 2,
     "def": 2,
     "spd": 1,
-    "raceIcon": "race-knight",
+    "raceIcon": "race-sheep",
     "size": "size-large"
   },
   {
@@ -4470,7 +4470,7 @@
     "atk": 3,
     "def": 3,
     "spd": 3,
-    "raceIcon": "race-knight",
+    "raceIcon": "race-sheep",
     "size": "size-small"
   },
   {
@@ -4545,7 +4545,7 @@
     "atk": 2,
     "def": 2,
     "spd": 1,
-    "raceIcon": "race-knight",
+    "raceIcon": "race-sheep",
     "size": "size-large"
   },
   {
@@ -4620,7 +4620,7 @@
     "atk": 1,
     "def": 1,
     "spd": 1,
-    "raceIcon": "race-scorpion",
+    "raceIcon": "race-knight",
     "size": "size-medium"
   },
   {
@@ -4695,7 +4695,7 @@
     "atk": 2,
     "def": 1,
     "spd": 1,
-    "raceIcon": "race-scorpion",
+    "raceIcon": "race-knight",
     "size": "size-medium"
   },
   {
@@ -4770,7 +4770,7 @@
     "atk": 2,
     "def": 2,
     "spd": 1,
-    "raceIcon": "race-scorpion",
+    "raceIcon": "race-knight",
     "size": "size-medium"
   },
   {
@@ -4845,7 +4845,7 @@
     "atk": 3,
     "def": 2,
     "spd": 2,
-    "raceIcon": "race-scorpion",
+    "raceIcon": "race-knight",
     "size": "size-medium"
   },
   {
@@ -4931,7 +4931,7 @@
     "atk": 4,
     "def": 3,
     "spd": 2,
-    "raceIcon": "race-scorpion",
+    "raceIcon": "race-knight",
     "size": "size-medium"
   },
   {
@@ -5036,7 +5036,7 @@
     "atk": 4,
     "def": 4,
     "spd": 3,
-    "raceIcon": "race-scorpion",
+    "raceIcon": "race-knight",
     "size": "size-medium"
   },
   {
@@ -5133,7 +5133,7 @@
     "atk": 4,
     "def": 4,
     "spd": 3,
-    "raceIcon": "race-scorpion",
+    "raceIcon": "race-knight",
     "size": "size-medium"
   },
   {
@@ -5219,7 +5219,7 @@
     "atk": 2,
     "def": 2,
     "spd": 2,
-    "raceIcon": "race-scorpion",
+    "raceIcon": "race-knight",
     "size": "size-large"
   },
   {
@@ -5305,7 +5305,7 @@
     "atk": 5,
     "def": 4,
     "spd": 4,
-    "raceIcon": "race-scorpion",
+    "raceIcon": "race-knight",
     "size": "size-large"
   },
   {
@@ -5391,7 +5391,7 @@
     "atk": 3,
     "def": 3,
     "spd": 2,
-    "raceIcon": "race-scorpion",
+    "raceIcon": "race-knight",
     "size": "size-large"
   },
   {
@@ -5474,7 +5474,7 @@
     "atk": 4,
     "def": 4,
     "spd": 3,
-    "raceIcon": "race-scorpion",
+    "raceIcon": "race-knight",
     "size": "size-medium"
   },
   {
@@ -5557,7 +5557,7 @@
     "atk": 2,
     "def": 2,
     "spd": 2,
-    "raceIcon": "race-scorpion",
+    "raceIcon": "race-knight",
     "size": "size-large"
   },
   {
@@ -5632,7 +5632,7 @@
     "atk": 3,
     "def": 4,
     "spd": 3,
-    "raceIcon": "race-hedgehog",
+    "raceIcon": "race-scorpion",
     "size": "size-medium"
   },
   {
@@ -5707,7 +5707,7 @@
     "atk": 4,
     "def": 4,
     "spd": 3,
-    "raceIcon": "race-hedgehog",
+    "raceIcon": "race-scorpion",
     "size": "size-medium"
   },
   {
@@ -5793,7 +5793,7 @@
     "atk": 4,
     "def": 5,
     "spd": 4,
-    "raceIcon": "race-hedgehog",
+    "raceIcon": "race-scorpion",
     "size": "size-medium"
   },
   {
@@ -5879,7 +5879,7 @@
     "atk": 4,
     "def": 5,
     "spd": 4,
-    "raceIcon": "race-hedgehog",
+    "raceIcon": "race-scorpion",
     "size": "size-medium"
   },
   {
@@ -5954,7 +5954,7 @@
     "atk": 4,
     "def": 3,
     "spd": 3,
-    "raceIcon": "race-wyrm",
+    "raceIcon": "race-hedgehog",
     "size": "size-medium"
   },
   {
@@ -6029,7 +6029,7 @@
     "atk": 4,
     "def": 3,
     "spd": 3,
-    "raceIcon": "race-wyrm",
+    "raceIcon": "race-hedgehog",
     "size": "size-medium"
   },
   {
@@ -6104,7 +6104,7 @@
     "atk": 4,
     "def": 3,
     "spd": 4,
-    "raceIcon": "race-wyrm",
+    "raceIcon": "race-hedgehog",
     "size": "size-medium"
   },
   {
@@ -6179,7 +6179,7 @@
     "atk": 5,
     "def": 3,
     "spd": 4,
-    "raceIcon": "race-wyrm",
+    "raceIcon": "race-hedgehog",
     "size": "size-medium"
   },
   {
@@ -6254,7 +6254,7 @@
     "atk": 5,
     "def": 3,
     "spd": 4,
-    "raceIcon": "race-wyrm",
+    "raceIcon": "race-hedgehog",
     "size": "size-medium"
   },
   {
@@ -6329,7 +6329,7 @@
     "atk": 5,
     "def": 4,
     "spd": 4,
-    "raceIcon": "race-wyrm",
+    "raceIcon": "race-hedgehog",
     "size": "size-medium"
   },
   {
@@ -6404,7 +6404,7 @@
     "atk": 5,
     "def": 4,
     "spd": 5,
-    "raceIcon": "race-wyrm",
+    "raceIcon": "race-hedgehog",
     "size": "size-medium"
   },
   {
@@ -6487,7 +6487,7 @@
     "atk": 1,
     "def": 1,
     "spd": 1,
-    "raceIcon": "race-shark",
+    "raceIcon": "race-wyrm",
     "size": "size-medium"
   },
   {
@@ -6562,7 +6562,7 @@
     "atk": 1,
     "def": 1,
     "spd": 1,
-    "raceIcon": "race-shark",
+    "raceIcon": "race-wyrm",
     "size": "size-medium"
   },
   {
@@ -6648,7 +6648,7 @@
     "atk": 2,
     "def": 1,
     "spd": 2,
-    "raceIcon": "race-shark",
+    "raceIcon": "race-wyrm",
     "size": "size-medium"
   },
   {
@@ -6734,7 +6734,7 @@
     "atk": 2,
     "def": 1,
     "spd": 2,
-    "raceIcon": "race-shark",
+    "raceIcon": "race-wyrm",
     "size": "size-medium"
   },
   {
@@ -6828,7 +6828,7 @@
     "atk": 2,
     "def": 2,
     "spd": 3,
-    "raceIcon": "race-shark",
+    "raceIcon": "race-wyrm",
     "size": "size-medium"
   },
   {
@@ -6914,7 +6914,7 @@
     "atk": 3,
     "def": 2,
     "spd": 3,
-    "raceIcon": "race-shark",
+    "raceIcon": "race-wyrm",
     "size": "size-medium"
   },
   {
@@ -7008,7 +7008,7 @@
     "atk": 3,
     "def": 2,
     "spd": 4,
-    "raceIcon": "race-shark",
+    "raceIcon": "race-wyrm",
     "size": "size-medium"
   },
   {
@@ -7094,7 +7094,7 @@
     "atk": 4,
     "def": 3,
     "spd": 5,
-    "raceIcon": "race-shark",
+    "raceIcon": "race-wyrm",
     "size": "size-medium"
   },
   {
@@ -7169,7 +7169,7 @@
     "atk": 2,
     "def": 1,
     "spd": 2,
-    "raceIcon": "race-shark",
+    "raceIcon": "race-wyrm",
     "size": "size-large"
   },
   {
@@ -7255,7 +7255,7 @@
     "atk": 5,
     "def": 3,
     "spd": 5,
-    "raceIcon": "race-shark",
+    "raceIcon": "race-wyrm",
     "size": "size-large"
   },
   {
@@ -7340,7 +7340,7 @@
     "atk": 3,
     "def": 2,
     "spd": 3,
-    "raceIcon": "race-shark",
+    "raceIcon": "race-wyrm",
     "size": "size-large"
   },
   {
@@ -7404,7 +7404,7 @@
     "atk": 4,
     "def": 3,
     "spd": 5,
-    "raceIcon": "race-shark",
+    "raceIcon": "race-wyrm",
     "size": "size-medium"
   },
   {
@@ -7489,7 +7489,7 @@
     "atk": 2,
     "def": 1,
     "spd": 2,
-    "raceIcon": "race-shark",
+    "raceIcon": "race-wyrm",
     "size": "size-large"
   },
   {
@@ -7563,7 +7563,7 @@
     "atk": 2,
     "def": 1,
     "spd": 1,
-    "raceIcon": "race-beetle",
+    "raceIcon": "race-roadrunner",
     "size": "size-medium"
   },
   {
@@ -7645,7 +7645,7 @@
     "atk": 3,
     "def": 2,
     "spd": 2,
-    "raceIcon": "race-beetle",
+    "raceIcon": "race-roadrunner",
     "size": "size-medium"
   },
   {
@@ -7738,7 +7738,7 @@
     "atk": 3,
     "def": 2,
     "spd": 3,
-    "raceIcon": "race-beetle",
+    "raceIcon": "race-roadrunner",
     "size": "size-medium"
   },
   {
@@ -7834,7 +7834,7 @@
     "atk": 4,
     "def": 2,
     "spd": 3,
-    "raceIcon": "race-beetle",
+    "raceIcon": "race-roadrunner",
     "size": "size-medium"
   },
   {
@@ -7908,7 +7908,7 @@
     "atk": 5,
     "def": 3,
     "spd": 5,
-    "raceIcon": "race-beetle",
+    "raceIcon": "race-roadrunner",
     "size": "size-large"
   },
   {
@@ -7993,7 +7993,7 @@
     "atk": 4,
     "def": 2,
     "spd": 3,
-    "raceIcon": "race-beetle",
+    "raceIcon": "race-roadrunner",
     "size": "size-medium"
   },
   {
@@ -8089,7 +8089,7 @@
     "atk": 5,
     "def": 3,
     "spd": 5,
-    "raceIcon": "race-beetle",
+    "raceIcon": "race-roadrunner",
     "size": "size-large"
   },
   {
@@ -8164,7 +8164,7 @@
     "atk": 2,
     "def": 1,
     "spd": 1,
-    "raceIcon": "race-wyvern",
+    "raceIcon": "race-shark",
     "size": "size-large"
   },
   {
@@ -8247,7 +8247,7 @@
     "atk": 3,
     "def": 2,
     "spd": 2,
-    "raceIcon": "race-wyvern",
+    "raceIcon": "race-shark",
     "size": "size-large"
   },
   {
@@ -8322,7 +8322,7 @@
     "atk": 4,
     "def": 2,
     "spd": 3,
-    "raceIcon": "race-wyvern",
+    "raceIcon": "race-shark",
     "size": "size-large"
   },
   {
@@ -8408,7 +8408,7 @@
     "atk": 5,
     "def": 3,
     "spd": 3,
-    "raceIcon": "race-wyvern",
+    "raceIcon": "race-shark",
     "size": "size-large"
   },
   {
@@ -8502,7 +8502,7 @@
     "atk": 5,
     "def": 3,
     "spd": 4,
-    "raceIcon": "race-wyvern",
+    "raceIcon": "race-shark",
     "size": "size-large"
   },
   {
@@ -8588,7 +8588,7 @@
     "atk": 5,
     "def": 4,
     "spd": 5,
-    "raceIcon": "race-wyvern",
+    "raceIcon": "race-shark",
     "size": "size-large"
   },
   {
@@ -8663,7 +8663,7 @@
     "atk": 5,
     "def": 4,
     "spd": 5,
-    "raceIcon": "race-wyvern",
+    "raceIcon": "race-shark",
     "size": "size-large"
   },
   {
@@ -8750,7 +8750,7 @@
     "atk": 5,
     "def": 4,
     "spd": 3,
-    "raceIcon": "race-spirit",
+    "raceIcon": "race-beetle",
     "size": "size-large"
   },
   {
@@ -8837,7 +8837,7 @@
     "atk": 5,
     "def": 4,
     "spd": 3,
-    "raceIcon": "race-spirit",
+    "raceIcon": "race-beetle",
     "size": "size-large"
   },
   {
@@ -8924,7 +8924,7 @@
     "atk": 5,
     "def": 4,
     "spd": 3,
-    "raceIcon": "race-spirit",
+    "raceIcon": "race-beetle",
     "size": "size-large"
   },
   {
@@ -9011,7 +9011,7 @@
     "atk": 5,
     "def": 4,
     "spd": 3,
-    "raceIcon": "race-spirit",
+    "raceIcon": "race-beetle",
     "size": "size-large"
   },
   {
@@ -9098,7 +9098,7 @@
     "atk": 5,
     "def": 4,
     "spd": 3,
-    "raceIcon": "race-spirit",
+    "raceIcon": "race-beetle",
     "size": "size-large"
   },
   {
@@ -9667,45 +9667,6 @@
   },
   {
     "id": 120,
-    "enum": "MONSTER_BOSS_KING_B_00",
-    "name": {
-      "en": "Legendary Monarch",
-      "fr": "Monarque légendaire",
-      "ja": "伝承の古き王",
-      "ko": "전승의 고대왕",
-      "sc": "传说的古王",
-      "tc": "傳承古王"
-    },
-    "desc": {
-      "en": "",
-      "fr": "",
-      "ja": "",
-      "ko": "",
-      "sc": "",
-      "tc": ""
-    },
-    "locations": [
-      {
-        "en": "Ethereal Dragon's Coffin",
-        "fr": "Tombeau du dragon céleste",
-        "ja": "霊なる竜の棺",
-        "ko": "신령한 용의 관",
-        "sc": "灵龙的棺木",
-        "tc": "靈龍的棺木"
-      }
-    ],
-    "drops": [],
-    "att": {},
-    "hp": 5,
-    "atk": 5,
-    "def": 5,
-    "spd": 4,
-    "raceIcon": "race-ancient-philuscha",
-    "size": "size-large",
-    "boss": true
-  },
-  {
-    "id": 121,
     "enum": "MONSTER_BOSS_KING_01",
     "name": {
       "en": "Abyssal Emperor",
@@ -9736,38 +9697,7 @@
     "isDLC": true
   },
   {
-    "id": 122,
-    "enum": "MONSTER_BOSS_KING_B_01",
-    "name": {
-      "en": "Abyssal Emperor",
-      "fr": "Empereur abyssal",
-      "ja": "深淵の帝王",
-      "ko": "심연의 제왕",
-      "sc": "深渊帝王",
-      "tc": "深淵帝王"
-    },
-    "desc": {
-      "en": "",
-      "fr": "",
-      "ja": "",
-      "ko": "",
-      "sc": "",
-      "tc": ""
-    },
-    "locations": [],
-    "drops": [],
-    "att": {},
-    "hp": 5,
-    "atk": 5,
-    "def": 5,
-    "spd": 5,
-    "raceIcon": "race-ancient-philuscha",
-    "size": "size-large",
-    "boss": true,
-    "isDLC": true
-  },
-  {
-    "id": 123,
+    "id": 121,
     "enum": "MONSTER_BOSS_KING_02",
     "name": {
       "en": "Boundary Usurper",
@@ -9870,108 +9800,7 @@
     "isDLC": true
   },
   {
-    "id": 124,
-    "enum": "MONSTER_BOSS_KING_B_02",
-    "name": {
-      "en": "Boundary Usurper",
-      "fr": "Usurpateur de limites",
-      "ja": "絶境の僭王",
-      "ko": "절경의 참왕",
-      "sc": "绝境僭王",
-      "tc": "絕境僭王"
-    },
-    "desc": {
-      "en": "",
-      "fr": "",
-      "ja": "",
-      "ko": "",
-      "sc": "",
-      "tc": ""
-    },
-    "locations": [],
-    "drops": [
-      {
-        "id": 89,
-        "name": {
-          "en": "Septrin",
-          "fr": "Septrine",
-          "ja": "セプトリエン",
-          "ko": "셉트리엔",
-          "sc": "圣石",
-          "tc": "聖石"
-        }
-      },
-      {
-        "id": 230,
-        "name": {
-          "en": "Demon Claws",
-          "fr": "Griffes démoniaques",
-          "ja": "魔爪",
-          "ko": "마조",
-          "sc": "魔爪",
-          "tc": "魔爪"
-        }
-      },
-      {
-        "id": 7,
-        "name": {
-          "en": "Ancient Blue Water",
-          "fr": "Eau bleue ancienne",
-          "ja": "太古の蒼水",
-          "ko": "태고의 창수",
-          "sc": "太古苍水",
-          "tc": "太古蒼水"
-        }
-      }
-    ],
-    "att": {
-      "fire": "half",
-      "ice": "half",
-      "bolt": "half",
-      "air": "half"
-    },
-    "hp": 5,
-    "atk": 5,
-    "def": 5,
-    "spd": 5,
-    "raceIcon": "race-ancient-philuscha",
-    "size": "size-large",
-    "boss": true,
-    "isDLC": true
-  },
-  {
-    "id": 125,
-    "enum": "MONSTER_LAMBROAST_01",
-    "name": {
-      "en": "Lamb Roast",
-      "fr": "Rôti de belette junior",
-      "ja": "ラムロースト３号",
-      "ko": "램 로스트 3호",
-      "sc": "烤羊肉3号",
-      "tc": "烤羊肉３號"
-    },
-    "desc": {
-      "en": "",
-      "fr": "",
-      "ja": "",
-      "ko": "",
-      "sc": "",
-      "tc": ""
-    },
-    "locations": [],
-    "drops": [],
-    "att": {},
-    "hp": 4,
-    "atk": 2,
-    "def": 2,
-    "spd": 2,
-    "raceIcon": "race-knight",
-    "size": "size-large",
-    "boss": true,
-    "isDLC": true
-  },
-  {
-    "id": 126,
+    "id": 122,
     "enum": "MONSTER_COUGAR_00",
     "name": {
       "en": "Lawless Cougar",
@@ -10039,7 +9868,7 @@
     "isDLC": true
   },
   {
-    "id": 127,
+    "id": 123,
     "enum": "MONSTER_AMPEL_MOB_00",
     "name": {
       "en": "Illusion of the Alchemist",
@@ -10067,13 +9896,13 @@
     "atk": 4,
     "def": 3,
     "spd": 3,
-    "raceIcon": "race-sheep",
+    "raceIcon": "race-spirit",
     "size": "size-medium",
     "boss": true,
     "isDLC": true
   },
   {
-    "id": 128,
+    "id": 124,
     "enum": "MONSTER_LILA_MOB_00",
     "name": {
       "en": "Illusion of the Warrior",
@@ -10101,7 +9930,7 @@
     "atk": 4,
     "def": 3,
     "spd": 3,
-    "raceIcon": "race-sheep",
+    "raceIcon": "race-spirit",
     "size": "size-medium",
     "boss": true,
     "isDLC": true

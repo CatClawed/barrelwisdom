@@ -1,0 +1,156 @@
+---
+import {
+  location_translation,
+  stat_translation,
+} from '@app/localization/translations/common-strings';
+import Badge from '@components/Games/_common/Badge.astro';
+import { element_map } from '@components/Games/ryza2/ryza2_constants';
+
+const { item, lang, game, section } = Astro.props;
+
+const stars = (count: number) => ({
+  filled: Array.from({ length: count }),
+  empty: Array.from({ length: 5 - count }),
+});
+
+const attacks = [
+  { key: 'phys', icon: 'physical', label: 'Physical', color: element_map.physical },
+  { key: 'magic', icon: 'magic', label: 'Magic', color: element_map.magic },
+  { key: 'fire', icon: 'fire', label: 'Fire', color: element_map.fire },
+  { key: 'ice', icon: 'ice', label: 'Ice', color: element_map.ice },
+  { key: 'bolt', icon: 'bolt', label: 'Bolt', color: element_map.bolt },
+  { key: 'air', icon: 'air', label: 'Air', color: element_map.air },
+] as const;
+const resistanceValues: Record<string, string> = {
+  weak: '2x',
+  half: '0.5x',
+  noeffect: '0x',
+};
+---
+
+<div class="card">
+  <div class="card-title">
+    <h3>{item.name[lang]}</h3>
+    <div class="card-icon-position">
+      <svg class="medium-icon">
+        <use href={`/spritesheets/${game}.svg?v=1#${item.boss ? 'boss-enemy' : item.raceIcon}`} />
+      </svg>
+      <svg class="medium-icon">
+        <use href={`/spritesheets/${game}.svg?v=1#${item.size.replace(/^size-/, '')}-enemy`} />
+      </svg>
+      {item.isDLC && <Badge text="DLC" />}
+    </div>
+  </div>
+  <div class="image-desc-display">
+    <img
+      src={`/games/${game}/${section}/${item.id}.webp`}
+      alt={item.name[lang]}
+      style="aspect-ratio: 1; width: 256px;"
+    />
+    {item.desc && <p>{item.desc[lang]}</p>}
+  </div>
+
+  <div class="grid">
+    <div class="grid-6">
+      {item.locations?.length > 0 && (
+        <>
+          <b>{location_translation[lang]}</b>
+          <ul>
+            {item.locations.map((location) => <li>{location[lang]}</li>)}
+          </ul>
+        </>
+      )}
+      {item.drops?.length > 0 && (
+        <>
+          <b>Drops:</b>
+          <ul>
+            {item.drops.map((drop) => (
+              <li>
+                <a href={`/${game}/items/${drop.id}/${lang}`}>
+                  {drop.name[lang]}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+    </div>
+
+    <div class="grid-6">
+      <table class="table-item-data tbl-transparent">
+        <tbody>
+          {[
+            { label: stat_translation.hp[lang], value: item.hp },
+            { label: stat_translation.atk[lang], value: item.atk },
+            { label: stat_translation.dfn[lang], value: item.def },
+            { label: stat_translation.spd[lang], value: item.spd },
+          ].map((stat) => (
+            <tr>
+              <td style="padding: 0;">
+                <b>{stat.label}</b>
+              </td>
+              <td style="padding: 0; padding-left: 0.5em;">
+                {stars(stat.value).filled.map(() => (
+                  <svg class="standard-stat-star" aria-hidden="true">
+                    <use href="/spritesheets/main.svg?v=1#fa-star" />
+                  </svg>
+                ))}
+                {stars(stat.value).empty.map(() => (
+                  <svg
+                    class="standard-stat-star"
+                    style="fill: black;"
+                    aria-hidden="true"
+                  >
+                    <use href="/spritesheets/main.svg?v=1#fa-star" />
+                  </svg>
+                ))}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <table class="tbl-transparent monster-resist-table">
+    <tbody>
+      <tr>
+        {attacks.map((attack) => (
+          <td>
+            <svg
+              class="resist-element-icon"
+              style={`background-color: ${attack.color}; fill: white;`}
+              aria-label={attack.label}
+              role="img"
+            >
+              <use href={`/spritesheets/${game}.svg?v=1#${attack.icon}`} />
+            </svg>
+          </td>
+        ))}
+      </tr>
+      <tr>
+        {attacks.map((attack) => (
+          <td>{resistanceValues[item.att?.[attack.key] ?? '']}</td>
+        ))}
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<style>
+  .monster-resist-table {
+    width: 100%;
+    table-layout: fixed;
+  }
+
+  .monster-resist-table td {
+    text-align: center;
+  }
+
+  .resist-element-icon {
+    width: 2em;
+    height: 2em;
+    padding: 0.2em;
+    border-radius: 50%;
+  }
+</style>

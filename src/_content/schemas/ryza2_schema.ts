@@ -325,6 +325,7 @@ export const ryza2Data = [
   { game: 'ryza2', type: 'ev_effect', schema: evEffectSchema },
   { game: 'ryza2', type: 'traits', schema: traitSchema },
   { game: 'ryza2', type: 'shopdevelop', schema: shopDevelopSchema },
-  //{ game: 'ryza2', type: 'monsters', schema: monsterSchema },
+  { game: 'ryza2', type: 'races', schema: raceSchema },
+  { game: 'ryza2', type: 'monsters', schema: monsterSchema },
   //{ game: 'ryza2', type: 'skilltree', schema: skillTreeRowSchema },
 ];

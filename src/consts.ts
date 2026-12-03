@@ -78,6 +78,7 @@ export const pathData: PathConfig[] = [
 
   { game: 'ryza2', section: 'items' },
   { game: 'ryza2', section: 'traits' },
+  { game: 'ryza2', section: 'monsters' },
   { game: 'ryza2', section: 'shopdevelop', detailPath: false, collection: 'shopdevelop', mainClass: 'medium-page' },
   {
     game: 'ryza2',

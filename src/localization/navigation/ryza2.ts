@@ -3,7 +3,7 @@ import type { NavItem } from "@app/localization/localization"
 export const en: NavItem[] = [
   {
     name: "Ryza 2",
-    svg: "main.svg?v=1#fa-faq",
+    svg: "main.svg?v=1#ryza",
     expand: true,
     children: [
       {
@@ -50,90 +50,6 @@ export const en: NavItem[] = [
         url: "/ryza2/shopdevelop/en"
       }
     ]
-  },
-  {
-    name: "Locations",
-    svg: "main.svg?v=1#fa-location",
-    children: [
-      {
-        name: "Ashra-am Baird",
-        url: "/ryza2/locations/ashra-am-baird/en"
-      },
-      {
-        name: "Capital Outskirts",
-        url: "/ryza2/locations/capital-outskirts/en"
-      },
-      {
-        name: "Maiden's Catacombs",
-        url: "/ryza2/locations/maiden-s-catacombs/en"
-      },
-      {
-        name: "Sunken City of Stars",
-        url: "/ryza2/locations/sunken-city-of-stars/en"
-      },
-      {
-        name: "Southern Outskirts",
-        url: "/ryza2/locations/southern-outskirts/en"
-      },
-      {
-        name: "Valley of Winds",
-        url: "/ryza2/locations/valley-of-winds/en"
-      },
-      {
-        name: "Ancient Mana Workshop",
-        url: "/ryza2/locations/ancient-mana-workshop/en"
-      },
-      {
-        name: "Northern Lands",
-        url: "/ryza2/locations/northern-lands/en"
-      },
-      {
-        name: "Mirage Land",
-        url: "/ryza2/locations/mirage-land/en"
-      },
-      {
-        name: "Dragonbone Valley",
-        url: "/ryza2/locations/dragonbone-valley/en"
-      },
-      {
-        name: "Ethereal Dragon's Coffin",
-        url: "/ryza2/locations/ethereal-dragon-s-coffin/en"
-      }
-    ]
-  },
-  {
-    name: "DLC",
-    svg: "main.svg?v=1#fa-location",
-    children: [
-      {
-        name: "Pixie Forest",
-        url: "/ryza2/locations/pixie-forest/en"
-      },
-      {
-        name: "Traveler's Road",
-        url: "/ryza2/locations/traveler-s-road/en"
-      },
-      {
-        name: "Maple Delta",
-        url: "/ryza2/locations/maple-delta/en"
-      },
-      {
-        name: "Weissberg Volcano",
-        url: "/ryza2/locations/weissberg-volcano/en"
-      },
-      {
-        name: "Meteor Castle",
-        url: "/ryza2/locations/meteor-castle/en"
-      },
-      {
-        name: "Sun Flame Island",
-        url: "/ryza2/locations/sun-flame-island/en"
-      },
-      {
-        name: "Keldorah Castle",
-        url: "/ryza2/locations/keldorah-castle/en"
-      }
-    ]
   }
 ];
 
@@ -141,7 +57,7 @@ export const fr: NavItem[] = [
   {
     name: "Objets",
     url: "/ryza2/items/fr/en",
-    svg: "main.svg?v=1#ryza2-material"
+    svg: "ryza2.svg?v=1#ryza"
   },
   {
     name: "Caractéristiques",
@@ -173,7 +89,7 @@ export const ja: NavItem[] = [
   {
     name: "アイテム",
     url: "/ryza2/items/ja/en",
-    svg: "main.svg?v=1#ryza2-material"
+    svg: "ryza2.svg?v=1#ryza"
   },
   {
     name: "特性",
@@ -205,7 +121,7 @@ export const ko: NavItem[] = [
   {
     name: "아이템",
     url: "/ryza2/items/ko/en",
-    svg: "main.svg?v=1#ryza2-material"
+    svg: "ryza2.svg?v=1#ryza"
   },
   {
     name: "특성",
@@ -237,7 +153,7 @@ export const sc: NavItem[] = [
   {
     name: "道具",
     url: "/ryza2/items/sc/en",
-    svg: "main.svg?v=1#ryza2-material"
+    svg: "ryza2.svg?v=1#ryza"
   },
   {
     name: "特性",
@@ -269,7 +185,7 @@ export const tc: NavItem[] = [
   {
     name: "道具",
     url: "/ryza2/items/tc/en",
-    svg: "main.svg?v=1#ryza2-material"
+    svg: "ryza2.svg?v=1#ryza"
   },
   {
     name: "特性",

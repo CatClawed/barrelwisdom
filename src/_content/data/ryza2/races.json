@@ -48,7 +48,7 @@
     "icon": "race-golem"
   },
   {
-    "enum": "RACE_SHEEP",
+    "enum": "RACE_KNIGHT",
     "name": {
       "en": "Knight",
       "fr": "Chevalier",
@@ -60,7 +60,7 @@
     "icon": "race-knight"
   },
   {
-    "enum": "RACE_KNIGHT",
+    "enum": "RACE_SCORPION",
     "name": {
       "en": "Scorpion",
       "fr": "Scorpion",
@@ -72,7 +72,7 @@
     "icon": "race-scorpion"
   },
   {
-    "enum": "RACE_SCORPION",
+    "enum": "RACE_RAT",
     "name": {
       "en": "Hedgehog",
       "fr": "Hérisson",
@@ -84,7 +84,7 @@
     "icon": "race-hedgehog"
   },
   {
-    "enum": "RACE_RAT",
+    "enum": "RACE_MINIDRAGON",
     "name": {
       "en": "Wyrm",
       "fr": "Wyrm",
@@ -96,7 +96,7 @@
     "icon": "race-wyrm"
   },
   {
-    "enum": "RACE_MINIDRAGON",
+    "enum": "RACE_SHARK",
     "name": {
       "en": "Shark",
       "fr": "Requin",
@@ -108,7 +108,7 @@
     "icon": "race-shark"
   },
   {
-    "enum": "RACE_BIRD",
+    "enum": "RACE_BEETLE",
     "name": {
       "en": "Beetle",
       "fr": "Scarabée",
@@ -120,43 +120,7 @@
     "icon": "race-beetle"
   },
   {
-    "enum": "RACE_SHARK",
-    "name": {
-      "en": "Wyvern",
-      "fr": "Vouivre",
-      "ja": "ワイバーン",
-      "ko": "와이번",
-      "sc": "双足飞龙",
-      "tc": "雙足飛龍"
-    },
-    "icon": "race-wyvern"
-  },
-  {
-    "enum": "RACE_BEETLE",
-    "name": {
-      "en": "Spirit",
-      "fr": "Esprit",
-      "ja": "精霊",
-      "ko": "정령",
-      "sc": "精灵",
-      "tc": "精靈"
-    },
-    "icon": "race-spirit"
-  },
-  {
-    "enum": "RACE_WYVERN",
-    "name": {
-      "en": "Mantis",
-      "fr": "Mante",
-      "ja": "カマキリ",
-      "ko": "사마귀",
-      "sc": "螳螂",
-      "tc": "螳螂"
-    },
-    "icon": "race-mantis"
-  },
-  {
-    "enum": "RACE_ELEMENT",
+    "enum": "RACE_SHEEP",
     "name": {
       "en": "Sheep",
       "fr": "Mouton",
@@ -168,7 +132,7 @@
     "icon": "race-sheep"
   },
   {
-    "enum": "RACE_MANTIS",
+    "enum": "RACE_BIRD",
     "name": {
       "en": "Roadrunner",
       "fr": "Géocoucou",
