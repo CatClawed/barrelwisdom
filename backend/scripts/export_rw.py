@@ -1,3 +1,15 @@
+import os
+import sys
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if BASE_DIR not in sys.path:
+    sys.path.insert(0, BASE_DIR)
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'Database.settings')
+
+import django
+
+django.setup()
+
 from django.db.models import Prefetch
 from games.A25RW.models import *
 import json
@@ -5,78 +17,82 @@ import os
 from games.A25RW.serializers import *
 
 def export_traits():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'rw', 'traits')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'rw', 'traits')
     obj = Trait.objects.all()
-    for o in obj:
-        data = A25RWTraitSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.id}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A25RWTraitSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_effects():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'rw', 'effects')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'rw', 'effects')
     obj = Effect.objects.all().prefetch_related(
         Prefetch('item_set',
             queryset=Item.objects.select_related('name').distinct())
         ).filter(flag=True)
-    for o in obj:
-        data = A25RWEffectSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.id}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A25RWEffectSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_monsters():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'rw', 'monsters')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'rw', 'monsters')
     obj = Enemy.objects.all()
-    for o in obj:
-        data = A25RWEnemySerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.id}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A25RWEnemySerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_items():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'rw', 'items')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'rw', 'items')
     obj = Item.objects.all().filter(visible=True)
     
-    for o in obj:
-        serializer = A25RWItemSerializer(o)
-        data = serializer.data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.id}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A25RWItemSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_categories():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'rw', 'categories')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'rw', 'categories')
     obj = Category.objects.all()
-    for o in obj:
-        data = A25RWCategorySerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.id}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A25RWCategorySerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_shops():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'rw', 'shops')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'rw', 'shops')
     obj = Shop.objects.all()
-    for o in obj:
-        data = A25RWShopSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.id}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A25RWShopSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_trees():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'rw', 'recipe-trees')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'rw', 'recipe-trees')
     obj = RecipeTree.objects.all().prefetch_related(Prefetch('recipenode_set',
         queryset=RecipeNode.objects.filter(hide=False)))
-    for o in obj:
-        data = A25RWRecipeTreeSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.id}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A25RWRecipeTreeSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
-#export_traits()
-#export_effects()
-#export_items()
-#export_categories()
-#export_monsters()
-#export_shops()
-#export_trees()
+def main():
+    export_traits()
+    export_effects()
+    export_items()
+    export_categories()
+    export_monsters()
+    export_shops()
+    export_trees()
+
+
+if __name__ == '__main__':
+    main()

@@ -1,3 +1,15 @@
+import os
+import sys
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if BASE_DIR not in sys.path:
+    sys.path.insert(0, BASE_DIR)
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'Database.settings')
+
+import django
+
+django.setup()
+
 from games.A15.effects_a15.models import *
 from games.A15.effects_a15.serializers import *
 from games.A15.properties_a15.models import *
@@ -62,9 +74,9 @@ def effect_advanced_data(effect_row):
 
 
 def export_properties():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'escha', 'properties')
-    item_potential_path = os.path.join(os.getcwd(), 'scripts', 'escha_data', 'item_potential.tsv')
-    item_effect_path = os.path.join(os.getcwd(), 'scripts', 'escha_data', 'item_effect.tsv')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'escha', 'properties')
+    item_potential_path = os.path.join(BASE_DIR, 'scripts', 'escha_data', 'item_potential.tsv')
+    item_effect_path = os.path.join(BASE_DIR, 'scripts', 'escha_data', 'item_effect.tsv')
     with open(item_potential_path, newline='', encoding='utf-8') as item_potential_file:
         item_potential_data = csv.DictReader(item_potential_file, delimiter='\t')
         potentials_by_name = {}
@@ -147,13 +159,14 @@ def export_properties():
     for slug, data in exported_properties:
         if not data.get('enum', '').strip():
             raise ValueError(f"Property {slug!r} has no enum; refusing to export")
-        file_path = os.path.join(OUTPUT_DIR, f"{slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), 'properties.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump([data for _, data in exported_properties], f, ensure_ascii=False, separators=(',', ':'))
 
 def export_effects():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'escha', 'effects')
-    item_effect_path = os.path.join(os.getcwd(), 'scripts', 'escha_data', 'item_effect.tsv')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'escha', 'effects')
+    item_effect_path = os.path.join(BASE_DIR, 'scripts', 'escha_data', 'item_effect.tsv')
     with open(item_effect_path, newline='', encoding='utf-8') as item_effect_file:
         item_effect_data = csv.DictReader(item_effect_file, delimiter='\t')
         item_effects_by_name = {}
@@ -181,25 +194,25 @@ def export_effects():
     for slug, data in exported_effects:
         if not data.get('enum', '').strip():
             raise ValueError(f"Effect {slug!r} has no enum; refusing to export")
-        file_path = os.path.join(OUTPUT_DIR, f"{slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), 'effects.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump([data for _, data in exported_effects], f, ensure_ascii=False, separators=(',', ':'))
 
 def export_monsters():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'escha', 'monsters')
-    obj = Monster.objects.all()
-    for o in obj:
-        data = A15MonsterSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'escha', 'monsters')
+    records = A15MonsterSerializer(Monster.objects.all(), many=True).data
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), 'monsters.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_items():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'escha', 'items')
-    item_data_path = os.path.join(os.getcwd(), 'scripts', 'escha_data', 'itemData.tsv')
-    item_mat_pot_path = os.path.join(os.getcwd(), 'scripts', 'escha_data', 'item_mat_pot.tsv')
-    shop_data_path = os.path.join(os.getcwd(), 'scripts', 'escha_data', 'ShopData.tsv')
-    hom_data_path = os.path.join(os.getcwd(), 'scripts', 'escha_data', 'HomData.tsv')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'escha', 'items')
+    item_data_path = os.path.join(BASE_DIR, 'scripts', 'escha_data', 'itemData.tsv')
+    item_mat_pot_path = os.path.join(BASE_DIR, 'scripts', 'escha_data', 'item_mat_pot.tsv')
+    shop_data_path = os.path.join(BASE_DIR, 'scripts', 'escha_data', 'ShopData.tsv')
+    hom_data_path = os.path.join(BASE_DIR, 'scripts', 'escha_data', 'HomData.tsv')
     with open(item_data_path, newline='', encoding='utf-8') as item_data_file:
         item_data = list(csv.DictReader(item_data_file, delimiter='\t'))
     with open(item_mat_pot_path, newline='', encoding='utf-8') as item_mat_pot_file:
@@ -304,17 +317,19 @@ def export_items():
             },
         }
 
-    for slug, data in exported_items_by_enum.values():
+    exported_items = list(exported_items_by_enum.values())
+    for slug, data in exported_items:
         if not data.get('enum', '').strip():
             raise ValueError(f"Item {slug!r} has no enum; refusing to export")
-        file_path = os.path.join(OUTPUT_DIR, f"{slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), 'items.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump([data for _, data in exported_items], f, ensure_ascii=False, separators=(',', ':'))
 
 def export_books():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'escha', 'recipe-books')
-    item_book_path = os.path.join(os.getcwd(), 'scripts', 'escha_data', 'item_book.tsv')
-    shop_data_path = os.path.join(os.getcwd(), 'scripts', 'escha_data', 'ShopData.tsv')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'escha', 'recipe-books')
+    item_book_path = os.path.join(BASE_DIR, 'scripts', 'escha_data', 'item_book.tsv')
+    shop_data_path = os.path.join(BASE_DIR, 'scripts', 'escha_data', 'ShopData.tsv')
     with open(item_book_path, newline='', encoding='utf-8') as item_book_file:
         item_book_data = csv.DictReader(item_book_file, delimiter='\t')
         books_by_name = {}
@@ -374,28 +389,27 @@ def export_books():
     for slug, data in exported_books:
         if not data.get('enum', '').strip():
             raise ValueError(f"Book {slug!r} has no enum; refusing to export")
-        file_path = os.path.join(OUTPUT_DIR, f"{slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), 'recipe-books.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump([data for _, data in exported_books], f, ensure_ascii=False, separators=(',', ':'))
 
 
 def export_categories():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'escha', 'categories')
-    obj = Category.objects.all()
-    for o in obj:
-        data = A15CategoryDataSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'escha', 'categories')
+    records = A15CategoryDataSerializer(Category.objects.all(), many=True).data
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), 'categories.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_regions():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'escha', 'locations')
-    obj = RegionData.objects.all()
-    for o in obj:
-        data = A15RegionDataSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.region.slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'escha', 'locations')
+    records = A15RegionDataSerializer(RegionData.objects.all(), many=True).data
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), 'locations.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 
 export_properties()

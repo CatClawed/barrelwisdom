@@ -1,3 +1,15 @@
+import os
+import sys
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if BASE_DIR not in sys.path:
+    sys.path.insert(0, BASE_DIR)
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'Database.settings')
+
+import django
+
+django.setup()
+
 from games.A16.effects_a16.models import *
 from games.A16.effects_a16.serializers import *
 from games.A16.properties_a16.models import *
@@ -21,7 +33,7 @@ The data in shallie_data is from this repo.
 
 
 def read_tsv_rows(filename):
-    path = os.path.join(os.getcwd(), 'scripts', 'shallie_data', filename)
+    path = os.path.join(BASE_DIR, 'scripts', 'shallie_data', filename)
     with open(path, newline='', encoding='utf-8') as tsv_file:
         return list(csv.DictReader(tsv_file, delimiter='\t'))
 
@@ -74,18 +86,16 @@ def values_match(first, second):
 
 
 def export_areadata():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'shallie', 'locations')
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-    for o in Area.objects.all():
-        data = A16AreaSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.region.slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'shallie', 'locations')
+    records = A16AreaSerializer(Area.objects.all(), many=True).data
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), 'locations.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 
 def export_effects():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'shallie', 'effects')
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'shallie', 'effects')
     effects_by_name = {}
     for row in read_tsv_rows('item_effect.tsv'):
         effects_by_name.setdefault(row['name_ja'], []).append(row)
@@ -114,14 +124,14 @@ def export_effects():
     for slug, data in exported_effects:
         if not data.get('enum', '').strip():
             raise ValueError(f"Effect {slug!r} has no enum; refusing to export")
-        file_path = os.path.join(OUTPUT_DIR, f"{slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), 'effects.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump([data for _, data in exported_effects], f, ensure_ascii=False, separators=(',', ':'))
 
 
 def export_properties():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'shallie', 'properties')
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'shallie', 'properties')
     potentials_by_name = {}
     for row in read_tsv_rows('item_potential.tsv'):
         potentials_by_name.setdefault(row['name_ja'], []).append(row)
@@ -192,14 +202,14 @@ def export_properties():
     for slug, data in exported_properties:
         if not data.get('enum', '').strip():
             raise ValueError(f"Property {slug!r} has no enum; refusing to export")
-        file_path = os.path.join(OUTPUT_DIR, f"{slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), 'properties.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump([data for _, data in exported_properties], f, ensure_ascii=False, separators=(',', ':'))
 
 
 def export_items():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'shallie', 'items')
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'shallie', 'items')
     items_by_name = {}
     for row in read_tsv_rows('itemData.tsv'):
         items_by_name.setdefault(row['name_ja'], []).append(row)
@@ -224,34 +234,32 @@ def export_items():
     for slug, data in exported_items:
         if not data.get('enum', '').strip():
             raise ValueError(f"Item {slug!r} has no enum; refusing to export")
-        file_path = os.path.join(OUTPUT_DIR, f"{slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), 'items.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump([data for _, data in exported_items], f, ensure_ascii=False, separators=(',', ':'))
 
 
 def export_categories():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'shallie', 'categories')
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-    for o in Category.objects.all():
-        data = A16CategoryDataSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'shallie', 'categories')
+    records = A16CategoryDataSerializer(Category.objects.all(), many=True).data
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), 'categories.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 
 def export_monsters():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'shallie', 'monsters')
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-    for o in Monster.objects.all():
-        data = A16MonsterSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'shallie', 'monsters')
+    records = A16MonsterSerializer(Monster.objects.all(), many=True).data
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), 'monsters.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 
 def export_books():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'shallie', 'recipe-books')
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'shallie', 'recipe-books')
     books_by_name = {}
     for row in read_tsv_rows('item_book.tsv'):
         books_by_name.setdefault(row['name_ja'], []).append(row)
@@ -276,9 +284,10 @@ def export_books():
     for slug, data in exported_books:
         if not data.get('enum', '').strip():
             raise ValueError(f"Book {slug!r} has no enum; refusing to export")
-        file_path = os.path.join(OUTPUT_DIR, f"{slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), 'recipe-books.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump([data for _, data in exported_books], f, ensure_ascii=False, separators=(',', ':'))
 
 
 export_properties()

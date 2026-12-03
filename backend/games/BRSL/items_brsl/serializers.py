@@ -1,141 +1,93 @@
 from rest_framework import serializers
-from games.BRSL.items_brsl.models import EffLine, EffData, Ingredient, Item, Effect, SkillLine, Unit, Category, UsableItem
+from games.BRSL.items_brsl.models import EffLine, EffData, Ingredient, Item, Effect, SkillLine, Unit, Category, UsableItem, LineName
 from games.BRSL.regions_brsl.models import Region, Area
 from games.BRSL.demons_brsl.models import Demon
 from collections import OrderedDict
+from games._helpers.serializer_helper import LegacyTranslatedField
 
 class BRSLRegionNameSerializer(serializers.ModelSerializer):
+    id = serializers.CharField(source='slug')
     name = serializers.SerializerMethodField()
     class Meta:
         model = Region
-        fields = ['slug', 'name']
+        fields = ['id', 'name']
     def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.name.name_en
-        elif self.context['language'] == 'ja':
-            return obj.name.name_ja
-        elif self.context['language'] == 'sc':
-            return obj.name.name_sc
-        elif self.context['language'] == 'tc':
-            return obj.name.name_tc
-        else:
-            return obj.name.name_en
+        return {
+            language: getattr(obj.name, f'name_{language}')
+            for language in ('en', 'ja', 'sc', 'tc')
+            if getattr(obj.name, f'name_{language}')
+        }
 
 class BRSLAreaParentSerializer(serializers.ModelSerializer):
-    slug = serializers.SerializerMethodField()
+    id = serializers.SerializerMethodField()
     name = serializers.SerializerMethodField()
     class Meta:
         model = Area
-        fields = ['slug', 'name']
-    def get_slug(self,obj):
+        fields = ['id', 'name']
+    def get_id(self,obj):
         return Region.objects.filter(areas__slug=obj.slug).first().slug
     def get_name(self,obj):
-        if 'language' not in self.context:
-            return Region.objects.filter(areas__slug=obj.slug).first().name.name_en
-        elif self.context['language'] == 'ja':
-            return Region.objects.filter(areas__slug=obj.slug).first().name.name_ja
-        elif self.context['language'] == 'sc':
-            return Region.objects.filter(areas__slug=obj.slug).first().name.name_sc
-        elif self.context['language'] == 'tc':
-            return Region.objects.filter(areas__slug=obj.slug).first().name.name_tc
-        else:
-            return Region.objects.filter(areas__slug=obj.slug).first().name.name_en
+        region = Region.objects.filter(areas__slug=obj.slug).first()
+        return {
+            language: getattr(region.name, f'name_{language}')
+            for language in ('en', 'ja', 'sc', 'tc')
+            if getattr(region.name, f'name_{language}')
+        }
         
 class BRSLEffectSerializer(serializers.ModelSerializer):
-    name = serializers.SerializerMethodField()
-    desc = serializers.SerializerMethodField()
+    id = serializers.CharField(source='slug')
+    name = LegacyTranslatedField(obj_prefix='eff', field_name='name')
+    desc = LegacyTranslatedField(obj_prefix='eff', field_name='desc')
     class Meta:
         model = Effect
-        fields = ['name', 'desc', 'attTag0','actTag0','min_1_0','max_1_0','min_2_0','max_2_0','actTag1','min_1_1','max_1_1']
-    def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.eff_en.name
-        elif self.context['language'] == 'ja':
-            return obj.eff_ja.name
-        elif self.context['language'] == 'sc':
-            return obj.eff_sc.name
-        elif self.context['language'] == 'tc':
-            return obj.eff_tc.name
-        else:
-            return obj.eff_en.name
-    def get_desc(self,obj):
-        if 'language' not in self.context:
-            return obj.eff_en.desc
-        elif self.context['language'] == 'ja':
-            return obj.eff_ja.desc
-        elif self.context['language'] == 'sc':
-            return obj.eff_sc.desc
-        elif self.context['language'] == 'tc':
-            return obj.eff_tc.desc
-        else:
-            return obj.eff_en.desc
+        fields = ['id', 'name', 'desc', 'attTag0','actTag0','min_1_0','max_1_0','min_2_0','max_2_0','actTag1','min_1_1','max_1_1']
     def to_representation(self, instance):
         result = super(BRSLEffectSerializer, self).to_representation(instance)
         return OrderedDict((k, v) for k, v in result.items() 
                            if v not in [None, [], '', False, {}])
         
 class BRSLUnitSerializer(serializers.ModelSerializer):
-    name = serializers.SerializerMethodField()
-    desc = serializers.SerializerMethodField()
+    id = serializers.CharField(source='slug')
+    name = LegacyTranslatedField(obj_prefix='unit', field_name='name')
+    desc = LegacyTranslatedField(obj_prefix='unit', field_name='desc')
     class Meta:
         model = Unit
-        fields = ['name', 'desc', 'char1','char2','char3','char4']
-    def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.unit_en.name
-        elif self.context['language'] == 'ja':
-            return obj.unit_ja.name
-        elif self.context['language'] == 'sc':
-            return obj.unit_sc.name
-        elif self.context['language'] == 'tc':
-            return obj.unit_tc.name
-        else:
-            return obj.unit_en.name
-    def get_desc(self,obj):
-        if 'language' not in self.context:
-            return obj.unit_en.desc
-        elif self.context['language'] == 'ja':
-            return obj.unit_ja.desc
-        elif self.context['language'] == 'sc':
-            return obj.unit_sc.desc
-        elif self.context['language'] == 'tc':
-            return obj.unit_tc.desc
-        else:
-            return obj.unit_en.desc
+        fields = ['id', 'index', 'name', 'desc', 'char1','char2','char3','char4']
         
 class BRSLCategorySerializer(serializers.ModelSerializer):
+    id = serializers.CharField(source='slug')
     name = serializers.SerializerMethodField()
     class Meta:
         model = Category
-        fields = ['name']
+        fields = ['id', 'name']
     def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.cat_en
-        elif self.context['language'] == 'ja':
-            return obj.cat_ja
-        elif self.context['language'] == 'sc':
-            return obj.cat_sc
-        elif self.context['language'] == 'tc':
-            return obj.cat_tc
-        else:
-            return obj.cat_en
+        return {
+            language: getattr(obj, f'cat_{language}')
+            for language in ('en', 'ja', 'sc', 'tc')
+            if getattr(obj, f'cat_{language}')
+        }
 
 class BRSLItemNameSerializer(serializers.ModelSerializer):
-    name = serializers.SerializerMethodField()
+    id = serializers.CharField(source='slug')
+    name = LegacyTranslatedField(obj_prefix='item', field_name='name')
     class Meta:
         model = Item
-        fields = ['slug', 'name']
-    def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.item_en.name
-        elif self.context['language'] == 'ja':
-            return obj.item_ja.name
-        elif self.context['language'] == 'sc':
-            return obj.item_sc.name
-        elif self.context['language'] == 'tc':
-            return obj.item_tc.name
-        else:
-            return obj.item_en.name
+        fields = ['id', 'name']
+
+class BRSLLineNameSerializer(serializers.ModelSerializer):
+    id = serializers.CharField(source='slug')
+    name = serializers.SerializerMethodField()
+
+    class Meta:
+        model = LineName
+        fields = ['id', 'name']
+
+    def get_name(self, obj):
+        return {
+            language: getattr(obj, f'line_{language}')
+            for language in ('en', 'ja', 'sc', 'tc')
+            if getattr(obj, f'line_{language}')
+        }
         
 class BRSLEffectDataSerializer(serializers.ModelSerializer):
     effect = BRSLEffectSerializer()
@@ -145,42 +97,18 @@ class BRSLEffectDataSerializer(serializers.ModelSerializer):
         
 class BRSLEffectLineSerializer(serializers.ModelSerializer):
     effectdata = BRSLEffectDataSerializer(many=True)
-    line = serializers.SerializerMethodField()
+    line = BRSLLineNameSerializer(source='linename')
     class Meta:
         model = EffLine
         fields = ['line', 'effectdata']
-    def get_line(self,obj):
-        if 'language' not in self.context:
-            return obj.linename.line_en
-        elif self.context['language'] == 'ja':
-            return obj.linename.line_ja
-        elif self.context['language'] == 'sc':
-            return obj.linename.line_sc
-        elif self.context['language'] == 'tc':
-            return obj.linename.line_tc
-        else:
-            return obj.linename.line_en
-        
 class BRSLSkillLineSerializer(serializers.ModelSerializer):
     effect1 = BRSLEffectSerializer()
     effect2 = BRSLEffectSerializer()
     effect3 = BRSLEffectSerializer()
-    line = serializers.SerializerMethodField()
+    line = BRSLLineNameSerializer(source='linename')
     class Meta:
         model = SkillLine
         fields = ['effect1','effect2','effect3','line']
-    def get_line(self,obj):
-        if 'language' not in self.context:
-            return obj.linename.line_en
-        elif self.context['language'] == 'ja':
-            return obj.linename.line_ja
-        elif self.context['language'] == 'sc':
-            return obj.linename.line_sc
-        elif self.context['language'] == 'tc':
-            return obj.linename.line_tc
-        else:
-            return obj.linename.line_en
-        
 class BRSLIngredientSerializer(serializers.ModelSerializer):
     item = BRSLItemNameSerializer()
     category = BRSLCategorySerializer()
@@ -193,25 +121,16 @@ class BRSLIngredientSerializer(serializers.ModelSerializer):
                            if v not in [None, [], '', False, {}])
         
 class BRSLDemonNameSerializer(serializers.ModelSerializer):
-    name = serializers.SerializerMethodField()
+    id = serializers.CharField(source='slug')
+    name = LegacyTranslatedField(obj_prefix='demon', field_name='name')
     class Meta:
         model = Demon
-        fields = ['slug', 'name']
-    def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.demon_en.name
-        elif self.context['language'] == 'ja':
-            return obj.demon_ja.name
-        elif self.context['language'] == 'sc':
-            return obj.demon_sc.name
-        elif self.context['language'] == 'tc':
-            return obj.demon_tc.name
-        else:
-            return obj.demon_en.name
+        fields = ['id', 'name']
         
 class BRSLItemSerializer(serializers.ModelSerializer):
-    name = serializers.SerializerMethodField()
-    desc = serializers.SerializerMethodField()
+    id = serializers.CharField(source='slug')
+    name = LegacyTranslatedField(obj_prefix='item', field_name='name')
+    desc = LegacyTranslatedField(obj_prefix='item', field_name='desc')
     region_set = BRSLRegionNameSerializer(many=True)
     category = BRSLCategorySerializer(many=True)
     effline_set = BRSLEffectLineSerializer(many=True)
@@ -220,29 +139,7 @@ class BRSLItemSerializer(serializers.ModelSerializer):
     demon_set = BRSLDemonNameSerializer(many=True)
     class Meta:
         model = Item
-        fields = ['slug', 'name', 'desc', 'note', 'itemtype', 'char', 'isDLC', 'region_set', 'category','ingredient_set','effline_set','skillline_set', 'demon_set']
-    def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.item_en.name
-        elif self.context['language'] == 'ja':
-            return obj.item_ja.name
-        elif self.context['language'] == 'sc':
-            return obj.item_sc.name
-        elif self.context['language'] == 'tc':
-            return obj.item_tc.name
-        else:
-            return obj.item_en.name
-    def get_desc(self,obj):
-        if 'language' not in self.context:
-            return obj.item_en.desc
-        elif self.context['language'] == 'ja':
-            return obj.item_ja.desc
-        elif self.context['language'] == 'sc':
-            return obj.item_sc.desc
-        elif self.context['language'] == 'tc':
-            return obj.item_tc.desc
-        else:
-            return obj.item_en.desc
+        fields = ['id', 'index', 'name', 'desc', 'note', 'itemtype', 'char', 'isDLC', 'region_set', 'category','ingredient_set','effline_set','skillline_set', 'demon_set']
 
     def to_representation(self, instance):
         result = super(BRSLItemSerializer, self).to_representation(instance)
@@ -250,22 +147,12 @@ class BRSLItemSerializer(serializers.ModelSerializer):
                            if v not in [None, [], '', False, {}])
         
 class BRSLSimpleItemSerializer(serializers.ModelSerializer):
-    name = serializers.SerializerMethodField()
+    id = serializers.CharField(source='slug')
+    name = LegacyTranslatedField(obj_prefix='item', field_name='name')
     category = BRSLCategorySerializer(many=True)
     class Meta:
         model = Item
-        fields = ['slug', 'name', 'itemtype', 'isDLC','category']
-    def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.item_en.name
-        elif self.context['language'] == 'ja':
-            return obj.item_ja.name
-        elif self.context['language'] == 'sc':
-            return obj.item_sc.name
-        elif self.context['language'] == 'tc':
-            return obj.item_tc.name
-        else:
-            return obj.item_en.name
+        fields = ['id', 'index', 'name', 'itemtype', 'isDLC','category']
     def to_representation(self, instance):
         result = super(BRSLSimpleItemSerializer, self).to_representation(instance)
         return OrderedDict((k, v) for k, v in result.items() 

@@ -1,111 +1,70 @@
 from collections import OrderedDict
+
 from rest_framework import serializers
-from games.A23.effects_a23.models import Effect, AdvData
+
+from games.A23.effects_a23.models import AdvData, Effect
 from games.A23.items_a23.models import EffectData
+from games._helpers.serializer_helper import LegacyTranslatedField
+
 
 class A23EffectSerializer(serializers.ModelSerializer):
-    name = serializers.SerializerMethodField()
-    desc = serializers.SerializerMethodField()
+    id = serializers.CharField(source='slug')
+    name = LegacyTranslatedField(obj_prefix='eff', field_name='name')
+    desc = LegacyTranslatedField(obj_prefix='eff', field_name='desc')
+
     class Meta:
         model = Effect
-        fields = ['slug', 'name', 'desc']
-    def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.eff_en.name
-        elif self.context['language'] == 'ja':
-            return obj.eff_ja.name
-        elif self.context['language'] == 'ko':
-            return obj.eff_ko.name
-        elif self.context['language'] == 'sc':
-            return obj.eff_sc.name
-        elif self.context['language'] == 'tc':
-            return obj.eff_tc.name
-        else:
-            return obj.eff_en.name
-    def get_desc(self,obj):
-        if 'language' not in self.context:
-            return obj.eff_en.desc
-        elif self.context['language'] == 'ja':
-            return obj.eff_ja.desc
-        elif self.context['language'] == 'ko':
-            return obj.eff_ko.desc
-        elif self.context['language'] == 'sc':
-            return obj.eff_sc.desc
-        elif self.context['language'] == 'tc':
-            return obj.eff_tc.desc
-        else:
-            return obj.eff_en.desc
-    def to_representation(self, instance):
-        result = super(A23EffectSerializer, self).to_representation(instance)
-        return OrderedDict((k, v) for k, v in result.items() 
-                           if v not in [None, [], '', {}])
+        fields = ['id', 'index', 'name', 'desc']
+
 
 class A23EffectDataSerializer(serializers.ModelSerializer):
-    slug = serializers.SerializerMethodField()
-    name = serializers.SerializerMethodField()
+    id = serializers.SerializerMethodField()
+    name = LegacyTranslatedField(
+        obj_prefix='item', field_name='name', obj_path='line.item'
+    )
+
     class Meta:
         model = EffectData
-        fields = ['slug', 'name']
-    def get_slug(self,obj):
-        return obj.line.item.slug
-    def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.line.item.item_en.name
-        elif self.context['language'] == 'ja':
-            return obj.line.item.item_ja.name
-        elif self.context['language'] == 'ko':
-            return obj.line.item.item_ko.name
-        elif self.context['language'] == 'sc':
-            return obj.line.item.item_sc.name
-        elif self.context['language'] == 'tc':
-            return obj.line.item.item_tc.name
-        else:
-            return obj.line.item.item_en.name
+        fields = ['id', 'name']
+
+    def get_id(self, obj):
+        return obj.line.item.slug if obj.line_id and obj.line.item_id else None
+
+    def to_representation(self, instance):
+        result = super().to_representation(instance)
+        return OrderedDict(
+            (key, value)
+            for key, value in result.items()
+            if value not in (None, '', [], {})
+        )
+
 
 class A23AdvDataSerializer(serializers.ModelSerializer):
     class Meta:
         model = AdvData
-        fields = ['baseAtt','attTag0', 'actTag0', 'min_1_0', 'max_1_0', 'min_2_0', 'max_2_0']
-    def to_representation(self, instance):
-        result = super(A23AdvDataSerializer, self).to_representation(instance)
-        return OrderedDict((k, v) for k, v in result.items() 
-                           if v not in [None, [], '', {}])
+        fields = [
+            'baseAtt', 'attTag0', 'actTag0', 'min_1_0', 'max_1_0',
+            'min_2_0', 'max_2_0',
+        ]
 
-class A23EffectSerializerFull(serializers.ModelSerializer):
-    name = serializers.SerializerMethodField()
-    desc = serializers.SerializerMethodField()
-    items = A23EffectDataSerializer(many=True, source='effectdata_set')
-    advanced = A23AdvDataSerializer(many=True)
-    class Meta:
-        model = Effect
-        fields = ['slug', 'name', 'desc', 'advanced', 'items']
-    def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.eff_en.name
-        elif self.context['language'] == 'ja':
-            return obj.eff_ja.name
-        elif self.context['language'] == 'ko':
-            return obj.eff_ko.name
-        elif self.context['language'] == 'sc':
-            return obj.eff_sc.name
-        elif self.context['language'] == 'tc':
-            return obj.eff_tc.name
-        else:
-            return obj.eff_en.name
-    def get_desc(self,obj):
-        if 'language' not in self.context:
-            return obj.eff_en.desc
-        elif self.context['language'] == 'ja':
-            return obj.eff_ja.desc
-        elif self.context['language'] == 'ko':
-            return obj.eff_ko.desc
-        elif self.context['language'] == 'sc':
-            return obj.eff_sc.desc
-        elif self.context['language'] == 'tc':
-            return obj.eff_tc.desc
-        else:
-            return obj.eff_en.desc
     def to_representation(self, instance):
-        result = super(A23EffectSerializerFull, self).to_representation(instance)
-        return OrderedDict((k, v) for k, v in result.items() 
-                           if v not in [None, [], '', {}])
+        result = super().to_representation(instance)
+        return OrderedDict(
+            (key, value)
+            for key, value in result.items()
+            if value not in (None, '', [], {})
+        )
+
+
+class A23EffectSerializerFull(A23EffectSerializer):
+    items = serializers.SerializerMethodField()
+    advanced = A23AdvDataSerializer(many=True)
+
+    class Meta(A23EffectSerializer.Meta):
+        fields = ['id', 'index', 'name', 'desc', 'advanced', 'items']
+
+    def get_items(self, obj):
+        effect_data = obj.effectdata_set.filter(line__isnull=False)
+        return A23EffectDataSerializer(
+            effect_data, many=True, context=self.context
+        ).data

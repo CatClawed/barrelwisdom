@@ -2,35 +2,14 @@ from games.BRSL.facilities_brsl.models import Facility, FacilityEffect, Facility
 from games.BRSL.items_brsl.serializers import BRSLEffectSerializer, BRSLCategorySerializer, BRSLItemNameSerializer
 from rest_framework import serializers
 from collections import OrderedDict
+from games._helpers.serializer_helper import LegacyTranslatedField
 
 class BRSLFacilityEffectSerializer(serializers.ModelSerializer):
-    name = serializers.SerializerMethodField()
-    desc = serializers.SerializerMethodField()
+    name = LegacyTranslatedField(obj_prefix='eff', field_name='name')
+    desc = LegacyTranslatedField(obj_prefix='eff', field_name='desc')
     class Meta:
         model = FacilityEffect
         fields = ['name', 'desc']#, 'act0', 'val0','act1', 'val1','act2', 'val2']
-    def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.eff_en.name
-        elif self.context['language'] == 'ja':
-            return obj.eff_ja.name
-        elif self.context['language'] == 'sc':
-            return obj.eff_sc.name
-        elif self.context['language'] == 'tc':
-            return obj.eff_tc.name
-        else:
-            return obj.eff_en.name
-    def get_desc(self,obj):
-        if 'language' not in self.context:
-            return obj.eff_en.desc
-        elif self.context['language'] == 'ja':
-            return obj.eff_ja.desc
-        elif self.context['language'] == 'sc':
-            return obj.eff_sc.desc
-        elif self.context['language'] == 'tc':
-            return obj.eff_tc.desc
-        else:
-            return obj.eff_en.desc
     def to_representation(self, instance):
         result = super(BRSLFacilityEffectSerializer, self).to_representation(instance)
         return OrderedDict((k, v) for k, v in result.items() 
@@ -72,73 +51,32 @@ class BRSLFacilityIngSerializer(serializers.ModelSerializer):
         
 
 class BRSLFacilityNameSerializer(serializers.ModelSerializer):
-    name = serializers.SerializerMethodField()
+    id = serializers.CharField(source='slug')
+    name = LegacyTranslatedField(obj_prefix='facility', field_name='name')
     class Meta:
         model = Facility
-        fields = ['slug', 'name']
-    def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.facility_en.name
-        elif self.context['language'] == 'ja':
-            return obj.facility_ja.name
-        elif self.context['language'] == 'sc':
-            return obj.facility_sc.name
-        elif self.context['language'] == 'tc':
-            return obj.facility_tc.name
-        else:
-            return obj.facility_en.name
+        fields = ['id', 'index', 'name']
         
 class BRSLFacilitySimpleSerializer(serializers.ModelSerializer):
-    name = serializers.SerializerMethodField()
+    id = serializers.CharField(source='slug')
+    name = LegacyTranslatedField(obj_prefix='facility', field_name='name')
     class Meta:
         model = Facility
-        fields = ['slug', 'name', 'size', 'isDLC']
-    def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.facility_en.name
-        elif self.context['language'] == 'ja':
-            return obj.facility_ja.name
-        elif self.context['language'] == 'sc':
-            return obj.facility_sc.name
-        elif self.context['language'] == 'tc':
-            return obj.facility_tc.name
-        else:
-            return obj.facility_en.name
+        fields = ['id', 'index', 'name', 'size', 'isDLC']
     def to_representation(self, instance):
         result = super(BRSLFacilitySimpleSerializer, self).to_representation(instance)
         return OrderedDict((k, v) for k, v in result.items() 
                            if v not in [None, [], '', False, {}])
 
 class BRSLFacilitySerializer(serializers.ModelSerializer):
-    name = serializers.SerializerMethodField()
-    desc = serializers.SerializerMethodField()
+    id = serializers.CharField(source='slug')
+    name = LegacyTranslatedField(obj_prefix='facility', field_name='name')
+    desc = LegacyTranslatedField(obj_prefix='facility', field_name='desc')
     facilityeffline_set = BRSLFacilityEffLineSerializer(many=True)
     facilitying_set = BRSLFacilityIngSerializer(many=True)
     class Meta:
         model = Facility
-        fields = ['slug', 'name', 'desc', 'char', 'size', 'isDLC', 'facilityeffline_set', 'facilitying_set']
-    def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.facility_en.name
-        elif self.context['language'] == 'ja':
-            return obj.facility_ja.name
-        elif self.context['language'] == 'sc':
-            return obj.facility_sc.name
-        elif self.context['language'] == 'tc':
-            return obj.facility_tc.name
-        else:
-            return obj.facility_en.name
-    def get_desc(self,obj):
-        if 'language' not in self.context:
-            return obj.facility_en.desc
-        elif self.context['language'] == 'ja':
-            return obj.facility_ja.desc
-        elif self.context['language'] == 'sc':
-            return obj.facility_sc.desc
-        elif self.context['language'] == 'tc':
-            return obj.facility_tc.desc
-        else:
-            return obj.facility_en.desc
+        fields = ['id', 'index', 'name', 'desc', 'char', 'size', 'isDLC', 'facilityeffline_set', 'facilitying_set']
     def to_representation(self, instance):
         result = super(BRSLFacilitySerializer, self).to_representation(instance)
         return OrderedDict((k, v) for k, v in result.items() 
@@ -149,4 +87,4 @@ class BRSLFacilitySetSerializer(serializers.ModelSerializer):
     facilities = BRSLFacilityNameSerializer(many=True)
     class Meta:
         model = FacilitySet
-        fields = ['effect', 'facilities']
+        fields = ['index', 'effect', 'facilities']

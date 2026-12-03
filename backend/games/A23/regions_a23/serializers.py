@@ -4,48 +4,32 @@ from collections import OrderedDict
 from games.A23.misc_a23.serializers import A23MonsterNameSerializer, A23BookNameSerializer, A23ItemNameSerializer
 
 class A23GatherItemSerializer(serializers.ModelSerializer):
-    slug = serializers.SerializerMethodField()
+    id = serializers.CharField(source='item.slug')
     name = serializers.SerializerMethodField()
     class Meta:
         model = GatherItem2
-        fields = ['rank', 'priority', 'slug', 'name']
-    def get_slug(self,obj):
-        return obj.item.slug
+        fields = ['rank', 'priority', 'id', 'name']
     def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.item.item_en.name
-        elif self.context['language'] == 'ja':
-            return obj.item.item_ja.name
-        elif self.context['language'] == 'ko':
-            return obj.item.item_ko.name
-        elif self.context['language'] == 'sc':
-            return obj.item.item_sc.name
-        elif self.context['language'] == 'tc':
-            return obj.item.item_tc.name
-        else:
-            return obj.item.item_en.name
+        return {
+            language: getattr(obj.item, f'item_{language}').name
+            for language in ('en', 'ja', 'ko', 'sc', 'tc')
+            if getattr(obj.item, f'item_{language}', None)
+            and getattr(obj.item, f'item_{language}').name
+        }
         
 class A23GatherItemSimpleSerializer(serializers.ModelSerializer):
-    slug = serializers.SerializerMethodField()
+    id = serializers.CharField(source='item.slug')
     name = serializers.SerializerMethodField()
     class Meta:
         model = GatherItem2
-        fields = ['slug', 'name']
-    def get_slug(self,obj):
-        return obj.item.slug
+        fields = ['id', 'name']
     def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.item.item_en.name
-        elif self.context['language'] == 'ja':
-            return obj.item.item_ja.name
-        elif self.context['language'] == 'ko':
-            return obj.item.item_ko.name
-        elif self.context['language'] == 'sc':
-            return obj.item.item_sc.name
-        elif self.context['language'] == 'tc':
-            return obj.item.item_tc.name
-        else:
-            return obj.item.item_en.name
+        return {
+            language: getattr(obj.item, f'item_{language}').name
+            for language in ('en', 'ja', 'ko', 'sc', 'tc')
+            if getattr(obj.item, f'item_{language}', None)
+            and getattr(obj.item, f'item_{language}').name
+        }
 
 class A23GatherNodeSerializer(serializers.ModelSerializer):
     items = A23GatherItemSerializer(many=True, source='gatheritem2_set')
@@ -54,19 +38,29 @@ class A23GatherNodeSerializer(serializers.ModelSerializer):
         fields = ['kind', 'tool', 'items']
 
 class A23ClimateSerializer(serializers.ModelSerializer):
-    nodes = A23GatherNodeSerializer(many=True, source='gathernode2_set')
+    nodes = serializers.SerializerMethodField()
     mons = A23MonsterNameSerializer(many=True)
     class Meta:
         model = Climate2
         fields = ['map', 'weather', 'nodes', 'mons']
+
+    def get_nodes(self, obj):
+        nodes = obj.gathernode2_set.all()
+        if (
+            self.context.get('exclude_childhood_dreamland_major_nodes')
+            and obj.loc.reg_en.strip().casefold() == 'childhood dreamland'
+        ):
+            nodes = nodes.filter(major=False)
+        return A23GatherNodeSerializer(nodes, many=True, context=self.context).data
+
     def to_representation(self, instance):
         result = super(A23ClimateSerializer, self).to_representation(instance)
         return OrderedDict((k, v) for k, v in result.items() 
                            if v not in [None, [], '', {}])
         
 class A23ChestSerializer(serializers.ModelSerializer):
-    item = A23ItemNameSerializer()
-    book = A23BookNameSerializer()
+    item = A23ItemNameSerializer(allow_null=True)
+    book = A23BookNameSerializer(allow_null=True)
     class Meta:
         model = Chest2
         fields = ['item', 'book']
@@ -76,49 +70,38 @@ class A23ChestSerializer(serializers.ModelSerializer):
                            if v not in [None, [], '', {}])
         
 class A23SubRegionSerializer(serializers.ModelSerializer):
+    id = serializers.CharField(source='slug')
     name = serializers.SerializerMethodField()
     climate = A23ClimateSerializer(many=True, source='climate2_set')
     chests = A23ChestSerializer(many=True, source="chest2_set")
     class Meta:
         model = Region2
-        fields = ['slug', 'name', 'climate', 'chests']
+        fields = ['id', 'name', 'climate', 'chests']
     def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.reg_en
-        elif self.context['language'] == 'ja':
-            return obj.reg_ja
-        elif self.context['language'] == 'ko':
-            return obj.reg_ko
-        elif self.context['language'] == 'sc':
-            return obj.reg_sc
-        elif self.context['language'] == 'tc':
-            return obj.reg_tc
-        else:
-            return obj.reg_en
+        return {
+            language: getattr(obj, f'reg_{language}')
+            for language in ('en', 'ja', 'ko', 'sc', 'tc')
+            if getattr(obj, f'reg_{language}')
+        }
     def to_representation(self, instance):
         result = super(A23SubRegionSerializer, self).to_representation(instance)
         return OrderedDict((k, v) for k, v in result.items() 
                            if v not in [None, [], '', {}])
         
 class A23RegionSerializer(serializers.ModelSerializer):
+    id = serializers.CharField(source='slug')
     name = serializers.SerializerMethodField()
     areas = A23SubRegionSerializer(source='child', many=True)
+    chests = A23ChestSerializer(many=True, source='chest2_set')
     class Meta:
         model = Region2
-        fields = ['slug', 'name', 'areas']
+        fields = ['id', 'name', 'areas', 'chests']
     def get_name(self,obj):
-        if 'language' not in self.context:
-            return obj.reg_en
-        elif self.context['language'] == 'ja':
-            return obj.reg_ja
-        elif self.context['language'] == 'ko':
-            return obj.reg_ko
-        elif self.context['language'] == 'sc':
-            return obj.reg_sc
-        elif self.context['language'] == 'tc':
-            return obj.reg_tc
-        else:
-            return obj.reg_en
+        return {
+            language: getattr(obj, f'reg_{language}')
+            for language in ('en', 'ja', 'ko', 'sc', 'tc')
+            if getattr(obj, f'reg_{language}')
+        }
         
 class A23MajorGatheringSerializer(serializers.ModelSerializer):
     items = A23GatherItemSimpleSerializer(many=True, source='gatheritem2_set')
@@ -130,31 +113,25 @@ class A23MajorGatheringSerializer(serializers.ModelSerializer):
         fields = ['region', 'area', 'items', 'weather']
         
     def get_region(self,obj):
-        if 'language' not in self.context:
-            return obj.climate.loc.parent.reg_en
-        elif self.context['language'] == 'ja':
-            return obj.climate.loc.parent.reg_ja
-        elif self.context['language'] == 'ko':
-            return obj.climate.loc.parent.reg_ko
-        elif self.context['language'] == 'sc':
-            return obj.climate.loc.parent.reg_sc
-        elif self.context['language'] == 'tc':
-            return obj.climate.loc.parent.reg_tc
-        else:
-            return obj.climate.loc.parent.reg_en
+        region = obj.climate.loc.parent
+        return {
+            'id': region.slug,
+            'name': {
+                language: getattr(region, f'reg_{language}')
+                for language in ('en', 'ja', 'ko', 'sc', 'tc')
+                if getattr(region, f'reg_{language}')
+            },
+        }
     def get_area(self,obj):
-        if 'language' not in self.context:
-            return obj.climate.loc.reg_en
-        elif self.context['language'] == 'ja':
-            return obj.climate.loc.reg_ja
-        elif self.context['language'] == 'ko':
-            return obj.climate.loc.reg_ko
-        elif self.context['language'] == 'sc':
-            return obj.climate.loc.reg_sc
-        elif self.context['language'] == 'tc':
-            return obj.climate.loc.reg_tc
-        else:
-            return obj.climate.loc.reg_en
+        region = obj.climate.loc
+        return {
+            'id': region.slug,
+            'name': {
+                language: getattr(region, f'reg_{language}')
+                for language in ('en', 'ja', 'ko', 'sc', 'tc')
+                if getattr(region, f'reg_{language}')
+            },
+        }
         
 class A23MajorGatherSerializer(serializers.Serializer):
     fish = serializers.SerializerMethodField()

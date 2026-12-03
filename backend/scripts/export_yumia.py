@@ -1,3 +1,15 @@
+import os
+import sys
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if BASE_DIR not in sys.path:
+    sys.path.insert(0, BASE_DIR)
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'Database.settings')
+
+import django
+
+django.setup()
+
 import ast
 from scripts.util import import_generic
 from games.A26.items_a26.models import *
@@ -11,91 +23,92 @@ from games.A26.monsters_a26.serializers import *
 
 
 def export_items():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'yumia', 'items')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'yumia', 'items')
     obj = Item.objects.all().filter(hidden=False)
     
-    for o in obj:
-        serializer = A26ItemSerializer(o)
-        data = serializer.data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.id}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A26ItemSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_categories():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'yumia', 'categories')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'yumia', 'categories')
     obj = Category.objects.filter(
         Q(item__isnull=False) | Q(recipeeffect__isnull=False)).distinct()
-    for o in obj:
-        data = A26CategoryFullSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.id}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A26CategoryFullSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_materials():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'yumia', 'materials')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'yumia', 'materials')
     obj = Material.objects.all()
-    for o in obj:
-        data = A26MaterialSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.id}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A26MaterialSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_traits():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'yumia', 'traits')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'yumia', 'traits')
     obj = Trait.objects.all()
-    for o in obj:
-        data = A26TraitSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.id}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A26TraitSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_monsters():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'yumia', 'monsters')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'yumia', 'monsters')
     obj = Monster.objects.all()
-    for o in obj:
-        data = A26MonsterSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.id}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A26MonsterSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_races():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'yumia', 'races')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'yumia', 'races')
     obj = Race.objects.all()
-    for o in obj:
-        data = A26RaceSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.id}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A26RaceSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_effects():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'yumia', 'effects')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'yumia', 'effects')
     obj = Effect.objects.all()
-    for o in obj:
-        data = A26EffectSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.id}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A26EffectSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_maps():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'yumia', 'maps')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'yumia', 'maps')
     obj = Item.objects.get(id=392)
-    data = A26CoordinateSerializer(obj.location.all(), many=True).data
-    file_path = os.path.join(OUTPUT_DIR, f"treasure-trove-key-locations.json")
-    with open(file_path, 'w', encoding='utf-8') as f:
-        json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    treasure_trove_locations = A26CoordinateSerializer(obj.location.all(), many=True).data
 
     obj = Coordinate.objects.all().filter(label=0)
-    data = A26CoordinateSerializer(obj, many=True).data
-    file_path = os.path.join(OUTPUT_DIR, f"memory-vial-locations.json")
+    memory_vial_locations = A26CoordinateSerializer(obj, many=True).data
+    data = {
+        'treasure-trove-key-locations': treasure_trove_locations,
+        'memory-vial-locations': memory_vial_locations,
+    }
+    file_path = os.path.join(os.path.dirname(OUTPUT_DIR), 'maps.json')
+    os.makedirs(os.path.dirname(file_path), exist_ok=True)
     with open(file_path, 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
 
 
-#export_items()
+export_items()
 export_categories()
-#export_materials()
-#export_traits()
-#export_monsters()
-#export_races()
-#export_maps()
-#export_effects()
+export_materials()
+export_traits()
+export_monsters()
+export_races()
+export_maps()
+export_effects()

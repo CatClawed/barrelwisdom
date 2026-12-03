@@ -1,3 +1,15 @@
+import os
+import sys
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if BASE_DIR not in sys.path:
+    sys.path.insert(0, BASE_DIR)
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'Database.settings')
+
+import django
+
+django.setup()
+
 from django.db.models import Prefetch
 from games.A12.areadata_a12.models import *
 from games.A12.areadata_a12.serializers import *
@@ -18,71 +30,69 @@ import os
 
 
 def export_traits():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'totori', 'traits')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'totori', 'traits')
     obj = Trait.objects.all()
-    for o in obj:
-        data = A12TraitSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A12TraitSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_effects():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'totori', 'effects')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'totori', 'effects')
     obj = Effect.objects.all()
-    for o in obj:
-        data = A12EffectSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A12EffectSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_monsters():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'totori', 'monsters')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'totori', 'monsters')
     obj = Monster.objects.all()
-    for o in obj:
-        data = A12MonsterSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A12MonsterSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_items():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'totori', 'items')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'totori', 'items')
     obj = Item.objects.all()
     
-    for o in obj:
-        serializer = A12ItemFullSerializer(o)
-        data = serializer.data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A12ItemFullSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_books():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'totori', 'recipe-books')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'totori', 'recipe-books')
     obj = Book.objects.all()
     
-    for o in obj:
-        serializer = A12BookSerializer(o)
-        data = serializer.data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A12BookSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_categories():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'totori', 'categories')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'totori', 'categories')
     obj = Category.objects.all()
-    for o in obj:
-        data = A12CategoryDataSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = [A12CategoryDataSerializer(o).data for o in obj]
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), os.path.basename(OUTPUT_DIR) + '.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 def export_areas():
-    OUTPUT_DIR = os.path.join(os.getcwd(), 'scripts', 'exports', 'totori', 'locations')
+    OUTPUT_DIR = os.path.join(BASE_DIR, 'scripts', 'exports', 'totori', 'locations')
     obj = Area.objects.all()
-    for o in obj:
-        data = A12AreaSerializer(o).data
-        file_path = os.path.join(OUTPUT_DIR, f"{o.region.slug}.json")
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    records = A12AreaSerializer(obj, many=True).data
+    output_path = os.path.join(os.path.dirname(OUTPUT_DIR), 'locations.json')
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, 'w', encoding='utf-8') as f:
+        json.dump(records, f, ensure_ascii=False, separators=(',', ':'))
 
 
 
