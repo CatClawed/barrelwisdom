@@ -1,0 +1,23 @@
+---
+import Badge from '@components/Games/_common/Badge.astro';
+import Elements from '@components/Games/ryza2/items/Elements.astro';
+
+const { item, lang, game } = Astro.props;
+---
+
+<tr>
+  <td>
+    <a href={`/${game}/items/${item.id}/${lang}`}>{item.name[lang]}</a>
+    {item.isDLC && !item.isDX && <Badge text="DLC" style="margin-left: 0.4em;" />}
+    {item.isDX && <Badge text="DX" style="margin-left: 0.4em;" />}
+  </td>
+  <td>
+    <Elements
+    fire={item.fire}
+    ice={item.ice}
+    bolt={item.bolt}
+    air={item.air}
+    game={game}
+    elemValue={item.elemValue}></Elements>
+  </td>
+</tr>

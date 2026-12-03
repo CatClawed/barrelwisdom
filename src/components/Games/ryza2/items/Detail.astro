@@ -1,0 +1,409 @@
+---
+import Popover from '@app/components/Games/_common/Popover.astro';
+import {
+  character_translation,
+  effect_translation,
+  level_translation,
+  quality_translation,
+  stat_translation,
+  trait_translation,
+} from '@app/localization/translations/common-strings';
+import ItemMap from './Map.astro';
+import ItemAttributeList from './ItemAttributeList.astro';
+import Badge from '@components/Games/_common/Badge.astro';
+import { monster_translation } from '@app/localization/translations/yumia';
+import { details_translation } from '@app/localization/translations/common-strings';
+import { element_map } from '@components/Games/ryza2/ryza2_constants';
+import { synthesis_translation } from '@app/localization/translations/common-strings';
+import {
+  cooldown_translation,
+  recipe_morph_translation,
+  skilltree_translation,
+  stun_translation,
+  ev_link_translation
+} from '@app/localization/translations/ryza';
+import { effect_singular_translation } from '@app/localization/translations/common-strings';
+
+const { item, lang, mode, game } = Astro.props;
+const currentItemLink = { id: item.id, name: item.name };
+const evLinks = item.ev_data?.map((entry) => {
+  const missingRoles = (
+    ['ev_base', 'ev_ingredient', 'ev_result'] as const
+  ).filter((role) => !entry[role]);
+
+  return {
+    base:
+      entry.ev_base ??
+      (missingRoles.includes('ev_base') ? currentItemLink : undefined),
+    ingredient:
+      entry.ev_ingredient ??
+      (missingRoles.length === 1 || (entry.ev_result && missingRoles.length === 2)
+        ? currentItemLink
+        : undefined),
+    result:
+      entry.ev_result ??
+      (missingRoles.length === 1 ? currentItemLink : undefined),
+  };
+}) ?? [];
+
+const synthRows = item.synthdata?.flatMap((node) => {
+  const values = node.values?.length ? node.values : [null];
+  return values.map((value, index) => ({
+    node,
+    value,
+    first: index === 0,
+    rowSpan: values.length,
+  }));
+}) ?? [];
+
+const synthTypeLabel = (type: string, lang: string) => {
+  switch (type) {
+    case 'quality':
+      return quality_translation[lang];
+    case 'trait':
+      return trait_translation[lang];
+    case 'atk':
+      return stat_translation.atk[lang];
+    case 'spd':
+      return stat_translation.spd[lang];
+    case 'def':
+      return stat_translation.dfn[lang];
+    case 'hp':
+      return stat_translation.hp[lang];
+    case 'cc':
+      return 'CC';
+    case 'level':
+      return level_translation[lang];
+    default:
+      return 'wtf';
+  }
+};
+---
+
+<div class="card">
+  <div class="card-title">
+    <h4>{item.name[lang]}</h4>
+    {item.lv != null && <b>{level_translation[lang]} {item.lv}</b>}
+    {item.isDLC && !item.isDX && <Badge text="DLC" />}
+    {item.isDX && <Badge text="DX" />}
+  </div>
+
+  <div class="image-desc-display">
+    <img
+      src={`/games/ryza2/items/${item.id}.webp`}
+      alt={item.name[lang]}
+      loading="lazy"
+    />
+    <p>{item.desc[lang]}</p>
+  </div>
+
+  <ItemAttributeList
+    cats={item.categories}
+    fire={item.fire}
+    ice={item.ice}
+    bolt={item.bolt}
+    air={item.air}
+    elemValue={item.elemValue}
+    lang={lang}
+    game={game}
+    mode={mode}
+  />
+
+  {item.traits?.length > 0 && (
+    <>
+      <b>{trait_translation[lang]}</b>
+      <ul class="two-column">
+        {item.traits.map((trait) => (
+          <li>
+            <a href={`/${game}/traits/${trait.id}/${lang}`}>{trait.name[lang]}</a>
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  {item.effect && (
+    <div>
+      <b>{effect_singular_translation[lang]}: </b>
+      <Popover
+        restrainWidth={true}
+        title={item.effect.name[lang]}
+        href={`/${game}/effects/${item.effect.id}/${lang}`}>
+        <span slot="trigger">
+          {item.effect.name[lang]}
+        </span>
+        {item.effect.desc?.[lang] && <p>{item.effect.desc[lang]}</p>}
+        <a href={`/${game}/effects/${item.effect.id}/${lang}`}>
+          {details_translation[lang]}
+        </a>
+      </Popover>
+    </div>
+  )}
+
+  {item.monsters?.length > 0 && (
+    <b>{monster_translation[lang]}</b>
+    <ul class="two-column">
+      {item.monsters.map((monster) => (
+        <li>
+          <a href={`/${game}/monsters/${monster.id}/${lang}`}>{monster.name[lang]}</a>
+        </li>
+      ))}
+    </ul>
+  )}
+
+  {item.skilltree && (
+    <p class="skilltree-indicator">
+      <b>{skilltree_translation[lang] ?? 'Skill Tree'}</b>
+    </p>
+  )}
+
+  {evLinks.length > 0 && (
+    <b>{ev_link_translation[lang]}</b>
+    <ul>
+      {evLinks.map(({ base, ingredient, result }) => (
+        <li>
+          {base && <a href={`/${game}/items/${base.id}/${lang}`}>{base.name[lang]}</a>}
+          {' + '}
+          {ingredient && (
+            <a href={`/${game}/items/${ingredient.id}/${lang}`}>
+              {ingredient.name[lang]}
+            </a>
+          )}
+          {' = '}
+          {result && <a href={`/${game}/items/${result.id}/${lang}`}>{result.name[lang]}</a>}
+        </li>
+      ))}
+    </ul>
+  )}
+
+  {item.recipeChain?.length > 0 && (
+    <>
+      <b>{recipe_morph_translation[lang] ?? 'Recipe Morph'}</b>
+      <ol class="two-column">
+        {item.recipeChain.map((recipe) => (
+          <li>
+            <a href={`/${game}/items/${recipe.id}/${lang}`}>{recipe.name[lang]}</a>
+          </li>
+        ))}
+      </ol>
+    </>
+  )}
+
+  {(item.WtCost != null ||
+    item.Stun != null ||
+    item.CCCost != null ||
+    item.CoolTime != null) && (
+    <ul class="item-usage-stats">
+      {item.WtCost != null && <li><b>WT:</b> {item.WtCost}</li>}
+      {item.Stun != null && (
+        <li><b>{stun_translation[lang] ?? 'Stun'}:</b> {item.Stun}</li>
+      )}
+      {item.CCCost != null && <li><b>CC:</b> {item.CCCost}</li>}
+      {item.CoolTime != null && (
+        <li>
+          <b>{cooldown_translation[lang] ?? 'Cooldown'}:</b> {item.CoolTime}
+        </li>
+      )}
+    </ul>
+  )}
+
+  {item.stats && (
+    <table class="tbl">
+      <tbody>
+        {[
+          { key: 'hp', label:  lang === 'fr' ? stat_translation.hp[lang] : 'HP' },
+          { key: 'atk', label: lang === 'fr' ? stat_translation.atk[lang] : 'ATK' },
+          { key: 'def', label: lang === 'fr' ? stat_translation.dfn[lang] : 'DEF' },
+          { key: 'spd', label: lang === 'fr' ? stat_translation.spd[lang] : 'SPD' },
+        ].map((stat) => (
+          <tr>
+            <th scope="row">{stat.label}</th>
+            <td>{item.stats[stat.key]}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )}
+
+  {item.pc?.length > 0 && (
+    <table class="tbl">
+      <thead>
+        <tr><th>{character_translation[lang] ?? 'Characters'}</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            {item.pc.map((character) => (
+              <img
+                src={`/games/ryza2/chars/${character}.webp`}
+                alt={character}
+                loading="lazy"
+                style="max-width:150px; aspect-ratio:1; width: 4em;"
+              />
+            ))}
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  )}
+
+  {item.effectLines?.length > 0 && (
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th colspan="2">{effect_translation[lang]}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {item.effectLines.map((line) => (
+          <tr>
+            <td scope="row"><b>{line.id}</b></td>
+            <td>
+              <ul>
+                {line.effects.map((effect) => (
+                  <li>
+                    {effect.none ? (
+                      <span>
+                        {effect.name?.[lang] ?? 'None'}
+                        {effect.default && <span class="default-marker" aria-label="Default effect" />}
+                      </span>
+                    ) : effect.name?.[lang] ? (
+                      <Popover
+                        title={effect.name[lang]}
+                        href={`/${game}/effects/${effect.id}/${lang}`}>
+                        <span slot="trigger">
+                          {effect.name[lang]}
+                          {effect.default && <span class="default-marker" aria-label="Default effect" />}
+                        </span>
+                        {effect.desc?.[lang] && <p>{effect.desc[lang]}</p>}
+                        <a href={`/${game}/effects/${effect.id}/${lang}`}>
+                          {details_translation[lang]}
+                        </a>
+                      </Popover>
+                    ) : null}
+                  </li>
+                ))}
+              </ul>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )}
+  {synthRows.length > 0 && (
+    <table class="tbl">
+      <thead>
+        <tr><th colspan="2">{synthesis_translation[lang]}</th></tr>
+      </thead>
+      <tbody>
+        {synthRows.map(({ node, value, first, rowSpan }) => (
+          <tr>
+            {first && (
+              <td class="synthesis-material" rowspan={rowSpan}>
+                <a
+                  href={`/${game}/${node.material.cat ? 'categories' : 'items'}/${node.material.id}/${lang}`}
+                >
+                  {node.material.name[lang]}
+                </a>
+                {element_map[node.element] && (
+                  <div class="synthesis-material-element">
+                    <svg
+                      class="synthesis-element-icon"
+                      style={`background-color: ${element_map[node.element]};`}
+                      aria-label={node.element}
+                      role="img"
+                    >
+                      <use href={`/spritesheets/${game}.svg?v=1#${node.element}`} />
+                    </svg>
+                  </div>
+                )}
+              </td>
+            )}
+            <td>
+              <div class="synthesis-value">
+                {node.type === 'recipe' && node.recipe && (
+                  <a href={`/${game}/items/${node.recipe.id}/${lang}`}>
+                    {node.recipe.name[lang]}
+                  </a>
+                )}
+                {value?.effect?.[lang] && <span>{value.effect[lang]}</span>}
+                {value?.vValue && (
+                  <span>
+                    {synthTypeLabel(node.type, lang)}
+                    {synthTypeLabel(node.type, lang) && ' '}
+                    {value.vValue}
+                  </span>
+                )}
+                {element_map[node.element] && (
+                  <svg
+                    class="synthesis-element-icon"
+                    style={`background-color: ${element_map[node.element]};`}
+                    aria-label={node.element}
+                    role="img"
+                  >
+                    <use href={`/spritesheets/${game}.svg?v=1#${node.element}`} />
+                  </svg>
+                )}
+                {value?.eValue && <span>× {value.eValue}</span>}
+                {value?.nValue === 'TRUE' && (
+                  <svg
+                    class="synthesis-essence-icon"
+                    aria-label="Essence required"
+                    role="img"
+                  >
+                    <use href={`/spritesheets/${game}.svg?v=1#category-essence`} />
+                  </svg>
+                )}
+              </div>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )}
+  <ItemMap coordinates={item.coordinates} lang={lang} />
+</div>
+
+<style>
+  .default-marker {
+    display: inline-block;
+    width: 0.7em;
+    height: 0.7em;
+    margin-left: 0.4em;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    vertical-align: middle;
+  }
+
+  .synthesis-material {
+    vertical-align: top;
+  }
+
+  .synthesis-material-element {
+    margin-top: 0.3em;
+  }
+
+  .synthesis-value {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.35em;
+  }
+
+  .synthesis-element-icon {
+    display: inline-block;
+    width: 1.2em;
+    height: 1.2em;
+    padding: 0.15em;
+    border: none;
+    border-radius: 50%;
+    fill: white;
+    flex: 0 0 auto;
+  }
+
+  .synthesis-essence-icon {
+    width: 1.3em;
+    height: 1.3em;
+    flex: 0 0 auto;
+  }
+</style>

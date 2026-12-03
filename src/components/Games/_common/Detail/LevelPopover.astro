@@ -5,16 +5,18 @@ import { level_translation } from '@app/localization/translations/common-strings
 interface Props {
   lang: string;
   description?: string;
+  label?: string;
 }
 
 const {
   lang,
   description = 'A measure of rarity. This number determines where traits appear.',
+  label = level_translation[lang],
 } = Astro.props;
 ---
 
 <Popover cls="dashed">
-  <span slot="trigger">{level_translation[lang]}:</span>
+  <span slot="trigger">{label}:</span>
   <p>{description}</p>
 </Popover>
 

@@ -1,0 +1,76 @@
+---
+import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
+import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
+import { ev_effect_types, forge_effect_types } from '../ryza2_constants';
+import Detail from './EffectDetail.astro';
+import EvDetail from './EvEffectDetail.astro';
+
+const { items, lang, title, game, section } = Astro.props;
+const isForge = section === 'forge-effects';
+const isEv = section === 'ev-effects';
+
+items.sort((a, b) => Number(a.id) - Number(b.id));
+---
+
+<h1>{title}</h1>
+<div class="filters">
+  <TextFilter gridSize={isForge || isEv ? 8 : 12} lang={lang} />
+  {isForge && (
+    <FilterButton
+      svg={`${game}.svg?v=1`}
+      name="effectType"
+      gridSpan={4}
+      list={forge_effect_types}
+      singleOnly={true}
+    />
+  )}
+  {isEv && (
+    <FilterButton
+      svg={`${game}.svg?v=1`}
+      name="effectType"
+      gridSpan={4}
+      list={ev_effect_types}
+      singleOnly={true}
+    />
+  )}
+</div>
+<ul
+  class="list"
+  id="item-list"
+  data-lang={lang}
+  data-game={game}
+  data-section={section}
+>
+  {items.map((item) => {
+    const searchText = `${item.name?.[lang] ?? ''} ${item.desc?.[lang] ?? ''}`;
+    const type = isForge ? item.forgeType : isEv ? item.type : '';
+    const DetailComponent = isEv ? EvDetail : Detail;
+
+    return (
+      <li
+        class="list-container"
+        data-id={item.id}
+        data-search={searchText}
+        data-effect-type={type}
+      >
+        <DetailComponent
+          item={item}
+          lang={lang}
+          mode="list"
+          game={game}
+          section={section}
+        />
+      </li>
+    );
+  })}
+</ul>
+<script>
+  import { initListFilters } from '@app/utils/filter-controller';
+  const list = document.getElementById('item-list');
+  const effectType = list?.dataset.section === 'forge-effects' || list?.dataset.section === 'ev-effects';
+  initListFilters({
+    filters: effectType
+      ? [{ type: 'buttons', key: 'effectType', groupName: 'effectType', mode: 'any' }]
+      : [],
+  });
+</script>

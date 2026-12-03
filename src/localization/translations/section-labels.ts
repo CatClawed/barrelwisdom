@@ -14,6 +14,7 @@ import {
 import { demons_translation, facilities_translation, fragment_effects_translation, fragments_dates_translation, missions_translation, skills_translation, units_translation } from './br';
 import { recipe_tree_translation } from './rw';
 import { monster_translation as yumia_monster_translation } from './yumia';
+import { effect_section_translation } from '@app/components/Games/ryza2/ryza2_constants';
 
 type Translation = Record<string, string>;
 
@@ -46,6 +47,7 @@ const gameSectionLabelOverrides: Record<
   yumia: {
     monsters: yumia_monster_translation,
   },
+  ryza2: effect_section_translation,
 };
 
 export function getSectionLabel(

@@ -1,5 +1,6 @@
 ---
 import {
+advanced_data_translation,
 effect_translation,
 location_translation,
 monster_translation,
@@ -215,7 +216,7 @@ const { item, lang, mode, game, section } = Astro.props;
                         <span slot="trigger">{eff.name[lang]}</span>
                         <p>{eff.desc[lang]}</p>
                         {eff.val1_1 && (
-                            <b>Advanced Data:</b>
+                            <b>{advanced_data_translation[lang]}:</b>
                             <ul>
                               {[1, 2, 3, 4, 5, 6, 7].map((n) => {
                                 const val1 = eff[`val${n}_1`];

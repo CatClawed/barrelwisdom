@@ -1,0 +1,68 @@
+---
+import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
+import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
+import {
+  traitFilterButtonsFor,
+  traitFilterValues,
+} from '@components/Games/_common/trait-filter-config';
+import Detail from './Detail.astro';
+
+const { items, lang, title, game, section } = Astro.props;
+
+items.sort((a, b) => a.id - b.id);
+---
+
+<h1>{title}</h1>
+<div class="filters">
+  <TextFilter gridSize={6} lang={lang} />
+  <FilterButton
+    svg={`${game}.svg?v=1`}
+    name="traits"
+    list={traitFilterButtonsFor(game)}
+  />
+</div>
+<ul
+  class="list"
+  id="item-list"
+  data-lang={lang}
+  data-game={game}
+  data-section={section}
+>
+  {items.map((trait) => {
+    const searchText = [
+      trait.name?.[lang],
+      trait.desc?.[lang],
+    ].filter(Boolean).join(' ');
+
+    return (
+      <li
+        class="list-container"
+        data-id={trait.id}
+        data-search={searchText}
+        data-traits={traitFilterValues(trait, game)}
+      >
+        <Detail
+          item={trait}
+          lang={lang}
+          mode="list"
+          game={game}
+          section={section}
+        />
+      </li>
+    );
+  })}
+</ul>
+<script>
+  import { initListFilters } from '@app/utils/filter-controller';
+  initListFilters({
+    filters: [
+      {
+        type: 'buttons',
+        key: 'traits',
+        groupName: 'traits',
+        mode: 'all',
+        excludeFullMatch: true,
+      },
+    ],
+  });
+</script>

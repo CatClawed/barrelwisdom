@@ -1,0 +1,42 @@
+---
+import { element_map } from '@app/components/Games/ryza2/ryza2_constants';
+const {
+  fire,
+  ice,
+  bolt,
+  air,
+  game,
+  elemValue,
+} = Astro.props;
+const activeElements = { fire, ice, bolt, air };
+---
+<div class="attributes">
+  <div class="element-row">
+    {elemValue !== undefined && <span class="evalue">{elemValue}</span>}
+    {Object.entries(activeElements).map(([element, active]) => active && (
+      <svg
+        class="elements"
+        style={`background-color:${element_map[element]}; fill:white;`}
+        aria-label={element}
+        role="img"
+      >
+        <use href={`/spritesheets/${game}.svg?v=1#${element}`} />
+      </svg>
+    ))}
+  </div>
+</div>
+<style>
+  .element-row {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 0.15em;
+  }
+  .elements {
+    display: block;
+    flex: 0 0 auto;
+    border: none;
+    padding: 0.2em;
+  }
+</style>

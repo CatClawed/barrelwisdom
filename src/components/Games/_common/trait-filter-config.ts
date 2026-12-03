@@ -25,6 +25,15 @@ const traitFilters: Record<string, TraitFilterEntry[]> = {
     { field: 'trans_tal', icon: 'category-talismans' },
     { field: 'trans_exp', icon: 'type-exploration' },
   ],
+  ryza2: [
+    { field: 'atk', icon: 'type-attack' },
+    { field: 'heal', icon: 'type-heal' },
+    { field: 'debuff', icon: 'type-debuff' },
+    { field: 'buff', icon: 'type-buff' },
+    { field: 'wep', icon: 'type-weapon' },
+    { field: 'arm', icon: 'type-armor' },
+    { field: 'acc', icon: 'type-accessory' },
+  ],
   totori: [
     { field: 'synth', icon: 'synthesis', filterable: false },
     { field: 'usable', icon: 'bomb' },

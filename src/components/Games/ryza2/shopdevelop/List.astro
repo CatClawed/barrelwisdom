@@ -1,0 +1,61 @@
+---
+import {
+  category_translation,
+  item_translation,
+} from '@app/localization/translations/common-strings';
+import type { ShopDevelop } from '@app/_content/schemas/ryza2_schema';
+import { shop_develop_bonus_translation } from '../ryza2_constants';
+
+interface Props {
+  items: ShopDevelop[];
+  lang: string;
+  title: string;
+  game: string;
+}
+
+const { items, lang, title, game } = Astro.props as Props;
+---
+
+<h1>{title}</h1>
+<table class="tbl-min borders">
+  <thead>
+    <tr>
+      <th scope="col">{item_translation[lang]}</th>
+      <th scope="col">{category_translation[lang]}</th>
+      <th scope="col">{shop_develop_bonus_translation[lang]}</th>
+    </tr>
+  </thead>
+  <tbody>
+    {items.map(({ item, categories, bonus }) => (
+      <tr>
+        <td>
+          <a href={`/${game}/items/${item.id}/${lang}`}>
+            {item.name[lang]}
+          </a>
+        </td>
+        <td>
+          {categories.map((category, index) => (
+            <Fragment>
+              {index > 0 && <br />}
+              <a href={`/${game}/categories/${category.id}/${lang}`}>
+                {category.name[lang]}
+              </a>
+            </Fragment>
+          ))}
+        </td>
+        <td>
+          {bonus?.map((entry, index) => (
+            <Fragment>
+              {index > 0 && <br />}
+              <a
+                href={`/${game}/${entry.cat ? 'categories' : 'items'}/${entry.id}/${lang}`}
+              >
+                {entry.name[lang]}
+              </a>
+            </Fragment>
+          ))}
+        </td>
+      </tr>
+    ))}
+  </tbody>
+</table>

@@ -1,0 +1,194 @@
+[
+  {
+    "enum": "RACE_PUNI",
+    "name": {
+      "en": "Puni",
+      "fr": "Puni",
+      "ja": "ぷに",
+      "ko": "푸니",
+      "sc": "噗尼",
+      "tc": "噗尼"
+    },
+    "icon": "race-puni"
+  },
+  {
+    "enum": "RACE_WEASEL",
+    "name": {
+      "en": "Weasel",
+      "fr": "Belette",
+      "ja": "イタチ",
+      "ko": "족제비",
+      "sc": "鼬",
+      "tc": "鼬"
+    },
+    "icon": "race-weasel"
+  },
+  {
+    "enum": "RACE_SPIRIT",
+    "name": {
+      "en": "Spirit",
+      "fr": "Esprit",
+      "ja": "スピリット",
+      "ko": "스피릿",
+      "sc": "妖精",
+      "tc": "妖精"
+    },
+    "icon": "race-spirit"
+  },
+  {
+    "enum": "RACE_MINIGOLEM",
+    "name": {
+      "en": "Golem",
+      "fr": "Golem",
+      "ja": "ゴーレム",
+      "ko": "골렘",
+      "sc": "魔巨人",
+      "tc": "魔巨人"
+    },
+    "icon": "race-golem"
+  },
+  {
+    "enum": "RACE_KNIGHT",
+    "name": {
+      "en": "Knight",
+      "fr": "Chevalier",
+      "ja": "騎士",
+      "ko": "기사",
+      "sc": "骑士",
+      "tc": "騎士"
+    },
+    "icon": "race-knight"
+  },
+  {
+    "enum": "RACE_SCORPION",
+    "name": {
+      "en": "Scorpion",
+      "fr": "Scorpion",
+      "ja": "サソリ",
+      "ko": "전갈",
+      "sc": "蝎子",
+      "tc": "蠍子"
+    },
+    "icon": "race-scorpion"
+  },
+  {
+    "enum": "RACE_RAT",
+    "name": {
+      "en": "Hedgehog",
+      "fr": "Hérisson",
+      "ja": "ハリネズミ",
+      "ko": "고슴도치",
+      "sc": "刺猬",
+      "tc": "刺蝟"
+    },
+    "icon": "race-hedgehog"
+  },
+  {
+    "enum": "RACE_MINIDRAGON",
+    "name": {
+      "en": "Wyrm",
+      "fr": "Wyrm",
+      "ja": "翼竜",
+      "ko": "익룡",
+      "sc": "翼龙",
+      "tc": "翼龍"
+    },
+    "icon": "race-wyrm"
+  },
+  {
+    "enum": "RACE_SHARK",
+    "name": {
+      "en": "Shark",
+      "fr": "Requin",
+      "ja": "サメ",
+      "ko": "상어",
+      "sc": "鲨鱼",
+      "tc": "鯊魚"
+    },
+    "icon": "race-shark"
+  },
+  {
+    "enum": "RACE_BEETLE",
+    "name": {
+      "en": "Beetle",
+      "fr": "Scarabée",
+      "ja": "甲虫",
+      "ko": "갑충",
+      "sc": "甲虫",
+      "tc": "甲蟲"
+    },
+    "icon": "race-beetle"
+  },
+  {
+    "enum": "RACE_SHEEP",
+    "name": {
+      "en": "Sheep",
+      "fr": "Mouton",
+      "ja": "羊",
+      "ko": "양",
+      "sc": "绵羊",
+      "tc": "綿羊"
+    },
+    "icon": "race-sheep"
+  },
+  {
+    "enum": "RACE_BIRD",
+    "name": {
+      "en": "Roadrunner",
+      "fr": "Géocoucou",
+      "ja": "走鳥",
+      "ko": "주조",
+      "sc": "走禽",
+      "tc": "走禽"
+    },
+    "icon": "race-roadrunner"
+  },
+  {
+    "enum": "RACE_BOSS_DRAKE",
+    "name": {
+      "en": "Demon Beast",
+      "fr": "Bête démoniaque",
+      "ja": "魔獣",
+      "ko": "마수",
+      "sc": "魔兽",
+      "tc": "魔獸"
+    },
+    "icon": "race-demon-beast"
+  },
+  {
+    "enum": "RACE_BOSS_WEASEL",
+    "name": {
+      "en": "Weasel King",
+      "fr": "Roi des belettes",
+      "ja": "イタチ王",
+      "ko": "족제비왕",
+      "sc": "鼬王",
+      "tc": "鼬王"
+    },
+    "icon": "race-weasel-king"
+  },
+  {
+    "enum": "RACE_BOSS_GUARDIAN",
+    "name": {
+      "en": "Guardian",
+      "fr": "Gardien",
+      "ja": "ガーディアン",
+      "ko": "가디언",
+      "sc": "守护兵",
+      "tc": "守護兵"
+    },
+    "icon": "race-guardian"
+  },
+  {
+    "enum": "RACE_BOSS_KING",
+    "name": {
+      "en": "Ancient Philuscha",
+      "fr": "Philuscha ancien",
+      "ja": "古代フィルフサ",
+      "ko": "고대 필후사",
+      "sc": "古代菲尔弗萨",
+      "tc": "古代菲爾弗薩"
+    },
+    "icon": "race-ancient-philuscha"
+  }
+]

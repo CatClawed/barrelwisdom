@@ -55,7 +55,7 @@ const traitIcons = traitIconsFor(game);
   )}
 
   {item.advanced && Object.keys(item.advanced).length > 0 && (
-    <AdvancedDataDisplay mode={mode} restrainWidth={true}>
+    <AdvancedDataDisplay mode={mode} restrainWidth={true} lang={lang}>
       <AdvancedData item={item.advanced} />
     </AdvancedDataDisplay>
   )}

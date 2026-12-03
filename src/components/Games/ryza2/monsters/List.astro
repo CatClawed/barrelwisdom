@@ -1,0 +1,89 @@
+---
+import { race_translation } from '@app/localization/translations/common-strings';
+import Badge from '@components/Games/_common/Badge.astro';
+import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
+import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
+import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
+import MonsterList from '@components/Games/_common/List/MonsterList.astro';
+import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+import { getCollection, type CollectionKey } from 'astro:content';
+
+const { items, lang, title, game, section } = Astro.props;
+
+const [racesEntry] = await getCollection('ryza2_races' as CollectionKey);
+const races = racesEntry?.data ?? [];
+
+const raceOptions = races.map((race) => ({
+  id: race.icon,
+  label: race.name[lang],
+  icon: `/spritesheets/${game}.svg?v=1#${race.icon}`,
+}));
+
+items.sort((a, b) =>
+  String(a.id).localeCompare(String(b.id), undefined, { numeric: true }),
+);
+---
+
+<PaneListWrapper
+  title={title}
+  section={section}
+  game={game}
+  lang={lang}
+  placeholder="puni"
+>
+  <div class="filters" slot="filters">
+    <TextFilter gridSize={8} lang={lang} />
+    <Dropdown
+      options={raceOptions}
+      name="race"
+      placeholder={race_translation[lang]}
+      lang={lang}
+      gridSpan={4}
+    />
+    <FilterButton
+      svg={`${game}.svg?v=1`}
+      name="size"
+      singleOnly={true}
+      gridSpan={12}
+      list={[
+        { filterKey: 'small', icon: 'small-enemy' },
+        { filterKey: 'medium', icon: 'medium-enemy' },
+        { filterKey: 'large', icon: 'large-enemy' },
+        { filterKey: 'boss', icon: 'boss-enemy' },
+      ]}
+    />
+  </div>
+  {items.map((i, index) => (
+    <MonsterList
+      item={i}
+      img={`/games/${game}/${section}/${i.id}.webp`}
+      game={game}
+      section={section}
+      lang={lang}
+      index={index}
+      data-id={i.id}
+      data-search={i.name[lang]}
+      data-race={i.raceIcon}
+      data-size={i.boss ? 'boss' : i.size.replace(/^size-/, '')}
+    >
+      <svg class="medium-icon">
+        <use href={`/spritesheets/${game}.svg?v=1#${i.boss ? 'boss-enemy' : i.raceIcon}`} />
+      </svg>
+      <svg class="medium-icon">
+        <use href={`/spritesheets/${game}.svg?v=1#${i.size.replace(/^size-/, '')}-enemy`} />
+      </svg>
+      {i.isDLC && <Badge text="DLC" />}
+    </MonsterList>
+  ))}
+</PaneListWrapper>
+<script>
+  import { initListFilters } from '@app/utils/filter-controller';
+  import { initPaneController } from '@app/utils/detail-pane-controller';
+  initListFilters({
+    filters: [
+      { type: 'select', key: 'race', elementId: 'race' },
+      { type: 'buttons', key: 'size', groupName: 'size', mode: 'any' },
+    ],
+  });
+  initPaneController();
+</script>

@@ -176,6 +176,7 @@ export const location_translation: Record<string, string> = {
     "sc": "地区",
     "tc": "地区",
     "ko": "지역",
+    "fr": "Régions",
 }
 
 export const recipebook_singular_translation: Record<string, string> = {
@@ -299,3 +300,33 @@ export const major_gathering_translation: Record<string, string> = {
     "tc": "大採集",
     "ko": "대채집",
 };
+
+export const synthesis_translation: Record<string, string> = {
+    "en": "Synthesis",
+    "ja": "調合",
+    "sc": "调合",
+    "tc": "調合",
+    "ko": "조합",
+    "fr": "Synthèse",
+}
+
+export const rank_translation: Record<string, string> = {
+    "en": "Rank",
+    "ja": "ランク",
+    "sc": "等级",
+    "tc": "等級",
+    "ko": "랭크",
+    "fr": "Rang",
+}
+
+export const advanced_data_translation: Record<string, string> = {
+    "en": "Advanced Data",
+    "ja": "詳細データ",
+    "sc": "高级数据",
+    "tc": "進階資料",
+    "ko": "고급 데이터",
+    "de": "Erweiterte Daten",
+    "fr": "Données avancées",
+    "es": "Datos avanzados",
+    "ru": "Расширенные данные",
+}

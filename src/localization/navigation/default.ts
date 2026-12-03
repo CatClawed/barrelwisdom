@@ -13,7 +13,7 @@ export const en: NavItem[] = [
   },
   {
     name: "Ryza",
-    svg: "main.svg?v=1#ryza2-race-puni",
+    svg: "main.svg?v=1#ryza",
     expand: true,
     children: [
       {
