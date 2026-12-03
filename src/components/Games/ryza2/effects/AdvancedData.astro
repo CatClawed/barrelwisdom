@@ -1,0 +1,39 @@
+---
+const { item } = Astro.props;
+
+const effects = [0, 1]
+  .map((index) => ({
+    index,
+    attTag: item[`attTag_${index}`],
+    actTag: item[`actTag_${index}`],
+    values: [1, 2]
+      .map((value) => ({
+        index: value,
+        min: item[`min_${value}_${index}`],
+        max: item[`max_${value}_${index}`],
+      }))
+      .filter(({ min, max }) => min || max),
+  }))
+  .filter(({ attTag, actTag, values }) => attTag || actTag || values.length);
+---
+
+{effects.length > 0 && (
+  <ul>
+    {effects.map((effect) => (
+      <li>
+        <b>Effect {effect.index + 1}:</b>{' '}
+        {[effect.attTag, effect.actTag].filter(Boolean).join(' / ')}
+        {effect.values.length > 0 && (
+          <ul>
+            {effect.values.map((value) => (
+              <li>
+                <b>Value {value.index}:</b>{' '}
+                {[value.min, value.max].filter(Boolean).join(' - ')}
+              </li>
+            ))}
+          </ul>
+        )}
+      </li>
+    ))}
+  </ul>
+)}

@@ -1,0 +1,83 @@
+---
+import Popover from '@app/components/Games/_common/Popover.astro';
+import { effect_translation } from '@app/localization/translations/common-strings';
+import ItemMap from './Map.astro';
+import ItemAttributeList from './ItemAttributeList.astro';
+import Badge from '@components/Games/_common/Badge.astro';
+
+const { item, lang, mode, game } = Astro.props;
+---
+
+<div class="card">
+  <div class="card-title">
+    <h4>{item.name[lang]}</h4>
+    {item.isDLC && !item.isDX && <Badge text="DLC" />}
+    {item.isDX && <Badge text="DX" />}
+  </div>
+
+  <div class="image-desc-display">
+    <img
+      src={`/games/ryza2/items/${item.id}.webp`}
+      alt={item.name[lang]}
+      loading="lazy"
+    />
+    <p>{item.desc[lang]}</p>
+  </div>
+
+  <ItemAttributeList
+    cats={item.categories}
+    fire={item.fire}
+    ice={item.ice}
+    bolt={item.bolt}
+    air={item.air}
+    elemValue={item.elemValue}
+    lang={lang}
+    game={game}
+    mode={mode}
+  />
+
+  {item.lv != null && <p><b>Level:</b> {item.lv}</p>}
+
+  {item.effectLines?.length > 0 && (
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>Line</th>
+          <th>{effect_translation[lang]}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {item.effectLines.map((line) => (
+          <tr>
+            <th scope="row">{line.id}</th>
+            <td>
+              <ul>
+                {line.effects.map((effect) => (
+                  <li>
+                    {effect.none ? (
+                      <span>{effect.name?.[lang] ?? 'None'}</span>
+                    ) : effect.name?.[lang] ? (
+                      <Popover title={effect.name[lang]}>
+                        <span slot="trigger">{effect.name[lang]}</span>
+                        {effect.desc?.[lang] && <p>{effect.desc[lang]}</p>}
+                        {effect.default && <p><b>Default</b></p>}
+                      </Popover>
+                    ) : null}
+                  </li>
+                ))}
+              </ul>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )}
+
+  <table class="tbl">
+    <thead>
+      <tr><th>Synthesis Data</th></tr>
+    </thead>
+  </table>
+
+  <ItemMap coordinates={item.coordinates} lang={lang} />
+</div>

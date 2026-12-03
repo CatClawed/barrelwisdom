@@ -17,9 +17,19 @@ export async function initPaneController({
   let destroyMap: (() => void) | undefined;
   let initMap: ((el: Element | null) => void) | undefined;
   if (withMap) {
-    ({ destroyMap, initMap } = await import(
-      `@components/Games/${game}/map/map_client.ts`
-    ));
+    if (game === 'ryza2') {
+      const mapClient = await import(
+        '@components/Games/ryza2/items/ryza2_map_client'
+      );
+      destroyMap = mapClient.destroyMap;
+      initMap = (el) => {
+        if (el instanceof HTMLDivElement) mapClient.initMap(el);
+      };
+    } else {
+      ({ destroyMap, initMap } = await import(
+        `@components/Games/${game}/map/map_client.ts`
+      ));
+    }
   }
 
   const parser = new DOMParser();
@@ -60,14 +70,20 @@ export async function initPaneController({
       const response = await fetch(`/${game}/${paneSection}/${id}/${lang}`);
       const doc = parser.parseFromString(await response.text(), 'text/html');
       const cardEl = doc.querySelector('.card');
-      const mapWrapper = doc.querySelector('.a26-map-wrapper');
+      const mapWrapper = game === 'ryza2'
+        ? null
+        : doc.querySelector('.a26-map-wrapper');
       cardEl?.classList.remove('card');
 
       pane.insertAdjacentHTML(
         'beforeend',
         `<div class="content-area">${cardEl?.outerHTML ?? ''}${mapWrapper?.outerHTML ?? ''}</div>`,
       );
-      initMap?.(pane.querySelector('.a26-map[data-points]'));
+      initMap?.(
+        pane.querySelector(
+          game === 'ryza2' ? '.r2-map[data-areas]' : '.a26-map[data-points]',
+        ),
+      );
       initSearchableSelects(pane);
       initPopovers(pane);
     }

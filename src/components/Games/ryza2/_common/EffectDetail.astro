@@ -1,0 +1,96 @@
+---
+import AdvancedDataDisplay from '@app/components/Games/_common/Detail/AdvancedDataDisplay.astro';
+import Effect from '@app/components/Games/_common/Detail/Effect.astro';
+import { effect_translation, item_translation } from '@app/localization/translations/common-strings';
+import { forge_effect_types } from '../ryza2_constants';
+import AdvancedData from './AdvancedData.astro';
+
+const { item, lang, mode, game, section } = Astro.props;
+const typeIcon = section === 'forge-effects'
+  ? forge_effect_types.find(({ filterKey }) => filterKey === item.forgeType)?.icon
+  : undefined;
+---
+
+<Effect
+  name={item.name[lang]}
+  desc={item.desc[lang]}
+  id={item.id}
+  lang={lang}
+  game={game}
+  section={section}
+  mode={mode}
+>
+  {typeIcon && (
+    <span slot="icon" aria-hidden="true">
+      <svg style="width: 2rem; height: 2rem; fill: black;">
+        <use href={`/spritesheets/${game}.svg?v=1#${typeIcon}`} />
+      </svg>
+    </span>
+  )}
+
+  {item.items?.length > 0 && (
+    <>
+      <b>{item_translation[lang]}:</b>
+      <ul class="two-column-list">
+        {item.items.map((linkedItem) => (
+          <li>
+            <a href={`/${game}/items/${linkedItem.id}/${lang}`}>
+              {linkedItem.name[lang]}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  {item.forgeParent?.length > 0 && (
+    <>
+      <b>Parent Effects:</b>
+      <ul>
+        {item.forgeParent.map((parent) => (
+          <li>
+            <a href={`/${game}/effects/${parent.id}/${lang}`}>
+              {parent.name[lang]}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  {item.forgeChildren?.length > 0 && (
+    <>
+      <b>Forge Effects:</b>
+      <ul>
+        {item.forgeChildren.map((child) => (
+          <li>
+            <a href={`/${game}/forge-effects/${child.id}/${lang}`}>
+              {child.name[lang]}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  {item.ev?.length > 0 && (
+    <>
+      <b>{effect_translation[lang]} (EV):</b>
+      <ul>
+        {item.ev.map((ev) => (
+          <li>
+            <a href={`/${game}/ev-effects/${ev.id}/${lang}`}>
+              {ev.name[lang]}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  {item.advanced && (
+    <AdvancedDataDisplay mode={mode}>
+      <AdvancedData item={item.advanced} />
+    </AdvancedDataDisplay>
+  )}
+</Effect>

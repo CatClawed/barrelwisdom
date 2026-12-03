@@ -8,16 +8,16 @@
           "name": {
             "en": "Aurora Wave",
             "fr": "Onde d'aurore",
-            "jp": "オーロラウェーブ",
-            "kr": "오로라 웨이브",
+            "ja": "オーロラウェーブ",
+            "ko": "오로라 웨이브",
             "sc": "极光波动",
             "tc": "極光波動"
           },
           "desc": {
             "en": "Learn the \"Aurora Wave\" Core Drive ability.",
             "fr": "Apprendre la capacité d'impulsion fondamentale « Onde d'aurore ».",
-            "jp": "コアドライブ「オーロラウェーブ」を習得",
-            "kr": "코어 드라이브 오로라 웨이브 습득",
+            "ja": "コアドライブ「オーロラウェーブ」を習得",
+            "ko": "코어 드라이브 오로라 웨이브 습득",
             "sc": "习得核心驱动“极光波动”",
             "tc": "習得核心驅動「極光波動」"
           },
@@ -33,8 +33,8 @@
             "name": {
               "en": "Energianica",
               "fr": "Énergianica",
-              "jp": "エネルジアニカ",
-              "kr": "에너지아니카",
+              "ja": "エネルジアニカ",
+              "ko": "에너지아니카",
               "sc": "形意口琴",
               "tc": "形意口琴"
             }
@@ -42,8 +42,8 @@
           "desc": {
             "en": "Learn the Energianica recipe.",
             "fr": "Apprendre la recette de l'Énergianica.",
-            "jp": "エネルジアニカのレシピを習得",
-            "kr": "에너지아니카 레시피 습득",
+            "ja": "エネルジアニカのレシピを習得",
+            "ko": "에너지아니카 레시피 습득",
             "sc": "习得形意口琴的配方",
             "tc": "習得形意口琴的配方"
           },
@@ -59,8 +59,8 @@
             "name": {
               "en": "Plant Seeds",
               "fr": "Graines de plante",
-              "jp": "植物の種",
-              "kr": "식물의 씨앗",
+              "ja": "植物の種",
+              "ko": "식물의 씨앗",
               "sc": "植物种子",
               "tc": "植物種子"
             }
@@ -68,8 +68,8 @@
           "desc": {
             "en": "Learn the Plant Seeds recipe.",
             "fr": "Apprendre la recette des graines de plante.",
-            "jp": "植物の種のレシピを習得",
-            "kr": "식물의 씨앗 레시피 습득",
+            "ja": "植物の種のレシピを習得",
+            "ko": "식물의 씨앗 레시피 습득",
             "sc": "习得植物种子的配方",
             "tc": "習得植物種子的配方"
           },
@@ -85,8 +85,8 @@
             "name": {
               "en": "Gunpowder Base",
               "fr": "Base de poudre à canon",
-              "jp": "火薬のもと",
-              "kr": "화약 재료",
+              "ja": "火薬のもと",
+              "ko": "화약 재료",
               "sc": "火药之源",
               "tc": "火藥之源"
             }
@@ -94,8 +94,8 @@
           "desc": {
             "en": "Learn the Gunpowder Base recipe.",
             "fr": "Apprendre la recette de la base de poudre à canon.",
-            "jp": "火薬のもとのレシピを習得",
-            "kr": "화약 재료 레시피 습득",
+            "ja": "火薬のもとのレシピを習得",
+            "ko": "화약 재료 레시피 습득",
             "sc": "习得火药之源的配方",
             "tc": "習得火藥之源的配方"
           },
@@ -110,16 +110,16 @@
           "name": {
             "en": "Max Quality 600",
             "fr": "Qualité max 600",
-            "jp": "品質上限の解放「６００」",
-            "kr": "품질상한돌파 「600」",
+            "ja": "品質上限の解放「６００」",
+            "ko": "품질상한돌파 「600」",
             "sc": "品质上限解锁“600”",
             "tc": "品質上限解放「600」"
           },
           "desc": {
             "en": "Gain the ability to synthesize items up to quality 600.",
             "fr": "Obtenir la capacité de synthétiser des objets jusqu'à la qualité 600.",
-            "jp": "品質６００までの調合品が作れるようになる",
-            "kr": "품질 600까지 조합품 제작 가능",
+            "ja": "品質６００までの調合品が作れるようになる",
+            "ko": "품질 600까지 조합품 제작 가능",
             "sc": "最高可制作品质为600的调合品",
             "tc": "最高可製作品質為600的調合品"
           },
@@ -136,8 +136,8 @@
             "name": {
               "en": "Holynut Lumber",
               "fr": "Bois sacrenoix",
-              "jp": "ホーリーナット",
-              "kr": "홀리 너트",
+              "ja": "ホーリーナット",
+              "ko": "홀리 너트",
               "sc": "圣木",
               "tc": "聖木"
             }
@@ -145,8 +145,8 @@
           "desc": {
             "en": "Learn the Holynut Lumber recipe.",
             "fr": "Apprendre la recette du bois sacrenoix.",
-            "jp": "ホーリーナットのレシピを習得",
-            "kr": "홀리 너트 레시피 습득",
+            "ja": "ホーリーナットのレシピを習得",
+            "ko": "홀리 너트 레시피 습득",
             "sc": "习得圣木的配方",
             "tc": "習得聖木的配方"
           },
@@ -160,16 +160,16 @@
           "name": {
             "en": "Max Quality 999",
             "fr": "Qualité max 999",
-            "jp": "品質上限の解放「９９９」",
-            "kr": "품질상한돌파 「999」",
+            "ja": "品質上限の解放「９９９」",
+            "ko": "품질상한돌파 「999」",
             "sc": "品质上限解锁“999”",
             "tc": "品質上限解放「999」"
           },
           "desc": {
             "en": "Gain the ability to synthesize items up to quality 999.",
             "fr": "Obtenir la capacité de synthétiser des objets jusqu'à la qualité 999.",
-            "jp": "品質９９９までの調合品が作れるようになる",
-            "kr": "품질 999까지 조합품 제작 가능",
+            "ja": "品質９９９までの調合品が作れるようになる",
+            "ko": "품질 999까지 조합품 제작 가능",
             "sc": "最高可制作品质为999的调合品",
             "tc": "最高可製作品質為999的調合品"
           },
@@ -187,16 +187,16 @@
           "name": {
             "en": "Angelic Embrace",
             "fr": "Enlacement angélique",
-            "jp": "天使の抱擁",
-            "kr": "천사의 포옹",
+            "ja": "天使の抱擁",
+            "ko": "천사의 포옹",
             "sc": "天使的拥抱",
             "tc": "天使的擁抱"
           },
           "desc": {
             "en": "Learn the \"Angelic Embrace\" Core Drive ability.",
             "fr": "Apprendre la capacité d'impulsion fondamentale « Enlacement angélique ».",
-            "jp": "コアドライブ「天使の抱擁」を習得",
-            "kr": "코어 드라이브 천사의 포옹 습득",
+            "ja": "コアドライブ「天使の抱擁」を習得",
+            "ko": "코어 드라이브 천사의 포옹 습득",
             "sc": "习得核心驱动“天使的拥抱”",
             "tc": "習得核心驅動「天使的擁抱」"
           },
@@ -212,8 +212,8 @@
             "name": {
               "en": "Goddess Cup",
               "fr": "Tasse de déesse",
-              "jp": "女神の飲みさし",
-              "kr": "여신의 한 모금",
+              "ja": "女神の飲みさし",
+              "ko": "여신의 한 모금",
               "sc": "女神的饮料",
               "tc": "女神的飲料"
             }
@@ -221,8 +221,8 @@
           "desc": {
             "en": "Learn the Goddess Cup recipe.",
             "fr": "Apprendre la recette de la tasse de déesse.",
-            "jp": "女神の飲みさしのレシピを習得",
-            "kr": "여신의 한 모금 레시피 습득",
+            "ja": "女神の飲みさしのレシピを習得",
+            "ko": "여신의 한 모금 레시피 습득",
             "sc": "习得女神的饮料的配方",
             "tc": "習得女神的飲料的配方"
           },
@@ -236,16 +236,16 @@
           "name": {
             "en": "Quantity +1",
             "fr": "Quantité +1",
-            "jp": "投入回数アップ＋１",
-            "kr": "투입횟수 UP＋1",
+            "ja": "投入回数アップ＋１",
+            "ko": "투입횟수 UP＋1",
             "sc": "放入次数提升+1",
             "tc": "放入次數上升+1"
           },
           "desc": {
             "en": "Quantity of materials added during synthesis +1.",
             "fr": "Quantité de matériaux ajoutés pendant la synthèse +1.",
-            "jp": "調合時の投入回数が１回分増える",
-            "kr": "조합 시 투입횟수가 1회 증가",
+            "ja": "調合時の投入回数が１回分増える",
+            "ko": "조합 시 투입횟수가 1회 증가",
             "sc": "调合时的放入次数增加1次",
             "tc": "調合時的放入次數增加1次"
           },
@@ -261,8 +261,8 @@
             "name": {
               "en": "Mystic Robe",
               "fr": "Tunique mystique",
-              "jp": "神秘の羽衣",
-              "kr": "신비한 우의",
+              "ja": "神秘の羽衣",
+              "ko": "신비한 우의",
               "sc": "神秘的羽衣",
               "tc": "神秘的羽衣"
             }
@@ -270,8 +270,8 @@
           "desc": {
             "en": "Learn the Mystic Robe recipe.",
             "fr": "Apprendre la recette de la tunique mystique.",
-            "jp": "神秘の羽衣のレシピを習得",
-            "kr": "신비한 우의 레시피 습득",
+            "ja": "神秘の羽衣のレシピを習得",
+            "ko": "신비한 우의 레시피 습득",
             "sc": "习得神秘的羽衣的配方",
             "tc": "習得神秘的羽衣的配方"
           },
@@ -287,8 +287,8 @@
             "name": {
               "en": "Cocktail Leb",
               "fr": "Cocktail de Leb",
-              "jp": "カクテルレープ",
-              "kr": "칵테일 과자",
+              "ja": "カクテルレープ",
+              "ko": "칵테일 과자",
               "sc": "鸡尾酒点心",
               "tc": "雞尾酒點心"
             }
@@ -296,8 +296,8 @@
           "desc": {
             "en": "Learn the Cocktail Leb recipe.",
             "fr": "Apprendre la recette du cocktail Leb.",
-            "jp": "カクテルレープのレシピを習得",
-            "kr": "칵테일 과자 레시피 습득",
+            "ja": "カクテルレープのレシピを習得",
+            "ko": "칵테일 과자 레시피 습득",
             "sc": "习得鸡尾酒点心的配方",
             "tc": "習得雞尾酒點心的配方"
           },
@@ -313,8 +313,8 @@
             "name": {
               "en": "Gelatin Powder",
               "fr": "Poudre de gélatine",
-              "jp": "ゼラチンパウダー",
-              "kr": "젤라틴 파우더",
+              "ja": "ゼラチンパウダー",
+              "ko": "젤라틴 파우더",
               "sc": "明胶粉",
               "tc": "明膠粉"
             }
@@ -322,8 +322,8 @@
           "desc": {
             "en": "Learn the Gelatin Powder recipe.",
             "fr": "Apprendre la recette de la poudre de gélatine.",
-            "jp": "ゼラチンパウダーのレシピを習得",
-            "kr": "젤라틴 파우더 레시피 습득",
+            "ja": "ゼラチンパウダーのレシピを習得",
+            "ko": "젤라틴 파우더 레시피 습득",
             "sc": "习得明胶粉的配方",
             "tc": "習得明膠粉的配方"
           },
@@ -338,16 +338,16 @@
           "name": {
             "en": "Max Quality 300",
             "fr": "Qualité max 300",
-            "jp": "品質上限の解放「３００」",
-            "kr": "품질상한돌파 「300」",
+            "ja": "品質上限の解放「３００」",
+            "ko": "품질상한돌파 「300」",
             "sc": "品质上限解锁“300”",
             "tc": "品質上限解放「300」"
           },
           "desc": {
             "en": "Gain the ability to synthesize items up to quality 300.",
             "fr": "Obtenir la capacité de synthétiser des objets jusqu'à la qualité 300.",
-            "jp": "品質３００までの調合品が作れるようになる",
-            "kr": "품질 300까지 조합품 제작 가능",
+            "ja": "品質３００までの調合品が作れるようになる",
+            "ko": "품질 300까지 조합품 제작 가능",
             "sc": "最高可制作品质为300的调合品",
             "tc": "最高可製作品質為300的調合品"
           },
@@ -362,8 +362,8 @@
             "name": {
               "en": "Feather Draft",
               "fr": "Brise duveteuse",
-              "jp": "フェザードラフト",
-              "kr": "페더 드래프트",
+              "ja": "フェザードラフト",
+              "ko": "페더 드래프트",
               "sc": "轻羽水晶",
               "tc": "輕羽水晶"
             }
@@ -371,8 +371,8 @@
           "desc": {
             "en": "Learn the Feather Draft recipe.",
             "fr": "Apprendre la recette de la brise duveteuse.",
-            "jp": "フェザードラフトのレシピを習得",
-            "kr": "페더 드래프트 레시피 습득",
+            "ja": "フェザードラフトのレシピを習得",
+            "ko": "페더 드래프트 레시피 습득",
             "sc": "习得轻羽水晶的配方",
             "tc": "習得輕羽水晶的配方"
           },
@@ -392,8 +392,8 @@
             "name": {
               "en": "Nectar",
               "fr": "Nectar",
-              "jp": "ネクタル",
-              "kr": "넥타르",
+              "ja": "ネクタル",
+              "ko": "넥타르",
               "sc": "琼浆玉液",
               "tc": "瓊漿玉液"
             }
@@ -401,8 +401,8 @@
           "desc": {
             "en": "Learn the Nectar recipe.",
             "fr": "Apprendre la recette du nectar.",
-            "jp": "ネクタルのレシピを習得",
-            "kr": "넥타르 레시피 습득",
+            "ja": "ネクタルのレシピを習得",
+            "ko": "넥타르 레시피 습득",
             "sc": "习得琼浆玉液的配方",
             "tc": "習得瓊漿玉液的配方"
           },
@@ -416,16 +416,16 @@
           "name": {
             "en": "Quantity +1",
             "fr": "Quantité +1",
-            "jp": "投入回数アップ＋１",
-            "kr": "투입횟수 UP＋1",
+            "ja": "投入回数アップ＋１",
+            "ko": "투입횟수 UP＋1",
             "sc": "放入次数提升+1",
             "tc": "放入次數上升+1"
           },
           "desc": {
             "en": "Quantity of materials added during synthesis +1.",
             "fr": "Quantité de matériaux ajoutés pendant la synthèse +1.",
-            "jp": "調合時の投入回数が１回分増える",
-            "kr": "조합 시 투입횟수가 1회 증가",
+            "ja": "調合時の投入回数が１回分増える",
+            "ko": "조합 시 투입횟수가 1회 증가",
             "sc": "调合时的放入次数增加1次",
             "tc": "調合時的放入次數增加1次"
           },
@@ -439,16 +439,16 @@
           "name": {
             "en": "Quantity +1",
             "fr": "Quantité +1",
-            "jp": "投入回数アップ＋１",
-            "kr": "투입횟수 UP＋1",
+            "ja": "投入回数アップ＋１",
+            "ko": "투입횟수 UP＋1",
             "sc": "放入次数提升+1",
             "tc": "放入次數上升+1"
           },
           "desc": {
             "en": "Quantity of materials added during synthesis +1.",
             "fr": "Quantité de matériaux ajoutés pendant la synthèse +1.",
-            "jp": "調合時の投入回数が１回分増える",
-            "kr": "조합 시 투입횟수가 1회 증가",
+            "ja": "調合時の投入回数が１回分増える",
+            "ko": "조합 시 투입횟수가 1회 증가",
             "sc": "调合时的放入次数增加1次",
             "tc": "調合時的放入次數增加1次"
           },
@@ -465,8 +465,8 @@
             "name": {
               "en": "Mixing Oil",
               "fr": "Huile de mélange",
-              "jp": "ミックスオイル",
-              "kr": "믹스 오일",
+              "ja": "ミックスオイル",
+              "ko": "믹스 오일",
               "sc": "混合油",
               "tc": "混合油"
             }
@@ -474,8 +474,8 @@
           "desc": {
             "en": "Learn the Mixing Oil recipe.",
             "fr": "Apprendre la recette de l'huile de mélange.",
-            "jp": "ミックスオイルのレシピを習得",
-            "kr": "믹스 오일 레시피 습득",
+            "ja": "ミックスオイルのレシピを習得",
+            "ko": "믹스 오일 레시피 습득",
             "sc": "习得混合油的配方",
             "tc": "習得混合油的配方"
           },
@@ -489,16 +489,16 @@
           "name": {
             "en": "SP +10%",
             "fr": "SP +10 %",
-            "jp": "ＳＰ獲得量アップ＋１０％",
-            "kr": "SP획득량 UP＋10%",
+            "ja": "ＳＰ獲得量アップ＋１０％",
+            "ko": "SP획득량 UP＋10%",
             "sc": "SP获得量提升+10%",
             "tc": "SP獲得量上升+10%"
           },
           "desc": {
             "en": "Gain +10% SP during synthesis.",
             "fr": "Obtenir +10 % SP pendant la synthèse.",
-            "jp": "調合時のＳＰ獲得量が１０％アップ",
-            "kr": "조합 시 SP획득량이 10% 상승",
+            "ja": "調合時のＳＰ獲得量が１０％アップ",
+            "ko": "조합 시 SP획득량이 10% 상승",
             "sc": "调合时的SP获得量提升10%",
             "tc": "調合時的SP獲得量上升10%"
           },
@@ -514,8 +514,8 @@
             "name": {
               "en": "Healing Chips",
               "fr": "Copeaux guérisseurs",
-              "jp": "ヒーリングチップ",
-              "kr": "힐링 칩",
+              "ja": "ヒーリングチップ",
+              "ko": "힐링 칩",
               "sc": "治愈之香",
               "tc": "治癒之香"
             }
@@ -523,8 +523,8 @@
           "desc": {
             "en": "Learn the Healing Chips recipe.",
             "fr": "Apprendre la recette des copeaux guérisseurs.",
-            "jp": "ヒーリングチップのレシピを習得",
-            "kr": "힐링 칩 레시피 습득",
+            "ja": "ヒーリングチップのレシピを習得",
+            "ko": "힐링 칩 레시피 습득",
             "sc": "习得治愈之香的配方",
             "tc": "習得治癒之香的配方"
           },
@@ -538,16 +538,16 @@
           "name": {
             "en": "SP +20%",
             "fr": "SP +20 %",
-            "jp": "ＳＰ獲得量アップ＋２０％",
-            "kr": "SP획득량 UP＋20%",
+            "ja": "ＳＰ獲得量アップ＋２０％",
+            "ko": "SP획득량 UP＋20%",
             "sc": "SP获得量提升+20%",
             "tc": "SP獲得量上升+20%"
           },
           "desc": {
             "en": "Gain +20% SP during synthesis.",
             "fr": "Obtenir +20 % SP pendant la synthèse.",
-            "jp": "調合時のＳＰ獲得量が２０％アップ",
-            "kr": "조합 시 SP획득량이 20% 상승",
+            "ja": "調合時のＳＰ獲得量が２０％アップ",
+            "ko": "조합 시 SP획득량이 20% 상승",
             "sc": "调合时的SP获得量提升20%",
             "tc": "調合時的SP獲得量上升20%"
           },
@@ -561,16 +561,16 @@
           "name": {
             "en": "SP +30%",
             "fr": "SP +30 %",
-            "jp": "ＳＰ獲得量アップ＋３０％",
-            "kr": "SP획득량 UP＋30%",
+            "ja": "ＳＰ獲得量アップ＋３０％",
+            "ko": "SP획득량 UP＋30%",
             "sc": "SP获得量提升+30%",
             "tc": "SP獲得量上升+30%"
           },
           "desc": {
             "en": "Gain +30% SP during synthesis.",
             "fr": "Obtenir +30 % SP pendant la synthèse.",
-            "jp": "調合時のＳＰ獲得量が３０％アップ",
-            "kr": "조합 시 SP획득량이 30% 상승",
+            "ja": "調合時のＳＰ獲得量が３０％アップ",
+            "ko": "조합 시 SP획득량이 30% 상승",
             "sc": "调合时的SP获得量提升30%",
             "tc": "調合時的SP獲得量上升30%"
           },
@@ -588,16 +588,16 @@
           "name": {
             "en": "Testament Meteor",
             "fr": "Météore du testament",
-            "jp": "テスタメントメテオ",
-            "kr": "테스터먼트 미티어",
+            "ja": "テスタメントメテオ",
+            "ko": "테스터먼트 미티어",
             "sc": "遗言陨石",
             "tc": "遺言隕石"
           },
           "desc": {
             "en": "Learn the \"Testament Meteor\" Core Drive ability.",
             "fr": "Apprendre la capacité d'impulsion fondamentale « Météore du testament ».",
-            "jp": "コアドライブ「テスタメントメテオ」を習得",
-            "kr": "코어 드라이브 테스터먼트 미티어 습득",
+            "ja": "コアドライブ「テスタメントメテオ」を習得",
+            "ko": "코어 드라이브 테스터먼트 미티어 습득",
             "sc": "习得核心驱动“遗言陨石”",
             "tc": "習得核心驅動「遺言隕石」"
           },
@@ -611,16 +611,16 @@
           "name": {
             "en": "Uni Hurricane",
             "fr": "Ouragan uni",
-            "jp": "うにハリケーン",
-            "kr": "성게 허리케인",
+            "ja": "うにハリケーン",
+            "ko": "성게 허리케인",
             "sc": "海胆飓风",
             "tc": "海膽颶風"
           },
           "desc": {
             "en": "Learn the \"Uni Hurricane\" Core Drive ability.",
             "fr": "Apprendre la capacité d'impulsion fondamentale « Ouragan uni ».",
-            "jp": "コアドライブ「うにハリケーン」を習得",
-            "kr": "코어 드라이브 성게 허리케인 습득",
+            "ja": "コアドライブ「うにハリケーン」を習得",
+            "ko": "코어 드라이브 성게 허리케인 습득",
             "sc": "习得核心驱动“海胆飓风”",
             "tc": "習得核心驅動「海膽颶風」"
           },
@@ -636,8 +636,8 @@
             "name": {
               "en": "Luft",
               "fr": "Luft",
-              "jp": "ルフト",
-              "kr": "루프트",
+              "ja": "ルフト",
+              "ko": "루프트",
               "sc": "风精",
               "tc": "風精"
             }
@@ -645,8 +645,8 @@
           "desc": {
             "en": "Learn the Luft recipe.",
             "fr": "Apprendre la recette de Luft.",
-            "jp": "ルフトのレシピを習得",
-            "kr": "루프트 레시피 습득",
+            "ja": "ルフトのレシピを習得",
+            "ko": "루프트 레시피 습득",
             "sc": "习得风精的配方",
             "tc": "習得風精的配方"
           },
@@ -662,8 +662,8 @@
             "name": {
               "en": "Ice Bomb",
               "fr": "Bombe de glace",
-              "jp": "レヘルン",
-              "kr": "레헤른",
+              "ja": "レヘルン",
+              "ko": "레헤른",
               "sc": "冰精",
               "tc": "冰精"
             }
@@ -671,8 +671,8 @@
           "desc": {
             "en": "Learn the Ice Bomb recipe.",
             "fr": "Apprendre la recette de bombe de glace.",
-            "jp": "レヘルンのレシピを習得",
-            "kr": "레헤른 레시피 습득",
+            "ja": "レヘルンのレシピを習得",
+            "ko": "레헤른 레시피 습득",
             "sc": "习得冰精的配方",
             "tc": "習得冰精的配方"
           },
@@ -688,8 +688,8 @@
             "name": {
               "en": "Grass Beans",
               "fr": "Haricots d'herbe",
-              "jp": "グラスビーンズ",
-              "kr": "그래스 빈즈",
+              "ja": "グラスビーンズ",
+              "ko": "그래스 빈즈",
               "sc": "草豆",
               "tc": "草豆"
             }
@@ -697,8 +697,8 @@
           "desc": {
             "en": "Learn the Grass Beans recipe.",
             "fr": "Apprendre la recette des haricots d'herbe.",
-            "jp": "グラスビーンズのレシピを習得",
-            "kr": "그래스 빈즈 레시피 습득",
+            "ja": "グラスビーンズのレシピを習得",
+            "ko": "그래스 빈즈 레시피 습득",
             "sc": "习得草豆的配方",
             "tc": "習得草豆的配方"
           },
@@ -715,8 +715,8 @@
               "name": {
                 "en": "Honey",
                 "fr": "Miel",
-                "jp": "ハチミツ",
-                "kr": "꿀",
+                "ja": "ハチミツ",
+                "ko": "꿀",
                 "sc": "蜂蜜",
                 "tc": "蜂蜜"
               }
@@ -726,8 +726,8 @@
               "name": {
                 "en": "Flour",
                 "fr": "Farine",
-                "jp": "小麦粉",
-                "kr": "밀가루",
+                "ja": "小麦粉",
+                "ko": "밀가루",
                 "sc": "面粉",
                 "tc": "麵粉"
               }
@@ -736,8 +736,8 @@
           "desc": {
             "en": "Learn the recipes for Honey and Flour.",
             "fr": "Apprendre les recettes pour le miel et la farine.",
-            "jp": "ハチミツと小麦粉のレシピを習得",
-            "kr": "꿀과 밀가루 레시피 습득",
+            "ja": "ハチミツと小麦粉のレシピを習得",
+            "ko": "꿀과 밀가루 레시피 습득",
             "sc": "习得蜂蜜与面粉的配方",
             "tc": "習得蜂蜜與麵粉的配方"
           },
@@ -753,8 +753,8 @@
             "name": {
               "en": "Cloth",
               "fr": "Étoffe",
-              "jp": "クロース",
-              "kr": "클로스",
+              "ja": "クロース",
+              "ko": "클로스",
               "sc": "布料",
               "tc": "布料"
             }
@@ -762,8 +762,8 @@
           "desc": {
             "en": "Learn the Cloth recipe.",
             "fr": "Apprendre la recette de l'étoffe.",
-            "jp": "クロースのレシピを習得",
-            "kr": "클로스 레시피 습득",
+            "ja": "クロースのレシピを習得",
+            "ko": "클로스 레시피 습득",
             "sc": "习得布料的配方",
             "tc": "習得布料的配方"
           },
@@ -780,8 +780,8 @@
             "name": {
               "en": "Zettel",
               "fr": "Zettel",
-              "jp": "ゼッテル",
-              "kr": "제텔",
+              "ja": "ゼッテル",
+              "ko": "제텔",
               "sc": "泽特尔纸",
               "tc": "查科爾帖紙"
             }
@@ -789,8 +789,8 @@
           "desc": {
             "en": "Learn the Zettel recipe.",
             "fr": "Apprendre la recette du zettel.",
-            "jp": "ゼッテルのレシピを習得",
-            "kr": "제텔 레시피 습득",
+            "ja": "ゼッテルのレシピを習得",
+            "ko": "제텔 레시피 습득",
             "sc": "习得泽特尔纸的配方",
             "tc": "習得查科爾帖紙的配方"
           },
@@ -804,16 +804,16 @@
           "name": {
             "en": "Quantity +1",
             "fr": "Quantité +1",
-            "jp": "投入回数アップ＋１",
-            "kr": "투입횟수 UP＋1",
+            "ja": "投入回数アップ＋１",
+            "ko": "투입횟수 UP＋1",
             "sc": "放入次数提升+1",
             "tc": "放入次數上升+1"
           },
           "desc": {
             "en": "Quantity of materials added during synthesis +1.",
             "fr": "Quantité de matériaux ajoutés pendant la synthèse +1.",
-            "jp": "調合時の投入回数が１回分増える",
-            "kr": "조합 시 투입횟수가 1회 증가",
+            "ja": "調合時の投入回数が１回分増える",
+            "ko": "조합 시 투입횟수가 1회 증가",
             "sc": "调合时的放入次数增加1次",
             "tc": "調合時的放入次數增加1次"
           },
@@ -829,8 +829,8 @@
             "name": {
               "en": "Super Pure Water",
               "fr": "Eau super pure",
-              "jp": "超純水",
-              "kr": "초순수",
+              "ja": "超純水",
+              "ko": "초순수",
               "sc": "超纯水",
               "tc": "超純水"
             }
@@ -838,8 +838,8 @@
           "desc": {
             "en": "Learn the Super Pure Water recipe.",
             "fr": "Apprendre la recette de l'eau super pure",
-            "jp": "超純水のレシピを習得",
-            "kr": "초순수 레시피 습득",
+            "ja": "超純水のレシピを習得",
+            "ko": "초순수 레시피 습득",
             "sc": "习得超纯水的配方",
             "tc": "習得超純水的配方"
           },
@@ -859,8 +859,8 @@
             "name": {
               "en": "Genesis Hammer",
               "fr": "Marteau de genèse",
-              "jp": "創世の槌",
-              "kr": "창세의 망치",
+              "ja": "創世の槌",
+              "ko": "창세의 망치",
               "sc": "创世之槌",
               "tc": "創世之槌"
             }
@@ -868,8 +868,8 @@
           "desc": {
             "en": "Learn the Genesis Hammer recipe.",
             "fr": "Apprendre la recette de marteau de genèse.",
-            "jp": "創世の槌のレシピを習得",
-            "kr": "창세의 망치 레시피 습득",
+            "ja": "創世の槌のレシピを習得",
+            "ko": "창세의 망치 레시피 습득",
             "sc": "习得创世之槌的配方",
             "tc": "習得創世之槌的配方"
           },
@@ -885,8 +885,8 @@
             "name": {
               "en": "Marblestone",
               "fr": "Pierre de marbre",
-              "jp": "マーブルストーン",
-              "kr": "마블 스톤",
+              "ja": "マーブルストーン",
+              "ko": "마블 스톤",
               "sc": "大理石",
               "tc": "大理石"
             }
@@ -894,8 +894,8 @@
           "desc": {
             "en": "Learn the Marblestone recipe.",
             "fr": "Apprendre la recette de la pierre de marbre.",
-            "jp": "マーブルストーンのレシピを習得",
-            "kr": "마블 스톤 레시피 습득",
+            "ja": "マーブルストーンのレシピを習得",
+            "ko": "마블 스톤 레시피 습득",
             "sc": "习得大理石的配方",
             "tc": "習得大理石的配方"
           },
@@ -911,8 +911,8 @@
             "name": {
               "en": "Bubble Bullet",
               "fr": "Balle bulle",
-              "jp": "泡雲の弾丸",
-              "kr": "버블 탄환",
+              "ja": "泡雲の弾丸",
+              "ko": "버블 탄환",
               "sc": "泡云弹车",
               "tc": "泡雲彈車"
             }
@@ -920,8 +920,8 @@
           "desc": {
             "en": "Learn the Bubble Bullet recipe.",
             "fr": "Apprendre la recette de balle bulle.",
-            "jp": "泡雲の弾丸のレシピを習得",
-            "kr": "버블 탄환 레시피 습득",
+            "ja": "泡雲の弾丸のレシピを習得",
+            "ko": "버블 탄환 레시피 습득",
             "sc": "习得泡云弹车的配方",
             "tc": "習得泡雲彈車的配方"
           },
@@ -935,16 +935,16 @@
           "name": {
             "en": "Quantity +1",
             "fr": "Quantité +1",
-            "jp": "投入回数アップ＋１",
-            "kr": "투입횟수 UP＋1",
+            "ja": "投入回数アップ＋１",
+            "ko": "투입횟수 UP＋1",
             "sc": "放入次数提升+1",
             "tc": "放入次數上升+1"
           },
           "desc": {
             "en": "Quantity of materials added during synthesis +1.",
             "fr": "Quantité de matériaux ajoutés pendant la synthèse +1.",
-            "jp": "調合時の投入回数が１回分増える",
-            "kr": "조합 시 투입횟수가 1회 증가",
+            "ja": "調合時の投入回数が１回分増える",
+            "ko": "조합 시 투입횟수가 1회 증가",
             "sc": "调合时的放入次数增加1次",
             "tc": "調合時的放入次數增加1次"
           },
@@ -960,8 +960,8 @@
             "name": {
               "en": "Plajig",
               "fr": "Plajig",
-              "jp": "プラジグ",
-              "kr": "플래직",
+              "ja": "プラジグ",
+              "ko": "플래직",
               "sc": "雷球",
               "tc": "雷球"
             }
@@ -969,8 +969,8 @@
           "desc": {
             "en": "Learn the Plajig recipe.",
             "fr": "Apprendre la recette de Plajig.",
-            "jp": "プラジグのレシピを習得",
-            "kr": "플래직 레시피 습득",
+            "ja": "プラジグのレシピを習得",
+            "ko": "플래직 레시피 습득",
             "sc": "习得雷球的配方",
             "tc": "習得雷球的配方"
           },
@@ -986,8 +986,8 @@
             "name": {
               "en": "Bomb",
               "fr": "Bombe",
-              "jp": "フラム",
-              "kr": "프람",
+              "ja": "フラム",
+              "ko": "프람",
               "sc": "炎烧",
               "tc": "炎燒"
             }
@@ -995,8 +995,8 @@
           "desc": {
             "en": "Learn the Bomb recipe.",
             "fr": "Apprendre la recette de bombe.",
-            "jp": "フラムのレシピを習得",
-            "kr": "프람 레시피 습득",
+            "ja": "フラムのレシピを習得",
+            "ko": "프람 레시피 습득",
             "sc": "习得炎烧的配方",
             "tc": "習得炎燒的配方"
           },
@@ -1012,8 +1012,8 @@
             "name": {
               "en": "Explosive Uni",
               "fr": "Uni explosif",
-              "jp": "爆粉うに",
-              "kr": "폭발가루 성게",
+              "ja": "爆粉うに",
+              "ko": "폭발가루 성게",
               "sc": "爆裂海胆",
               "tc": "爆裂海膽"
             }
@@ -1021,8 +1021,8 @@
           "desc": {
             "en": "Learn the Explosive Uni recipe.",
             "fr": "Apprendre la recette d'uni explosif.",
-            "jp": "爆粉うにのレシピを習得",
-            "kr": "폭발가루 성게 레시피 습득",
+            "ja": "爆粉うにのレシピを習得",
+            "ko": "폭발가루 성게 레시피 습득",
             "sc": "习得爆裂海胆的配方",
             "tc": "習得爆裂海膽的配方"
           },
@@ -1047,8 +1047,8 @@
               "name": {
                 "en": "Red Neutralizer",
                 "fr": "Neutraliseur rouge",
-                "jp": "中和剤・赤",
-                "kr": "중화제 적",
+                "ja": "中和剤・赤",
+                "ko": "중화제 적",
                 "sc": "中和剂·红",
                 "tc": "中和劑‧紅"
               }
@@ -1058,8 +1058,8 @@
               "name": {
                 "en": "Blue Neutralizer",
                 "fr": "Neutraliseur bleu",
-                "jp": "中和剤・青",
-                "kr": "중화제 청",
+                "ja": "中和剤・青",
+                "ko": "중화제 청",
                 "sc": "中和剂·蓝",
                 "tc": "中和劑‧藍"
               }
@@ -1069,8 +1069,8 @@
               "name": {
                 "en": "Yellow Neutralizer",
                 "fr": "Neutraliseur jaune",
-                "jp": "中和剤・黄",
-                "kr": "중화제 황",
+                "ja": "中和剤・黄",
+                "ko": "중화제 황",
                 "sc": "中和剂·黄",
                 "tc": "中和劑‧黃"
               }
@@ -1080,8 +1080,8 @@
               "name": {
                 "en": "Green Neutralizer",
                 "fr": "Neutraliseur vert",
-                "jp": "中和剤・緑",
-                "kr": "중화제 녹",
+                "ja": "中和剤・緑",
+                "ko": "중화제 녹",
                 "sc": "中和剂·绿",
                 "tc": "中和劑‧綠"
               }
@@ -1090,8 +1090,8 @@
           "desc": {
             "en": "Learn the recipes for four different neutralizers.",
             "fr": "Apprendre les recettes des quatre neutraliseurs différents.",
-            "jp": "４種の中和剤のレシピを習得",
-            "kr": "4종의 중화제 레시피 습득",
+            "ja": "４種の中和剤のレシピを習得",
+            "ko": "4종의 중화제 레시피 습득",
             "sc": "学会4种中和剂的配方",
             "tc": "習得4種中和劑的配方"
           },
@@ -1108,8 +1108,8 @@
               "name": {
                 "en": "Ingot",
                 "fr": "Lingot",
-                "jp": "インゴット",
-                "kr": "잉곳",
+                "ja": "インゴット",
+                "ko": "잉곳",
                 "sc": "金属块",
                 "tc": "金屬塊"
               }
@@ -1119,8 +1119,8 @@
               "name": {
                 "en": "True Handmade Staff",
                 "fr": "Véritable bâton artisanal",
-                "jp": "真・お手製の杖",
-                "kr": "진 수제 지팡이",
+                "ja": "真・お手製の杖",
+                "ko": "진 수제 지팡이",
                 "sc": "真·手工杖",
                 "tc": "真‧手工杖"
               }
@@ -1130,8 +1130,8 @@
               "name": {
                 "en": "Cross Daggers",
                 "fr": "Dagues croisées",
-                "jp": "クロスダガー",
-                "kr": "크로스 대거",
+                "ja": "クロスダガー",
+                "ko": "크로스 대거",
                 "sc": "十字双剑",
                 "tc": "十字雙劍"
               }
@@ -1141,8 +1141,8 @@
               "name": {
                 "en": "Index",
                 "fr": "Index",
-                "jp": "アンデクス",
-                "kr": "인덱스",
+                "ja": "アンデクス",
+                "ko": "인덱스",
                 "sc": "食指剑",
                 "tc": "食指劍"
               }
@@ -1151,8 +1151,8 @@
           "desc": {
             "en": "Learn the recipes for Ingots and Weapons.",
             "fr": "Apprendre les recettes des lingots et des armes.",
-            "jp": "インゴットと武器のレシピを習得",
-            "kr": "잉곳과 무기 레시피 습득",
+            "ja": "インゴットと武器のレシピを習得",
+            "ko": "잉곳과 무기 레시피 습득",
             "sc": "习得金属块与武器的配方",
             "tc": "習得金屬塊與武器的配方"
           },
@@ -1169,8 +1169,8 @@
             "name": {
               "en": "Grass Sickle​",
               "fr": "Faucille​",
-              "jp": "草刈り鎌",
-              "kr": "풀베기 낫",
+              "ja": "草刈り鎌",
+              "ko": "풀베기 낫",
               "sc": "割草镰",
               "tc": "割草鐮刀"
             }
@@ -1178,8 +1178,8 @@
           "desc": {
             "en": "Learn the Grass Sickle​ recipe.",
             "fr": "Apprendre la recette de la faucille.",
-            "jp": "草刈り鎌のレシピを習得",
-            "kr": "풀베기 낫 레시피 습득",
+            "ja": "草刈り鎌のレシピを習得",
+            "ko": "풀베기 낫 레시피 습득",
             "sc": "习得割草镰的配方",
             "tc": "習得割草鐮刀的配方"
           },
@@ -1193,16 +1193,16 @@
           "name": {
             "en": "Staff Quantity +1",
             "fr": "Quantité bâton +1",
-            "jp": "杖採取量アップ＋１",
-            "kr": "지팡이채집량 UP＋1",
+            "ja": "杖採取量アップ＋１",
+            "ko": "지팡이채집량 UP＋1",
             "sc": "手杖采集量提升+1",
             "tc": "手杖採集量上升+1"
           },
           "desc": {
             "en": "Increase the quantity of items gathered with staff by +1.",
             "fr": "Augmenter la qualité des articles collectés avec le bâton de +1.",
-            "jp": "杖採取時の採取物が１つ増える",
-            "kr": "지팡이채집 시 채집물이 1개 증가",
+            "ja": "杖採取時の採取物が１つ増える",
+            "ko": "지팡이채집 시 채집물이 1개 증가",
             "sc": "进行手杖采集时的采集物数量增加1个",
             "tc": "進行手杖採集時的採集物數量增加1個"
           },
@@ -1218,8 +1218,8 @@
             "name": {
               "en": "Bomb Rod",
               "fr": "Sceptre explosif",
-              "jp": "フラムロッド",
-              "kr": "프람 로드",
+              "ja": "フラムロッド",
+              "ko": "프람 로드",
               "sc": "炎烧杖",
               "tc": "炎燒杖"
             }
@@ -1227,8 +1227,8 @@
           "desc": {
             "en": "Learn the Bomb Rod recipe.",
             "fr": "Apprendre la recette du sceptre explosif.",
-            "jp": "フラムロッドのレシピを習得",
-            "kr": "프람 로드 레시피 습득",
+            "ja": "フラムロッドのレシピを習得",
+            "ko": "프람 로드 레시피 습득",
             "sc": "习得炎烧杖的配方",
             "tc": "習得炎燒杖的配方"
           },
@@ -1243,16 +1243,16 @@
           "name": {
             "en": "Staff Quantity +1",
             "fr": "Quantité bâton +1",
-            "jp": "杖採取量アップ＋１",
-            "kr": "지팡이채집량 UP＋1",
+            "ja": "杖採取量アップ＋１",
+            "ko": "지팡이채집량 UP＋1",
             "sc": "手杖采集量提升+1",
             "tc": "手杖採集量上升+1"
           },
           "desc": {
             "en": "Increase the quantity of items gathered with staff by +1.",
             "fr": "Augmenter la qualité des articles collectés avec le bâton de +1.",
-            "jp": "杖採取時の採取物が１つ増える",
-            "kr": "지팡이채집 시 채집물이 1개 증가",
+            "ja": "杖採取時の採取物が１つ増える",
+            "ko": "지팡이채집 시 채집물이 1개 증가",
             "sc": "进行手杖采集时的采集物数量增加1个",
             "tc": "進行手杖採集時的採集物數量增加1個"
           },
@@ -1266,16 +1266,16 @@
           "name": {
             "en": "Staff Quality +30",
             "fr": "Qualité bâton +30",
-            "jp": "杖採取品質アップ＋３０",
-            "kr": "지팡이채집품질 UP＋30",
+            "ja": "杖採取品質アップ＋３０",
+            "ko": "지팡이채집품질 UP＋30",
             "sc": "手杖采集品质提升+30",
             "tc": "手杖採集品質上升+30"
           },
           "desc": {
             "en": "Increase the quality of items gathered with staff by +30.",
             "fr": "Augmenter la qualité des articles collectés avec le bâton de +30.",
-            "jp": "杖採取時の採取物の品質が３０増える",
-            "kr": "지팡이채집 시 채집물 품질 30 상승",
+            "ja": "杖採取時の採取物の品質が３０増える",
+            "ko": "지팡이채집 시 채집물 품질 30 상승",
             "sc": "进行手杖采集时的采集物品质增加30",
             "tc": "進行手杖採集時的採集物品質增加30"
           },
@@ -1293,16 +1293,16 @@
           "name": {
             "en": "Eradication Poison",
             "fr": "Poison d'éradication",
-            "jp": "根絶の劇薬",
-            "kr": "근절의 극약",
+            "ja": "根絶の劇薬",
+            "ko": "근절의 극약",
             "sc": "灭绝猛药",
             "tc": "滅絕猛藥"
           },
           "desc": {
             "en": "Learn the \"Eradication Poison\" Core Drive ability.",
             "fr": "Apprendre la capacité d'impulsion fondamentale « Poison d'éradication ».",
-            "jp": "コアドライブ「根絶の劇薬」を習得",
-            "kr": "코어 드라이브 근절의 극약 습득",
+            "ja": "コアドライブ「根絶の劇薬」を習得",
+            "ko": "코어 드라이브 근절의 극약 습득",
             "sc": "习得核心驱动“灭绝猛药”",
             "tc": "習得核心驅動「滅絕猛藥」"
           },
@@ -1316,16 +1316,16 @@
           "name": {
             "en": "Rebuild Level +15",
             "fr": "Niveau reconstruction +15",
-            "jp": "リビルドレベルアップ＋１５",
-            "kr": "재조합Lv UP＋15",
+            "ja": "リビルドレベルアップ＋１５",
+            "ko": "재조합Lv UP＋15",
             "sc": "重组等级提升+15",
             "tc": "重組等級上升+15"
           },
           "desc": {
             "en": "Gain Rebuild Level +15.",
             "fr": "Obtenir niveau de reconstruction +15.",
-            "jp": "リビルドレベルが１５アップする",
-            "kr": "재조합 레벨이 15 상승",
+            "ja": "リビルドレベルが１５アップする",
+            "ko": "재조합 레벨이 15 상승",
             "sc": "重组等级提升15",
             "tc": "重組等級上升15"
           },
@@ -1339,16 +1339,16 @@
           "name": {
             "en": "Rebuild Level +10",
             "fr": "Niveau reconstruction +10",
-            "jp": "リビルドレベルアップ＋１０",
-            "kr": "재조합Lv UP＋10",
+            "ja": "リビルドレベルアップ＋１０",
+            "ko": "재조합Lv UP＋10",
             "sc": "重组等级提升+10",
             "tc": "重組等級上升+10"
           },
           "desc": {
             "en": "Gain Rebuild Level +10.",
             "fr": "Obtenir niveau de reconstruction +10.",
-            "jp": "リビルドレベルが１０アップする",
-            "kr": "재조합 레벨이 10 상승",
+            "ja": "リビルドレベルが１０アップする",
+            "ko": "재조합 레벨이 10 상승",
             "sc": "重组等级提升10",
             "tc": "重組等級上升10"
           },
@@ -1365,8 +1365,8 @@
             "name": {
               "en": "Lunar Lamp",
               "fr": "Lampe lunaire",
-              "jp": "ルナーランプ",
-              "kr": "루나 램프",
+              "ja": "ルナーランプ",
+              "ko": "루나 램프",
               "sc": "夜月灯",
               "tc": "夜月燈"
             }
@@ -1374,8 +1374,8 @@
           "desc": {
             "en": "Learn the Lunar Lamp recipe.",
             "fr": "Apprendre la recette de lampe lunaire.",
-            "jp": "ルナーランプのレシピを習得",
-            "kr": "루나 램프 레시피 습득",
+            "ja": "ルナーランプのレシピを習得",
+            "ko": "루나 램프 레시피 습득",
             "sc": "习得夜月灯的配方",
             "tc": "習得夜月燈的配方"
           },
@@ -1389,16 +1389,16 @@
           "name": {
             "en": "Rebuild Level +8",
             "fr": "Niveau reconstruction +8",
-            "jp": "リビルドレベルアップ＋８",
-            "kr": "재조합Lv UP＋8",
+            "ja": "リビルドレベルアップ＋８",
+            "ko": "재조합Lv UP＋8",
             "sc": "重组等级提升+8",
             "tc": "重組等級上升+8"
           },
           "desc": {
             "en": "Gain Rebuild Level +8.",
             "fr": "Obtenir niveau de reconstruction +8.",
-            "jp": "リビルドレベルが８アップする",
-            "kr": "재조합 레벨이 8 상승",
+            "ja": "リビルドレベルが８アップする",
+            "ko": "재조합 레벨이 8 상승",
             "sc": "重组等级提升8",
             "tc": "重組等級上升8"
           },
@@ -1412,16 +1412,16 @@
           "name": {
             "en": "Rebuild Level +5",
             "fr": "Niveau reconstruction +5",
-            "jp": "リビルドレベルアップ＋５",
-            "kr": "재조합Lv UP＋5",
+            "ja": "リビルドレベルアップ＋５",
+            "ko": "재조합Lv UP＋5",
             "sc": "重组等级提升+5",
             "tc": "重組等級上升+5"
           },
           "desc": {
             "en": "Gain Rebuild Level +5.",
             "fr": "Obtenir le niveau de reconstruction +5.",
-            "jp": "リビルドレベルが５アップする",
-            "kr": "재조합 레벨이 5 상승",
+            "ja": "リビルドレベルが５アップする",
+            "ko": "재조합 레벨이 5 상승",
             "sc": "重组等级提升5",
             "tc": "重組等級上升5"
           },
@@ -1436,16 +1436,16 @@
           "name": {
             "en": "Gem Reduction",
             "fr": "Réduction gemme",
-            "jp": "リビルド・ジェム還元",
-            "kr": "재조합ㆍ젬 환원",
+            "ja": "リビルド・ジェム還元",
+            "ko": "재조합ㆍ젬 환원",
             "sc": "重组及宝石还原",
             "tc": "重組及寶石還原"
           },
           "desc": {
             "en": "Unlocks Gem Reduction.",
             "fr": "Débloque la réduction de gemme.",
-            "jp": "リビルド・ジェム還元が行えるようになる",
-            "kr": "재조합ㆍ젬 환원 가능",
+            "ja": "リビルド・ジェム還元が行えるようになる",
+            "ko": "재조합ㆍ젬 환원 가능",
             "sc": "可进行重组及宝石还原",
             "tc": "可進行重組及寶石還原"
           },
@@ -1460,16 +1460,16 @@
           "name": {
             "en": "Recipe Morph",
             "fr": "Transformation recette",
-            "jp": "レシピ変化",
-            "kr": "레시피 변화",
+            "ja": "レシピ変化",
+            "ko": "레시피 변화",
             "sc": "配方变化",
             "tc": "配方變化"
           },
           "desc": {
             "en": "Unlocks Recipe Morph.",
             "fr": "Débloque la transformation de recette.",
-            "jp": "レシピ変化が発生するようになる",
-            "kr": "레시피 변화 발생 가능",
+            "ja": "レシピ変化が発生するようになる",
+            "ko": "레시피 변화 발생 가능",
             "sc": "会发生配方变化",
             "tc": "會發生配方變化"
           },
@@ -1483,16 +1483,16 @@
           "name": {
             "en": "Modify Core Crystal",
             "fr": "Modifier cristal fondamental",
-            "jp": "コアクリスタル調整",
-            "kr": "코어 크리스털 설정",
+            "ja": "コアクリスタル調整",
+            "ko": "코어 크리스털 설정",
             "sc": "调整核心水晶",
             "tc": "調整核心水晶"
           },
           "desc": {
             "en": "Unlocks Core Crystal Modification.",
             "fr": "Débloque la modification de cristal fondamental.",
-            "jp": "コアクリスタル調整が行えるようになる",
-            "kr": "코어 크리스털 설정 가능",
+            "ja": "コアクリスタル調整が行えるようになる",
+            "ko": "코어 크리스털 설정 가능",
             "sc": "可调整核心水晶",
             "tc": "可調整核心水晶"
           },
@@ -1509,8 +1509,8 @@
               "name": {
                 "en": "Polishing Powder",
                 "fr": "Poudre de polissage",
-                "jp": "研磨剤",
-                "kr": "연마제",
+                "ja": "研磨剤",
+                "ko": "연마제",
                 "sc": "研磨剂",
                 "tc": "研磨劑"
               }
@@ -1520,8 +1520,8 @@
               "name": {
                 "en": "Alchemy Fibers",
                 "fr": "Fibres d'alchimie",
-                "jp": "錬金繊維",
-                "kr": "연금 섬유",
+                "ja": "錬金繊維",
+                "ko": "연금 섬유",
                 "sc": "炼金纤维",
                 "tc": "鍊金纖維"
               }
@@ -1530,8 +1530,8 @@
           "desc": {
             "en": "Learn the Polishing Powder and Alchemy Fibers recipes.",
             "fr": "Apprendre les recettes de poudre de polissage et de fibres d'alchimie.",
-            "jp": "研磨剤と錬金繊維のレシピを習得",
-            "kr": "연마제와 연금 섬유 레시피 습득",
+            "ja": "研磨剤と錬金繊維のレシピを習得",
+            "ko": "연마제와 연금 섬유 레시피 습득",
             "sc": "学会研磨剂和炼金纤维的配方",
             "tc": "習得研磨劑與鍊金纖維的配方"
           },
@@ -1546,8 +1546,8 @@
             "name": {
               "en": "Woodcutter's Axe",
               "fr": "Hache de bûcheron",
-              "jp": "薪割り斧",
-              "kr": "장작용 도끼",
+              "ja": "薪割り斧",
+              "ko": "장작용 도끼",
               "sc": "劈柴斧",
               "tc": "劈柴斧"
             }
@@ -1555,8 +1555,8 @@
           "desc": {
             "en": "Learn the Woodcutter's Axe recipe.",
             "fr": "Apprendre la recette de la hache de bûcheron.",
-            "jp": "薪割り斧のレシピを習得",
-            "kr": "장작용 도끼 레시피 습득",
+            "ja": "薪割り斧のレシピを習得",
+            "ko": "장작용 도끼 레시피 습득",
             "sc": "习得劈柴斧的配方",
             "tc": "習得劈柴斧的配方"
           },
@@ -1571,16 +1571,16 @@
           "name": {
             "en": "Staff Rank +1",
             "fr": "Rang bâton +1",
-            "jp": "杖採取ランクアップ＋１",
-            "kr": "지팡이채집랭크 UP＋1",
+            "ja": "杖採取ランクアップ＋１",
+            "ko": "지팡이채집랭크 UP＋1",
             "sc": "手杖采集级别提升+1",
             "tc": "手杖採集級別上升+1"
           },
           "desc": {
             "en": "Increase staff gathering rank by 1.",
             "fr": "Augmenter le rang de collect. de bâton de 1.",
-            "jp": "杖採取時の採取ランクが１アップする",
-            "kr": "지팡이채집 시 채집랭크가 1 상승",
+            "ja": "杖採取時の採取ランクが１アップする",
+            "ko": "지팡이채집 시 채집랭크가 1 상승",
             "sc": "进行手杖采集时的采集级别提升1",
             "tc": "進行手杖採集時的採集級別上升1"
           },
@@ -1594,16 +1594,16 @@
           "name": {
             "en": "Staff Quality +20",
             "fr": "Qualité bâton +20",
-            "jp": "杖採取品質アップ＋２０",
-            "kr": "지팡이채집품질 UP＋20",
+            "ja": "杖採取品質アップ＋２０",
+            "ko": "지팡이채집품질 UP＋20",
             "sc": "手杖采集品质提升+20",
             "tc": "手杖採集品質上升+20"
           },
           "desc": {
             "en": "Increase the quality of items gathered with staff by +20.",
             "fr": "Augmenter la qualité des articles collectés avec le bâton de +20.",
-            "jp": "杖採取時の採取物の品質が２０増える",
-            "kr": "지팡이채집 시 채집물 품질 20 상승",
+            "ja": "杖採取時の採取物の品質が２０増える",
+            "ko": "지팡이채집 시 채집물 품질 20 상승",
             "sc": "进行手杖采集时的采集物品质增加20",
             "tc": "進行手杖採集時的採集物品質增加20"
           },
@@ -1618,16 +1618,16 @@
           "name": {
             "en": "Staff Rank +1",
             "fr": "Rang bâton +1",
-            "jp": "杖採取ランクアップ＋１",
-            "kr": "지팡이채집랭크 UP＋1",
+            "ja": "杖採取ランクアップ＋１",
+            "ko": "지팡이채집랭크 UP＋1",
             "sc": "手杖采集级别提升+1",
             "tc": "手杖採集級別上升+1"
           },
           "desc": {
             "en": "Increase staff gathering rank by 1.",
             "fr": "Augmenter le rang de collect. de bâton de 1.",
-            "jp": "杖採取時の採取ランクが１アップする",
-            "kr": "지팡이채집 시 채집랭크가 1 상승",
+            "ja": "杖採取時の採取ランクが１アップする",
+            "ko": "지팡이채집 시 채집랭크가 1 상승",
             "sc": "进行手杖采集时的采集级别提升1",
             "tc": "進行手杖採集時的採集級別上升1"
           },
@@ -1641,16 +1641,16 @@
           "name": {
             "en": "Holo-Targeting",
             "fr": "Holo-ciblage",
-            "jp": "ホロターゲティング",
-            "kr": "홀로 타기팅",
+            "ja": "ホロターゲティング",
+            "ko": "홀로 타기팅",
             "sc": "完全锁定",
             "tc": "完全鎖定"
           },
           "desc": {
             "en": "Learn the \"Holo-Targeting\" Core Drive ability.",
             "fr": "Apprendre la capacité d'impulsion fondamentale « Holo-ciblage ».",
-            "jp": "コアドライブ「ホロターゲティング」を習得",
-            "kr": "코어 드라이브 홀로 타기팅 습득",
+            "ja": "コアドライブ「ホロターゲティング」を習得",
+            "ko": "코어 드라이브 홀로 타기팅 습득",
             "sc": "习得核心驱动“完全锁定”",
             "tc": "習得核心驅動「完全鎖定」"
           },
@@ -1668,16 +1668,16 @@
           "name": {
             "en": "Darksplosion",
             "fr": "Sombrexplosion",
-            "jp": "ダークプロージョン",
-            "kr": "다크 플로전",
+            "ja": "ダークプロージョン",
+            "ko": "다크 플로전",
             "sc": "黑暗爆裂",
             "tc": "黑暗爆裂"
           },
           "desc": {
             "en": "Learn the \"Darksplosion\" Core Drive ability.",
             "fr": "Apprendre la capacité d'impulsion fondamentale « Sombrexplosion ».",
-            "jp": "コアドライブ「ダークプロージョン」を習得",
-            "kr": "코어 드라이브 다크 플로전 습득",
+            "ja": "コアドライブ「ダークプロージョン」を習得",
+            "ko": "코어 드라이브 다크 플로전 습득",
             "sc": "习得核心驱动“黑暗爆裂”",
             "tc": "習得核心驅動「黑暗爆裂」"
           },
@@ -1693,8 +1693,8 @@
             "name": {
               "en": "Philosopher's Book",
               "fr": "Livre de philosophe",
-              "jp": "賢人の宝典",
-              "kr": "현자의 보전",
+              "ja": "賢人の宝典",
+              "ko": "현자의 보전",
               "sc": "智者宝典",
               "tc": "智者寶典"
             }
@@ -1702,8 +1702,8 @@
           "desc": {
             "en": "Learn the Philosopher's Book recipe.",
             "fr": "Apprendre la recette du livre de philosophe.",
-            "jp": "賢人の宝典のレシピを習得",
-            "kr": "현자의 보전 레시피 습득",
+            "ja": "賢人の宝典のレシピを習得",
+            "ko": "현자의 보전 레시피 습득",
             "sc": "习得智者宝典的配方",
             "tc": "習得智者寶典的配方"
           },
@@ -1717,16 +1717,16 @@
           "name": {
             "en": "Rebuild Level +8",
             "fr": "Niveau reconstruction +8",
-            "jp": "リビルドレベルアップ＋８",
-            "kr": "재조합Lv UP＋8",
+            "ja": "リビルドレベルアップ＋８",
+            "ko": "재조합Lv UP＋8",
             "sc": "重组等级提升+8",
             "tc": "重組等級上升+8"
           },
           "desc": {
             "en": "Gain Rebuild Level +8.",
             "fr": "Obtenir niveau de reconstruction +8.",
-            "jp": "リビルドレベルが８アップする",
-            "kr": "재조합 레벨이 8 상승",
+            "ja": "リビルドレベルが８アップする",
+            "ko": "재조합 레벨이 8 상승",
             "sc": "重组等级提升8",
             "tc": "重組等級上升8"
           },
@@ -1741,16 +1741,16 @@
           "name": {
             "en": "Rebuild Level +8",
             "fr": "Niveau reconstruction +8",
-            "jp": "リビルドレベルアップ＋８",
-            "kr": "재조합Lv UP＋8",
+            "ja": "リビルドレベルアップ＋８",
+            "ko": "재조합Lv UP＋8",
             "sc": "重组等级提升+8",
             "tc": "重組等級上升+8"
           },
           "desc": {
             "en": "Gain Rebuild Level +8.",
             "fr": "Obtenir niveau de reconstruction +8.",
-            "jp": "リビルドレベルが８アップする",
-            "kr": "재조합 레벨이 8 상승",
+            "ja": "リビルドレベルが８アップする",
+            "ko": "재조합 레벨이 8 상승",
             "sc": "重组等级提升8",
             "tc": "重組等級上升8"
           },
@@ -1763,16 +1763,16 @@
           "name": {
             "en": "Item Duplication",
             "fr": "Duplication d'objet",
-            "jp": "アイテム複製",
-            "kr": "아이템 복제",
+            "ja": "アイテム複製",
+            "ko": "아이템 복제",
             "sc": "复制道具",
             "tc": "複製道具"
           },
           "desc": {
             "en": "Unlocks Item Duplication.",
             "fr": "Débloque la duplication d'objet.",
-            "jp": "アイテム複製が行えるようになる",
-            "kr": "아이템 복제 가능",
+            "ja": "アイテム複製が行えるようになる",
+            "ko": "아이템 복제 가능",
             "sc": "可复制道具",
             "tc": "可複製道具"
           },
@@ -1786,16 +1786,16 @@
           "name": {
             "en": "Core Drive",
             "fr": "Impulsion fondamentale",
-            "jp": "コアドライブ",
-            "kr": "코어 드라이브",
+            "ja": "コアドライブ",
+            "ko": "코어 드라이브",
             "sc": "核心驱动",
             "tc": "核心驅動"
           },
           "desc": {
             "en": "Unlocks Core Drive.",
             "fr": "Débloque l'impulsion fondamentale.",
-            "jp": "コアドライブが使えるようになる",
-            "kr": "코어 드라이브 사용 가능",
+            "ja": "コアドライブが使えるようになる",
+            "ko": "코어 드라이브 사용 가능",
             "sc": "可使用核心驱动",
             "tc": "可使用核心驅動"
           },
@@ -1810,8 +1810,8 @@
             "name": {
               "en": "Fishing Rod",
               "fr": "Canne à pêche",
-              "jp": "釣り竿",
-              "kr": "낚싯대",
+              "ja": "釣り竿",
+              "ko": "낚싯대",
               "sc": "钓竿",
               "tc": "釣竿"
             }
@@ -1819,8 +1819,8 @@
           "desc": {
             "en": "Learn the Fishing Rod recipe.",
             "fr": "Apprendre la recette de la canne à pêche.",
-            "jp": "釣り竿のレシピを習得",
-            "kr": "낚싯대 레시피 습득",
+            "ja": "釣り竿のレシピを習得",
+            "ko": "낚싯대 레시피 습득",
             "sc": "习得钓鱼竿的配方",
             "tc": "習得釣竿的配方"
           },
@@ -1835,16 +1835,16 @@
           "name": {
             "en": "Gathering Rank +1",
             "fr": "Rang collecte +1",
-            "jp": "通常採取ランクアップ＋１",
-            "kr": "통상채집랭크 UP＋1",
+            "ja": "通常採取ランクアップ＋１",
+            "ko": "통상채집랭크 UP＋1",
             "sc": "普通采集级别提升+1",
             "tc": "普通採集級別上升+1"
           },
           "desc": {
             "en": "Increase gathering rank by 1.",
             "fr": "Augmenter le rang de collect. de 1.",
-            "jp": "通常採取時の採取ランクが１アップする",
-            "kr": "통상채집 시 채집랭크가 1 상승",
+            "ja": "通常採取時の採取ランクが１アップする",
+            "ko": "통상채집 시 채집랭크가 1 상승",
             "sc": "进行普通采集时的采集级别提升1",
             "tc": "進行普通採集時的採集級別上升1"
           },
@@ -1860,8 +1860,8 @@
             "name": {
               "en": "Bug Net",
               "fr": "Filet à insectes",
-              "jp": "虫取り網",
-              "kr": "곤충채집망",
+              "ja": "虫取り網",
+              "ko": "곤충채집망",
               "sc": "捕虫网",
               "tc": "捕蟲網"
             }
@@ -1869,8 +1869,8 @@
           "desc": {
             "en": "Learn the Bug Net recipe.",
             "fr": "Apprendre la recette du filet à insectes.",
-            "jp": "虫取り網のレシピを習得",
-            "kr": "곤충채집망 레시피 습득",
+            "ja": "虫取り網のレシピを習得",
+            "ko": "곤충채집망 레시피 습득",
             "sc": "习得捕虫网的配方",
             "tc": "習得捕蟲網的配方"
           },
@@ -1884,16 +1884,16 @@
           "name": {
             "en": "Staff Quantity +1",
             "fr": "Quantité bâton +1",
-            "jp": "杖採取量アップ＋１",
-            "kr": "지팡이채집량 UP＋1",
+            "ja": "杖採取量アップ＋１",
+            "ko": "지팡이채집량 UP＋1",
             "sc": "手杖采集量提升+1",
             "tc": "手杖採集量上升+1"
           },
           "desc": {
             "en": "Increase the quantity of items gathered with staff by +1.",
             "fr": "Augmenter la qualité des articles collectés avec le bâton de +1.",
-            "jp": "杖採取時の採取物が１つ増える",
-            "kr": "지팡이채집 시 채집물이 1개 증가",
+            "ja": "杖採取時の採取物が１つ増える",
+            "ko": "지팡이채집 시 채집물이 1개 증가",
             "sc": "进行手杖采集时的采集物数量增加1个",
             "tc": "進行手杖採集時的採集物數量增加1個"
           },
@@ -1908,8 +1908,8 @@
             "name": {
               "en": "Wind Shoes",
               "fr": "Chaussures du vent",
-              "jp": "風の精の靴",
-              "kr": "바람정령의 신발",
+              "ja": "風の精の靴",
+              "ko": "바람정령의 신발",
               "sc": "风精灵之靴",
               "tc": "風精靈之靴"
             }
@@ -1917,8 +1917,8 @@
           "desc": {
             "en": "Learn the Wind Shoes recipe.",
             "fr": "Apprendre la recette des chaussures du vent.",
-            "jp": "風の精の靴のレシピを習得",
-            "kr": "바람정령의 신발 레시피 습득",
+            "ja": "風の精の靴のレシピを習得",
+            "ko": "바람정령의 신발 레시피 습득",
             "sc": "习得风精灵之靴的配方",
             "tc": "習得風精靈之靴的配方"
           },
@@ -1933,16 +1933,16 @@
           "name": {
             "en": "Gathering Quantity +1",
             "fr": "Quantité collect. +1",
-            "jp": "通常採取量アップ＋１",
-            "kr": "통상채집량 UP＋1",
+            "ja": "通常採取量アップ＋１",
+            "ko": "통상채집량 UP＋1",
             "sc": "普通采集量提升+1",
             "tc": "普通採集量上升+1"
           },
           "desc": {
             "en": "Increase the quantity of standard gathered items by 1.",
             "fr": "Augmenter la quantité des articles standards collectés de 1.",
-            "jp": "通常採取時の採取物が１つ増える",
-            "kr": "통상채집 시 채집물이 1개 증가",
+            "ja": "通常採取時の採取物が１つ増える",
+            "ko": "통상채집 시 채집물이 1개 증가",
             "sc": "进行普通采集时的采集物数量增加1个",
             "tc": "進行普通採集時的採集物數量增加1個"
           },
@@ -1960,16 +1960,16 @@
           "name": {
             "en": "Rebuild Level +15",
             "fr": "Niveau reconstruction +15",
-            "jp": "リビルドレベルアップ＋１５",
-            "kr": "재조합Lv UP＋15",
+            "ja": "リビルドレベルアップ＋１５",
+            "ko": "재조합Lv UP＋15",
             "sc": "重组等级提升+15",
             "tc": "重組等級上升+15"
           },
           "desc": {
             "en": "Gain Rebuild Level +15.",
             "fr": "Obtenir niveau de reconstruction +15.",
-            "jp": "リビルドレベルが１５アップする",
-            "kr": "재조합 레벨이 15 상승",
+            "ja": "リビルドレベルが１５アップする",
+            "ko": "재조합 레벨이 15 상승",
             "sc": "重组等级提升15",
             "tc": "重組等級上升15"
           },
@@ -1982,16 +1982,16 @@
           "name": {
             "en": "Gravity Press",
             "fr": "Pression gravitaire",
-            "jp": "グラビティプレス",
-            "kr": "그래비티 프레스",
+            "ja": "グラビティプレス",
+            "ko": "그래비티 프레스",
             "sc": "重力挤压",
             "tc": "重力擠壓"
           },
           "desc": {
             "en": "Learn the \"Gravity Press\" Core Drive ability.",
             "fr": "Apprendre la capacité d'impulsion fondamentale « Pression gravitaire ».",
-            "jp": "コアドライブ「グラビティプレス」を習得",
-            "kr": "코어 드라이브 그래비티 프레스 습득",
+            "ja": "コアドライブ「グラビティプレス」を習得",
+            "ko": "코어 드라이브 그래비티 프레스 습득",
             "sc": "习得核心驱动“重力挤压”",
             "tc": "習得核心驅動「重力擠壓」"
           },
@@ -2005,16 +2005,16 @@
           "name": {
             "en": "Quantity +1",
             "fr": "Quantité +1",
-            "jp": "投入回数アップ＋１",
-            "kr": "투입횟수 UP＋1",
+            "ja": "投入回数アップ＋１",
+            "ko": "투입횟수 UP＋1",
             "sc": "放入次数提升+1",
             "tc": "放入次數上升+1"
           },
           "desc": {
             "en": "Quantity of materials added during synthesis +1.",
             "fr": "Quantité de matériaux ajoutés pendant la synthèse +1.",
-            "jp": "調合時の投入回数が１回分増える",
-            "kr": "조합 시 투입횟수가 1회 증가",
+            "ja": "調合時の投入回数が１回分増える",
+            "ko": "조합 시 투입횟수가 1회 증가",
             "sc": "调合时的放入次数增加1次",
             "tc": "調合時的放入次數增加1次"
           },
@@ -2027,16 +2027,16 @@
           "name": {
             "en": "Evolution Link",
             "fr": "Lien d'évolution",
-            "jp": "エボルブリンク",
-            "kr": "이볼브 링크",
+            "ja": "エボルブリンク",
+            "ko": "이볼브 링크",
             "sc": "进化连结",
             "tc": "進化連結"
           },
           "desc": {
             "en": "Unlocks Evolution Link.",
             "fr": "Débloque le lien d'évolution.",
-            "jp": "エボルブリンクが行えるようになる",
-            "kr": "이볼브 링크 가능",
+            "ja": "エボルブリンクが行えるようになる",
+            "ko": "이볼브 링크 가능",
             "sc": "可执行进化连结",
             "tc": "可執行進化連結"
           },
@@ -2050,16 +2050,16 @@
           "name": {
             "en": "Essence",
             "fr": "Essence",
-            "jp": "エッセンス",
-            "kr": "에센스",
+            "ja": "エッセンス",
+            "ko": "에센스",
             "sc": "香精",
             "tc": "精華"
           },
           "desc": {
             "en": "Unlocks Essence purification.",
             "fr": "Débloque la création d'essence.",
-            "jp": "エッセンス精製が行えるようになる",
-            "kr": "에센스 정제 가능",
+            "ja": "エッセンス精製が行えるようになる",
+            "ko": "에센스 정제 가능",
             "sc": "可提炼香精",
             "tc": "可提煉精華"
           },
@@ -2073,16 +2073,16 @@
           "name": {
             "en": "Light Mist",
             "fr": "Brume légère",
-            "jp": "光のミスト",
-            "kr": "빛의 미스트",
+            "ja": "光のミスト",
+            "ko": "빛의 미스트",
             "sc": "光之雾冰晶",
             "tc": "光之輕霧"
           },
           "desc": {
             "en": "Allows to obtain Light Mist.",
             "fr": "Permet d'obtenir la brume légère.",
-            "jp": "光のミストが手に入るようになる",
-            "kr": "빛의 미스트 입수 가능",
+            "ja": "光のミストが手に入るようになる",
+            "ko": "빛의 미스트 입수 가능",
             "sc": "可获得光之雾冰晶",
             "tc": "可獲得光之輕霧"
           },
@@ -2095,16 +2095,16 @@
           "name": {
             "en": "Gathering Quantity +1",
             "fr": "Quantité collect. +1",
-            "jp": "通常採取量アップ＋１",
-            "kr": "통상채집량 UP＋1",
+            "ja": "通常採取量アップ＋１",
+            "ko": "통상채집량 UP＋1",
             "sc": "普通采集量提升+1",
             "tc": "普通採集量上升+1"
           },
           "desc": {
             "en": "Increase the quantity of standard gathered items by 1.",
             "fr": "Augmenter la quantité des articles standards collectés de 1.",
-            "jp": "通常採取時の採取物が１つ増える",
-            "kr": "통상채집 시 채집물이 1개 증가",
+            "ja": "通常採取時の採取物が１つ増える",
+            "ko": "통상채집 시 채집물이 1개 증가",
             "sc": "进行普通采集时的采集物数量增加1个",
             "tc": "進行普通採集時的採集物數量增加1個"
           },
@@ -2118,16 +2118,16 @@
           "name": {
             "en": "Eternal Loop",
             "fr": "Boucle éternelle",
-            "jp": "エターナルループ",
-            "kr": "이터널 루프",
+            "ja": "エターナルループ",
+            "ko": "이터널 루프",
             "sc": "永世轮回",
             "tc": "永世輪迴"
           },
           "desc": {
             "en": "Learn the \"Eternal Loop\" Core Drive ability.",
             "fr": "Apprendre la capacité d'impulsion fondamentale « Boucle éternelle ».",
-            "jp": "コアドライブ「エターナルループ」を習得",
-            "kr": "코어 드라이브 이터널 루프 습득",
+            "ja": "コアドライブ「エターナルループ」を習得",
+            "ko": "코어 드라이브 이터널 루프 습득",
             "sc": "习得核心驱动“永世轮回”",
             "tc": "習得核心驅動「永世輪迴」"
           },
@@ -2140,16 +2140,16 @@
           "name": {
             "en": "Gathering Quality +20",
             "fr": "Qualité collect. +20",
-            "jp": "通常採取品質アップ＋２０",
-            "kr": "통상채집품질 UP＋20",
+            "ja": "通常採取品質アップ＋２０",
+            "ko": "통상채집품질 UP＋20",
             "sc": "普通采集品质提升+20",
             "tc": "普通採集品質上升+20"
           },
           "desc": {
             "en": "Increase the quality of standard gathered items by +20.",
             "fr": "Augmenter la qualité des articles standards collectés de +20.",
-            "jp": "通常採取時の採取物の品質が２０増える",
-            "kr": "통상채집 시 채집물 품질 20 상승",
+            "ja": "通常採取時の採取物の品質が２０増える",
+            "ko": "통상채집 시 채집물 품질 20 상승",
             "sc": "进行普通采集时的采集物品质增加20",
             "tc": "進行普通採集時的採集物品質增加20"
           },
@@ -2163,16 +2163,16 @@
           "name": {
             "en": "Gathering Quantity +1",
             "fr": "Quantité collect. +1",
-            "jp": "通常採取量アップ＋１",
-            "kr": "통상채집량 UP＋1",
+            "ja": "通常採取量アップ＋１",
+            "ko": "통상채집량 UP＋1",
             "sc": "普通采集量提升+1",
             "tc": "普通採集量上升+1"
           },
           "desc": {
             "en": "Increase the quantity of standard gathered items by 1.",
             "fr": "Augmenter la quantité des articles standards collectés de 1.",
-            "jp": "通常採取時の採取物が１つ増える",
-            "kr": "통상채집 시 채집물이 1개 증가",
+            "ja": "通常採取時の採取物が１つ増える",
+            "ko": "통상채집 시 채집물이 1개 증가",
             "sc": "进行普通采集时的采集物数量增加1个",
             "tc": "進行普通採集時的採集物數量增加1個"
           },
@@ -2186,16 +2186,16 @@
           "name": {
             "en": "Gathering Rank +1",
             "fr": "Rang collecte +1",
-            "jp": "通常採取ランクアップ＋１",
-            "kr": "통상채집랭크 UP＋1",
+            "ja": "通常採取ランクアップ＋１",
+            "ko": "통상채집랭크 UP＋1",
             "sc": "普通采集级别提升+1",
             "tc": "普通採集級別上升+1"
           },
           "desc": {
             "en": "Increase gathering rank by 1.",
             "fr": "Augmenter le rang de collect. de 1.",
-            "jp": "通常採取時の採取ランクが１アップする",
-            "kr": "통상채집 시 채집랭크가 1 상승",
+            "ja": "通常採取時の採取ランクが１アップする",
+            "ko": "통상채집 시 채집랭크가 1 상승",
             "sc": "进行普通采集时的采集级别提升1",
             "tc": "進行普通採集時的採集級別上升1"
           },
@@ -2209,16 +2209,16 @@
           "name": {
             "en": "Gathering Quality +30",
             "fr": "Qualité collect. +30",
-            "jp": "通常採取品質アップ＋３０",
-            "kr": "통상채집품질 UP＋30",
+            "ja": "通常採取品質アップ＋３０",
+            "ko": "통상채집품질 UP＋30",
             "sc": "普通采集品质提升+30",
             "tc": "普通採集品質上升+30"
           },
           "desc": {
             "en": "Increase the quality of standard gathered items by +30.",
             "fr": "Augmenter la qualité des articles standards collectés de +30.",
-            "jp": "通常採取時の採取物の品質が３０増える",
-            "kr": "통상채집 시 채집물 품질 30 상승",
+            "ja": "通常採取時の採取物の品質が３０増える",
+            "ko": "통상채집 시 채집물 품질 30 상승",
             "sc": "进行普通采集时的采集物品质增加30",
             "tc": "進行普通採集時的採集物品質增加30"
           },

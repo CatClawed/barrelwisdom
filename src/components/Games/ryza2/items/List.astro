@@ -1,0 +1,100 @@
+---
+import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
+import ItemList from '@components/Games/_common/List/ItemList.astro';
+import ItemAttributeList from './ItemAttributeList.astro';
+import { getCollection } from 'astro:content';
+import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+import { category_translation } from '@app/localization/translations/common-strings';
+import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
+import type { CollectionKey } from 'astro:content';
+import Badge from '@components/Games/_common/Badge.astro';
+import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
+import { element_map } from '@app/components/Games/ryza2/ryza2_constants';
+
+const { items, lang, title, game, section } = Astro.props;
+items.sort((a, b) => Number(a.id) - Number(b.id));
+const [categoriesEntry] = await getCollection(`${game}_categories` as CollectionKey);
+const categories = categoriesEntry?.data ?? [];
+
+const categoryOptions = categories.map((cat) => ({
+  id: cat.id,
+  label: cat.name[lang],
+  icon: `/spritesheets/${game}.svg?v=1#${cat.icon}`,
+}));
+---
+<PaneListWrapper title={title} section={section} game={game} lang={lang}>
+  <div class="filters" slot="filters">
+    <TextFilter gridSize={8} lang={lang} />
+    <Dropdown
+      options={categoryOptions}
+      name="category"
+      placeholder={category_translation[lang]}
+      lang={lang}
+    />
+    <FilterButton
+      svg={`${game}.svg?v=1`}
+      extraClass="elements2"
+      name="elements"
+      list={[
+        { filterKey: 'fire', icon: 'fire', activeColor: element_map.fire },
+        { filterKey: 'ice', icon: 'ice', activeColor: element_map.ice },
+        { filterKey: 'bolt', icon: 'bolt', activeColor: element_map.bolt },
+        { filterKey: 'air', icon: 'air', activeColor: element_map.air },
+      ]}
+    />
+  </div>
+  {
+    items.map((i, index) => (
+      <ItemList
+        item={i}
+        img={`/games/${game}/items/${i.id}.webp`}
+        index={index}
+        section={section}
+        lang={lang}
+        game={game}
+        data-id={i.id}
+        data-search={i.name[lang]}
+        data-category={i.categories?.map((c) => c.id).join(',')}
+        data-elements={[
+          i.fire && 'fire',
+          i.ice && 'ice',
+          i.bolt && 'bolt',
+          i.air && 'air',
+        ].filter(Boolean).join(',')}
+      >
+        {i.isDLC && !i.isDX && (
+          <Badge slot="title-matter" text="DLC" />
+        )}
+        {i.isDX && (
+          <Badge slot="title-matter" text="DX" />
+        )}
+        <ItemAttributeList
+          cats={i.categories}
+          elemValue={i.elemValue}
+          game={game}
+          lang={lang}
+          fire={i.fire}
+          ice={i.ice}
+          bolt={i.bolt}
+          air={i.air} />
+      </ItemList>
+    ))
+  }
+</PaneListWrapper>
+<script>
+  import { initListFilters } from '@app/utils/filter-controller';
+  import { initPaneController } from '@app/utils/detail-pane-controller';
+  initListFilters({
+    filters: [
+      { type: 'select', key: 'category', elementId: 'category' },
+      {
+        type: 'buttons',
+        key: 'elements',
+        groupName: 'elements',
+        mode: 'all',
+        excludeFullMatch: false,
+      },
+    ],
+  });
+  initPaneController({ withMap: true });
+</script>

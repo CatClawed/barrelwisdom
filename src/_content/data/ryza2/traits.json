@@ -5,16 +5,16 @@
     "name": {
       "en": "Quality",
       "fr": "Qualité",
-      "jp": "品質上昇",
-      "kr": "품질상승",
+      "ja": "品質上昇",
+      "ko": "품질상승",
       "sc": "品质提升",
       "tc": "品質上升"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 15] Gain up to 15% additional Quality.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 15] Obtenez jusqu'à 15 % de qualité supplémentaire.",
-      "jp": "【特性レベルで強化：最大レベル１５】 特性引継ぎ時に選択するとアイテムの品質を最大で１５％増加する",
-      "kr": "【특성레벨로 강화：최대레벨15】 특성인계 시에 선택하면 아이템의 품질이 최대 15% 증가",
+      "ja": "【特性レベルで強化：最大レベル１５】 特性引継ぎ時に選択するとアイテムの品質を最大で１５％増加する",
+      "ko": "【특성레벨로 강화：최대레벨15】 특성인계 시에 선택하면 아이템의 품질이 최대 15% 증가",
       "sc": "【随特性等级提升而增强：最高等级15】 在继承特性时选择， 可使道具品质最多提升15%",
       "tc": "【用特性等級強化：最高等級15】 選擇此特性繼承時，該道具的品質最多可 增加15%"
     },
@@ -39,16 +39,16 @@
     "name": {
       "en": "Quality+",
       "fr": "Qualité+",
-      "jp": "品質上昇＋",
-      "kr": "품질상승＋",
+      "ja": "品質上昇＋",
+      "ko": "품질상승＋",
       "sc": "品质提升+",
       "tc": "品質上升+"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 30] Gain up to 30% additional Quality.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 30] Obtenez jusqu'à 30 % de qualité supplémentaire.",
-      "jp": "【特性レベルで強化：最大レベル３０】 特性引継ぎ時に選択するとアイテムの品質を最大で３０％増加する",
-      "kr": "【특성레벨로 강화：최대레벨30】 특성인계 시에 선택하면 아이템의 품질이 최대 30% 증가",
+      "ja": "【特性レベルで強化：最大レベル３０】 特性引継ぎ時に選択するとアイテムの品質を最大で３０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 특성인계 시에 선택하면 아이템의 품질이 최대 30% 증가",
       "sc": "【随特性等级提升而增强：最高等级30】 在继承特性时选择， 可使道具品质最多提升30%",
       "tc": "【用特性等級強化：最高等級30】 選擇此特性繼承時，該道具的品質最多可 增加30%"
     },
@@ -73,16 +73,16 @@
     "name": {
       "en": "Quality++",
       "fr": "Qualité++",
-      "jp": "品質上昇＋＋",
-      "kr": "품질상승＋＋",
+      "ja": "品質上昇＋＋",
+      "ko": "품질상승＋＋",
       "sc": "品质提升++",
       "tc": "品質上升++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 50] Gain up to 50% additional Quality.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 50] Obtenez jusqu'à 50 % de qualité supplémentaire.",
-      "jp": "【特性レベルで強化：最大レベル５０】 特性引継ぎ時に選択するとアイテムの品質を最大で５０％増加する",
-      "kr": "【특성레벨로 강화：최대레벨50】 특성인계 시에 선택하면 아이템의 품질이 최대 50% 증가",
+      "ja": "【特性レベルで強化：最大レベル５０】 特性引継ぎ時に選択するとアイテムの品質を最大で５０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨50】 특성인계 시에 선택하면 아이템의 품질이 최대 50% 증가",
       "sc": "【随特性等级提升而增强：最高等级50】 在继承特性时选择， 可使道具品质最多提升50%",
       "tc": "【用特性等級強化：最高等級50】 選擇此特性繼承時，該道具的品質最多可 增加50%"
     },
@@ -107,16 +107,16 @@
     "name": {
       "en": "High Quality",
       "fr": "Haute qualité",
-      "jp": "高品質",
-      "kr": "고품질",
+      "ja": "高品質",
+      "ko": "고품질",
       "sc": "高品质",
       "tc": "高品質"
     },
     "desc": {
       "en": "Gain up to 10% additional Quality when transferred.",
       "fr": "Obtenez jusqu'à 10 % de qualité supplémentaire lorsque transféré.",
-      "jp": "特性引継ぎ時に選択するとアイテムの品質を１０％上昇させる",
-      "kr": "특성인계 시에 선택하면 아이템의 품질이 10% 상승",
+      "ja": "特性引継ぎ時に選択するとアイテムの品質を１０％上昇させる",
+      "ko": "특성인계 시에 선택하면 아이템의 품질이 10% 상승",
       "sc": "在继承特性时选择，可使道具品质提升10%",
       "tc": "選擇此特性繼承時，該道具的品質最多可 增加10%"
     },
@@ -140,16 +140,16 @@
     "name": {
       "en": "Best Quality",
       "fr": "Meilleure qualité",
-      "jp": "最高品質",
-      "kr": "최고품질",
+      "ja": "最高品質",
+      "ko": "최고품질",
       "sc": "最高品质",
       "tc": "最高品質"
     },
     "desc": {
       "en": "Gain up to 25% additional Quality when transferred.",
       "fr": "Obtenez jusqu'à 25 % de qualité supplémentaire lorsque transféré.",
-      "jp": "特性引継ぎ時に選択するとアイテムの品質を２５％上昇させる",
-      "kr": "특성인계 시에 선택하면 아이템의 품질이 25% 상승",
+      "ja": "特性引継ぎ時に選択するとアイテムの品質を２５％上昇させる",
+      "ko": "특성인계 시에 선택하면 아이템의 품질이 25% 상승",
       "sc": "在继承特性时选择，可使道具品质提升25%",
       "tc": "選擇此特性繼承時，該道具的品質最多可 增加25%"
     },
@@ -173,16 +173,16 @@
     "name": {
       "en": "Expensive",
       "fr": "Cher",
-      "jp": "高値",
-      "kr": "고가",
+      "ja": "高値",
+      "ko": "고가",
       "sc": "高价",
       "tc": "高價"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max Lv.15] Earn up to 30% extra when selling at a store, plus a guaranteed 5 extra Cole.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : Niv. max 15]  Gagnez jusqu'à 30 % de plus en vendant en boutique, avec 5 Cole de plus garantis.",
-      "jp": "【特性レベルで強化：最大レベル１５】 お店への売却価格が最大で３０％増加し、 さらに５コール上乗せする",
-      "kr": "【특성레벨로 강화：최대레벨15】 상점에 매각 시 가격이 최대 30% 증가. 추가로 5콜 상승",
+      "ja": "【特性レベルで強化：最大レベル１５】 お店への売却価格が最大で３０％増加し、 さらに５コール上乗せする",
+      "ko": "【특성레벨로 강화：최대레벨15】 상점에 매각 시 가격이 최대 30% 증가. 추가로 5콜 상승",
       "sc": "【特性等级强化：最高等级15】 给店铺的出售价格最多增加30%， 另外增加5克尔。",
       "tc": "【特性等級強化：最高等級15】 給店鋪的出售價格最多增加30%， 另外增加5克隆"
     },
@@ -210,16 +210,16 @@
     "name": {
       "en": "Expensive+",
       "fr": "Cher+",
-      "jp": "高値＋",
-      "kr": "고가＋",
+      "ja": "高値＋",
+      "ko": "고가＋",
       "sc": "高价+",
       "tc": "高價+"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max Lv.30] Earn up to 60% extra when selling at a store, plus a guaranteed 10 extra Cole.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : Niv. max 30]  Gagnez jusqu'à 60 % de plus en vendant en boutique, avec 10 Cole de plus garantis.",
-      "jp": "【特性レベルで強化：最大レベル３０】 お店への売却価格が最大で６０％増加し、 さらに１０コール上乗せする",
-      "kr": "【특성레벨로 강화：최대레벨30】 상점에 매각 시 가격이 최대 60% 증가. 추가로 10콜 상승",
+      "ja": "【特性レベルで強化：最大レベル３０】 お店への売却価格が最大で６０％増加し、 さらに１０コール上乗せする",
+      "ko": "【특성레벨로 강화：최대레벨30】 상점에 매각 시 가격이 최대 60% 증가. 추가로 10콜 상승",
       "sc": "【特性等级强化：最高等级30】 给店铺的出售价格最多增加60%， 另外增加10克尔。",
       "tc": "【特性等級強化：最高等級30】 給店鋪的出售價格最多增加60%， 另外增加10克隆 "
     },
@@ -247,16 +247,16 @@
     "name": {
       "en": "Expensive++",
       "fr": "Cher++",
-      "jp": "高値＋＋",
-      "kr": "고가＋＋",
+      "ja": "高値＋＋",
+      "ko": "고가＋＋",
       "sc": "高价++",
       "tc": "高價++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max Lv.50] Earn up to 100% extra when selling at a store, plus a guaranteed 15 extra Cole.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : Niv. max 50]  Gagnez jusqu'à 100 % de plus en vendant en boutique, avec 15 Cole de plus garantis.",
-      "jp": "【特性レベルで強化：最大レベル５０】 お店への売却価格が最大で１００％増加し、さらに１５コール上乗せする",
-      "kr": "【특성레벨로 강화：최대레벨50】 상점에 매각 시 가격이 최대 100% 증가. 추가로 15콜 상승",
+      "ja": "【特性レベルで強化：最大レベル５０】 お店への売却価格が最大で１００％増加し、さらに１５コール上乗せする",
+      "ko": "【특성레벨로 강화：최대레벨50】 상점에 매각 시 가격이 최대 100% 증가. 추가로 15콜 상승",
       "sc": "【特性等级强化：最高等级50】 给店铺的出售价格最多增加100%， 另外增加15克尔。",
       "tc": "【特性等級強化：最高等級50】 給店鋪的出售價格最多增加100%， 另外增加15克隆"
     },
@@ -284,16 +284,16 @@
     "name": {
       "en": "Finest",
       "fr": "Le meilleur",
-      "jp": "高級品",
-      "kr": "고급품",
+      "ja": "高級品",
+      "ko": "고급품",
       "sc": "高级品",
       "tc": "高級品"
     },
     "desc": {
       "en": "Earn up to 25% extra when selling at a store, plus a guaranteed 10 extra Cole.",
       "fr": "Gagnez jusqu'à 25 % de plus en vendant en boutique, avec 10 Cole de plus garantis.",
-      "jp": "お店への売却価格が２５％増加し、 さらに１０コール上乗せする",
-      "kr": "상점에 매각 시 가격이 25% 증가. 추가로 10콜 상승",
+      "ja": "お店への売却価格が２５％増加し、 さらに１０コール上乗せする",
+      "ko": "상점에 매각 시 가격이 25% 증가. 추가로 10콜 상승",
       "sc": "给店铺的出售价格增加25%， 另外增加10克尔。",
       "tc": "給店鋪的出售價格增加25%， 另外增加10克隆"
     },
@@ -320,16 +320,16 @@
     "name": {
       "en": "Rarest",
       "fr": "Le plus rare",
-      "jp": "希少な一品",
-      "kr": "희소품",
+      "ja": "希少な一品",
+      "ko": "희소품",
       "sc": "稀有逸品",
       "tc": "稀少的逸品"
     },
     "desc": {
       "en": "Earn up to 50% extra when selling at a store, plus a guaranteed 20 extra Cole.",
       "fr": "Gagnez jusqu'à 50 % de plus en vendant en boutique, avec 20 Cole de plus garantis.",
-      "jp": "お店への売却価格が５０％増加し、 さらに２０コール上乗せする",
-      "kr": "상점에 매각 시 가격이 50% 증가. 추가로 20콜 상승",
+      "ja": "お店への売却価格が５０％増加し、 さらに２０コール上乗せする",
+      "ko": "상점에 매각 시 가격이 50% 증가. 추가로 20콜 상승",
       "sc": "给店铺的出售价格增加50%， 另外增加20克尔。",
       "tc": "給店鋪的出售價格增加50%， 另外增加20克隆"
     },
@@ -356,16 +356,16 @@
     "name": {
       "en": "Destructive",
       "fr": "Destructeur",
-      "jp": "破壊力上昇",
-      "kr": "파괴력상승",
+      "ja": "破壊力上昇",
+      "ko": "파괴력상승",
       "sc": "破坏力提升",
       "tc": "破壞力上升"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 15] Increases item effects by up to 15%.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 15] Augmente les effets d'objet jusqu'à 15 %.",
-      "jp": "【特性レベルで強化：最大レベル１５】 アイテムの威力が最大で１５％増加する",
-      "kr": "【특성레벨로 강화：최대레벨15】 아이템 위력이 최대 15% 증가",
+      "ja": "【特性レベルで強化：最大レベル１５】 アイテムの威力が最大で１５％増加する",
+      "ko": "【특성레벨로 강화：최대레벨15】 아이템 위력이 최대 15% 증가",
       "sc": "【随特性等级提升而增强：最高等级15】 道具威力最多增加15%",
       "tc": "【用特性等級強化：最高等級15】 道具的威力最多可增加15%"
     },
@@ -385,16 +385,16 @@
     "name": {
       "en": "Destructive+",
       "fr": "Destructeur+",
-      "jp": "破壊力上昇＋",
-      "kr": "파괴력상승＋",
+      "ja": "破壊力上昇＋",
+      "ko": "파괴력상승＋",
       "sc": "破坏力提升+",
       "tc": "破壞力上升+"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 30] Increases item effects by up to 30%.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 30] Augmente les effets d'objet jusqu'à 30 %.",
-      "jp": "【特性レベルで強化：最大レベル３０】 アイテムの威力が最大で３０％増加する",
-      "kr": "【특성레벨로 강화：최대레벨30】 아이템 위력이 최대 30% 증가",
+      "ja": "【特性レベルで強化：最大レベル３０】 アイテムの威力が最大で３０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 아이템 위력이 최대 30% 증가",
       "sc": "【随特性等级提升而增强：最高等级30】 道具威力最多增加30%",
       "tc": "【用特性等級強化：最高等級30】 道具的威力最多可增加30%"
     },
@@ -414,16 +414,16 @@
     "name": {
       "en": "Destructive++",
       "fr": "Destructeur++",
-      "jp": "破壊力上昇＋＋",
-      "kr": "파괴력상승＋＋",
+      "ja": "破壊力上昇＋＋",
+      "ko": "파괴력상승＋＋",
       "sc": "破坏力提升++",
       "tc": "破壞力上升++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 50] Increases item effects by up to 50%.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 50] Augmente les effets d'objet de jusqu'à 50 %.",
-      "jp": "【特性レベルで強化：最大レベル５０】 アイテムの威力が最大で５０％増加する",
-      "kr": "【특성레벨로 강화：최대레벨50】 아이템 위력이 최대 50% 증가",
+      "ja": "【特性レベルで強化：最大レベル５０】 アイテムの威力が最大で５０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨50】 아이템 위력이 최대 50% 증가",
       "sc": "【随特性等级提升而增强：最高等级50】 道具威力最多增加50%",
       "tc": "【用特性等級強化：最高等級50】 道具的威力最多可增加50%"
     },
@@ -443,16 +443,16 @@
     "name": {
       "en": "Rather Devastating",
       "fr": "Assez dévastateur",
-      "jp": "大きな破壊力",
-      "kr": "큰 파괴력",
+      "ja": "大きな破壊力",
+      "ko": "큰 파괴력",
       "sc": "强大的破坏力",
       "tc": "強大的破壞力"
     },
     "desc": {
       "en": "Increases item effects by 10%.",
       "fr": "Augmente les effets d'objet de 10 %.",
-      "jp": "アイテムの威力が１０％増加する",
-      "kr": "아이템 위력이 10% 증가",
+      "ja": "アイテムの威力が１０％増加する",
+      "ko": "아이템 위력이 10% 증가",
       "sc": "道具的威力增加10%",
       "tc": "道具威力增加10%"
     },
@@ -471,16 +471,16 @@
     "name": {
       "en": "Very Devastating",
       "fr": "Très dévastateur",
-      "jp": "強力な破壊力",
-      "kr": "강력한 파괴력",
+      "ja": "強力な破壊力",
+      "ko": "강력한 파괴력",
       "sc": "强烈的破坏力",
       "tc": "強烈的破壞力"
     },
     "desc": {
       "en": "Increases item effects by 20%.",
       "fr": "Augmente les effets d'objet de 20 %.",
-      "jp": "アイテムの威力が２０％増加する",
-      "kr": "아이템 위력이 20% 증가",
+      "ja": "アイテムの威力が２０％増加する",
+      "ko": "아이템 위력이 20% 증가",
       "sc": "道具的威力增加20%",
       "tc": "道具威力增加20%"
     },
@@ -499,16 +499,16 @@
     "name": {
       "en": "Extremely Devastating",
       "fr": "Extrêmement dévastateur",
-      "jp": "猛烈な破壊力",
-      "kr": "맹렬한 파괴력",
+      "ja": "猛烈な破壊力",
+      "ko": "맹렬한 파괴력",
       "sc": "猛烈的破坏力",
       "tc": "猛烈的破壞力"
     },
     "desc": {
       "en": "Increases item effects by 30%.",
       "fr": "Augmente les effets d'objet de 30 %.",
-      "jp": "アイテムの威力が３０％増加する",
-      "kr": "아이템 위력이 30% 증가",
+      "ja": "アイテムの威力が３０％増加する",
+      "ko": "아이템 위력이 30% 증가",
       "sc": "道具的威力增加30%",
       "tc": "道具威力增加30%"
     },
@@ -527,16 +527,16 @@
     "name": {
       "en": "Healing",
       "fr": "Guérisseur",
-      "jp": "回復力上昇",
-      "kr": "회복력상승",
+      "ja": "回復力上昇",
+      "ko": "회복력상승",
       "sc": "恢复力提升",
       "tc": "回復力上升"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 15] Increases item heal amount by up to 15%.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 15] Augmente la quantité de guérison de l'objet jusqu'à 15 %.",
-      "jp": "【特性レベルで強化：最大レベル１５】 アイテムの回復力が最大で１５％増加する",
-      "kr": "【특성레벨로 강화：최대레벨15】 아이템의 회복력이 최대 15% 증가",
+      "ja": "【特性レベルで強化：最大レベル１５】 アイテムの回復力が最大で１５％増加する",
+      "ko": "【특성레벨로 강화：최대레벨15】 아이템의 회복력이 최대 15% 증가",
       "sc": "【随特性等级提升而增强：最高等级15】 道具恢复能力最多增加15%",
       "tc": "【用特性等級強化：最高等級15】 道具的回復力最多可增加15%"
     },
@@ -556,16 +556,16 @@
     "name": {
       "en": "Healing+",
       "fr": "Guérisseur+",
-      "jp": "回復力上昇＋",
-      "kr": "회복력상승＋",
+      "ja": "回復力上昇＋",
+      "ko": "회복력상승＋",
       "sc": "恢复力提升+",
       "tc": "回復力上升+"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 30] Increases item heal amount by up to 30%.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 30] Augmente la quantité de guérison de l'objet jusqu'à 30 %.",
-      "jp": "【特性レベルで強化：最大レベル３０】 アイテムの回復力が最大で３０％増加する",
-      "kr": "【특성레벨로 강화：최대레벨30】 아이템의 회복력이 최대 30% 증가",
+      "ja": "【特性レベルで強化：最大レベル３０】 アイテムの回復力が最大で３０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 아이템의 회복력이 최대 30% 증가",
       "sc": "【随特性等级提升而增强：最高等级30】 道具恢复能力最多增加30%",
       "tc": "【用特性等級強化：最高等級30】 道具的回復力最多可增加30%"
     },
@@ -585,16 +585,16 @@
     "name": {
       "en": "Healing++",
       "fr": "Guérisseur++",
-      "jp": "回復力上昇＋＋",
-      "kr": "회복력상승＋＋",
+      "ja": "回復力上昇＋＋",
+      "ko": "회복력상승＋＋",
       "sc": "恢复力提升++",
       "tc": "回復力上升++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 50] Increases item heal amount by up to 50%.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 50] Augmente la quantité de guérison de l'objet jusqu'à 50 %.",
-      "jp": "【特性レベルで強化：最大レベル５０】 アイテムの回復力が最大で５０％増加する",
-      "kr": "【특성레벨로 강화：최대레벨50】 아이템의 회복력이 최대 50% 증가",
+      "ja": "【特性レベルで強化：最大レベル５０】 アイテムの回復力が最大で５０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨50】 아이템의 회복력이 최대 50% 증가",
       "sc": "【随特性等级提升而增强：最高等级50】 道具恢复能力最多增加50%",
       "tc": "【用特性等級強化：最高等級50】 道具的回復力最多可增加50%"
     },
@@ -614,16 +614,16 @@
     "name": {
       "en": "Ample Healing",
       "fr": "Guérison généreuse",
-      "jp": "大きな回復量",
-      "kr": "큰 회복량",
+      "ja": "大きな回復量",
+      "ko": "큰 회복량",
       "sc": "强大的恢复量",
       "tc": "強大的回復量"
     },
     "desc": {
       "en": "Increases item heal amount by 10%.",
       "fr": "Augmente la guérison d'objet de 10 %.",
-      "jp": "アイテムの回復力が１０％増加する",
-      "kr": "아이템의 회복력이 10% 증가",
+      "ja": "アイテムの回復力が１０％増加する",
+      "ko": "아이템의 회복력이 10% 증가",
       "sc": "道具恢复能力增加10%",
       "tc": "道具的回復力增加10%"
     },
@@ -642,16 +642,16 @@
     "name": {
       "en": "Terrific Healing",
       "fr": "Guérison formidable",
-      "jp": "強力な回復量",
-      "kr": "강력한 회복량",
+      "ja": "強力な回復量",
+      "ko": "강력한 회복량",
       "sc": "强烈的恢复量",
       "tc": "強烈的回復量"
     },
     "desc": {
       "en": "Increases item heal amount by 20%.",
       "fr": "Augmente la guérison d'objet de 20 %.",
-      "jp": "アイテムの回復力が２０％増加する",
-      "kr": "아이템의 회복력이 20% 증가",
+      "ja": "アイテムの回復力が２０％増加する",
+      "ko": "아이템의 회복력이 20% 증가",
       "sc": "道具恢复能力增加20%",
       "tc": "道具的回復力增加20%"
     },
@@ -670,16 +670,16 @@
     "name": {
       "en": "Tremendous Healing",
       "fr": "Guérison énorme",
-      "jp": "猛烈な回復量",
-      "kr": "맹렬한 회복량",
+      "ja": "猛烈な回復量",
+      "ko": "맹렬한 회복량",
       "sc": "猛烈的恢复量",
       "tc": "猛烈的回復量"
     },
     "desc": {
       "en": "Increases item heal amount by 30%.",
       "fr": "Augmente la guérison d'objet de 30 %.",
-      "jp": "アイテムの回復力が３０％増加する",
-      "kr": "아이템의 회복력이 30% 증가",
+      "ja": "アイテムの回復力が３０％増加する",
+      "ko": "아이템의 회복력이 30% 증가",
       "sc": "道具恢复能力增加30%",
       "tc": "道具的回復力增加30%"
     },
@@ -698,16 +698,16 @@
     "name": {
       "en": "Critical",
       "fr": "Critique",
-      "jp": "クリティカル",
-      "kr": "크리티컬",
+      "ja": "クリティカル",
+      "ko": "크리티컬",
       "sc": "重击",
       "tc": "重擊"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 30] Increases item critical rate by up to 30%.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 30] Augmente le taux critique d'objet jusqu'à 30 %.",
-      "jp": "【特性レベルで強化：最大レベル３０】 アイテムの使用時にクリティカルになる確率が最大で３０％増加する",
-      "kr": "【특성레벨로 강화：최대레벨30】 아이템 사용 시 크리티컬이 될 확률 최대 30% 증가",
+      "ja": "【特性レベルで強化：最大レベル３０】 アイテムの使用時にクリティカルになる確率が最大で３０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 아이템 사용 시 크리티컬이 될 확률 최대 30% 증가",
       "sc": "【随特性等级提升而增强：最高等级30】 使用道具时，重击率最多提升30%",
       "tc": "【用特性等級強化：最高等級30】 道具使用時發生重擊的機率最多可增加30%"
     },
@@ -729,16 +729,16 @@
     "name": {
       "en": "Critical+",
       "fr": "Critique+",
-      "jp": "クリティカル＋",
-      "kr": "크리티컬＋",
+      "ja": "クリティカル＋",
+      "ko": "크리티컬＋",
       "sc": "重击+",
       "tc": "重擊+"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 60] Increases item critical rate by up to 60%.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 60] Augmente le taux critique d'objet jusqu'à 60 %.",
-      "jp": "【特性レベルで強化：最大レベル６０】 アイテムの使用時にクリティカルになる確率が最大で６０％増加する",
-      "kr": "【특성레벨로 강화：최대레벨60】 아이템 사용 시 크리티컬이 될 확률 최대 60% 증가",
+      "ja": "【特性レベルで強化：最大レベル６０】 アイテムの使用時にクリティカルになる確率が最大で６０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨60】 아이템 사용 시 크리티컬이 될 확률 최대 60% 증가",
       "sc": "【随特性等级提升而增强：最高等级60】 使用道具时，重击率最多提升60%",
       "tc": "【用特性等級強化：最高等級60】 道具使用時發生重擊的機率最多可增加60%"
     },
@@ -760,16 +760,16 @@
     "name": {
       "en": "Critical++",
       "fr": "Critique++",
-      "jp": "クリティカル＋＋",
-      "kr": "크리티컬＋＋",
+      "ja": "クリティカル＋＋",
+      "ko": "크리티컬＋＋",
       "sc": "重击++",
       "tc": "重擊++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 99] Increases item critical rate by up to 100%.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 99] Augmente le taux critique d'objet jusqu'à 100 %.",
-      "jp": "【特性レベルで強化：最大レベル９９】 アイテムの使用時にクリティカルになる確率が最大で１００％増加する",
-      "kr": "【특성레벨로 강화：최대레벨99】 아이템 사용 시 크리티컬이 될 확률 최대 100% 증가",
+      "ja": "【特性レベルで強化：最大レベル９９】 アイテムの使用時にクリティカルになる確率が最大で１００％増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 아이템 사용 시 크리티컬이 될 확률 최대 100% 증가",
       "sc": "【随特性等级提升而增强：最高等级99】 使用道具时，重击率最多提升100%",
       "tc": "【用特性等級強化：最高等級99】 道具使用時發生重擊的機率最多可增加100%"
     },
@@ -791,16 +791,16 @@
     "name": {
       "en": "Critical Finish",
       "fr": "Finition critique",
-      "jp": "会心の出来",
-      "kr": "회심의 완성",
+      "ja": "会心の出来",
+      "ko": "회심의 완성",
       "sc": "重击成品",
       "tc": "重擊成果"
     },
     "desc": {
       "en": "Increases item critical rate by 25%.",
       "fr": "Augmente le taux critique d'objet de 25 %.",
-      "jp": "アイテムの使用時にクリティカルになる確率が２５％増加する",
-      "kr": "아이템 사용 시 크리티컬이 될 확률 25% 증가",
+      "ja": "アイテムの使用時にクリティカルになる確率が２５％増加する",
+      "ko": "아이템 사용 시 크리티컬이 될 확률 25% 증가",
       "sc": "使用道具时，重击率提升25%",
       "tc": "道具使用時發生重擊的機率增加25%"
     },
@@ -821,16 +821,16 @@
     "name": {
       "en": "Half Critical",
       "fr": "Semi critique",
-      "jp": "半分クリティカル",
-      "kr": "절반 크리티컬",
+      "ja": "半分クリティカル",
+      "ko": "절반 크리티컬",
       "sc": "一半重击",
       "tc": "半分重擊"
     },
     "desc": {
       "en": "Increases item critical rate by 50%.",
       "fr": "Augmente le taux critique d'objet de 50 %.",
-      "jp": "アイテムの使用時にクリティカルになる確率が５０％増加する",
-      "kr": "아이템 사용 시 크리티컬이 될 확률 50% 증가",
+      "ja": "アイテムの使用時にクリティカルになる確率が５０％増加する",
+      "ko": "아이템 사용 시 크리티컬이 될 확률 50% 증가",
       "sc": "使用道具时，重击率提升50%",
       "tc": "道具使用時發生重擊的機率增加50%"
     },
@@ -851,16 +851,16 @@
     "name": {
       "en": "Strong Blessing",
       "fr": "Forte bénédiction",
-      "jp": "力の祝福",
-      "kr": "힘의 축복",
+      "ja": "力の祝福",
+      "ko": "힘의 축복",
       "sc": "力量的祝福",
       "tc": "力量的祝福"
     },
     "desc": {
       "en": "Temporarily increases ATK slightly when using item.",
       "fr": "Augmente temporairement et légèrement l'ATQ en utilisant l'objet.",
-      "jp": "アイテムに一定時間、攻撃力が少し増加する効果を付与する",
-      "kr": "아이템에 일정시간, 공격력 조금 증가 효과를 부여",
+      "ja": "アイテムに一定時間、攻撃力が少し増加する効果を付与する",
+      "ko": "아이템에 일정시간, 공격력 조금 증가 효과를 부여",
       "sc": "为道具赋予一定时间内小幅提升攻击力的效果",
       "tc": "賦予道具在一定時間內增加少量攻擊力的效果"
     },
@@ -886,16 +886,16 @@
     "name": {
       "en": "Mighty Blessing",
       "fr": "Bénédiction puissante",
-      "jp": "剛力の祝福",
-      "kr": "강력의 축복",
+      "ja": "剛力の祝福",
+      "ko": "강력의 축복",
       "sc": "刚力的祝福",
       "tc": "剛力的祝福"
     },
     "desc": {
       "en": "Temporarily increases ATK moderately when using item.",
       "fr": "Augmente temporairement et moyennement l'ATQ en utilisant l'objet.",
-      "jp": "アイテムに一定時間、攻撃力が増加する効果を付与する",
-      "kr": "아이템에 일정시간, 공격력 증가 효과를 부여",
+      "ja": "アイテムに一定時間、攻撃力が増加する効果を付与する",
+      "ko": "아이템에 일정시간, 공격력 증가 효과를 부여",
       "sc": "为道具赋予一定时间内提升攻击力的效果",
       "tc": "賦予道具在一定時間內增加攻擊力的效果"
     },
@@ -921,16 +921,16 @@
     "name": {
       "en": "Herculean Blessing",
       "fr": "Bénédiction herculéenne",
-      "jp": "剛力神の祝福",
-      "kr": "강력신의 축복",
+      "ja": "剛力神の祝福",
+      "ko": "강력신의 축복",
       "sc": "刚力神的祝福",
       "tc": "剛力神的祝福"
     },
     "desc": {
       "en": "Temporarily increases ATK greatly when using item.",
       "fr": "Augmente temporairement et beaucoup l'ATQ en utilisant l'objet.",
-      "jp": "アイテムに一定時間、攻撃力が大きく増加する効果を付与する",
-      "kr": "아이템에 일정시간, 공격력 크게 증가 효과를 부여",
+      "ja": "アイテムに一定時間、攻撃力が大きく増加する効果を付与する",
+      "ko": "아이템에 일정시간, 공격력 크게 증가 효과를 부여",
       "sc": "为道具赋予一定时间内大幅提升攻击力的效果",
       "tc": "賦予道具在一定時間內增加大量攻擊力的效果"
     },
@@ -956,16 +956,16 @@
     "name": {
       "en": "Steward's Blessing",
       "fr": "Bénédiction d'intendant",
-      "jp": "守りの祝福",
-      "kr": "방어의 축복",
+      "ja": "守りの祝福",
+      "ko": "방어의 축복",
       "sc": "守备的祝福",
       "tc": "守備的祝福"
     },
     "desc": {
       "en": "Temporarily increases DEF slightly when using item.",
       "fr": "Augmente temporairement et légèrement la DÉF en utilisant l'objet.",
-      "jp": "アイテムに一定時間、防御力が少し増加する効果を付与する",
-      "kr": "아이템에 일정시간, 방어력 조금 증가 효과를 부여",
+      "ja": "アイテムに一定時間、防御力が少し増加する効果を付与する",
+      "ko": "아이템에 일정시간, 방어력 조금 증가 효과를 부여",
       "sc": "为道具赋予一定时间内小幅提升防御力的效果",
       "tc": "賦予道具在一定時間內增加少量防禦力的效果"
     },
@@ -991,16 +991,16 @@
     "name": {
       "en": "Guardian's Blessing",
       "fr": "Bénédiction de gardien",
-      "jp": "守護の祝福",
-      "kr": "수호의 축복",
+      "ja": "守護の祝福",
+      "ko": "수호의 축복",
       "sc": "守护的祝福",
       "tc": "守護的祝福"
     },
     "desc": {
       "en": "Temporarily increases DEF moderately when using item.",
       "fr": "Augmente temporairement et moyennement la DÉF en utilisant l'objet.",
-      "jp": "アイテムに一定時間、防御力が増加する効果を付与する",
-      "kr": "아이템에 일정시간, 방어력 증가 효과를 부여",
+      "ja": "アイテムに一定時間、防御力が増加する効果を付与する",
+      "ko": "아이템에 일정시간, 방어력 증가 효과를 부여",
       "sc": "为道具赋予一定时间内提升防御力的效果",
       "tc": "賦予道具在一定時間內增加防禦力的效果"
     },
@@ -1026,16 +1026,16 @@
     "name": {
       "en": "Seraph's Blessing",
       "fr": "Bénédiction de séraphin",
-      "jp": "守護神の祝福",
-      "kr": "수호신의 축복",
+      "ja": "守護神の祝福",
+      "ko": "수호신의 축복",
       "sc": "守护神的祝福",
       "tc": "守護神的祝福"
     },
     "desc": {
       "en": "Temporarily increases DEF greatly when using item.",
       "fr": "Augmente temporairement et beaucoup la DÉF en utilisant l'objet.",
-      "jp": "アイテムに一定時間、防御力が大きく増加する効果を付与する",
-      "kr": "아이템에 일정시간, 방어력 크게 증가 효과를 부여",
+      "ja": "アイテムに一定時間、防御力が大きく増加する効果を付与する",
+      "ko": "아이템에 일정시간, 방어력 크게 증가 효과를 부여",
       "sc": "为道具赋予一定时间内大幅提升防御力的效果",
       "tc": "賦予道具在一定時間內增加大量防禦力的效果"
     },
@@ -1061,16 +1061,16 @@
     "name": {
       "en": "Quick Blessing",
       "fr": "Bénédiction rapide",
-      "jp": "速さの祝福",
-      "kr": "속도의 축복",
+      "ja": "速さの祝福",
+      "ko": "속도의 축복",
       "sc": "速度的祝福",
       "tc": "速度的祝福"
     },
     "desc": {
       "en": "Temporarily increases SPD slightly when using item.",
       "fr": "Augmente temporairement et légèrement la VIT en utilisant l'objet.",
-      "jp": "アイテムに一定時間、素早さを少し増加する効果を付与する",
-      "kr": "아이템에 일정시간, 민첩성 조금 증가 효과를 부여",
+      "ja": "アイテムに一定時間、素早さを少し増加する効果を付与する",
+      "ko": "아이템에 일정시간, 민첩성 조금 증가 효과를 부여",
       "sc": "为道具赋予一定时间内小幅提升敏捷的效果",
       "tc": "賦予道具在一定時間內增加少量敏捷的效果"
     },
@@ -1096,16 +1096,16 @@
     "name": {
       "en": "Light-Speed Blessing",
       "fr": "Bénédiction ultra-rapide",
-      "jp": "疾風の祝福",
-      "kr": "질풍의 축복",
+      "ja": "疾風の祝福",
+      "ko": "질풍의 축복",
       "sc": "疾风的祝福",
       "tc": "疾風的祝福"
     },
     "desc": {
       "en": "Temporarily increases SPD moderately when using item.",
       "fr": "Augmente temporairement et moyennement la VIT en utilisant l'objet.",
-      "jp": "アイテムに一定時間、素早さを増加する効果を付与する",
-      "kr": "아이템에 일정시간, 민첩성 증가 효과를 부여",
+      "ja": "アイテムに一定時間、素早さを増加する効果を付与する",
+      "ko": "아이템에 일정시간, 민첩성 증가 효과를 부여",
       "sc": "为道具赋予一定时间内提升敏捷的效果",
       "tc": "賦予道具在一定時間內增加敏捷的效果"
     },
@@ -1131,16 +1131,16 @@
     "name": {
       "en": "Hermes's Blessing",
       "fr": "Bénédiction d'Hermès",
-      "jp": "韋駄天の祝福",
-      "kr": "위타천의 축복",
+      "ja": "韋駄天の祝福",
+      "ko": "위타천의 축복",
       "sc": "韦驮天的祝福",
       "tc": "韋馱天的祝福"
     },
     "desc": {
       "en": "Temporarily increases SPD greatly when using item.",
       "fr": "Augmente temporairement et beaucoup la VIT en utilisant l'objet.",
-      "jp": "アイテムに一定時間、素早さを大きく増加する効果を付与する",
-      "kr": "아이템에 일정시간, 민첩성 크게 증가 효과를 부여",
+      "ja": "アイテムに一定時間、素早さを大きく増加する効果を付与する",
+      "ko": "아이템에 일정시간, 민첩성 크게 증가 효과를 부여",
       "sc": "为道具赋予一定时间内大幅提升敏捷的效果",
       "tc": "賦予道具在一定時間內增加大量敏捷的效果"
     },
@@ -1166,16 +1166,16 @@
     "name": {
       "en": "Sleep Cure",
       "fr": "Remède sommeil",
-      "jp": "眠りを治療",
-      "kr": "수면 치료",
+      "ja": "眠りを治療",
+      "ko": "수면 치료",
       "sc": "治疗睡眠",
       "tc": "治療睡眠"
     },
     "desc": {
       "en": "Adds Sleep recovery to item.",
       "fr": "Ajoute l'élimination de sommeil à l'objet.",
-      "jp": "アイテムに眠りを治療する効果を付与する",
-      "kr": "아이템에 수면치료 효과를 부여",
+      "ja": "アイテムに眠りを治療する効果を付与する",
+      "ko": "아이템에 수면치료 효과를 부여",
       "sc": "为道具赋予治疗睡眠的效果",
       "tc": "賦予道具治療睡眠的效果"
     },
@@ -1199,16 +1199,16 @@
     "name": {
       "en": "Poison Cure",
       "fr": "Remède poison",
-      "jp": "毒を治療",
-      "kr": "독 치료",
+      "ja": "毒を治療",
+      "ko": "독 치료",
       "sc": "治疗中毒",
       "tc": "治療中毒"
     },
     "desc": {
       "en": "Adds Poison and Venom recovery to item.",
       "fr": "Ajoute l'élimination de poison et venin à l'objet.",
-      "jp": "アイテムに毒、猛毒を治療する効果を付与する",
-      "kr": "아이템에 독치료 효과를 부여",
+      "ja": "アイテムに毒、猛毒を治療する効果を付与する",
+      "ko": "아이템에 독치료 효과를 부여",
       "sc": "为道具赋予治疗中毒、剧毒的效果",
       "tc": "賦予道具治療中毒與猛毒的效果"
     },
@@ -1232,16 +1232,16 @@
     "name": {
       "en": "Burns Cure",
       "fr": "Remède brûlures",
-      "jp": "火傷を治療",
-      "kr": "화상 치료",
+      "ja": "火傷を治療",
+      "ko": "화상 치료",
       "sc": "治疗火伤",
       "tc": "治療燒傷"
     },
     "desc": {
       "en": "Adds Burns recovery to item.",
       "fr": "Ajoute l'élimination de brûlures à l'objet.",
-      "jp": "アイテムに火傷を治療する効果を付与する",
-      "kr": "아이템에 화상치료 효과를 부여",
+      "ja": "アイテムに火傷を治療する効果を付与する",
+      "ko": "아이템에 화상치료 효과를 부여",
       "sc": "为道具赋予治疗烧伤的效果",
       "tc": "賦予道具治療燒傷的效果"
     },
@@ -1265,16 +1265,16 @@
     "name": {
       "en": "Frostbite Cure",
       "fr": "Remède gelure",
-      "jp": "凍傷を治療",
-      "kr": "동상 치료",
+      "ja": "凍傷を治療",
+      "ko": "동상 치료",
       "sc": "治疗冻伤",
       "tc": "治療凍傷"
     },
     "desc": {
       "en": "Adds Frostbite recovery to item.",
       "fr": "Ajoute l'élimination de gelures à l'objet.",
-      "jp": "アイテムに凍傷を治療する効果を付与する",
-      "kr": "아이템에 동상치료 효과를 부여",
+      "ja": "アイテムに凍傷を治療する効果を付与する",
+      "ko": "아이템에 동상치료 효과를 부여",
       "sc": "为道具赋予治疗冻伤的效果",
       "tc": "賦予道具治療凍傷的效果"
     },
@@ -1298,16 +1298,16 @@
     "name": {
       "en": "Curse Cure",
       "fr": "Remède malédiction",
-      "jp": "呪いを治療",
-      "kr": "저주 치료",
+      "ja": "呪いを治療",
+      "ko": "저주 치료",
       "sc": "治疗诅咒",
       "tc": "治療詛咒"
     },
     "desc": {
       "en": "Adds Curse recovery to item.",
       "fr": "Ajoute l'élimination de malédiction à l'objet.",
-      "jp": "アイテムに呪いを治療する効果を付与する",
-      "kr": "아이템에 저주치료 효과를 부여",
+      "ja": "アイテムに呪いを治療する効果を付与する",
+      "ko": "아이템에 저주치료 효과를 부여",
       "sc": "为道具赋予治疗诅咒的效果",
       "tc": "賦予道具治療詛咒的效果"
     },
@@ -1331,16 +1331,16 @@
     "name": {
       "en": "Paralysis Cure",
       "fr": "Remède paralysie",
-      "jp": "麻痺を治療",
-      "kr": "마비 치료",
+      "ja": "麻痺を治療",
+      "ko": "마비 치료",
       "sc": "治疗麻痹",
       "tc": "治療麻痺"
     },
     "desc": {
       "en": "Adds Paralysis recovery to item.",
       "fr": "Ajoute l'élimination de paralysie à l'objet.",
-      "jp": "アイテムに麻痺を治療する効果を付与する",
-      "kr": "아이템에 마비치료 효과를 부여",
+      "ja": "アイテムに麻痺を治療する効果を付与する",
+      "ko": "아이템에 마비치료 효과를 부여",
       "sc": "为道具赋予治疗麻痹的效果",
       "tc": "賦予道具治療麻痺的效果"
     },
@@ -1364,16 +1364,16 @@
     "name": {
       "en": "Curse Strength",
       "fr": "Maudire la force",
-      "jp": "力の呪い",
-      "kr": "힘의 저주",
+      "ja": "力の呪い",
+      "ko": "힘의 저주",
       "sc": "力量的诅咒",
       "tc": "力量的詛咒"
     },
     "desc": {
       "en": "Temporarily reduces ATK slightly when using item.",
       "fr": "Réduit temporairement et légèrement l'ATQ en utilisant l'objet.",
-      "jp": "アイテムに一定時間、攻撃力が少し減少する効果を付与する",
-      "kr": "아이템에 일정시간, 공격력 조금 감소 효과를 부여",
+      "ja": "アイテムに一定時間、攻撃力が少し減少する効果を付与する",
+      "ko": "아이템에 일정시간, 공격력 조금 감소 효과를 부여",
       "sc": "为道具赋予一定时间内小幅降低攻击力的效果",
       "tc": "賦予道具在一定時間內減少少量攻擊力的效果"
     },
@@ -1399,16 +1399,16 @@
     "name": {
       "en": "Banish Strength",
       "fr": "Bannir la force",
-      "jp": "無力の呪詛",
-      "kr": "무력의 저주",
+      "ja": "無力の呪詛",
+      "ko": "무력의 저주",
       "sc": "无力的诅咒",
       "tc": "無力的詛咒"
     },
     "desc": {
       "en": "Temporarily reduces ATK moderately when using item.",
       "fr": "Réduit temporairement et moyennement l'ATQ en utilisant l'objet.",
-      "jp": "アイテムに一定時間、攻撃力が減少する効果を付与する",
-      "kr": "아이템에 일정시간, 공격력 감소 효과를 부여",
+      "ja": "アイテムに一定時間、攻撃力が減少する効果を付与する",
+      "ko": "아이템에 일정시간, 공격력 감소 효과를 부여",
       "sc": "为道具赋予一定时间内降低攻击力的效果",
       "tc": "賦予道具在一定時間內減少攻擊力的效果"
     },
@@ -1434,16 +1434,16 @@
     "name": {
       "en": "Banish All Strength",
       "fr": "Bannir toute la force",
-      "jp": "無力の神罰",
-      "kr": "무력의 신벌",
+      "ja": "無力の神罰",
+      "ko": "무력의 신벌",
       "sc": "无力的神罚",
       "tc": "無力的神罰"
     },
     "desc": {
       "en": "Temporarily reduces ATK greatly when using item.",
       "fr": "Réduit temporairement et beaucoup l'ATQ en utilisant l'objet.",
-      "jp": "アイテムに一定時間、攻撃力が大きく減少する効果を付与する",
-      "kr": "아이템에 일정시간, 공격력 크게 감소 효과를 부여",
+      "ja": "アイテムに一定時間、攻撃力が大きく減少する効果を付与する",
+      "ko": "아이템에 일정시간, 공격력 크게 감소 효과를 부여",
       "sc": "为道具赋予一定时间内大幅降低攻击力的效果",
       "tc": "賦予道具在一定時間內減少大量攻擊力的效果"
     },
@@ -1469,16 +1469,16 @@
     "name": {
       "en": "Curse Protection",
       "fr": "Protection contre malédiction",
-      "jp": "守りの呪い",
-      "kr": "방어의 저주",
+      "ja": "守りの呪い",
+      "ko": "방어의 저주",
       "sc": "守备的诅咒",
       "tc": "守備的詛咒"
     },
     "desc": {
       "en": "Temporarily reduces DEF slightly when using item.",
       "fr": "Réduit temporairement et légèrement la DÉF en utilisant l'objet.",
-      "jp": "アイテムに一定時間、防御力が少し減少する効果を付与する",
-      "kr": "아이템에 일정시간, 방어력 조금 감소 효과를 부여",
+      "ja": "アイテムに一定時間、防御力が少し減少する効果を付与する",
+      "ko": "아이템에 일정시간, 방어력 조금 감소 효과를 부여",
       "sc": "为道具赋予一定时间内小幅降低防御力的效果",
       "tc": "賦予道具在一定時間內減少少量防禦力的效果"
     },
@@ -1504,16 +1504,16 @@
     "name": {
       "en": "Banish Protection",
       "fr": "Bannir la protection",
-      "jp": "無守の呪詛",
-      "kr": "무수의 저주",
+      "ja": "無守の呪詛",
+      "ko": "무수의 저주",
       "sc": "无守的诅咒",
       "tc": "無守的詛咒"
     },
     "desc": {
       "en": "Temporarily reduces DEF moderately when using item.",
       "fr": "Réduit temporairement et moyennement la DÉF en utilisant l'objet.",
-      "jp": "アイテムに一定時間、防御力が減少する効果を付与する",
-      "kr": "아이템에 일정시간, 방어력 감소 효과를 부여",
+      "ja": "アイテムに一定時間、防御力が減少する効果を付与する",
+      "ko": "아이템에 일정시간, 방어력 감소 효과를 부여",
       "sc": "为道具赋予一定时间内降低防御力的效果",
       "tc": "賦予道具在一定時間內減少防禦力的效果"
     },
@@ -1539,16 +1539,16 @@
     "name": {
       "en": "Banish All Protection",
       "fr": "Bannir toute la protection",
-      "jp": "無守の神罰",
-      "kr": "무수의 신벌",
+      "ja": "無守の神罰",
+      "ko": "무수의 신벌",
       "sc": "无守的神罚",
       "tc": "無守的神罰"
     },
     "desc": {
       "en": "Temporarily reduces DEF greatly when using item.",
       "fr": "Réduit temporairement et beaucoup la DÉF en utilisant l'objet.",
-      "jp": "アイテムに一定時間、防御力が大きく減少する効果を付与する",
-      "kr": "아이템에 일정시간, 방어력 크게 감소 효과를 부여",
+      "ja": "アイテムに一定時間、防御力が大きく減少する効果を付与する",
+      "ko": "아이템에 일정시간, 방어력 크게 감소 효과를 부여",
       "sc": "为道具赋予一定时间内大幅降低防御力的效果",
       "tc": "賦予道具在一定時間內減少大量防禦力的效果"
     },
@@ -1574,16 +1574,16 @@
     "name": {
       "en": "Curse Speed",
       "fr": "Maudire la vitesse",
-      "jp": "速さの呪い",
-      "kr": "속도의 저주",
+      "ja": "速さの呪い",
+      "ko": "속도의 저주",
       "sc": "速度的诅咒",
       "tc": "速度的詛咒"
     },
     "desc": {
       "en": "Temporarily reduces SPD slightly when using item.",
       "fr": "Réduit temporairement et légèrement la VIT en utilisant l'objet.",
-      "jp": "アイテムに一定時間、素早さが少し減少する効果を付与する",
-      "kr": "아이템에 일정시간, 민첩성 조금 감소 효과를 부여",
+      "ja": "アイテムに一定時間、素早さが少し減少する効果を付与する",
+      "ko": "아이템에 일정시간, 민첩성 조금 감소 효과를 부여",
       "sc": "为道具赋予一定时间内小幅降低敏捷的效果",
       "tc": "賦予道具在一定時間內減少少量敏捷的效果"
     },
@@ -1609,16 +1609,16 @@
     "name": {
       "en": "Banish Speed",
       "fr": "Bannir la vitesse",
-      "jp": "無速の呪詛",
-      "kr": "무속의 저주",
+      "ja": "無速の呪詛",
+      "ko": "무속의 저주",
       "sc": "无速的诅咒",
       "tc": "無速的詛咒"
     },
     "desc": {
       "en": "Temporarily reduces SPD moderately when using item.",
       "fr": "Réduit temporairement et moyennement la VIT en utilisant l'objet.",
-      "jp": "アイテムに一定時間、素早さが減少する効果を付与する",
-      "kr": "아이템에 일정시간, 민첩성 감소 효과를 부여",
+      "ja": "アイテムに一定時間、素早さが減少する効果を付与する",
+      "ko": "아이템에 일정시간, 민첩성 감소 효과를 부여",
       "sc": "为道具赋予一定时间内降低敏捷的效果",
       "tc": "賦予道具在一定時間內減少敏捷的效果"
     },
@@ -1644,16 +1644,16 @@
     "name": {
       "en": "Banish All Speed",
       "fr": "Bannir toute la vitesse",
-      "jp": "無速の神罰",
-      "kr": "무속의 신벌",
+      "ja": "無速の神罰",
+      "ko": "무속의 신벌",
       "sc": "无速的神罚",
       "tc": "無速的神罰"
     },
     "desc": {
       "en": "Temporarily reduces SPD greatly when using item.",
       "fr": "Réduit temporairement et beaucoup la VIT en utilisant l'objet.",
-      "jp": "アイテムに一定時間、素早さが大きく減少する効果を付与する",
-      "kr": "아이템에 일정시간, 민첩성 크게 감소 효과를 부여",
+      "ja": "アイテムに一定時間、素早さが大きく減少する効果を付与する",
+      "ko": "아이템에 일정시간, 민첩성 크게 감소 효과를 부여",
       "sc": "为道具赋予一定时间内大幅降低敏捷的效果",
       "tc": "賦予道具在一定時間內減少大量敏捷的效果"
     },
@@ -1679,16 +1679,16 @@
     "name": {
       "en": "Area Bonus",
       "fr": "Bonus de zone",
-      "jp": "範囲ボーナス",
-      "kr": "범위 보너스",
+      "ja": "範囲ボーナス",
+      "ko": "범위 보너스",
       "sc": "范围奖励",
       "tc": "範圍獎勵"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 10] Increases item power and heal rate with more targets. Effect is up to [targets x 10%].",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 10] Augmente la puissance et le taux de guérison de l'objet avec plus de cibles. L'effet va jusqu'à [cibles x 10 %].",
-      "jp": "【特性レベルで強化：最大レベル１０】 アイテムの威力、回復力が対象の数が多いほど増加する。増加量は最大で【対象の数× １０％】",
-      "kr": "【특성레벨로 강화：최대레벨10】 아이템 위력, 회복력이 대상의 수가 많을수록 증가. 최대 증가량은 【대상의 수×10%】",
+      "ja": "【特性レベルで強化：最大レベル１０】 アイテムの威力、回復力が対象の数が多いほど増加する。増加量は最大で【対象の数× １０％】",
+      "ko": "【특성레벨로 강화：최대레벨10】 아이템 위력, 회복력이 대상의 수가 많을수록 증가. 최대 증가량은 【대상의 수×10%】",
       "sc": "【随特性等级提升而增强：最高等级10】 道具的威力、恢复能力随目标数量的增多而增加。增加量最多为【目标数量 × 10%】",
       "tc": "【用特性等級強化：最高等級10】  目標數量越多，道具的威力和回復力越為增加。增加量最多為【目標數量×10%】 "
     },
@@ -1710,16 +1710,16 @@
     "name": {
       "en": "Area Bonus+",
       "fr": "Bonus de zone+",
-      "jp": "範囲ボーナス＋",
-      "kr": "범위 보너스＋",
+      "ja": "範囲ボーナス＋",
+      "ko": "범위 보너스＋",
       "sc": "范围奖励+",
       "tc": "範圍獎勵+"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 15] Increases item power and heal rate with more targets. Effect is up to [targets x 15%].",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 15] Augmente la puissance et le taux de guérison de l'objet avec plus de cibles. L'effet va jusqu'à [cibles x 15 %].",
-      "jp": "【特性レベルで強化：最大レベル１５】 アイテムの威力、回復力が対象の数が多いほど増加する。増加量は最大で【対象の数× １５％】",
-      "kr": "【특성레벨로 강화：최대레벨15】 아이템 위력, 회복력이 대상의 수가 많을수록 증가. 최대 증가량은 【대상의 수×15%】",
+      "ja": "【特性レベルで強化：最大レベル１５】 アイテムの威力、回復力が対象の数が多いほど増加する。増加量は最大で【対象の数× １５％】",
+      "ko": "【특성레벨로 강화：최대레벨15】 아이템 위력, 회복력이 대상의 수가 많을수록 증가. 최대 증가량은 【대상의 수×15%】",
       "sc": "【随特性等级提升而增强：最高等级15】 道具的威力、恢复能力随目标数量的增多而增加。增加量最多为【目标数量 × 15%】",
       "tc": "【用特性等級強化：最高等級15】  目標數量越多，道具的威力和回復力越為增加。增加量最多為【目標數量×15%】 "
     },
@@ -1741,16 +1741,16 @@
     "name": {
       "en": "Area Bonus++",
       "fr": "Bonus de zone++",
-      "jp": "範囲ボーナス＋＋",
-      "kr": "범위 보너스＋＋",
+      "ja": "範囲ボーナス＋＋",
+      "ko": "범위 보너스＋＋",
       "sc": "范围奖励++",
       "tc": "範圍獎勵++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 20] Increases item power and heal rate with more targets. Effect is up to [targets x 20%].",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 20] Augmente la puissance et le taux de guérison de l'objet avec plus de cibles. L'effet va jusqu'à [cibles x 20 %].",
-      "jp": "【特性レベルで強化：最大レベル２０】 アイテムの威力、回復力が対象の数が多いほど増加する。増加量は最大で【対象の数× ２０％】",
-      "kr": "【특성레벨로 강화：최대레벨20】 아이템 위력, 회복력이 대상의 수가 많을수록 증가. 최대 증가량은 【대상의 수×20%】",
+      "ja": "【特性レベルで強化：最大レベル２０】 アイテムの威力、回復力が対象の数が多いほど増加する。増加量は最大で【対象の数× ２０％】",
+      "ko": "【특성레벨로 강화：최대레벨20】 아이템 위력, 회복력이 대상의 수가 많을수록 증가. 최대 증가량은 【대상의 수×20%】",
       "sc": "【随特性等级提升而增强：最高等级20】 道具的威力、恢复能力随目标数量的增多而增加。增加量最多为【目标数量×20%】",
       "tc": "【用特性等級強化：最高等級20】 目標數量越多，道具的威力和回復力越為增加。增加量最多為【目標數量×20%】"
     },
@@ -1772,16 +1772,16 @@
     "name": {
       "en": "Multi Bonus",
       "fr": "Bonus multiple",
-      "jp": "マルチボーナス",
-      "kr": "멀티 보너스",
+      "ja": "マルチボーナス",
+      "ko": "멀티 보너스",
       "sc": "团体奖励",
       "tc": "團體獎勵"
     },
     "desc": {
       "en": "Increases item power and heal rate with more targets. Effect is [targets x 10%].",
       "fr": "Augmente la puissance et le taux de guérison de l'objet avec plus de cibles. L'effet est de [cibles x 10 %].",
-      "jp": "アイテムの威力、回復力が対象の数が多いほど増加する。増加量は【対象の数×１０％】",
-      "kr": "아이템 위력, 회복력이 대상의 수가 많을수록 증가. 증가량은 【대상의 수×10%】",
+      "ja": "アイテムの威力、回復力が対象の数が多いほど増加する。増加量は【対象の数×１０％】",
+      "ko": "아이템 위력, 회복력이 대상의 수가 많을수록 증가. 증가량은 【대상의 수×10%】",
       "sc": "道具的威力、恢复能力随目标数量的增多而增加。增加量为【目标数量 × 10%】",
       "tc": "目標數量越多，道具的威力和回復力越為增加。增加量為【目標數量×10%】 "
     },
@@ -1802,16 +1802,16 @@
     "name": {
       "en": "Multi Burst",
       "fr": "Éclatement multiple",
-      "jp": "マルチバースト",
-      "kr": "멀티 버스트",
+      "ja": "マルチバースト",
+      "ko": "멀티 버스트",
       "sc": "团体爆发",
       "tc": "團體爆發"
     },
     "desc": {
       "en": "Increases item power and heal rate with more targets. Effect is [targets x 15%].",
       "fr": "Augmente la puissance et le taux de guérison de l'objet avec plus de cibles. L'effet est de [cibles x 15 %].",
-      "jp": "アイテムの威力、回復力が対象の数が多いほど増加する。増加量は【対象の数×１５％】",
-      "kr": "아이템 위력, 회복력이 대상의 수가 많을수록 증가. 증가량은 【대상의 수×15%】",
+      "ja": "アイテムの威力、回復力が対象の数が多いほど増加する。増加量は【対象の数×１５％】",
+      "ko": "아이템 위력, 회복력이 대상의 수가 많을수록 증가. 증가량은 【대상의 수×15%】",
       "sc": "道具的威力、恢复能力随目标数量的增多而增加。增加量为【目标数量 × 15%】",
       "tc": "目標數量越多，道具的威力和回復力越為增加。增加量為【目標數量×15%】 "
     },
@@ -1832,16 +1832,16 @@
     "name": {
       "en": "Few Bonus",
       "fr": "Peu de bonus",
-      "jp": "少数ボーナス",
-      "kr": "소수 보너스",
+      "ja": "少数ボーナス",
+      "ko": "소수 보너스",
       "sc": "少数奖励",
       "tc": "少數獎勵"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 10] Increases item power and heal rate with fewer targets. Effect is up to [30/targets]%.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 10] Augmente la puissance et le taux de guérison de l'objet avec moins de cibles. L'effet va jusqu'à [30/cibles] %.",
-      "jp": "【特性レベルで強化：最大レベル１０】 アイテムの威力、回復力が対象の数が少ないほど増加する。増加量は最大で【３０÷対象の数】％増加する",
-      "kr": "【특성레벨로 강화：최대레벨10】 아이템 위력, 회복력이 대상의 수가 적을수록 증가. 최대 증가량은 【30÷대상의 수】%",
+      "ja": "【特性レベルで強化：最大レベル１０】 アイテムの威力、回復力が対象の数が少ないほど増加する。増加量は最大で【３０÷対象の数】％増加する",
+      "ko": "【특성레벨로 강화：최대레벨10】 아이템 위력, 회복력이 대상의 수가 적을수록 증가. 최대 증가량은 【30÷대상의 수】%",
       "sc": "【随特性等级提升而增强：最高等级10】 道具的威力、恢复能力随目标数量的减少而增加。增加量最多为【30 ÷ 目标数量】%",
       "tc": "【用特性等級強化：最高等級10】  目標數量越少，道具的威力和回復力越為增加。增加量最多為【30÷目標數量】% "
     },
@@ -1863,16 +1863,16 @@
     "name": {
       "en": "Few Bonus+",
       "fr": "Peu de bonus+",
-      "jp": "少数ボーナス＋",
-      "kr": "소수 보너스＋",
+      "ja": "少数ボーナス＋",
+      "ko": "소수 보너스＋",
       "sc": "少数奖励+",
       "tc": "少數獎勵+"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 15] Increases item power and heal rate with fewer targets. Effect is up to [45/targets]%.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 15] Augmente la puissance et le taux de guérison de l'objet avec moins de cibles. L'effet va jusqu'à [45/cibles] %.",
-      "jp": "【特性レベルで強化：最大レベル１５】 アイテムの威力、回復力が対象の数が少ないほど増加する。増加量は最大で【４５÷対象の数】％増加する",
-      "kr": "【특성레벨로 강화：최대레벨15】 아이템 위력, 회복력이 대상의 수가 적을수록 증가. 최대 증가량은 【45÷대상의 수】%",
+      "ja": "【特性レベルで強化：最大レベル１５】 アイテムの威力、回復力が対象の数が少ないほど増加する。増加量は最大で【４５÷対象の数】％増加する",
+      "ko": "【특성레벨로 강화：최대레벨15】 아이템 위력, 회복력이 대상의 수가 적을수록 증가. 최대 증가량은 【45÷대상의 수】%",
       "sc": "【随特性等级提升而增强：最高等级15】 道具的威力、恢复能力随目标数量的减少而增加。增加量最多为【45 ÷ 目标数量】%",
       "tc": "【用特性等級強化：最高等級15】  目標數量越少，道具的威力和回復力越為增加。增加量最多為【45÷目標數量】% "
     },
@@ -1894,16 +1894,16 @@
     "name": {
       "en": "Few Bonus++",
       "fr": "Peu de bonus++",
-      "jp": "少数ボーナス＋＋",
-      "kr": "소수 보너스＋＋",
+      "ja": "少数ボーナス＋＋",
+      "ko": "소수 보너스＋＋",
       "sc": "少数奖励++",
       "tc": "少數獎勵++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 20] Increases item power and heal rate with fewer targets. Effect is up to [60/targets]%.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 20] Augmente la puissance et le taux de guérison de l'objet avec moins de cibles. L'effet va jusqu'à [60/cibles] %.",
-      "jp": "【特性レベルで強化：最大レベル２０】 アイテムの威力、回復力が対象の数が少ないほど増加する。増加量は最大で【６０÷対象の数】％増加する",
-      "kr": "【특성레벨로 강화：최대레벨20】 아이템 위력, 회복력이 대상의 수가 적을수록 증가. 최대 증가량은 【60÷대상의 수】%",
+      "ja": "【特性レベルで強化：最大レベル２０】 アイテムの威力、回復力が対象の数が少ないほど増加する。増加量は最大で【６０÷対象の数】％増加する",
+      "ko": "【특성레벨로 강화：최대레벨20】 아이템 위력, 회복력이 대상의 수가 적을수록 증가. 최대 증가량은 【60÷대상의 수】%",
       "sc": "【随特性等级提升而增强：最高等级20】 道具的威力、恢复能力随目标数量的减少而增加。增加量最多为【60 ÷ 目标数量】%",
       "tc": "【用特性等級強化：最高等級20】  目標數量越少，道具的威力和回復力越為增加。增加量最多為【60÷目標數量】% "
     },
@@ -1925,16 +1925,16 @@
     "name": {
       "en": "Single Bonus",
       "fr": "Bonus simple",
-      "jp": "シングルボーナス",
-      "kr": "싱글 보너스",
+      "ja": "シングルボーナス",
+      "ko": "싱글 보너스",
       "sc": "单体奖励",
       "tc": "單體獎勵"
     },
     "desc": {
       "en": "Increases item power and heal rate with fewer targets. Effect is [30/targets]%.",
       "fr": "Augmente la puissance et le taux de guérison de l'objet avec moins de cibles. L'effet est de [30/cibles] %.",
-      "jp": "アイテムの威力、回復力が対象の数が少ないほど増加する。増加量は【３０÷対象の数】％増加する",
-      "kr": "아이템 위력, 회복력이 대상의 수가 적을수록 증가. 증가량은 【30÷대상의 수】%",
+      "ja": "アイテムの威力、回復力が対象の数が少ないほど増加する。増加量は【３０÷対象の数】％増加する",
+      "ko": "아이템 위력, 회복력이 대상의 수가 적을수록 증가. 증가량은 【30÷대상의 수】%",
       "sc": "道具的威力、恢复能力随目标数量的减少而增加。增加量为【30 ÷ 目标数量】%",
       "tc": "目標數量越少，道具的威力和回復力越為增加。增加量為【30÷目標數量】% "
     },
@@ -1955,16 +1955,16 @@
     "name": {
       "en": "Single Blast",
       "fr": "Éclatement simple",
-      "jp": "シングルブラスト",
-      "kr": "싱글 블라스트",
+      "ja": "シングルブラスト",
+      "ko": "싱글 블라스트",
       "sc": "单体风暴",
       "tc": "單體風暴"
     },
     "desc": {
       "en": "Increases item power and heal rate with fewer targets. Effect is [45/targets]%.",
       "fr": "Augmente la puissance et le taux de guérison de l'objet avec moins de cibles. L'effet est de [45/cibles] %.",
-      "jp": "アイテムの威力、回復力が対象の数が少ないほど増加する。増加量は【４５÷対象の数】％増加する",
-      "kr": "아이템 위력, 회복력이 대상의 수가 적을수록 증가. 증가량은 【45÷대상의 수】%",
+      "ja": "アイテムの威力、回復力が対象の数が少ないほど増加する。増加量は【４５÷対象の数】％増加する",
+      "ko": "아이템 위력, 회복력이 대상의 수가 적을수록 증가. 증가량은 【45÷대상의 수】%",
       "sc": "道具的威力、恢复能力随目标数量的减少而增加。增加量为【45 ÷ 目标数量】%",
       "tc": "目標數量越少，道具的威力和回復力越為增加。增加量為【45÷目標數量】% "
     },
@@ -1985,16 +1985,16 @@
     "name": {
       "en": "Rapid",
       "fr": "Rapide",
-      "jp": "高速使用",
-      "kr": "고속 사용",
+      "ja": "高速使用",
+      "ko": "고속 사용",
       "sc": "高速使用",
       "tc": "高速使用"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max Lv.10] Reduces WT by 10%, reduces power and heal amount. Amount decreased reduces with trait level.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niv. max 10]  Réduit le TA de 10 %, mais réduit la puissance et la guérison. La quantité réduite diminue avec le niveau de caractéristique.",
-      "jp": "【特性レベルで強化：最大レベル１０】 アイテム使用時のＷＴを１０％短縮する代わりに威力、回復力が少し減少する。減少量は特性レベルで緩和する",
-      "kr": "【특성레벨로 강화：최대레벨10】 아이템 사용 시 WT가 10% 단축되는 대신 위력, 회복력이 조금 감소. 감소량은 특성레벨에 따라 완화",
+      "ja": "【特性レベルで強化：最大レベル１０】 アイテム使用時のＷＴを１０％短縮する代わりに威力、回復力が少し減少する。減少量は特性レベルで緩和する",
+      "ko": "【특성레벨로 강화：최대레벨10】 아이템 사용 시 WT가 10% 단축되는 대신 위력, 회복력이 조금 감소. 감소량은 특성레벨에 따라 완화",
       "sc": "【随特性等级提升而增强：最高等级10】 使用道具时的WT缩短10%，但威力、恢复能力小幅减少。减少量随特性等级的提升而缩小",
       "tc": "【用特性等級強化：最高等級10】 道具使用時的WT縮短10%，但威力與回復力少量減少。特性等級越高減少量越低"
     },
@@ -2019,16 +2019,16 @@
     "name": {
       "en": "Rapid+",
       "fr": "Rapide+",
-      "jp": "高速使用＋",
-      "kr": "고속 사용＋",
+      "ja": "高速使用＋",
+      "ko": "고속 사용＋",
       "sc": "高速使用+",
       "tc": "高速使用+"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max Lv.20] Reduces WT by 20%, reduces power and heal amount. Amount decreased reduces with trait level.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niv. max 20]  Réduit le TA de 20 %, mais réduit la puissance et la guérison. La diminution réduit avec le niv. de caractéristique.",
-      "jp": "【特性レベルで強化：最大レベル２０】 アイテム使用時のＷＴを２０％短縮する代わりに威力、回復力が減少する。減少量は特性レベルで緩和する",
-      "kr": "【특성레벨로 강화：최대레벨20】 아이템 사용 시 WT가 20% 단축되는 대신 위력, 회복력이 감소. 감소량은 특성레벨에 따라 완화",
+      "ja": "【特性レベルで強化：最大レベル２０】 アイテム使用時のＷＴを２０％短縮する代わりに威力、回復力が減少する。減少量は特性レベルで緩和する",
+      "ko": "【특성레벨로 강화：최대레벨20】 아이템 사용 시 WT가 20% 단축되는 대신 위력, 회복력이 감소. 감소량은 특성레벨에 따라 완화",
       "sc": "【随特性等级提升而增强：最高等级20】 使用道具时的WT缩短20%，但威力、恢复能力减少。减少量随特性等级的提升而缩小",
       "tc": "【用特性等級強化：最高等級20】 道具使用時的WT縮短20%，但威力與回復力減少。特性等級越高減少量越低"
     },
@@ -2053,16 +2053,16 @@
     "name": {
       "en": "Rapid++",
       "fr": "Rapide++",
-      "jp": "高速使用＋＋",
-      "kr": "고속 사용＋＋",
+      "ja": "高速使用＋＋",
+      "ko": "고속 사용＋＋",
       "sc": "高速使用++",
       "tc": "高速使用++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max Lv.30] Reduces WT by 45%, reduces power and heal amount. Amount decreased reduces with trait level.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niv. max 30]  Réduit le TA de 45 %, mais réduit la puissance et la guérison. La quantité réduite diminue avec le niveau de caractéristique.",
-      "jp": "【特性レベルで強化：最大レベル３０】 アイテム使用時のＷＴを４５％短縮する代わりに威力、回復力が大きく減少する。減少量は特性レベルで緩和する",
-      "kr": "【특성레벨로 강화：최대레벨30】 아이템 사용 시 WT가 45% 단축되는 대신 위력, 회복력이 크게 감소. 감소량은 특성레벨에 따라 완화",
+      "ja": "【特性レベルで強化：最大レベル３０】 アイテム使用時のＷＴを４５％短縮する代わりに威力、回復力が大きく減少する。減少量は特性レベルで緩和する",
+      "ko": "【특성레벨로 강화：최대레벨30】 아이템 사용 시 WT가 45% 단축되는 대신 위력, 회복력이 크게 감소. 감소량은 특성레벨에 따라 완화",
       "sc": "【随特性等级提升而增强：最高等级30】 使用道具时的WT缩短45%，但威力、恢复能力大幅减少。减少量随特性等级的提升而缩小",
       "tc": "【用特性等級強化：最高等級30】 道具使用時的WT縮短45%，但威力與回復力大量減少。特性等級越高減少量越低"
     },
@@ -2087,16 +2087,16 @@
     "name": {
       "en": "Sonic Throw",
       "fr": "Lancé sonique",
-      "jp": "ソニックスロー",
-      "kr": "소닉 스로",
+      "ja": "ソニックスロー",
+      "ko": "소닉 스로",
       "sc": "音速投掷",
       "tc": "音速投擲"
     },
     "desc": {
       "en": "Reduces WT by 15%, but also reduces power and heal amount by 15%.",
       "fr": "Réduit le TA de 15 %, mais réduit aussi la puissance et la guérison de 15 %.",
-      "jp": "アイテム使用時のＷＴを１５％短縮され、代わりに威力、回復力が１５％減少する",
-      "kr": "아이템 사용 시 WT가 15% 단축되는 대신 위력, 회복력이 15% 감소",
+      "ja": "アイテム使用時のＷＴを１５％短縮され、代わりに威力、回復力が１５％減少する",
+      "ko": "아이템 사용 시 WT가 15% 단축되는 대신 위력, 회복력이 15% 감소",
       "sc": "使用道具时的WT缩短15%，但威力、恢复能力减少15%。",
       "tc": "道具使用時的WT縮短15%，但威力與回復力減少15%"
     },
@@ -2120,16 +2120,16 @@
     "name": {
       "en": "Lightning Throw",
       "fr": "Lancé éclair",
-      "jp": "ライトニングスロー",
-      "kr": "라이트닝 스로",
+      "ja": "ライトニングスロー",
+      "ko": "라이트닝 스로",
       "sc": "闪电投掷",
       "tc": "閃電投擲"
     },
     "desc": {
       "en": "Reduces WT by 30%, but also reduces power and heal amount by 30%.",
       "fr": "Réduit le TA de 30 %, mais réduit aussi la puissance et la guérison de 30 %.",
-      "jp": "アイテム使用時のＷＴを３０％短縮され、代わりに威力、回復力が３０％減少する",
-      "kr": "아이템 사용 시 WT가 30% 단축되는 대신 위력, 회복력이 30% 감소",
+      "ja": "アイテム使用時のＷＴを３０％短縮され、代わりに威力、回復力が３０％減少する",
+      "ko": "아이템 사용 시 WT가 30% 단축되는 대신 위력, 회복력이 30% 감소",
       "sc": "使用道具时的WT缩短30%，但威力、恢复能力减少30%。",
       "tc": "道具使用時的WT縮短30%，但威力與回復力減少30%"
     },
@@ -2153,16 +2153,16 @@
     "name": {
       "en": "Power Throw",
       "fr": "Lancé de puissance",
-      "jp": "パワースロー",
-      "kr": "파워 스로",
+      "ja": "パワースロー",
+      "ko": "파워 스로",
       "sc": "力量投掷",
       "tc": "力量投擲"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 10] Slightly extends WT when using item, but also increases power and heal amount by 10% max.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 10] Prolonge légèrement le TA lorsque l'objet est utilisé, augmente aussi la puissance et la guérison de 10 %.",
-      "jp": "【特性レベルで強化：最大レベル１０】 アイテム使用時のＷＴを少し延長する代わりに威力、回復力を最大で１０％増加する",
-      "kr": "【특성레벨로 강화：최대레벨10】 아이템 사용 시 WT가 조금 연장되는 대신 위력, 회복력이 최대 10% 증가",
+      "ja": "【特性レベルで強化：最大レベル１０】 アイテム使用時のＷＴを少し延長する代わりに威力、回復力を最大で１０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨10】 아이템 사용 시 WT가 조금 연장되는 대신 위력, 회복력이 최대 10% 증가",
       "sc": "【随特性等级提升而增强：最高等级10】 使用道具时的WT小幅延长，但威力、恢复能力最多增加10%",
       "tc": "【用特性等級強化：最高等級10】 道具使用時的WT少量延長，但威力與回復力最多可增加10%"
     },
@@ -2187,16 +2187,16 @@
     "name": {
       "en": "Power Throw+",
       "fr": "Lancé de puissance+",
-      "jp": "パワースロー＋",
-      "kr": "파워 스로＋",
+      "ja": "パワースロー＋",
+      "ko": "파워 스로＋",
       "sc": "力量投掷+",
       "tc": "力量投擲+"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 20] Moderately extends WT when using item, but also increases power and heal amount by 20% max.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 20] Prolonge modérément le TA quand l'objet est utilisé. Augmente aussi la puissance et quantité de guérison de 20 %.",
-      "jp": "【特性レベルで強化：最大レベル２０】 アイテム使用時のＷＴを延長する代わりに威力、回復力を最大で２０％増加する",
-      "kr": "【특성레벨로 강화：최대레벨20】 아이템 사용 시 WT가 연장되는 대신 위력, 회복력이 최대 20% 증가",
+      "ja": "【特性レベルで強化：最大レベル２０】 アイテム使用時のＷＴを延長する代わりに威力、回復力を最大で２０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨20】 아이템 사용 시 WT가 연장되는 대신 위력, 회복력이 최대 20% 증가",
       "sc": "【随特性等级提升而增强：最高等级20】 使用道具时的WT延长，但威力、恢复能力最多增加20%",
       "tc": "【用特性等級強化：最高等級20】 道具使用時的WT延長，但威力與回復力最多可增加20%"
     },
@@ -2221,16 +2221,16 @@
     "name": {
       "en": "Power Throw++",
       "fr": "Lancé de puissance++",
-      "jp": "パワースロー＋＋",
-      "kr": "파워 스로＋＋",
+      "ja": "パワースロー＋＋",
+      "ko": "파워 스로＋＋",
       "sc": "力量投掷++",
       "tc": "力量投擲++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 30] Greatly extends WT when using item, but also increases power and heal amount by 45% max.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 30] Prolonge beaucoup le TA quand l'objet est utilisé. Augmente aussi la puissance et quantité de guérison de 45 %.",
-      "jp": "【特性レベルで強化：最大レベル３０】 アイテム使用時のＷＴを大きく延長する代わりに威力、回復力を最大で４５％増加する",
-      "kr": "【특성레벨로 강화：최대레벨30】 아이템 사용 시 WT가 크게 연장되는 대신 위력, 회복력이 최대 45% 증가",
+      "ja": "【特性レベルで強化：最大レベル３０】 アイテム使用時のＷＴを大きく延長する代わりに威力、回復力を最大で４５％増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 아이템 사용 시 WT가 크게 연장되는 대신 위력, 회복력이 최대 45% 증가",
       "sc": "【随特性等级提升而增强：最高等级30】 使用道具时的WT大幅延长，但威力、恢复能力最多增加45%",
       "tc": "【用特性等級強化：最高等級30】 道具使用時的WT大量延長，但威力與回復力最多可增加45%"
     },
@@ -2255,16 +2255,16 @@
     "name": {
       "en": "Strong Throw",
       "fr": "Lancé fort",
-      "jp": "ストロングスロー",
-      "kr": "스트롱 스로",
+      "ja": "ストロングスロー",
+      "ko": "스트롱 스로",
       "sc": "强力投掷",
       "tc": "全力投擲"
     },
     "desc": {
       "en": "Extends WT by 15% when using item, but also increases power and heal amount by 15%.",
       "fr": "Prolonge le TA de 15 % lorsque l'objet est utilisé, mais réduit aussi la puissance et la guérison de 15 %.",
-      "jp": "アイテム使用時のＷＴを１５％延長され、代わりに威力、回復力が１５％増加する",
-      "kr": "아이템 사용 시 WT가 15% 연장되는 대신 위력, 회복력이 최대 15% 증가",
+      "ja": "アイテム使用時のＷＴを１５％延長され、代わりに威力、回復力が１５％増加する",
+      "ko": "아이템 사용 시 WT가 15% 연장되는 대신 위력, 회복력이 최대 15% 증가",
       "sc": "使用道具时的WT延长15%，但威力、恢复能力增加15%",
       "tc": "道具使用時的WT延長15%，但威力與回復力增加15%"
     },
@@ -2288,16 +2288,16 @@
     "name": {
       "en": "God Throw",
       "fr": "Lancé de dieu",
-      "jp": "ゴッドスロー",
-      "kr": "갓 스로",
+      "ja": "ゴッドスロー",
+      "ko": "갓 스로",
       "sc": "神之投掷",
       "tc": "神之投擲"
     },
     "desc": {
       "en": "Extends WT by 30% when using item, but also increases power and heal amount by 30%.",
       "fr": "Prolonge le TA de 30 % lorsque l'objet est utilisé, mais réduit aussi la puissance et la guérison de 30 %.",
-      "jp": "アイテム使用時のＷＴを３０％延長され、代わりに威力、回復力が３０％増加する",
-      "kr": "아이템 사용 시 WT가 30% 연장되는 대신 위력, 회복력이 최대 30% 증가",
+      "ja": "アイテム使用時のＷＴを３０％延長され、代わりに威力、回復力が３０％増加する",
+      "ko": "아이템 사용 시 WT가 30% 연장되는 대신 위력, 회복력이 최대 30% 증가",
       "sc": "使用道具时的WT延长30%，但威力、恢复能力增加30%",
       "tc": "道具使用時的WT延長30%，但威力與回復力增加30%"
     },
@@ -2321,16 +2321,16 @@
     "name": {
       "en": "Enhance Finisher",
       "fr": "Améliorer finisseur",
-      "jp": "追い討ち強化",
-      "kr": "추격 강화",
+      "ja": "追い討ち強化",
+      "ko": "추격 강화",
       "sc": "追击强化",
       "tc": "追擊強化"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 10] Increases damage dealt to stunned targets by 20% max.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 10] Augmente les dommages infligés aux cibles étourdies de 20 % max.",
-      "jp": "【特性レベルで強化：最大レベル１０】 ブレイク中の対象に与えるダメージが最大で２０％増加する",
-      "kr": "【특성레벨로 강화：최대레벨10】 브레이크 상태의 대상에게 주는 대미지가 최대 20% 증가",
+      "ja": "【特性レベルで強化：最大レベル１０】 ブレイク中の対象に与えるダメージが最大で２０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨10】 브레이크 상태의 대상에게 주는 대미지가 최대 20% 증가",
       "sc": "【随特性等级提升而增强：最高等级10】 对破防状态的目标造成的伤害最多增加20%",
       "tc": "【用特性等級強化：最高等級10】 對處於破防狀態的對象增加傷害，最多可增加20%"
     },
@@ -2350,16 +2350,16 @@
     "name": {
       "en": "Enhance Finisher+",
       "fr": "Améliorer finisseur+",
-      "jp": "追い討ち強化＋",
-      "kr": "추격 강화＋",
+      "ja": "追い討ち強化＋",
+      "ko": "추격 강화＋",
       "sc": "追击强化+",
       "tc": "追擊強化+"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 20] Increases damage dealt to stunned targets by 35% max.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 20] Augmente les dommages infligés aux cibles étourdies de 35 % max.",
-      "jp": "【特性レベルで強化：最大レベル２０】 ブレイク中の対象に与えるダメージが最大で３５％増加する",
-      "kr": "【특성레벨로 강화：최대레벨20】 브레이크 상태의 대상에게 주는 대미지가 최대 35% 증가",
+      "ja": "【特性レベルで強化：最大レベル２０】 ブレイク中の対象に与えるダメージが最大で３５％増加する",
+      "ko": "【특성레벨로 강화：최대레벨20】 브레이크 상태의 대상에게 주는 대미지가 최대 35% 증가",
       "sc": "【随特性等级提升而增强：最高等级20】 对破防状态的目标造成的伤害最多增加35%",
       "tc": "【用特性等級強化：最高等級20】 對處於破防狀態的對象增加傷害，最多可增加35%"
     },
@@ -2379,16 +2379,16 @@
     "name": {
       "en": "Enhance Finisher++",
       "fr": "Améliorer finisseur++",
-      "jp": "追い討ち強化＋＋",
-      "kr": "추격 강화＋＋",
+      "ja": "追い討ち強化＋＋",
+      "ko": "추격 강화＋＋",
       "sc": "追击强化++",
       "tc": "追擊強化++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 30] Increases damage dealt to stunned targets by 50% max.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 30] Augmente les dommages infligés aux cibles étourdies de 50 % max.",
-      "jp": "【特性レベルで強化：最大レベル３０】 ブレイク中の対象に与えるダメージが最大で５０％増加する",
-      "kr": "【특성레벨로 강화：최대레벨30】 브레이크 상태의 대상에게 주는 대미지가 최대 50% 증가",
+      "ja": "【特性レベルで強化：最大レベル３０】 ブレイク中の対象に与えるダメージが最大で５０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 브레이크 상태의 대상에게 주는 대미지가 최대 50% 증가",
       "sc": "【随特性等级提升而增强：最高等级30】 对破防状态的目标造成的伤害最多增加50%",
       "tc": "【用特性等級強化：最高等級30】 對處於破防狀態的對象增加傷害，最多可增加50%"
     },
@@ -2408,16 +2408,16 @@
     "name": {
       "en": "Ruthless Strike",
       "fr": "Frappe cruelle",
-      "jp": "情け無用の一撃",
-      "kr": "인정없는 일격",
+      "ja": "情け無用の一撃",
+      "ko": "인정없는 일격",
       "sc": "无怜悯的一击",
       "tc": "無憐憫的一擊"
     },
     "desc": {
       "en": "Deals 25% additional damage to stunned targets.",
       "fr": "Inflige 25 % de dommages supplémentaires aux cibles étourdies.",
-      "jp": "ブレイク中の対象に与えるダメージが２５％増加する",
-      "kr": "브레이크 상태의 대상에게 주는 대미지가 25% 증가",
+      "ja": "ブレイク中の対象に与えるダメージが２５％増加する",
+      "ko": "브레이크 상태의 대상에게 주는 대미지가 25% 증가",
       "sc": "对破防状态的目标造成的伤害增加25%",
       "tc": "對處於破防狀態的對象增加25%傷害"
     },
@@ -2436,16 +2436,16 @@
     "name": {
       "en": "Merciless Strike",
       "fr": "Frappe sans pitié",
-      "jp": "無慈悲な一撃",
-      "kr": "무자비한 일격",
+      "ja": "無慈悲な一撃",
+      "ko": "무자비한 일격",
       "sc": "冷酷无赦的一击",
       "tc": "冷酷無赦的一擊"
     },
     "desc": {
       "en": "Deals 40% additional damage to stunned targets.",
       "fr": "Inflige 40 % de dommages supplémentaires aux cibles étourdies.",
-      "jp": "ブレイク中の対象に与えるダメージが４０％増加する",
-      "kr": "브레이크 상태의 대상에게 주는 대미지가 40% 증가",
+      "ja": "ブレイク中の対象に与えるダメージが４０％増加する",
+      "ko": "브레이크 상태의 대상에게 주는 대미지가 40% 증가",
       "sc": "对破防状态的目标造成的伤害增加40%",
       "tc": "對處於破防狀態的對象增加40%傷害"
     },
@@ -2464,16 +2464,16 @@
     "name": {
       "en": "HP Charge",
       "fr": "Charge de PV",
-      "jp": "ＨＰ強化",
-      "kr": "HP강화",
+      "ja": "ＨＰ強化",
+      "ko": "HP강화",
       "sc": "HP强化",
       "tc": "HP強化"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 30] Slightly increases maximum HP.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 30] Augmente légèrement les PV maximum.",
-      "jp": "【特性レベルで強化：最大レベル３０】 最大ＨＰが少し増加する",
-      "kr": "【특성레벨로 강화：최대레벨30】 최대HP가 조금 증가",
+      "ja": "【特性レベルで強化：最大レベル３０】 最大ＨＰが少し増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 최대HP가 조금 증가",
       "sc": "【随特性等级提升而增强：最高等级30】 HP上限小幅提升",
       "tc": "【用特性等級強化：最高等級30】 最大HP少量增加"
     },
@@ -2492,16 +2492,16 @@
     "name": {
       "en": "HP Charge+",
       "fr": "Charge de PV+",
-      "jp": "ＨＰ強化＋",
-      "kr": "HP강화＋",
+      "ja": "ＨＰ強化＋",
+      "ko": "HP강화＋",
       "sc": "HP强化+",
       "tc": "HP強化+"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 60] Moderately increases maximum HP.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 60] Augmente modérément les PV maximum.",
-      "jp": "【特性レベルで強化：最大レベル６０】 最大ＨＰが増加する",
-      "kr": "【특성레벨로 강화：최대레벨60】 최대HP가 증가",
+      "ja": "【特性レベルで強化：最大レベル６０】 最大ＨＰが増加する",
+      "ko": "【특성레벨로 강화：최대레벨60】 최대HP가 증가",
       "sc": "【随特性等级提升而增强：最高等级60】 提升HP上限",
       "tc": "【用特性等級強化：最高等級60】 最大HP增加"
     },
@@ -2520,16 +2520,16 @@
     "name": {
       "en": "HP Charge++",
       "fr": "Charge de PV++",
-      "jp": "ＨＰ強化＋＋",
-      "kr": "HP강화＋＋",
+      "ja": "ＨＰ強化＋＋",
+      "ko": "HP강화＋＋",
       "sc": "HP强化++",
       "tc": "HP強化++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 99] Greatly increases maximum HP.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 99] Augmente beaucoup les PV maximum.",
-      "jp": "【特性レベルで強化：最大レベル９９】 最大ＨＰが大きく増加する",
-      "kr": "【특성레벨로 강화：최대레벨99】 최대HP가 크게 증가",
+      "ja": "【特性レベルで強化：最大レベル９９】 最大ＨＰが大きく増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 최대HP가 크게 증가",
       "sc": "【随特性等级提升而增强：最高等级99】 HP上限大幅提升",
       "tc": "【用特性等級強化：最高等級99】 最大HP大量增加"
     },
@@ -2548,16 +2548,16 @@
     "name": {
       "en": "Swelling Power",
       "fr": "Puissance gonflante",
-      "jp": "みなぎる力",
-      "kr": "가득차는 힘",
+      "ja": "みなぎる力",
+      "ko": "가득차는 힘",
       "sc": "洋溢之力",
       "tc": "洋溢之力"
     },
     "desc": {
       "en": "Increases maximum HP.",
       "fr": "Augmente les PV maximum.",
-      "jp": "最大ＨＰが固定で増加する",
-      "kr": "최대HP가 고정수치로 증가",
+      "ja": "最大ＨＰが固定で増加する",
+      "ko": "최대HP가 고정수치로 증가",
       "sc": "HP上限固定值提升",
       "tc": "最大HP增加，增加值固定"
     },
@@ -2575,16 +2575,16 @@
     "name": {
       "en": "Life Force",
       "fr": "Force de vie",
-      "jp": "生命の力",
-      "kr": "생명의 힘",
+      "ja": "生命の力",
+      "ko": "생명의 힘",
       "sc": "生命之力",
       "tc": "生命之力"
     },
     "desc": {
       "en": "Greatly increases maximum HP.",
       "fr": "Augmente beaucoup les PV maximum.",
-      "jp": "最大ＨＰが固定で大きく増加する",
-      "kr": "최대HP가 고정수치로 크게 증가",
+      "ja": "最大ＨＰが固定で大きく増加する",
+      "ko": "최대HP가 고정수치로 크게 증가",
       "sc": "HP上限固定值大幅提升",
       "tc": "最大HP大量增加，增加值固定"
     },
@@ -2602,16 +2602,16 @@
     "name": {
       "en": "Attack Charge",
       "fr": "Charge d'attaque",
-      "jp": "攻撃強化",
-      "kr": "공격 강화",
+      "ja": "攻撃強化",
+      "ko": "공격 강화",
       "sc": "攻击强化",
       "tc": "攻擊強化"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 15] Slightly increases ATK.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 15] Augmente légèrement l'ATQ.",
-      "jp": "【特性レベルで強化：最大レベル１５】 攻撃力が少し増加する",
-      "kr": "【특성레벨로 강화：최대레벨15】 공격력이 조금 증가",
+      "ja": "【特性レベルで強化：最大レベル１５】 攻撃力が少し増加する",
+      "ko": "【특성레벨로 강화：최대레벨15】 공격력이 조금 증가",
       "sc": "【随特性等级提升而增强：最高等级15】 攻击力小幅提升",
       "tc": "【用特性等級強化：最高等級15】 攻擊力少量增加"
     },
@@ -2630,16 +2630,16 @@
     "name": {
       "en": "Attack Charge+",
       "fr": "Charge d'attaque+",
-      "jp": "攻撃強化＋",
-      "kr": "공격 강화＋",
+      "ja": "攻撃強化＋",
+      "ko": "공격 강화＋",
       "sc": "攻击强化+",
       "tc": "攻擊強化+"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 30] Moderately increases ATK.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 30] Augmente modérément l'ATQ.",
-      "jp": "【特性レベルで強化：最大レベル３０】 攻撃力が増加する",
-      "kr": "【특성레벨로 강화：최대레벨30】 공격력이 증가",
+      "ja": "【特性レベルで強化：最大レベル３０】 攻撃力が増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 공격력이 증가",
       "sc": "【随特性等级提升而增强：最高等级30】 攻击力提升",
       "tc": "【用特性等級強化：最高等級30】 攻擊力增加"
     },
@@ -2658,16 +2658,16 @@
     "name": {
       "en": "Attack Charge++",
       "fr": "Charge d'attaque++",
-      "jp": "攻撃強化＋＋",
-      "kr": "공격 강화＋＋",
+      "ja": "攻撃強化＋＋",
+      "ko": "공격 강화＋＋",
       "sc": "攻击强化++",
       "tc": "攻擊強化++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 50] Greatly increases ATK.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 50] Augmente beaucoup l'ATQ.",
-      "jp": "【特性レベルで強化：最大レベル５０】 攻撃力が大きく増加する",
-      "kr": "【특성레벨로 강화：최대레벨50】 공격력이 크게 증가",
+      "ja": "【特性レベルで強化：最大レベル５０】 攻撃力が大きく増加する",
+      "ko": "【특성레벨로 강화：최대레벨50】 공격력이 크게 증가",
       "sc": "【随特性等级提升而增强：最高等级50】 攻击力大幅提升",
       "tc": "【用特性等級強化：最高等級50】 攻擊力大量增加"
     },
@@ -2686,16 +2686,16 @@
     "name": {
       "en": "Beastly Power",
       "fr": "Puissance bestiale",
-      "jp": "猛獣の力",
-      "kr": "맹수의 힘",
+      "ja": "猛獣の力",
+      "ko": "맹수의 힘",
       "sc": "猛兽之力",
       "tc": "猛獸之力"
     },
     "desc": {
       "en": "Increases ATK.",
       "fr": "Augmente l'ATQ.",
-      "jp": "攻撃力が固定で増加する",
-      "kr": "공격력이 고정수치로 증가",
+      "ja": "攻撃力が固定で増加する",
+      "ko": "공격력이 고정수치로 증가",
       "sc": "攻击力固定值提升",
       "tc": "攻擊力增加，增加值固定"
     },
@@ -2713,16 +2713,16 @@
     "name": {
       "en": "War God's Power",
       "fr": "Puissance du dieu guerrier",
-      "jp": "軍神の力",
-      "kr": "군신의 힘",
+      "ja": "軍神の力",
+      "ko": "군신의 힘",
       "sc": "军神之力",
       "tc": "軍神之力"
     },
     "desc": {
       "en": "Greatly increases ATK.",
       "fr": "Augmente beaucoup l'ATQ.",
-      "jp": "攻撃力が固定で大きく増加する",
-      "kr": "공격력이 고정수치로 크게 증가",
+      "ja": "攻撃力が固定で大きく増加する",
+      "ko": "공격력이 고정수치로 크게 증가",
       "sc": "攻击力固定值大幅提升",
       "tc": "攻擊力大量增加，增加值固定"
     },
@@ -2740,16 +2740,16 @@
     "name": {
       "en": "Defense Charge",
       "fr": "Charge de défense",
-      "jp": "防御強化",
-      "kr": "방어 강화",
+      "ja": "防御強化",
+      "ko": "방어 강화",
       "sc": "防御强化",
       "tc": "防禦強化"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 15] Slightly increases DEF.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 15] Augmente légèrement la DÉF.",
-      "jp": "【特性レベルで強化：最大レベル１５】 防御力が少し増加する",
-      "kr": "【특성레벨로 강화：최대레벨15】 방어력이 조금 증가",
+      "ja": "【特性レベルで強化：最大レベル１５】 防御力が少し増加する",
+      "ko": "【특성레벨로 강화：최대레벨15】 방어력이 조금 증가",
       "sc": "【随特性等级提升而增强：最高等级15】 防御力小幅提升",
       "tc": "【用特性等級強化：最高等級15】 防禦力少量增加"
     },
@@ -2768,16 +2768,16 @@
     "name": {
       "en": "Defense Charge+",
       "fr": "Charge de défense+",
-      "jp": "防御強化＋",
-      "kr": "방어 강화＋",
+      "ja": "防御強化＋",
+      "ko": "방어 강화＋",
       "sc": "防御强化+",
       "tc": "防禦強化+"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 30] Moderately increases DEF.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 30] Augmente modérément la DÉF.",
-      "jp": "【特性レベルで強化：最大レベル３０】 防御力が増加する",
-      "kr": "【특성레벨로 강화：최대레벨30】 방어력이 증가",
+      "ja": "【特性レベルで強化：最大レベル３０】 防御力が増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 방어력이 증가",
       "sc": "【随特性等级提升而增强：最高等级30】 防御力提升",
       "tc": "【用特性等級強化：最高等級30】 防禦力增加"
     },
@@ -2796,16 +2796,16 @@
     "name": {
       "en": "Defense Charge++",
       "fr": "Charge de défense++",
-      "jp": "防御強化＋＋",
-      "kr": "방어 강화＋＋",
+      "ja": "防御強化＋＋",
+      "ko": "방어 강화＋＋",
       "sc": "防御强化++",
       "tc": "防禦強化++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 50] Greatly increases DEF.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 50] Augmente beaucoup la DÉF.",
-      "jp": "【特性レベルで強化：最大レベル５０】 防御力が大きく増加する",
-      "kr": "【특성레벨로 강화：최대레벨50】 방어력이 크게 증가",
+      "ja": "【特性レベルで強化：最大レベル５０】 防御力が大きく増加する",
+      "ko": "【특성레벨로 강화：최대레벨50】 방어력이 크게 증가",
       "sc": "【随特性等级提升而增强：最高等级50】 防御力大幅提升",
       "tc": "【用特性等級強化：最高等級50】 防禦力大量增加"
     },
@@ -2824,16 +2824,16 @@
     "name": {
       "en": "Steel Protection",
       "fr": "Protection d'acier",
-      "jp": "鋼鉄の守り",
-      "kr": "강철의 수호",
+      "ja": "鋼鉄の守り",
+      "ko": "강철의 수호",
       "sc": "钢铁守备",
       "tc": "鋼鐵守備"
     },
     "desc": {
       "en": "Increases DEF.",
       "fr": "Augmente la DÉF.",
-      "jp": "防御力が固定で増加する",
-      "kr": "방어력이 고정수치로 증가",
+      "ja": "防御力が固定で増加する",
+      "ko": "방어력이 고정수치로 증가",
       "sc": "防御力固定值提升",
       "tc": "防禦力增加，增加值固定"
     },
@@ -2851,16 +2851,16 @@
     "name": {
       "en": "Dragonscale Protection",
       "fr": "Protection d'écaille de dragon",
-      "jp": "竜鱗の守り",
-      "kr": "용린의 수호",
+      "ja": "竜鱗の守り",
+      "ko": "용린의 수호",
       "sc": "龙鳞守备",
       "tc": "龍鱗守備"
     },
     "desc": {
       "en": "Greatly increases DEF.",
       "fr": "Augmente beaucoup la DÉF.",
-      "jp": "防御力が固定で大きく増加する",
-      "kr": "방어력이 고정수치로 크게 증가",
+      "ja": "防御力が固定で大きく増加する",
+      "ko": "방어력이 고정수치로 크게 증가",
       "sc": "防御力固定值大幅提升",
       "tc": "防禦力大量增加，增加值固定"
     },
@@ -2878,16 +2878,16 @@
     "name": {
       "en": "Speed Charge",
       "fr": "Charge de vitesse",
-      "jp": "素早さ強化",
-      "kr": "민첩성 강화",
+      "ja": "素早さ強化",
+      "ko": "민첩성 강화",
       "sc": "敏捷强化",
       "tc": "敏捷強化"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 15] Slightly increases SPD.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 15] Augmente légèrement la VIT.",
-      "jp": "【特性レベルで強化：最大レベル１５】 素早さが少し増加する",
-      "kr": "【특성레벨로 강화：최대레벨15】 민첩성이 조금 증가",
+      "ja": "【特性レベルで強化：最大レベル１５】 素早さが少し増加する",
+      "ko": "【특성레벨로 강화：최대레벨15】 민첩성이 조금 증가",
       "sc": "【随特性等级提升而增强：最高等级15】 敏捷小幅提升",
       "tc": "【用特性等級強化：最高等級15】 敏捷少量增加"
     },
@@ -2906,16 +2906,16 @@
     "name": {
       "en": "Speed Charge+",
       "fr": "Charge de vitesse+",
-      "jp": "素早さ強化＋",
-      "kr": "민첩성 강화＋",
+      "ja": "素早さ強化＋",
+      "ko": "민첩성 강화＋",
       "sc": "敏捷强化+",
       "tc": "敏捷強化+"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 30] Moderately increases SPD.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 30] Augmente modérément la VIT.",
-      "jp": "【特性レベルで強化：最大レベル３０】 素早さが増加する",
-      "kr": "【특성레벨로 강화：최대레벨30】 민첩성이 증가",
+      "ja": "【特性レベルで強化：最大レベル３０】 素早さが増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 민첩성이 증가",
       "sc": "【随特性等级提升而增强：最高等级30】 敏捷提升",
       "tc": "【用特性等級強化：最高等級30】 敏捷增加"
     },
@@ -2934,16 +2934,16 @@
     "name": {
       "en": "Speed Charge++",
       "fr": "Charge de vitesse++",
-      "jp": "素早さ強化＋＋",
-      "kr": "민첩성 강화＋＋",
+      "ja": "素早さ強化＋＋",
+      "ko": "민첩성 강화＋＋",
       "sc": "敏捷强化++",
       "tc": "敏捷強化++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 50] Greatly increases SPD.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 50] Augmente beaucoup la VIT.",
-      "jp": "【特性レベルで強化：最大レベル５０】 素早さが大きく増加する",
-      "kr": "【특성레벨로 강화：최대레벨50】 민첩성이 크게 증가",
+      "ja": "【特性レベルで強化：最大レベル５０】 素早さが大きく増加する",
+      "ko": "【특성레벨로 강화：최대레벨50】 민첩성이 크게 증가",
       "sc": "【随特性等级提升而增强：最高等级50】 敏捷大幅提升",
       "tc": "【用特性等級強化：最高等級50】 敏捷大量增加"
     },
@@ -2962,16 +2962,16 @@
     "name": {
       "en": "Supersonic",
       "fr": "Supersonique",
-      "jp": "音速の脚力",
-      "kr": "음속의 각력",
+      "ja": "音速の脚力",
+      "ko": "음속의 각력",
       "sc": "音速的脚力",
       "tc": "音速的腳力"
     },
     "desc": {
       "en": "Increases SPD.",
       "fr": "Augmente la VIT.",
-      "jp": "素早さが固定で増加する",
-      "kr": "민첩성이 고정수치로 증가",
+      "ja": "素早さが固定で増加する",
+      "ko": "민첩성이 고정수치로 증가",
       "sc": "敏捷固定值提升",
       "tc": "敏捷增加，增加值固定"
     },
@@ -2989,16 +2989,16 @@
     "name": {
       "en": "Speed of Light",
       "fr": "Vitesse de la lumière",
-      "jp": "光速の脚力",
-      "kr": "광속의 각력",
+      "ja": "光速の脚力",
+      "ko": "광속의 각력",
       "sc": "光速的脚力",
       "tc": "光速的腳力"
     },
     "desc": {
       "en": "Greatly increases SPD.",
       "fr": "Augmente beaucoup la VIT.",
-      "jp": "素早さが固定で大きく増加する",
-      "kr": "민첩성이 고정수치로 크게 증가",
+      "ja": "素早さが固定で大きく増加する",
+      "ko": "민첩성이 고정수치로 크게 증가",
       "sc": "敏捷固定值大幅提升",
       "tc": "敏捷大量增加，增加值固定"
     },
@@ -3016,16 +3016,16 @@
     "name": {
       "en": "ATK & DEF Charge",
       "fr": "Charge d'ATQ & DÉF",
-      "jp": "攻防強化",
-      "kr": "공방 강화",
+      "ja": "攻防強化",
+      "ko": "공방 강화",
       "sc": "攻防强化",
       "tc": "攻防強化"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 40] increases ATK and DEF.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niv. max 40]  Augmente l'ATQ et la DÉF.",
-      "jp": "【特性レベルで強化：最大レベル４０】 攻撃力と防御力が増加する",
-      "kr": "【특성레벨로 강화：최대레벨40】 공격력과 방어력이 증가",
+      "ja": "【特性レベルで強化：最大レベル４０】 攻撃力と防御力が増加する",
+      "ko": "【특성레벨로 강화：최대레벨40】 공격력과 방어력이 증가",
       "sc": "【随特性等级提升而增强：最高等级40】 攻击力和防御力提升",
       "tc": "【用特性等級強化：最高等級40】 攻擊力與防禦力增加"
     },
@@ -3048,16 +3048,16 @@
     "name": {
       "en": "ATK & SPD Charge",
       "fr": "Charge d'ATQ & VIT",
-      "jp": "攻速強化",
-      "kr": "공속 강화",
+      "ja": "攻速強化",
+      "ko": "공속 강화",
       "sc": "攻速强化",
       "tc": "攻速強化"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 40] increases ATK and SPD.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niv. max 40]  Augmente l'ATQ et la VIT.",
-      "jp": "【特性レベルで強化：最大レベル４０】 攻撃力と素早さが増加する",
-      "kr": "【특성레벨로 강화：최대레벨40】 공격력과 민첩성이 증가",
+      "ja": "【特性レベルで強化：最大レベル４０】 攻撃力と素早さが増加する",
+      "ko": "【특성레벨로 강화：최대레벨40】 공격력과 민첩성이 증가",
       "sc": "【随特性等级提升而增强：最高等级40】 攻击力和敏捷提升",
       "tc": "【用特性等級強化：最高等級40】 攻擊力與敏捷增加"
     },
@@ -3080,16 +3080,16 @@
     "name": {
       "en": "DEF & SPD Charge",
       "fr": "Charge de DÉF & VIT",
-      "jp": "防速強化",
-      "kr": "방속 강화",
+      "ja": "防速強化",
+      "ko": "방속 강화",
       "sc": "防速强化",
       "tc": "防速強化"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 40] increases DEF and SPD.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niv. max 40]  Augmente la DÉF et la VIT.",
-      "jp": "【特性レベルで強化：最大レベル４０】 防御力と素早さが増加する",
-      "kr": "【특성레벨로 강화：최대레벨40】 방어력과 민첩성이 증가",
+      "ja": "【特性レベルで強化：最大レベル４０】 防御力と素早さが増加する",
+      "ko": "【특성레벨로 강화：최대레벨40】 방어력과 민첩성이 증가",
       "sc": "【随特性等级提升而增强：最高等级40】 防御力和敏捷提升",
       "tc": "【用特性等級強化：最高等級40】 防禦力與敏捷增加"
     },
@@ -3112,16 +3112,16 @@
     "name": {
       "en": "Stats Charge",
       "fr": "Charge de stats",
-      "jp": "全能力強化",
-      "kr": "전능력 강화",
+      "ja": "全能力強化",
+      "ko": "전능력 강화",
       "sc": "全能力强化",
       "tc": "全能力強化"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 30] Increases all stats.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 30] Augmente toutes les stats.",
-      "jp": "【特性レベルで強化：最大レベル３０】 全ての能力値が増加する",
-      "kr": "【특성레벨로 강화：최대레벨30】 모든 능력치가 증가",
+      "ja": "【特性レベルで強化：最大レベル３０】 全ての能力値が増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 모든 능력치가 증가",
       "sc": "【随特性等级提升而增强：最高等级30】 全能力值提升",
       "tc": "【用特性等級強化：最高等級30】 全部能力值增加"
     },
@@ -3142,16 +3142,16 @@
     "name": {
       "en": "Stats Power",
       "fr": "Puissance de stats",
-      "jp": "全能の力",
-      "kr": "전능의 힘",
+      "ja": "全能の力",
+      "ko": "전능의 힘",
       "sc": "全能之力",
       "tc": "全能之力"
     },
     "desc": {
       "en": "Greatly increases all stats.",
       "fr": "Augmente beaucoup toutes les stats.",
-      "jp": "全ての能力値が増加する",
-      "kr": "모든 능력치가 증가",
+      "ja": "全ての能力値が増加する",
+      "ko": "모든 능력치가 증가",
       "sc": "全能力值提升",
       "tc": "全部能力值增加"
     },
@@ -3171,16 +3171,16 @@
     "name": {
       "en": "Skill Charge",
       "fr": "Charge de compétence",
-      "jp": "スキル強化",
-      "kr": "스킬 강화",
+      "ja": "スキル強化",
+      "ko": "스킬 강화",
       "sc": "技能强化",
       "tc": "技能強化"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 15] Increases skill power by up to 15%.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 15] Augmente la puissance de compétence jusqu'à 15 %.",
-      "jp": "【特性レベルで強化：最大レベル１５】 スキルの威力が最大１５％増加する",
-      "kr": "【특성레벨로 강화：최대레벨15】 스킬 위력이 최대 15% 증가",
+      "ja": "【特性レベルで強化：最大レベル１５】 スキルの威力が最大１５％増加する",
+      "ko": "【특성레벨로 강화：최대레벨15】 스킬 위력이 최대 15% 증가",
       "sc": "【随特性等级提升而增强：最高等级15】 技能的威力最多可增加15%",
       "tc": "【用特性等級強化：最高等級15】 技能的威力最多可增加15%"
     },
@@ -3199,16 +3199,16 @@
     "name": {
       "en": "Skill Charge+",
       "fr": "Charge de compétence+",
-      "jp": "スキル強化＋",
-      "kr": "스킬 강화＋",
+      "ja": "スキル強化＋",
+      "ko": "스킬 강화＋",
       "sc": "技能强化+",
       "tc": "技能強化+"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 30] Increases skill power by up to 30%.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 30] Augmente la puissance de compétence jusqu'à 30 %.",
-      "jp": "【特性レベルで強化：最大レベル３０】 スキルの威力が最大３０％増加する",
-      "kr": "【특성레벨로 강화：최대레벨30】 스킬 위력이 최대 30% 증가",
+      "ja": "【特性レベルで強化：最大レベル３０】 スキルの威力が最大３０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 스킬 위력이 최대 30% 증가",
       "sc": "【随特性等级提升而增强：最高等级30】 技能的威力最多可增加30%",
       "tc": "【用特性等級強化：最高等級30】 技能的威力最多可增加30%"
     },
@@ -3227,16 +3227,16 @@
     "name": {
       "en": "Skill Charge++",
       "fr": "Charge de compétence++",
-      "jp": "スキル強化＋＋",
-      "kr": "스킬 강화＋＋",
+      "ja": "スキル強化＋＋",
+      "ko": "스킬 강화＋＋",
       "sc": "技能强化++",
       "tc": "技能強化++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 50] Increases skill power by up to 50%.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 50] Augmente la puissance de compétence jusqu'à 50 %.",
-      "jp": "【特性レベルで強化：最大レベル５０】 スキルの威力が最大５０％増加する",
-      "kr": "【특성레벨로 강화：최대레벨50】 스킬 위력이 최대 50% 증가",
+      "ja": "【特性レベルで強化：最大レベル５０】 スキルの威力が最大５０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨50】 스킬 위력이 최대 50% 증가",
       "sc": "【随特性等级提升而增强：最高等级50】 技能的威力最多可增加50%",
       "tc": "【用特性等級強化：最高等級50】 技能的威力最多可增加50%"
     },
@@ -3255,16 +3255,16 @@
     "name": {
       "en": "Skill Boost",
       "fr": "Boost de compétence",
-      "jp": "スキルブースト",
-      "kr": "스킬 부스트",
+      "ja": "スキルブースト",
+      "ko": "스킬 부스트",
       "sc": "技能加成",
       "tc": "技能加成"
     },
     "desc": {
       "en": "Increases skill power by up to 15%.",
       "fr": "Augmente la puissance de compétence jusqu'à 15 %.",
-      "jp": "スキルの威力が１５％増加する",
-      "kr": "스킬 위력이 15% 증가",
+      "ja": "スキルの威力が１５％増加する",
+      "ko": "스킬 위력이 15% 증가",
       "sc": "技能威力增加15%",
       "tc": "技能威力增加15%"
     },
@@ -3282,16 +3282,16 @@
     "name": {
       "en": "Super Skill",
       "fr": "Super compétence",
-      "jp": "スーパースキル",
-      "kr": "슈퍼 스킬",
+      "ja": "スーパースキル",
+      "ko": "슈퍼 스킬",
       "sc": "超级技能",
       "tc": "超級技能"
     },
     "desc": {
       "en": "Increases skill power by up to 25%.",
       "fr": "Augmente la puissance de compétence jusqu'à 25 %.",
-      "jp": "スキルの威力が２５％増加する",
-      "kr": "스킬 위력이 25% 증가",
+      "ja": "スキルの威力が２５％増加する",
+      "ko": "스킬 위력이 25% 증가",
       "sc": "技能威力增加25%",
       "tc": "技能威力增加25%"
     },
@@ -3309,16 +3309,16 @@
     "name": {
       "en": "Puni Slayer",
       "fr": "Pourfendeur de puni",
-      "jp": "ぷに特攻",
-      "kr": "푸니 특공",
+      "ja": "ぷに特攻",
+      "ko": "푸니 특공",
       "sc": "噗尼特攻",
       "tc": "噗尼特攻"
     },
     "desc": {
       "en": "Race: Always deal critical damage to Punis.",
       "fr": "Course : inflige toujours des dommages critiques aux punis.",
-      "jp": "種族：ぷにに対して必ずクリティカルが発生するようになる",
-      "kr": "종족：푸니에 대해 반드시 크리티컬이 발생",
+      "ja": "種族：ぷにに対して必ずクリティカルが発生するようになる",
+      "ko": "종족：푸니에 대해 반드시 크리티컬이 발생",
       "sc": "种族：对噗尼必定造成重击",
       "tc": "種族：對噗尼必定造成重擊"
     },
@@ -3342,16 +3342,16 @@
     "name": {
       "en": "Weasel Slayer",
       "fr": "Pourfendeur de belette",
-      "jp": "イタチ特攻",
-      "kr": "족제비 특공",
+      "ja": "イタチ特攻",
+      "ko": "족제비 특공",
       "sc": "鼬特攻",
       "tc": "鼬特攻"
     },
     "desc": {
       "en": "Race: Always deal critical damage to Weasels.",
       "fr": "Course : inflige toujours des dommages critiques aux belettes.",
-      "jp": "種族：イタチに対して必ずクリティカルが発生するようになる",
-      "kr": "종족：족제비에 대해 반드시 크리티컬이 발생",
+      "ja": "種族：イタチに対して必ずクリティカルが発生するようになる",
+      "ko": "종족：족제비에 대해 반드시 크리티컬이 발생",
       "sc": "种族：对鼬必定造成重击",
       "tc": "種族：對鼬必定造成重擊"
     },
@@ -3375,16 +3375,16 @@
     "name": {
       "en": "Phantom Slayer",
       "fr": "Pourfendeur de fantôme",
-      "jp": "スピリット特攻",
-      "kr": "스피릿 특공",
+      "ja": "スピリット特攻",
+      "ko": "스피릿 특공",
       "sc": "妖精特攻",
       "tc": "妖精特攻"
     },
     "desc": {
       "en": "Race: Always deal critical damage to Spirits.",
       "fr": "Course : inflige toujours des dommages critiques aux esprits.",
-      "jp": "種族：スピリットに対して必ずクリティカルが発生するようになる",
-      "kr": "종족：스피릿에 대해 반드시 크리티컬이 발생",
+      "ja": "種族：スピリットに対して必ずクリティカルが発生するようになる",
+      "ko": "종족：스피릿에 대해 반드시 크리티컬이 발생",
       "sc": "种族：对妖精必定造成重击",
       "tc": "種族：對妖精必定造成重擊"
     },
@@ -3408,16 +3408,16 @@
     "name": {
       "en": "Golem Slayer",
       "fr": "Pourfendeur de golem",
-      "jp": "ゴーレム特攻",
-      "kr": "골렘 특공",
+      "ja": "ゴーレム特攻",
+      "ko": "골렘 특공",
       "sc": "魔巨人特攻",
       "tc": "魔巨人特攻"
     },
     "desc": {
       "en": "Race: Always deal critical damage to Golems.",
       "fr": "Course : inflige toujours des dommages critiques aux golems.",
-      "jp": "種族：ゴーレムに対して必ずクリティカルが発生するようになる",
-      "kr": "종족：골렘에 대해 반드시 크리티컬이 발생",
+      "ja": "種族：ゴーレムに対して必ずクリティカルが発生するようになる",
+      "ko": "종족：골렘에 대해 반드시 크리티컬이 발생",
       "sc": "种族：对魔巨人必定造成重击",
       "tc": "種族：對魔巨人必定造成重擊"
     },
@@ -3441,16 +3441,16 @@
     "name": {
       "en": "Knight Slayer",
       "fr": "Pourfendeur de chevalier",
-      "jp": "騎士特攻",
-      "kr": "기사 특공",
+      "ja": "騎士特攻",
+      "ko": "기사 특공",
       "sc": "骑士特攻",
       "tc": "騎士特攻"
     },
     "desc": {
       "en": "Race: Always deal critical damage to Knights.",
       "fr": "Course : inflige toujours des dommages critiques aux chevaliers.",
-      "jp": "種族：騎士に対して必ずクリティカルが発生するようになる",
-      "kr": "종족：기사에 대해 반드시 크리티컬이 발생",
+      "ja": "種族：騎士に対して必ずクリティカルが発生するようになる",
+      "ko": "종족：기사에 대해 반드시 크리티컬이 발생",
       "sc": "种族：对骑士必定造成重击",
       "tc": "種族：對騎士必定造成重擊"
     },
@@ -3474,16 +3474,16 @@
     "name": {
       "en": "Scorpion Slayer",
       "fr": "Pourfendeur de scorpion",
-      "jp": "サソリ特攻",
-      "kr": "전갈 특공",
+      "ja": "サソリ特攻",
+      "ko": "전갈 특공",
       "sc": "蝎子特攻",
       "tc": "蠍子特攻"
     },
     "desc": {
       "en": "Race: Always deal critical damage to Scorpions.",
       "fr": "Course : inflige toujours des dommages critiques aux scorpions.",
-      "jp": "種族：サソリに対して必ずクリティカルが発生するようになる",
-      "kr": "종족：전갈에 대해 반드시 크리티컬이 발생",
+      "ja": "種族：サソリに対して必ずクリティカルが発生するようになる",
+      "ko": "종족：전갈에 대해 반드시 크리티컬이 발생",
       "sc": "种族：对蝎子必定造成重击",
       "tc": "種族：對蠍子必定造成重擊"
     },
@@ -3507,16 +3507,16 @@
     "name": {
       "en": "Hedgehog Slayer",
       "fr": "Pourfendeur de hérisson",
-      "jp": "ハリネズミ特攻",
-      "kr": "고슴도치 특공",
+      "ja": "ハリネズミ特攻",
+      "ko": "고슴도치 특공",
       "sc": "刺猬特攻",
       "tc": "刺蝟特攻"
     },
     "desc": {
       "en": "Race: Always deal critical damage to Hedgehogs.",
       "fr": "Course : inflige toujours des dommages critiques aux hérissons.",
-      "jp": "種族：ハリネズミに対して必ずクリティカルが発生するようになる",
-      "kr": "종족：고슴도치에 대해 반드시 크리티컬이 발생",
+      "ja": "種族：ハリネズミに対して必ずクリティカルが発生するようになる",
+      "ko": "종족：고슴도치에 대해 반드시 크리티컬이 발생",
       "sc": "种族：对刺猬必定造成重击",
       "tc": "種族：對刺蝟必定造成重擊"
     },
@@ -3540,16 +3540,16 @@
     "name": {
       "en": "Dragon Slayer",
       "fr": "Pourfendeur de dragon",
-      "jp": "翼竜特攻",
-      "kr": "익룡 특공",
+      "ja": "翼竜特攻",
+      "ko": "익룡 특공",
       "sc": "翼龙特攻",
       "tc": "翼龍特攻"
     },
     "desc": {
       "en": "Race: Always deal critical damage to Wyrms.",
       "fr": "Course : inflige toujours des dommages critiques aux wyrms.",
-      "jp": "種族：翼竜に対して必ずクリティカルが発生するようになる",
-      "kr": "종족：익룡에 대해 반드시 크리티컬이 발생",
+      "ja": "種族：翼竜に対して必ずクリティカルが発生するようになる",
+      "ko": "종족：익룡에 대해 반드시 크리티컬이 발생",
       "sc": "种族：对翼龙必定造成重击",
       "tc": "種族：對翼龍必定造成重擊"
     },
@@ -3573,16 +3573,16 @@
     "name": {
       "en": "Shark Slayer",
       "fr": "Pourfendeur de requin",
-      "jp": "サメ特攻",
-      "kr": "상어 특공",
+      "ja": "サメ特攻",
+      "ko": "상어 특공",
       "sc": "鲨类特攻",
       "tc": "鯊魚特攻"
     },
     "desc": {
       "en": "Race: Always deal critical damage to Sharks.",
       "fr": "Course : inflige toujours des dommages critiques aux requins.",
-      "jp": "種族：サメに対して必ずクリティカルが発生するようになる",
-      "kr": "종족：상어에 대해 반드시 크리티컬이 발생",
+      "ja": "種族：サメに対して必ずクリティカルが発生するようになる",
+      "ko": "종족：상어에 대해 반드시 크리티컬이 발생",
       "sc": "种族：对鲨鱼必定造成重击",
       "tc": "種族：對鯊魚必定造成重擊"
     },
@@ -3606,16 +3606,16 @@
     "name": {
       "en": "Beetle Slayer",
       "fr": "Pourfendeur de scarabée",
-      "jp": "甲虫特攻",
-      "kr": "갑충 특공",
+      "ja": "甲虫特攻",
+      "ko": "갑충 특공",
       "sc": "甲虫特攻",
       "tc": "甲蟲特攻"
     },
     "desc": {
       "en": "Race: Always deal critical damage to Beetles.",
       "fr": "Course : inflige toujours des dommages critiques aux scarabées.",
-      "jp": "種族：甲虫に対して必ずクリティカルが発生するようになる",
-      "kr": "종족：갑충에 대해 반드시 크리티컬이 발생",
+      "ja": "種族：甲虫に対して必ずクリティカルが発生するようになる",
+      "ko": "종족：갑충에 대해 반드시 크리티컬이 발생",
       "sc": "种族：对甲虫必定造成重击",
       "tc": "種族：對甲蟲必定造成重擊"
     },
@@ -3639,16 +3639,16 @@
     "name": {
       "en": "Sheep Slayer",
       "fr": "Pourfendeur de mouton",
-      "jp": "ひつじ特攻",
-      "kr": "양 특공",
+      "ja": "ひつじ特攻",
+      "ko": "양 특공",
       "sc": "绵羊特攻",
       "tc": "綿羊特攻"
     },
     "desc": {
       "en": "Race: Always deal critical damage to Sheep.",
       "fr": "Course : inflige toujours des dommages critiques aux moutons.",
-      "jp": "種族：ひつじに対して必ずクリティカルが発生するようになる",
-      "kr": "종족：양에 대해 반드시 크리티컬이 발생",
+      "ja": "種族：ひつじに対して必ずクリティカルが発生するようになる",
+      "ko": "종족：양에 대해 반드시 크리티컬이 발생",
       "sc": "种族：对绵羊必定造成重击",
       "tc": "種族：對綿羊必定造成重擊"
     },
@@ -3672,16 +3672,16 @@
     "name": {
       "en": "Roadrunner Slayer",
       "fr": "Pourfendeur de géocoucou",
-      "jp": "走鳥特攻",
-      "kr": "주조 특공",
+      "ja": "走鳥特攻",
+      "ko": "주조 특공",
       "sc": "走禽特攻",
       "tc": "走禽特攻"
     },
     "desc": {
       "en": "Race: Always deal critical damage to Roadrunners.",
       "fr": "Course : inflige toujours des dommages critiques aux géocoucous.",
-      "jp": "種族：走鳥に対して必ずクリティカルが発生するようになる",
-      "kr": "종족：주조에 대해 반드시 크리티컬이 발생",
+      "ja": "種族：走鳥に対して必ずクリティカルが発生するようになる",
+      "ko": "종족：주조에 대해 반드시 크리티컬이 발생",
       "sc": "种族：对走禽必定造成重击",
       "tc": "種族：對走禽必定造成重擊"
     },
@@ -3705,16 +3705,16 @@
     "name": {
       "en": "Faint Light",
       "fr": "Lumière faible",
-      "jp": "かすかな光",
-      "kr": "희미한 빛",
+      "ja": "かすかな光",
+      "ko": "희미한 빛",
       "sc": "微弱光芒",
       "tc": "微弱光芒"
     },
     "desc": {
       "en": "Slightly increases ATK.",
       "fr": "Augmente légèrement l'ATQ.",
-      "jp": "攻撃力を少し増加する効果を付与する",
-      "kr": "공격력 조금 증가 효과를 부여",
+      "ja": "攻撃力を少し増加する効果を付与する",
+      "ko": "공격력 조금 증가 효과를 부여",
       "sc": "赋予增加少量攻击力的效果",
       "tc": "賦予增加少量攻擊力的效果"
     },
@@ -3723,8 +3723,8 @@
       "name": {
         "en": "Torch Grass",
         "fr": "Herbe flambeau",
-        "jp": "灯火草",
-        "kr": "등화초",
+        "ja": "灯火草",
+        "ko": "등화초",
         "sc": "灯火草",
         "tc": "燈火草"
       }
@@ -3750,16 +3750,16 @@
     "name": {
       "en": "Nutritious",
       "fr": "Nutritif",
-      "jp": "栄養満点",
-      "kr": "영양만점",
+      "ja": "栄養満点",
+      "ko": "영양만점",
       "sc": "营养满分",
       "tc": "營養滿分"
     },
     "desc": {
       "en": "Slightly recovers HP and Stun Gauge.",
       "fr": "Récupère légèrement les PV et la jauge d'étourdissement.",
-      "jp": "ＨＰとブレイク値を少し回復する",
-      "kr": "HP, 브레이크치 조금 회복",
+      "ja": "ＨＰとブレイク値を少し回復する",
+      "ko": "HP, 브레이크치 조금 회복",
       "sc": "少量恢复HP与破防值",
       "tc": "少量回復HP與破防值"
     },
@@ -3768,8 +3768,8 @@
       "name": {
         "en": "Sage Grass",
         "fr": "Herbe de sauge",
-        "jp": "仙人草",
-        "kr": "선인초",
+        "ja": "仙人草",
+        "ko": "선인초",
         "sc": "仙人草",
         "tc": "仙人草"
       }
@@ -3798,16 +3798,16 @@
     "name": {
       "en": "Fresh and Juicy",
       "fr": "Frais et juteux",
-      "jp": "みずみずしい",
-      "kr": "신선함",
+      "ja": "みずみずしい",
+      "ko": "신선함",
       "sc": "水嫩",
       "tc": "水嫩"
     },
     "desc": {
       "en": "Slightly recovers HP.",
       "fr": "Récupère légèrement les PV.",
-      "jp": "ＨＰを少し回復する",
-      "kr": "HP 조금 회복",
+      "ja": "ＨＰを少し回復する",
+      "ko": "HP 조금 회복",
       "sc": "少量恢复HP",
       "tc": "少量回復HP"
     },
@@ -3816,8 +3816,8 @@
       "name": {
         "en": "Water Uni",
         "fr": "Uni d'eau",
-        "jp": "ミズうに",
-        "kr": "물 성게",
+        "ja": "ミズうに",
+        "ko": "물 성게",
         "sc": "水海胆",
         "tc": "水海膽"
       }
@@ -3843,16 +3843,16 @@
     "name": {
       "en": "Little Luck",
       "fr": "Un peu de chance",
-      "jp": "ちいさな幸運",
-      "kr": "자그마한 행운",
+      "ja": "ちいさな幸運",
+      "ko": "자그마한 행운",
       "sc": "小幸运",
       "tc": "小幸運"
     },
     "desc": {
       "en": "Slightly increases the amount of Cole you get after a battle. This effect can't be stacked.",
       "fr": "Augmente légèrement la quantité de Cole que vous obtenez après un combat. Cet effet ne peut pas être accumulé.",
-      "jp": "戦闘で得られるコールが少しだけ増える。 この効果は重複しない",
-      "kr": "전투에서 획득하는 콜 조금 증가. 이 효과는 중첩되지 않음",
+      "ja": "戦闘で得られるコールが少しだけ増える。 この効果は重複しない",
+      "ko": "전투에서 획득하는 콜 조금 증가. 이 효과는 중첩되지 않음",
       "sc": "战斗中获得的克尔少量增加。 此效果不会重复叠加",
       "tc": "戰鬥中能獲得的克隆少量增加。 此效果不會重複。"
     },
@@ -3861,8 +3861,8 @@
       "name": {
         "en": "Clover Milk",
         "fr": "Lait de trèfle",
-        "jp": "クローバーミルク",
-        "kr": "클로버 밀크",
+        "ja": "クローバーミルク",
+        "ko": "클로버 밀크",
         "sc": "三叶草牛奶",
         "tc": "三葉草牛奶"
       }
@@ -3887,16 +3887,16 @@
     "name": {
       "en": "Fragile",
       "fr": "Fragile",
-      "jp": "壊れやすい",
-      "kr": "폭삭",
+      "ja": "壊れやすい",
+      "ko": "폭삭",
       "sc": "易坏",
       "tc": "易壞"
     },
     "desc": {
       "en": "Increases ATK while reducing DEF.",
       "fr": "Augmente l'ATQ tout en réduisant la DÉF.",
-      "jp": "攻撃力を増加し、防御力を減少させる効果を付与する",
-      "kr": "공격력 증가, 방어력 감소 효과를 부여",
+      "ja": "攻撃力を増加し、防御力を減少させる効果を付与する",
+      "ko": "공격력 증가, 방어력 감소 효과를 부여",
       "sc": "赋予增加攻击力并减少防御力的效果",
       "tc": "賦予增加攻擊力並減少防禦力的效果"
     },
@@ -3905,8 +3905,8 @@
       "name": {
         "en": "Fragile",
         "fr": "Fragile",
-        "jp": "フラジール",
-        "kr": "프래질",
+        "ja": "フラジール",
+        "ko": "프래질",
         "sc": "易碎花",
         "tc": "易碎花"
       }
@@ -3935,16 +3935,16 @@
     "name": {
       "en": "Sturdy",
       "fr": "Robuste",
-      "jp": "頑丈",
-      "kr": "견고",
+      "ja": "頑丈",
+      "ko": "견고",
       "sc": "坚固",
       "tc": "堅固"
     },
     "desc": {
       "en": "Increases HP and DEF.",
       "fr": "Augmente les PV et la DÉF.",
-      "jp": "ＨＰと防御力を増加する効果を付与する",
-      "kr": "HP, 방어력 증가 효과를 부여",
+      "ja": "ＨＰと防御力を増加する効果を付与する",
+      "ko": "HP, 방어력 증가 효과를 부여",
       "sc": "赋予增加HP与防御力的效果",
       "tc": "賦予增加HP與防禦力的效果"
     },
@@ -3953,8 +3953,8 @@
       "name": {
         "en": "Mysterious Metal Shard",
         "fr": "Éclat métallique mystérieux",
-        "jp": "謎の金属片",
-        "kr": "수수께끼의 금속편",
+        "ja": "謎の金属片",
+        "ko": "수수께끼의 금속편",
         "sc": "神秘金属片",
         "tc": "神秘金屬片"
       }
@@ -3982,16 +3982,16 @@
     "name": {
       "en": "Ancient Memory",
       "fr": "Souvenir ancien",
-      "jp": "古の記憶",
-      "kr": "옛 기억",
+      "ja": "古の記憶",
+      "ko": "옛 기억",
       "sc": "古老记忆",
       "tc": "古老記憶"
     },
     "desc": {
       "en": "Increases fire, ice, bolt, and air resistances.",
       "fr": "Augmente les résistances contre feu, glace, éclair et vent.",
-      "jp": "火、氷、雷、風耐性が増加する効果を付与する",
-      "kr": "화, 빙, 뇌, 풍내성 증가 효과를 부여",
+      "ja": "火、氷、雷、風耐性が増加する効果を付与する",
+      "ko": "화, 빙, 뇌, 풍내성 증가 효과를 부여",
       "sc": "赋予增加火、冰、雷、风耐性的效果",
       "tc": "賦予增加火、冰、雷、風耐性的效果"
     },
@@ -4000,8 +4000,8 @@
       "name": {
         "en": "Ancient Solution",
         "fr": "Solution ancienne",
-        "jp": "古代薬の原液",
-        "kr": "고대약의 원액",
+        "ja": "古代薬の原液",
+        "ko": "고대약의 원액",
         "sc": "古药原液",
         "tc": "古藥原液"
       }
@@ -4027,16 +4027,16 @@
     "name": {
       "en": "Regal Air",
       "fr": "Air régalien",
-      "jp": "王者の風格",
-      "kr": "왕자의 풍격",
+      "ja": "王者の風格",
+      "ko": "왕자의 풍격",
       "sc": "王者风格",
       "tc": "王者風格"
     },
     "desc": {
       "en": "Increases ATK, DEF, and SPD.",
       "fr": "Augmente ATQ, DÉF et VIT.",
-      "jp": "攻撃力、防御力、素早さが上昇する",
-      "kr": "공격력, 방어력, 민첩성 증가",
+      "ja": "攻撃力、防御力、素早さが上昇する",
+      "ko": "공격력, 방어력, 민첩성 증가",
       "sc": "攻击力、防御力、敏捷提升",
       "tc": "攻擊力、防禦力、敏捷上升"
     },
@@ -4045,8 +4045,8 @@
       "name": {
         "en": "Imperial Fish",
         "fr": "Poisson impérial",
-        "jp": "皇魚",
-        "kr": "황어",
+        "ja": "皇魚",
+        "ko": "황어",
         "sc": "皇鱼",
         "tc": "皇魚"
       }
@@ -4081,16 +4081,16 @@
     "name": {
       "en": "Creeping Darkness",
       "fr": "Obscurité insidieuse",
-      "jp": "闇にうごめく",
-      "kr": "어둠 속의 움직임",
+      "ja": "闇にうごめく",
+      "ko": "어둠 속의 움직임",
       "sc": "暗中蠢动",
       "tc": "暗中蠢動"
     },
     "desc": {
       "en": "Affixes a SPD boost effect and cures Curse.",
       "fr": "Applique un effet de boost de VIT et guérit la malédiction.",
-      "jp": "素早さが増加する効果を付与し、呪い状態を回復する",
-      "kr": "민첩성 상승효과를 부여하고, 저주상태를 해제",
+      "ja": "素早さが増加する効果を付与し、呪い状態を回復する",
+      "ko": "민첩성 상승효과를 부여하고, 저주상태를 해제",
       "sc": "赋予增加敏捷的效果，恢复诅咒状态",
       "tc": "賦予增加敏捷的效果，回復詛咒狀態"
     },
@@ -4099,8 +4099,8 @@
       "name": {
         "en": "Ancient Bug",
         "fr": "Bestiole ancienne",
-        "jp": "王古虫",
-        "kr": "왕고충",
+        "ja": "王古虫",
+        "ko": "왕고충",
         "sc": "王古虫",
         "tc": "王古蟲"
       }
@@ -4127,16 +4127,16 @@
     "name": {
       "en": "Mystic Shimmer",
       "fr": "Miroitement mystique",
-      "jp": "神秘の輝き",
-      "kr": "신비한 빛",
+      "ja": "神秘の輝き",
+      "ko": "신비한 빛",
       "sc": "神秘光辉",
       "tc": "神秘光輝"
     },
     "desc": {
       "en": "Increases physical resistance by 1 level, but also decreases magic resistance by 1 level.",
       "fr": "Augmente la résistance physique de 1 niveau, mais réduit aussi la résistance magique de 1 niveau.",
-      "jp": "物理耐性が１段階上がる。 代わりに、魔法耐性が１段階下がる",
-      "kr": "물리내성이 1단계 상승하는 대신, 마법내성이 1단계 하락",
+      "ja": "物理耐性が１段階上がる。 代わりに、魔法耐性が１段階下がる",
+      "ko": "물리내성이 1단계 상승하는 대신, 마법내성이 1단계 하락",
       "sc": "物理耐性上升1阶段，而魔法耐性下降1阶段",
       "tc": "物理耐性上升1階段， 相對地魔法耐性下降1階段"
     },
@@ -4145,8 +4145,8 @@
       "name": {
         "en": "Spirit Isopod",
         "fr": "Isopode spirituel",
-        "jp": "スピリト・モルグ",
-        "kr": "스피릿 모르그",
+        "ja": "スピリト・モルグ",
+        "ko": "스피릿 모르그",
         "sc": "灵团虫",
         "tc": "靈團蟲"
       }
@@ -4175,16 +4175,16 @@
     "name": {
       "en": "Dragon Killer",
       "fr": "Tueur de dragon",
-      "jp": "竜殺し",
-      "kr": "용잡이",
+      "ja": "竜殺し",
+      "ko": "용잡이",
       "sc": "屠龙者",
       "tc": "屠龍者"
     },
     "desc": {
       "en": "Increases ATK and adds 100% critical rate against Wyrms.",
       "fr": "Augmente l'ATQ et ajoute 100 % de taux critique contre les wyrms.",
-      "jp": "攻撃力を増加し、翼竜に対して必ずクリティカルが発生するようになる",
-      "kr": "공격력이 증가하고, 익룡에 대해 반드시 크리티컬이 발생",
+      "ja": "攻撃力を増加し、翼竜に対して必ずクリティカルが発生するようになる",
+      "ko": "공격력이 증가하고, 익룡에 대해 반드시 크리티컬이 발생",
       "sc": "攻击力增加，且对翼龙一定会发生重击",
       "tc": "增加攻擊力，且對翼龍必定造成重擊"
     },
@@ -4193,8 +4193,8 @@
       "name": {
         "en": "Dragon Flower",
         "fr": "Fleur de dragon",
-        "jp": "リュウソウラン",
-        "kr": "용장란",
+        "ja": "リュウソウラン",
+        "ko": "용장란",
         "sc": "龙葬兰",
         "tc": "龍葬蘭"
       }
@@ -4221,16 +4221,16 @@
     "name": {
       "en": "Deflects Evil",
       "fr": "Dévie le mal",
-      "jp": "退魔の力",
-      "kr": "퇴마의 힘",
+      "ja": "退魔の力",
+      "ko": "퇴마의 힘",
       "sc": "退魔之力",
       "tc": "退魔之力"
     },
     "desc": {
       "en": "Increases magic resistance by 1 level, but also decreases physical resistance by 1 level.",
       "fr": "Augmente la résistance magique de 1 niveau, mais réduit aussi la résistance physique de 1 niveau.",
-      "jp": "魔法耐性が１段階上がる。 代わりに、物理耐性が１段階下がる",
-      "kr": "마법내성이 1단계 상승하는 대신, 물리내성이 1단계 하락",
+      "ja": "魔法耐性が１段階上がる。 代わりに、物理耐性が１段階下がる",
+      "ko": "마법내성이 1단계 상승하는 대신, 물리내성이 1단계 하락",
       "sc": "魔法耐性上升1阶段，而物理耐性下降1阶段",
       "tc": "魔法耐性上升1階段， 相對地物理耐性下降1階段"
     },
@@ -4239,8 +4239,8 @@
       "name": {
         "en": "Water Holy Branch",
         "fr": "Branche d'eau sacrée",
-        "jp": "水聖樹の枝",
-        "kr": "수성수의 가지",
+        "ja": "水聖樹の枝",
+        "ko": "수성수의 가지",
         "sc": "水圣树树枝",
         "tc": "水聖樹樹枝"
       }
@@ -4269,16 +4269,16 @@
     "name": {
       "en": "Conquers Evil",
       "fr": "Triomphe du mal",
-      "jp": "降魔の力",
-      "kr": "강마의 힘",
+      "ja": "降魔の力",
+      "ko": "강마의 힘",
       "sc": "降魔之力",
       "tc": "降魔之力"
     },
     "desc": {
       "en": "Increases ATK, DEF, and SPD when HP is low.",
       "fr": "Augmente ATQ, DÉF et VIT lorsque les PV sont bas.",
-      "jp": "ＨＰが少ない時、攻撃力、防御力、素早さが上昇する",
-      "kr": "HP가 적을 시 공격력, 방어력, 민첩성 상승",
+      "ja": "ＨＰが少ない時、攻撃力、防御力、素早さが上昇する",
+      "ko": "HP가 적을 시 공격력, 방어력, 민첩성 상승",
       "sc": "在HP较少时，提升攻击力、防御力、敏捷",
       "tc": "HP所剩不多時，提升攻擊力、防禦力、敏捷"
     },
@@ -4287,8 +4287,8 @@
       "name": {
         "en": "Underworld Crystal",
         "fr": "Cristal de l'Au-delà",
-        "jp": "異界結晶",
-        "kr": "이계 결정",
+        "ja": "異界結晶",
+        "ko": "이계 결정",
         "sc": "异界结晶",
         "tc": "異界結晶"
       }
@@ -4312,16 +4312,16 @@
     "name": {
       "en": "Divine",
       "fr": "Divin",
-      "jp": "神々しい",
-      "kr": "신성함",
+      "ja": "神々しい",
+      "ko": "신성함",
       "sc": "神圣庄严",
       "tc": "神聖莊嚴"
     },
     "desc": {
       "en": "Increases maximum HP.",
       "fr": "Augmente les PV maximum.",
-      "jp": "最大ＨＰを増加する効果を付与する",
-      "kr": "최대HP 증가 효과를 부여",
+      "ja": "最大ＨＰを増加する効果を付与する",
+      "ko": "최대HP 증가 효과를 부여",
       "sc": "赋予增加HP上限的效果",
       "tc": "賦予增加最大HP的效果"
     },
@@ -4330,8 +4330,8 @@
       "name": {
         "en": "Divine Liquid",
         "fr": "Liquide divin",
-        "jp": "ディバインリキッド",
-        "kr": "디바인 리퀴드",
+        "ja": "ディバインリキッド",
+        "ko": "디바인 리퀴드",
         "sc": "神圣液体",
         "tc": "神聖液體"
       }
@@ -4356,16 +4356,16 @@
     "name": {
       "en": "Magnetic",
       "fr": "Magnétique",
-      "jp": "磁気を帯びた",
-      "kr": "자기 현상",
+      "ja": "磁気を帯びた",
+      "ko": "자기 현상",
       "sc": "附带磁力",
       "tc": "附帶磁力"
     },
     "desc": {
       "en": "Increases bolt damage.",
       "fr": "Augmente les dommages d'éclair.",
-      "jp": "雷属性のダメージを強化する",
-      "kr": "뇌속성 대미지 강화",
+      "ja": "雷属性のダメージを強化する",
+      "ko": "뇌속성 대미지 강화",
       "sc": "强化雷属性伤害",
       "tc": "強化雷屬性傷害"
     },
@@ -4374,8 +4374,8 @@
       "name": {
         "en": "Vortex Sand",
         "fr": "Sable de vortex",
-        "jp": "渦巻く流砂",
-        "kr": "소용돌이 모래",
+        "ja": "渦巻く流砂",
+        "ko": "소용돌이 모래",
         "sc": "漩涡流砂",
         "tc": "漩渦流砂"
       }
@@ -4400,16 +4400,16 @@
     "name": {
       "en": "Connects Dimensions",
       "fr": "Connecte les dimensions",
-      "jp": "空間を繋ぐ",
-      "kr": "공간 연결",
+      "ja": "空間を繋ぐ",
+      "ko": "공간 연결",
       "sc": "连结空间",
       "tc": "連結空間"
     },
     "desc": {
       "en": "Reduces target's WT.",
       "fr": "Réduit le TA de la cible.",
-      "jp": "対象のＷＴを短縮する",
-      "kr": "대상의 WT 단축",
+      "ja": "対象のＷＴを短縮する",
+      "ko": "대상의 WT 단축",
       "sc": "缩短目标WT",
       "tc": "縮短目標WT"
     },
@@ -4418,8 +4418,8 @@
       "name": {
         "en": "Star Fragment",
         "fr": "Fragment d'étoile",
-        "jp": "導きの星の欠片",
-        "kr": "길잡이별의 파편",
+        "ja": "導きの星の欠片",
+        "ko": "길잡이별의 파편",
         "sc": "引导之星碎片",
         "tc": "引導之星碎片"
       }
@@ -4444,16 +4444,16 @@
     "name": {
       "en": "Emits Miasma",
       "fr": "Émet un miasme",
-      "jp": "瘴気を放つ",
-      "kr": "독기 발생",
+      "ja": "瘴気を放つ",
+      "ko": "독기 발생",
       "sc": "释放瘴气",
       "tc": "釋放瘴氣"
     },
     "desc": {
       "en": "Grants a chance to inflict Poison.",
       "fr": "Octroie une chance d'infliger du poison.",
-      "jp": "確率で毒状態を付与する",
-      "kr": "일정확률로 독상태 부여",
+      "ja": "確率で毒状態を付与する",
+      "ko": "일정확률로 독상태 부여",
       "sc": "以一定概率赋予中毒状态",
       "tc": "以一定機率賦予中毒狀態"
     },
@@ -4462,8 +4462,8 @@
       "name": {
         "en": "Danger Mushroom",
         "fr": "Champignon dangereux",
-        "jp": "ゲキヤバイタケ",
-        "kr": "극위험 버섯",
+        "ja": "ゲキヤバイタケ",
+        "ko": "극위험 버섯",
         "sc": "极其危险菇",
         "tc": "極其危險菇"
       }
@@ -4489,16 +4489,16 @@
     "name": {
       "en": "Flammable",
       "fr": "Inflammable",
-      "jp": "良く燃える",
-      "kr": "가연성",
+      "ja": "良く燃える",
+      "ko": "가연성",
       "sc": "易燃",
       "tc": "易燃"
     },
     "desc": {
       "en": "Increases fire damage.",
       "fr": "Augmente les dommages de feu.",
-      "jp": "火属性のダメージを強化する",
-      "kr": "화속성 대미지 강화",
+      "ja": "火属性のダメージを強化する",
+      "ko": "화속성 대미지 강화",
       "sc": "强化火属性伤害",
       "tc": "強化火屬性傷害"
     },
@@ -4507,8 +4507,8 @@
       "name": {
         "en": "Fuel Coconut",
         "fr": "Noix de coco combustible",
-        "jp": "フューエルココナッツ",
-        "kr": "퓨얼 코코넛",
+        "ja": "フューエルココナッツ",
+        "ko": "퓨얼 코코넛",
         "sc": "燃料椰子",
         "tc": "燃料椰子"
       }
@@ -4533,16 +4533,16 @@
     "name": {
       "en": "Viscous",
       "fr": "Visqueux",
-      "jp": "強粘性",
-      "kr": "강력한 점성",
+      "ja": "強粘性",
+      "ko": "강력한 점성",
       "sc": "黏性大",
       "tc": "黏性大"
     },
     "desc": {
       "en": "Grants a chance to inflict Restraints.",
       "fr": "Octroie une chance d'infliger des retenues.",
-      "jp": "確率で束縛状態を付与する",
-      "kr": "일정확률로 속박상태 부여",
+      "ja": "確率で束縛状態を付与する",
+      "ko": "일정확률로 속박상태 부여",
       "sc": "以一定概率赋予束缚状态",
       "tc": "以一定機率賦予束縛狀態"
     },
@@ -4551,8 +4551,8 @@
       "name": {
         "en": "Portpea",
         "fr": "Pois de porto",
-        "jp": "ポルト豆",
-        "kr": "포르트콩",
+        "ja": "ポルト豆",
+        "ko": "포르트콩",
         "sc": "波多豆",
         "tc": "波多豆"
       }
@@ -4578,16 +4578,16 @@
     "name": {
       "en": "Maiden's Prayer",
       "fr": "Prière de jeune fille",
-      "jp": "乙女の祈り",
-      "kr": "소녀의 기도",
+      "ja": "乙女の祈り",
+      "ko": "소녀의 기도",
       "sc": "少女的祈祷",
       "tc": "少女的祈禱"
     },
     "desc": {
       "en": "Increases evasion rate and item healing effect.",
       "fr": "Augmente le taux d'esquive et l'effet de guérison d'objet.",
-      "jp": "アイテムの回復量が増加し、回避率が増加する効果を付与する",
-      "kr": "아이템 회복량, 회피율 증가 효과를 부여",
+      "ja": "アイテムの回復量が増加し、回避率が増加する効果を付与する",
+      "ko": "아이템 회복량, 회피율 증가 효과를 부여",
       "sc": "道具的恢复量增加，并赋予增加回避率的效果",
       "tc": "道具的回復量增加，並賦予增加迴避率的效果"
     },
@@ -4596,8 +4596,8 @@
       "name": {
         "en": "Virgo Requiem Flower",
         "fr": "Fleur de requiem vierge",
-        "jp": "ヴァーゴの鎮魂花",
-        "kr": "버고의 진혼화",
+        "ja": "ヴァーゴの鎮魂花",
+        "ko": "버고의 진혼화",
         "sc": "少女的镇魂花",
         "tc": "少女的鎮魂花"
       }
@@ -4625,16 +4625,16 @@
     "name": {
       "en": "Rare Metal",
       "fr": "Métal rare",
-      "jp": "レアメタル",
-      "kr": "레어 메탈",
+      "ja": "レアメタル",
+      "ko": "레어 메탈",
       "sc": "稀有金属",
       "tc": "稀有金屬"
     },
     "desc": {
       "en": "Increase ATK and DEF.",
       "fr": "Augmente l'ATQ et la DÉF.",
-      "jp": "攻撃力と防御力が増加する効果を付与する",
-      "kr": "공격력, 방어력 증가 효과를 부여",
+      "ja": "攻撃力と防御力が増加する効果を付与する",
+      "ko": "공격력, 방어력 증가 효과를 부여",
       "sc": "赋予增加攻击力与防御力的效果",
       "tc": "賦予增加攻擊力與防禦力的效果"
     },
@@ -4643,8 +4643,8 @@
       "name": {
         "en": "Rusted Sword",
         "fr": "Épée rouillée",
-        "jp": "サビついた剣",
-        "kr": "녹슨 검",
+        "ja": "サビついた剣",
+        "ko": "녹슨 검",
         "sc": "生锈的剑",
         "tc": "生鏽的劍"
       }
@@ -4673,16 +4673,16 @@
     "name": {
       "en": "Silky Soft",
       "fr": "Très soyeux",
-      "jp": "シルキーソフト",
-      "kr": "실키 소프트",
+      "ja": "シルキーソフト",
+      "ko": "실키 소프트",
       "sc": "柔软光滑",
       "tc": "柔軟光滑"
     },
     "desc": {
       "en": "Increase SPD and DEF.",
       "fr": "Augmente la VIT et la DÉF.",
-      "jp": "素早さと防御力が増加する効果を付与する",
-      "kr": "민첩성, 방어력 증가 효과를 부여",
+      "ja": "素早さと防御力が増加する効果を付与する",
+      "ko": "민첩성, 방어력 증가 효과를 부여",
       "sc": "赋予增加敏捷与防御力的效果",
       "tc": "賦予增加敏捷與防禦力的效果"
     },
@@ -4691,8 +4691,8 @@
       "name": {
         "en": "Angel Silk",
         "fr": "Soie d'ange",
-        "jp": "天使の絹糸",
-        "kr": "천사의 명주실",
+        "ja": "天使の絹糸",
+        "ko": "천사의 명주실",
         "sc": "天使丝线",
         "tc": "天使絲線"
       }
@@ -4721,16 +4721,16 @@
     "name": {
       "en": "Spirit's Blessing",
       "fr": "Bénédiction de l'esprit",
-      "jp": "精霊の祝福",
-      "kr": "정령의 축복",
+      "ja": "精霊の祝福",
+      "ko": "정령의 축복",
       "sc": "精灵的祝福",
       "tc": "精靈的祝福"
     },
     "desc": {
       "en": "Reduces damage.",
       "fr": "Réduit les dommages.",
-      "jp": "ダメージ軽減を付与する",
-      "kr": "대미지 경감 부여",
+      "ja": "ダメージ軽減を付与する",
+      "ko": "대미지 경감 부여",
       "sc": "赋予伤害减轻",
       "tc": "賦予減輕傷害"
     },
@@ -4739,8 +4739,8 @@
       "name": {
         "en": "Dunkelheit",
         "fr": "Dunkelheit",
-        "jp": "ドンケルハイト",
-        "kr": "던켈하이트",
+        "ja": "ドンケルハイト",
+        "ko": "던켈하이트",
         "sc": "一夜花",
         "tc": "一夜花"
       }
@@ -4765,16 +4765,16 @@
     "name": {
       "en": "Wisdom Crystal",
       "fr": "Cristal de sagesse",
-      "jp": "叡知の結晶",
-      "kr": "지혜의 결정",
+      "ja": "叡知の結晶",
+      "ko": "지혜의 결정",
       "sc": "睿智的结晶",
       "tc": "睿智的結晶"
     },
     "desc": {
       "en": "Increases item power and reduces WT.",
       "fr": "Augmente la puissance d'objet et réduit le TA.",
-      "jp": "アイテムの威力が増加し、ＷＴが短縮する効果を付与する",
-      "kr": "아이템 위력 증가, WT 단축 효과를 부여",
+      "ja": "アイテムの威力が増加し、ＷＴが短縮する効果を付与する",
+      "ko": "아이템 위력 증가, WT 단축 효과를 부여",
       "sc": "道具的威力增加，并赋予缩短WT的效果",
       "tc": "道具的威力增加，並賦予縮短WT的效果"
     },
@@ -4783,8 +4783,8 @@
       "name": {
         "en": "Wooden Cog",
         "fr": "Rouage en bois",
-        "jp": "木製歯車",
-        "kr": "목제 톱니바퀴",
+        "ja": "木製歯車",
+        "ko": "목제 톱니바퀴",
         "sc": "木制齿轮",
         "tc": "木製齒輪"
       }
@@ -4812,16 +4812,16 @@
     "name": {
       "en": "Mutation",
       "fr": "Mutation",
-      "jp": "突然変異",
-      "kr": "돌연변이",
+      "ja": "突然変異",
+      "ko": "돌연변이",
       "sc": "突然变异",
       "tc": "突然變異"
     },
     "desc": {
       "en": "Reduces item quality, but increases sell value.",
       "fr": "Réduit la qualité d'objet, mais augmente sa valeur de vente.",
-      "jp": "対象の品質が下がる、代わりに売却価格が増加する",
-      "kr": "대상의 품질이 하락하는 대신, 매각 시 가격 증가",
+      "ja": "対象の品質が下がる、代わりに売却価格が増加する",
+      "ko": "대상의 품질이 하락하는 대신, 매각 시 가격 증가",
       "sc": "目标品质下降，但出售价格增加",
       "tc": "目標品質下降，但出售價格增加"
     },
@@ -4830,8 +4830,8 @@
       "name": {
         "en": "Beast Shell",
         "fr": "Coquille de bête",
-        "jp": "魔獣の甲殻",
-        "kr": "마수의 갑각",
+        "ja": "魔獣の甲殻",
+        "ko": "마수의 갑각",
         "sc": "魔兽甲壳",
         "tc": "魔獸甲殼"
       }
@@ -4859,16 +4859,16 @@
     "name": {
       "en": "Dielectric",
       "fr": "Diélectrique",
-      "jp": "誘電体",
-      "kr": "유전체",
+      "ja": "誘電体",
+      "ko": "유전체",
       "sc": "电介质",
       "tc": "介電質"
     },
     "desc": {
       "en": "Deals additional bolt damage when attacking, and grants a chance to inflict Paralysis.",
       "fr": "Inflige des dommages d'éclair supplémentaires lors d'attaques et octroie une chance d'infliger la paralysie.",
-      "jp": "攻撃時に雷属性の追加ダメージ、麻痺を確率で与える効果を付与する",
-      "kr": "공격 시 뇌속성 추가 대미지, 일정확률로 마비상태로 만드는 효과를 부여",
+      "ja": "攻撃時に雷属性の追加ダメージ、麻痺を確率で与える効果を付与する",
+      "ko": "공격 시 뇌속성 추가 대미지, 일정확률로 마비상태로 만드는 효과를 부여",
       "sc": "攻击时给予雷属性追加伤害，并赋予以一定概率造成麻痹的效果",
       "tc": "攻擊時給予雷屬性追加傷害，並賦予以一定機率造成麻痺的效果"
     },
@@ -4877,8 +4877,8 @@
       "name": {
         "en": "Abyss Bolt",
         "fr": "Éclair abyssal",
-        "jp": "アビスボルト",
-        "kr": "아비스 볼트",
+        "ja": "アビスボルト",
+        "ko": "아비스 볼트",
         "sc": "深渊电能装置",
         "tc": "深淵電能裝置"
       }
@@ -4906,16 +4906,16 @@
     "name": {
       "en": "Wing Edge",
       "fr": "Bord d'aile",
-      "jp": "ウイングエッジ",
-      "kr": "윙 에지",
+      "ja": "ウイングエッジ",
+      "ko": "윙 에지",
       "sc": "风刃",
       "tc": "風刃"
     },
     "desc": {
       "en": "Deals additional air damage when attacking, and grants a chance to inflict Restraints.",
       "fr": "Inflige des dommages de vent supplémentaires lors d'attaques et octroie une chance d'infliger des retenues.",
-      "jp": "攻撃時に風属性の追加ダメージ、束縛を確率で与える効果を付与する",
-      "kr": "공격 시 풍속성 추가 대미지, 일정확률로 속박상태로 만드는 효과를 부여",
+      "ja": "攻撃時に風属性の追加ダメージ、束縛を確率で与える効果を付与する",
+      "ko": "공격 시 풍속성 추가 대미지, 일정확률로 속박상태로 만드는 효과를 부여",
       "sc": "攻击时给予风属性追加伤害，并赋予以一定概率造成束缚的效果",
       "tc": "攻擊時給予風屬性追加傷害，並賦予以一定機率造成束縛的效果"
     },
@@ -4924,8 +4924,8 @@
       "name": {
         "en": "Giant Bird Feather",
         "fr": "Plume d'oiseau géant",
-        "jp": "巨鳥の風切羽",
-        "kr": "거대새의 풍절우",
+        "ja": "巨鳥の風切羽",
+        "ko": "거대새의 풍절우",
         "sc": "巨鸟破风羽",
         "tc": "巨鳥破風羽"
       }
@@ -4953,16 +4953,16 @@
     "name": {
       "en": "Mana Heat",
       "fr": "Chaleur de mana",
-      "jp": "魔光加熱",
-      "kr": "마광가열",
+      "ja": "魔光加熱",
+      "ko": "마광가열",
       "sc": "魔光加热",
       "tc": "魔光加熱"
     },
     "desc": {
       "en": "Deals additional fire damage when attacking, and grants a chance to inflict Burns.",
       "fr": "Inflige des dommages de feu supplémentaires lors d'attaques et octroie une chance d'infliger des brûlures.",
-      "jp": "攻撃時に火属性の追加ダメージ、火傷を確率で与える効果を付与する",
-      "kr": "공격 시 화속성 추가 대미지, 일정확률로 화상상태로 만드는 효과를 부여",
+      "ja": "攻撃時に火属性の追加ダメージ、火傷を確率で与える効果を付与する",
+      "ko": "공격 시 화속성 추가 대미지, 일정확률로 화상상태로 만드는 효과를 부여",
       "sc": "攻击时给予火属性追加伤害，并赋予以一定概率造成火伤的效果",
       "tc": "攻擊時給予火屬性追加傷害，並賦予以一定機率造成燒傷的效果"
     },
@@ -4971,8 +4971,8 @@
       "name": {
         "en": "Ember Stone",
         "fr": "Pierre de braise",
-        "jp": "エンバーストン",
-        "kr": "엠버 스톤",
+        "ja": "エンバーストン",
+        "ko": "엠버 스톤",
         "sc": "余火石",
         "tc": "餘火石"
       }
@@ -5000,16 +5000,16 @@
     "name": {
       "en": "Supercooling",
       "fr": "Super refroidissement",
-      "jp": "過冷却",
-      "kr": "과냉각",
+      "ja": "過冷却",
+      "ko": "과냉각",
       "sc": "过冷却",
       "tc": "過冷卻"
     },
     "desc": {
       "en": "Deals additional ice damage when attacking, and grants a chance to inflict Frostbite.",
       "fr": "Inflige des dommages de glace supplémentaires lors d'attaques et octroie une chance d'infliger des gelures.",
-      "jp": "攻撃時に氷属性の追加ダメージ、凍傷を確率で与える効果を付与する",
-      "kr": "공격 시 빙속성 추가 대미지, 일정확률로 동상상태로 만드는 효과를 부여",
+      "ja": "攻撃時に氷属性の追加ダメージ、凍傷を確率で与える効果を付与する",
+      "ko": "공격 시 빙속성 추가 대미지, 일정확률로 동상상태로 만드는 효과를 부여",
       "sc": "攻击时给予冰属性追加伤害，并赋予以一定概率造成冻伤的效果",
       "tc": "攻擊時給予冰屬性追加傷害，並賦予以一定機率造成凍傷的效果"
     },
@@ -5018,8 +5018,8 @@
       "name": {
         "en": "White Moon Frost",
         "fr": "Gelée de lune blanche",
-        "jp": "白き月の霜柱",
-        "kr": "하얀 달의 서릿발",
+        "ja": "白き月の霜柱",
+        "ko": "하얀 달의 서릿발",
         "sc": "白月霜柱",
         "tc": "白月霜柱"
       }
@@ -5047,16 +5047,16 @@
     "name": {
       "en": "Remnant of Eternity",
       "fr": "Reste de l'éternité",
-      "jp": "永遠の残滓",
-      "kr": "영원한 잔재",
+      "ja": "永遠の残滓",
+      "ko": "영원한 잔재",
       "sc": "永存的残渣",
       "tc": "永存的殘渣"
     },
     "desc": {
       "en": "Deals additional non-elemental damage when attacking, and grants a chance to inflict Curse.",
       "fr": "Inflige des dommages non-élémentaires supplémentaires lors d'attaques et octroie une chance d'infliger la malédiction.",
-      "jp": "攻撃時に無属性の追加ダメージ、呪いを確率で与える効果を付与する",
-      "kr": "공격 시 무속성 추가 대미지, 일정확률로 저주상태로 만드는 효과를 부여",
+      "ja": "攻撃時に無属性の追加ダメージ、呪いを確率で与える効果を付与する",
+      "ko": "공격 시 무속성 추가 대미지, 일정확률로 저주상태로 만드는 효과를 부여",
       "sc": "攻击时给予无属性追加伤害，并赋予以一定概率造成诅咒的效果",
       "tc": "攻擊時給予無屬性追加傷害，並賦予以一定機率造成詛咒的效果"
     },
@@ -5065,8 +5065,8 @@
       "name": {
         "en": "White Moon Frost",
         "fr": "Gelée de lune blanche",
-        "jp": "白き月の霜柱",
-        "kr": "하얀 달의 서릿발",
+        "ja": "白き月の霜柱",
+        "ko": "하얀 달의 서릿발",
         "sc": "白月霜柱",
         "tc": "白月霜柱"
       }
@@ -5094,16 +5094,16 @@
     "name": {
       "en": "Perpetual Machine",
       "fr": "Machine perpétuelle",
-      "jp": "永久機関",
-      "kr": "영구기관",
+      "ja": "永久機関",
+      "ko": "영구기관",
       "sc": "永久机关",
       "tc": "永久機關"
     },
     "desc": {
       "en": "Reduces CC consumed by 1, but greatly reduces power. CC consumption cannot go lower than 1.",
       "fr": "Réduit la CF consommée de 1, mais réduit beaucoup la puissance. La consommation de CF ne peut pas passer sous 1.",
-      "jp": "消費ＣＣが１減少するが、威力が大きく減少する。 消費ＣＣは１未満にはならない",
-      "kr": "소비CC가 1 감소하는 대신 위력이 크게 하락. 소비CC는 1 미만으로 떨어지지 않음",
+      "ja": "消費ＣＣが１減少するが、威力が大きく減少する。 消費ＣＣは１未満にはならない",
+      "ko": "소비CC가 1 감소하는 대신 위력이 크게 하락. 소비CC는 1 미만으로 떨어지지 않음",
       "sc": "消耗CC减1，但威力大幅减少，且消耗CC不会减少至低于1",
       "tc": "消耗CC減1，但威力大幅減少，且消耗CC不會減少至低於1"
     },
@@ -5112,8 +5112,8 @@
       "name": {
         "en": "Ether Core",
         "fr": "Centre d'éther",
-        "jp": "エーテルコア",
-        "kr": "에텔 코어",
+        "ja": "エーテルコア",
+        "ko": "에텔 코어",
         "sc": "以太核",
         "tc": "乙太核"
       }
@@ -5143,16 +5143,16 @@
     "name": {
       "en": "Mostly Puni",
       "fr": "Principalement puni",
-      "jp": "ほぼぷに",
-      "kr": "대체로 푸니",
+      "ja": "ほぼぷに",
+      "ko": "대체로 푸니",
       "sc": "近似噗尼",
       "tc": "近似噗尼"
     },
     "desc": {
       "en": "Increases target's physical resistance, but increases WT.",
       "fr": "Augmente la résistance physique de la cible, mais augmente le TA.",
-      "jp": "対象の物理耐性を上げ、代わりにＷＴを延長する",
-      "kr": "대상의 물리내성을 상승시키는 대신, WT를 연장",
+      "ja": "対象の物理耐性を上げ、代わりにＷＴを延長する",
+      "ko": "대상의 물리내성을 상승시키는 대신, WT를 연장",
       "sc": "提升目标的物理耐性，但延长WT",
       "tc": "提升目標的物理耐性，但延長WT"
     },
@@ -5161,8 +5161,8 @@
       "name": {
         "en": "Giant Puniball",
         "fr": "Puniballe géante",
-        "jp": "大ぷに玉",
-        "kr": "왕 푸니 구슬",
+        "ja": "大ぷに玉",
+        "ko": "왕 푸니 구슬",
         "sc": "大噗尼珠",
         "tc": "大噗尼珠"
       }
@@ -5190,16 +5190,16 @@
     "name": {
       "en": "Ripping Claws",
       "fr": "Griffes déchirantes",
-      "jp": "肉裂きの鉤",
-      "kr": "고기를 찢는 갈고리",
+      "ja": "肉裂きの鉤",
+      "ko": "고기를 찢는 갈고리",
       "sc": "撕肉钩",
       "tc": "撕肉鉤"
     },
     "desc": {
       "en": "Increases skill power slightly, and slightly reduces WT.",
       "fr": "Augmente légèrement la puissance de compétence et réduit légèrement le TA.",
-      "jp": "スキルの威力を少し増加させ、ＷＴを少し短縮する",
-      "kr": "스킬 위력을 조금 증가시키고 WT를 조금 단축",
+      "ja": "スキルの威力を少し増加させ、ＷＴを少し短縮する",
+      "ko": "스킬 위력을 조금 증가시키고 WT를 조금 단축",
       "sc": "增加少量技能威力，并缩短少量WT",
       "tc": "增加少量技能威力，並縮短少量WT"
     },
@@ -5208,8 +5208,8 @@
       "name": {
         "en": "Giant Claws",
         "fr": "Griffes géantes",
-        "jp": "巨大なツメ",
-        "kr": "거대한 발톱",
+        "ja": "巨大なツメ",
+        "ko": "거대한 발톱",
         "sc": "巨大的爪子",
         "tc": "巨大的爪子"
       }
@@ -5236,16 +5236,16 @@
     "name": {
       "en": "Free Spirit",
       "fr": "Esprit libre",
-      "jp": "自由な魂",
-      "kr": "자유로운 혼",
+      "ja": "自由な魂",
+      "ko": "자유로운 혼",
       "sc": "自由之魂",
       "tc": "自由之魂"
     },
     "desc": {
       "en": "Replenishes Stun Gauge and increases evasion.",
       "fr": "Reconstitue la jauge d'étourdissement and augmente l'esquive.",
-      "jp": "ブレイク値を回復し、回避率が増加する効果を付与する",
-      "kr": "브레이크치 회복, 회피율 증가 효과를 부여",
+      "ja": "ブレイク値を回復し、回避率が増加する効果を付与する",
+      "ko": "브레이크치 회복, 회피율 증가 효과를 부여",
       "sc": "恢复破防值，并赋予增加回避率的效果",
       "tc": "回復破防值，並賦予增加迴避率的效果"
     },
@@ -5254,8 +5254,8 @@
       "name": {
         "en": "Sky Bubble",
         "fr": "Bulle de ciel",
-        "jp": "スカイバブル",
-        "kr": "스카이 버블",
+        "ja": "スカイバブル",
+        "ko": "스카이 버블",
         "sc": "天空泡沫",
         "tc": "天空泡沫"
       }
@@ -5283,16 +5283,16 @@
     "name": {
       "en": "Infinite Vigor",
       "fr": "Vigueur infinie",
-      "jp": "無尽の精気",
-      "kr": "무한한 정기",
+      "ja": "無尽の精気",
+      "ko": "무한한 정기",
       "sc": "无尽精气",
       "tc": "無盡精氣"
     },
     "desc": {
       "en": "Increases maximum HP and Stun Gauge.",
       "fr": "Augmente les PV et la jauge d'étourdissement maximum.",
-      "jp": "最大ＨＰと最大ブレイク値を増加する",
-      "kr": "최대HP, 최대 브레이크치 증가",
+      "ja": "最大ＨＰと最大ブレイク値を増加する",
+      "ko": "최대HP, 최대 브레이크치 증가",
       "sc": "增加HP上限与破防值上限",
       "tc": "增加最大HP與最大破防值"
     },
@@ -5301,8 +5301,8 @@
       "name": {
         "en": "Golem Core",
         "fr": "Centre de golem",
-        "jp": "ゴーレムのコア",
-        "kr": "골렘 코어",
+        "ja": "ゴーレムのコア",
+        "ko": "골렘 코어",
         "sc": "魔巨人之核",
         "tc": "魔巨人之核"
       }
@@ -5328,16 +5328,16 @@
     "name": {
       "en": "Surging Strength",
       "fr": "Force déferlante",
-      "jp": "みなぎる胆力",
-      "kr": "넘쳐흐르는 담력",
+      "ja": "みなぎる胆力",
+      "ko": "넘쳐흐르는 담력",
       "sc": "浑身是胆",
       "tc": "渾身是膽"
     },
     "desc": {
       "en": "Increases target's critical rate and reduces WT.",
       "fr": "Augmente le taux critique de la cible et réduit le TA.",
-      "jp": "対象のクリティカル率を増加する効果を付与し、ＷＴを短縮する",
-      "kr": "대상의 크리티컬률을 증가하는 효과를 부여하고 WT를 단축",
+      "ja": "対象のクリティカル率を増加する効果を付与し、ＷＴを短縮する",
+      "ko": "대상의 크리티컬률을 증가하는 효과를 부여하고 WT를 단축",
       "sc": "赋予增加目标重击率的效果，并缩短WT",
       "tc": "賦予增加目標重擊率的效果，並縮短WT"
     },
@@ -5346,8 +5346,8 @@
       "name": {
         "en": "Heroic Spirit",
         "fr": "Esprit héroïque",
-        "jp": "英霊の魂",
-        "kr": "영령의 혼",
+        "ja": "英霊の魂",
+        "ko": "영령의 혼",
         "sc": "英灵之魂",
         "tc": "英靈之魂"
       }
@@ -5374,16 +5374,16 @@
     "name": {
       "en": "Lone Wolf Spirit",
       "fr": "Esprit du loup solitaire",
-      "jp": "孤高なる魂",
-      "kr": "고고한 혼",
+      "ja": "孤高なる魂",
+      "ko": "고고한 혼",
       "sc": "孤高之魂",
       "tc": "孤高之魂"
     },
     "desc": {
       "en": "Reduces magic resistance by 1 level, but increases AP gained from normal attacks.",
       "fr": "Réduit la résistance magique de 1 niveau, mais augmente les PA obtenus des attaques normales.",
-      "jp": "魔法耐性が１段階下がる代わりに、通常攻撃で得られるＡＰが増加する",
-      "kr": "마법내성이 1단계 하락하는 대신, 통상공격으로 얻는 AP 증가",
+      "ja": "魔法耐性が１段階下がる代わりに、通常攻撃で得られるＡＰが増加する",
+      "ko": "마법내성이 1단계 하락하는 대신, 통상공격으로 얻는 AP 증가",
       "sc": "魔法耐性下降1阶段，但普通攻击获得的AP增加",
       "tc": "魔法耐性下降1階段，但普通攻擊獲得的AP增加"
     },
@@ -5392,8 +5392,8 @@
       "name": {
         "en": "Dragon Eye",
         "fr": "Œil de dragon",
-        "jp": "竜眼",
-        "kr": "용의 눈",
+        "ja": "竜眼",
+        "ko": "용의 눈",
         "sc": "龙之眼",
         "tc": "龍之眼"
       }
@@ -5421,16 +5421,16 @@
     "name": {
       "en": "Ominous Pressure",
       "fr": "Pression sinistre",
-      "jp": "禍々しい気迫",
-      "kr": "불길한 기백",
+      "ja": "禍々しい気迫",
+      "ko": "불길한 기백",
       "sc": "不祥气势",
       "tc": "不祥氣勢"
     },
     "desc": {
       "en": "Increases ATK, but reduces DEF.",
       "fr": "Augmente l'ATQ, mais réduit la DÉF.",
-      "jp": "攻撃力を増加するが、防御力が低下する",
-      "kr": "공격력이 증가하는 대신, 방어력 저하",
+      "ja": "攻撃力を増加するが、防御力が低下する",
+      "ko": "공격력이 증가하는 대신, 방어력 저하",
       "sc": "攻击力增加，但防御力下降",
       "tc": "增加攻擊力，但防禦力下降"
     },
@@ -5439,8 +5439,8 @@
       "name": {
         "en": "Demon Claws",
         "fr": "Griffes démoniaques",
-        "jp": "魔爪",
-        "kr": "마조",
+        "ja": "魔爪",
+        "ko": "마조",
         "sc": "魔爪",
         "tc": "魔爪"
       }
@@ -5467,16 +5467,16 @@
     "name": {
       "en": "Latent Awakening",
       "fr": "Éveil latent",
-      "jp": "潜在覚醒",
-      "kr": "잠재각성",
+      "ja": "潜在覚醒",
+      "ko": "잠재각성",
       "sc": "潜在觉醒",
       "tc": "潛在覺醒"
     },
     "desc": {
       "en": "Greatly increases ATK, DEF, and SPD when HP is low. Also increases critical rate, damage reduction, evasion, and accuracy.",
       "fr": "Augmente beaucoup ATQ, DÉF, VIT lorsque les PV sont bas. Augmente aussi le taux critique, la réduction des dommages, l'esquive et la précision.",
-      "jp": "ＨＰが少ない時、攻撃力、防御力、素早さが大きく上昇し、クリティカル率、ダメージ軽減率、回避率、命中率も上昇する",
-      "kr": "HP가 적을 시 공격력, 방어력, 민첩성 크게 상승. 크리티컬률, 대미지 경감률, 회피율, 명중률도 상승",
+      "ja": "ＨＰが少ない時、攻撃力、防御力、素早さが大きく上昇し、クリティカル率、ダメージ軽減率、回避率、命中率も上昇する",
+      "ko": "HP가 적을 시 공격력, 방어력, 민첩성 크게 상승. 크리티컬률, 대미지 경감률, 회피율, 명중률도 상승",
       "sc": "在HP较少时，大幅提升攻击力、防御力、敏捷，重击率、伤害减轻率、回避率、命中率也会提升",
       "tc": "HP所剩不多時，大幅提升攻擊力、防禦力、敏捷，重擊率、減傷率、迴避率、命中率也會提升"
     },
@@ -5485,8 +5485,8 @@
       "name": {
         "en": "Inverted Scale",
         "fr": "Écaille inversée",
-        "jp": "逆鱗",
-        "kr": "역린",
+        "ja": "逆鱗",
+        "ko": "역린",
         "sc": "逆鳞",
         "tc": "逆鱗"
       }
@@ -5512,16 +5512,16 @@
     "name": {
       "en": "Sound Health",
       "fr": "Bonne santé",
-      "jp": "無病息災",
-      "kr": "무병장수",
+      "ja": "無病息災",
+      "ko": "무병장수",
       "sc": "无病无痛",
       "tc": "無病無痛"
     },
     "desc": {
       "en": "Cures Poison and Paralysis.",
       "fr": "Guérit le poison et la paralysie.",
-      "jp": "毒、麻痺を治療する",
-      "kr": "독, 마비 치료",
+      "ja": "毒、麻痺を治療する",
+      "ko": "독, 마비 치료",
       "sc": "治疗麻痹、中毒",
       "tc": "治療麻痺、中毒"
     },
@@ -5530,8 +5530,8 @@
       "name": {
         "en": "Yugdore Water",
         "fr": "Eau Yugdore",
-        "jp": "ユグドールの湧水",
-        "kr": "유그돌 용수",
+        "ja": "ユグドールの湧水",
+        "ko": "유그돌 용수",
         "sc": "优古多尔的涌水",
         "tc": "優古多爾的湧水"
       }
@@ -5556,16 +5556,16 @@
     "name": {
       "en": "Harvest Blessing",
       "fr": "Bénédiction des récoltes",
-      "jp": "豊穣の恵み",
-      "kr": "풍작의 은총",
+      "ja": "豊穣の恵み",
+      "ko": "풍작의 은총",
       "sc": "丰收的恩惠",
       "tc": "豐收的恩惠"
     },
     "desc": {
       "en": "Slightly increases quality and sell value.",
       "fr": "Augmente légèrement la qualité et la valeur de vente.",
-      "jp": "品質と売却価格が少し増加する",
-      "kr": "품질 및 매각 시 가격 조금 증가",
+      "ja": "品質と売却価格が少し増加する",
+      "ko": "품질 및 매각 시 가격 조금 증가",
       "sc": "品质与出售价格少量增加",
       "tc": "品質與出售價格少量增加"
     },
@@ -5592,16 +5592,16 @@
     "name": {
       "en": "Tough",
       "fr": "Coriace",
-      "jp": "強靭",
-      "kr": "강인",
+      "ja": "強靭",
+      "ko": "강인",
       "sc": "强韧",
       "tc": "強韌"
     },
     "desc": {
       "en": "Increases DEF.",
       "fr": "Augmente la DÉF.",
-      "jp": "防御力が増加する",
-      "kr": "방어력 증가",
+      "ja": "防御力が増加する",
+      "ko": "방어력 증가",
       "sc": "防御力增加",
       "tc": "防禦力增加"
     },
@@ -5610,8 +5610,8 @@
       "name": {
         "en": "Queen Spider Web",
         "fr": "Toile d'araignée reine",
-        "jp": "女王グモの巣",
-        "kr": "여왕거미의 집",
+        "ja": "女王グモの巣",
+        "ko": "여왕거미의 집",
         "sc": "女王蜘蛛网",
         "tc": "女王蜘蛛網"
       }
@@ -5635,16 +5635,16 @@
     "name": {
       "en": "Pure and Innocent",
       "fr": "Pur et innocent",
-      "jp": "清純無垢",
-      "kr": "청순무구",
+      "ja": "清純無垢",
+      "ko": "청순무구",
       "sc": "清纯无邪",
       "tc": "清純無邪"
     },
     "desc": {
       "en": "Increases HP and status ailment resistance.",
       "fr": "Augmente les PV et la résistance aux maux de statut.",
-      "jp": "ＨＰと状態異常耐性が上がる",
-      "kr": "HP, 상태이상내성 증가",
+      "ja": "ＨＰと状態異常耐性が上がる",
+      "ko": "HP, 상태이상내성 증가",
       "sc": "HP与异常状态耐性提升",
       "tc": "HP與異常狀態耐性上升"
     },
@@ -5653,8 +5653,8 @@
       "name": {
         "en": "Spring Princess",
         "fr": "Princesse printanière",
-        "jp": "清水の白姫",
-        "kr": "청수의 백희",
+        "ja": "清水の白姫",
+        "ko": "청수의 백희",
         "sc": "清水白姬",
         "tc": "清水白姫"
       }
@@ -5680,16 +5680,16 @@
     "name": {
       "en": "Surging Spirit",
       "fr": "Esprit déferlant",
-      "jp": "みなぎる闘志",
-      "kr": "넘쳐흐르는 투지",
+      "ja": "みなぎる闘志",
+      "ko": "넘쳐흐르는 투지",
       "sc": "浑身斗志",
       "tc": "渾身鬥志"
     },
     "desc": {
       "en": "Increases skill power and SPD.",
       "fr": "Augmente la puissance de compétence et la VIT.",
-      "jp": "スキルの威力と素早さを増加する効果を付与する",
-      "kr": "스킬 위력, 민첩성 증가 효과를 부여",
+      "ja": "スキルの威力と素早さを増加する効果を付与する",
+      "ko": "스킬 위력, 민첩성 증가 효과를 부여",
       "sc": "赋予增加技能威力与敏捷的效果",
       "tc": "賦予增加技能威力與敏捷的效果"
     },
@@ -5698,8 +5698,8 @@
       "name": {
         "en": "Ancient Sword",
         "fr": "Épée ancienne",
-        "jp": "古の闘剣",
-        "kr": "낡은 투검",
+        "ja": "古の闘剣",
+        "ko": "낡은 투검",
         "sc": "古老斗剑",
         "tc": "古老鬥劍"
       }
@@ -5727,16 +5727,16 @@
     "name": {
       "en": "Lost Technology",
       "fr": "Technologie perdue",
-      "jp": "ロストテクノロジー",
-      "kr": "로스트 테크놀로지",
+      "ja": "ロストテクノロジー",
+      "ko": "로스트 테크놀로지",
       "sc": "失传的技术",
       "tc": "失傳的技術"
     },
     "desc": {
       "en": "Increases SPD and maximum HP.",
       "fr": "Augmente la VIT et les PV maximum.",
-      "jp": "最大ＨＰと素早さが増加する効果を付与する",
-      "kr": "최대HP, 민첩성 증가 효과를 부여",
+      "ja": "最大ＨＰと素早さが増加する効果を付与する",
+      "ko": "최대HP, 민첩성 증가 효과를 부여",
       "sc": "赋予增加HP上限与敏捷的效果",
       "tc": "賦予增加最大HP與敏捷的效果"
     },
@@ -5745,8 +5745,8 @@
       "name": {
         "en": "Round Tablet",
         "fr": "Tablette ronde",
-        "jp": "円環の石板",
-        "kr": "원환 석판",
+        "ja": "円環の石板",
+        "ko": "원환 석판",
         "sc": "圆环石板",
         "tc": "圓環石板"
       }
@@ -5774,16 +5774,16 @@
     "name": {
       "en": "Flickering Mana",
       "fr": "Mana vacillant",
-      "jp": "揺らぐ魔力",
-      "kr": "흔들리는 마력",
+      "ja": "揺らぐ魔力",
+      "ko": "흔들리는 마력",
       "sc": "摇荡的魔力",
       "tc": "搖盪的魔力"
     },
     "desc": {
       "en": "Reduces physical resistance by 1 level, but shortens the targets WT.",
       "fr": "Réduit la résistance physique de 1 niveau et réduit le TA de la cible.",
-      "jp": "物理耐性が１段階下がる代わりに、対象のＷＴを短縮する",
-      "kr": "물리내성이 1단계 하락하는 대신, 대상의 WT 단축",
+      "ja": "物理耐性が１段階下がる代わりに、対象のＷＴを短縮する",
+      "ko": "물리내성이 1단계 하락하는 대신, 대상의 WT 단축",
       "sc": "物理耐性下降1阶段，但缩短目标WT",
       "tc": "物理耐性下降1階段，但縮短目標WT"
     },
@@ -5792,8 +5792,8 @@
       "name": {
         "en": "Gate Fragment",
         "fr": "Fragment de portail",
-        "jp": "門の欠片",
-        "kr": "문의 파편",
+        "ja": "門の欠片",
+        "ko": "문의 파편",
         "sc": "门的碎片",
         "tc": "門的碎片"
       }
@@ -5813,16 +5813,16 @@
     "name": {
       "en": "Eternal Blink",
       "fr": "Scintillement éternel",
-      "jp": "悠遠の瞬き",
-      "kr": "유원한 반짝임",
+      "ja": "悠遠の瞬き",
+      "ko": "유원한 반짝임",
       "sc": "悠远的闪光",
       "tc": "悠遠的閃光"
     },
     "desc": {
       "en": "Gives an effect that slightly increases ATK and slightly heals HP.",
       "fr": "Augmente légèrement l'ATQ et guérit une quantité minuscule de PV.",
-      "jp": "攻撃力を少し増加する効果を付与し、ＨＰをわずかに回復する",
-      "kr": "공격력 조금 증가 효과를 부여하고, HP 약간 회복",
+      "ja": "攻撃力を少し増加する効果を付与し、ＨＰをわずかに回復する",
+      "ko": "공격력 조금 증가 효과를 부여하고, HP 약간 회복",
       "sc": "赋予增加少量攻击力的效果并微量恢复HP",
       "tc": "賦予攻擊力少量增加的效果並微量回復HP"
     },
@@ -5831,8 +5831,8 @@
       "name": {
         "en": "Zelepsto Crystal",
         "fr": "Cristal de Zelepst",
-        "jp": "ゼレプスト結晶",
-        "kr": "젤프스트 결정",
+        "ja": "ゼレプスト結晶",
+        "ko": "젤프스트 결정",
         "sc": "捷雷普斯特结晶",
         "tc": "捷雷普斯特結晶"
       }
@@ -5853,16 +5853,16 @@
     "name": {
       "en": "Guiding Flame",
       "fr": "Lumière directrice",
-      "jp": "導く灯火",
-      "kr": "인도하는 등화",
+      "ja": "導く灯火",
+      "ko": "인도하는 등화",
       "sc": "指引的灯火",
       "tc": "指引的燈火"
     },
     "desc": {
       "en": "Increases SPD but decreases ATK.",
       "fr": "Augmente la VIT, mais réduit l'ATQ.",
-      "jp": "素早さを増加するが、攻撃力が低下する",
-      "kr": "민첩성이 증가하는 대신, 공격력 저하",
+      "ja": "素早さを増加するが、攻撃力が低下する",
+      "ko": "민첩성이 증가하는 대신, 공격력 저하",
       "sc": "增加敏捷，但攻击力下降",
       "tc": "增加敏捷，但攻擊力下降"
     },
@@ -5871,8 +5871,8 @@
       "name": {
         "en": "Albulmier",
         "fr": "Albremier",
-        "jp": "アルブルミエ",
-        "kr": "알브르미에",
+        "ja": "アルブルミエ",
+        "ko": "알브르미에",
         "sc": "白光之花",
         "tc": "白光之花"
       }
@@ -5892,16 +5892,16 @@
     "name": {
       "en": "ATK & DEF Charge+",
       "fr": "Charge d'ATQ & DÉF+",
-      "jp": "攻防強化＋",
-      "kr": "공방 강화＋",
+      "ja": "攻防強化＋",
+      "ko": "공방 강화＋",
       "sc": "攻防强化+",
       "tc": "攻防強化+"
     },
     "desc": {
       "en": "[Effect increases with Trait Level: Max level 99] Increases ATK and DEF by up to 50.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 99] Augmente l'ATQ et la DÉF jusqu'à 50.",
-      "jp": "【特性レベルで強化：最大レベル９９】 攻撃力と防御力が最大で５０増加する",
-      "kr": "【특성레벨로 강화：최대레벨99】 공격력과 방어력이 최대 50 증가",
+      "ja": "【特性レベルで強化：最大レベル９９】 攻撃力と防御力が最大で５０増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 공격력과 방어력이 최대 50 증가",
       "sc": "【随特性等级提升而增强：最高等级99】 攻击力和防御力最多增加50",
       "tc": "【用特性等級強化：最高等級99】 攻擊力與防禦力最多可增加50"
     },
@@ -5924,16 +5924,16 @@
     "name": {
       "en": "ATK & SPD Charge+",
       "fr": "Charge d'ATQ & VIT+",
-      "jp": "攻速強化＋",
-      "kr": "공속 강화＋",
+      "ja": "攻速強化＋",
+      "ko": "공속 강화＋",
       "sc": "攻速强化+",
       "tc": "攻速強化+"
     },
     "desc": {
       "en": "[Effect increases with Trait Level: Max level 99] Increases ATK and SPD by up to 50.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 99] Augmente l'ATQ et la VIT jusqu'à 50.",
-      "jp": "【特性レベルで強化：最大レベル９９】 攻撃力と素早さが最大で５０増加する",
-      "kr": "【특성레벨로 강화：최대레벨99】 공격력과 민첩성이 최대 50 증가",
+      "ja": "【特性レベルで強化：最大レベル９９】 攻撃力と素早さが最大で５０増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 공격력과 민첩성이 최대 50 증가",
       "sc": "【随特性等级提升而增强：最高等级99】 攻击力和敏捷最多增加50",
       "tc": "【用特性等級強化：最高等級99】 攻擊力與敏捷最多可增加50"
     },
@@ -5956,16 +5956,16 @@
     "name": {
       "en": "DEF & SPD Charge+",
       "fr": "Charge de DÉF & VIT+",
-      "jp": "防速強化＋",
-      "kr": "방속 강화＋",
+      "ja": "防速強化＋",
+      "ko": "방속 강화＋",
       "sc": "防速强化+",
       "tc": "防速強化+"
     },
     "desc": {
       "en": "[Effect increases with Trait Level: Max level 99] Increases DEF and SPD by up to 50.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 99] Augmente la DÉF et la VIT jusqu'à 50.",
-      "jp": "【特性レベルで強化：最大レベル９９】 防御力と素早さが最大で５０増加する",
-      "kr": "【특성레벨로 강화：최대레벨99】 방어력과 민첩성이 최대 50 증가",
+      "ja": "【特性レベルで強化：最大レベル９９】 防御力と素早さが最大で５０増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 방어력과 민첩성이 최대 50 증가",
       "sc": "【随特性等级提升而增强：最高等级99】 防御力和敏捷最多增加50",
       "tc": "【用特性等級強化：最高等級99】 防禦力與敏捷最多可增加50"
     },
@@ -5988,16 +5988,16 @@
     "name": {
       "en": "Stats Charge+",
       "fr": "Charge de stats+",
-      "jp": "全能力強化＋",
-      "kr": "전능력 강화＋",
+      "ja": "全能力強化＋",
+      "ko": "전능력 강화＋",
       "sc": "全能力强化+",
       "tc": "全能力強化+"
     },
     "desc": {
       "en": "[Effect increases with Trait Level: Max level 99] Increases all stats by up to 30.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 99] Augmente toutes les stats jusqu'à 30.",
-      "jp": "【特性レベルで強化：最大レベル９９】 全ての能力値が最大で３０増加する",
-      "kr": "【특성레벨로 강화：최대레벨99】 모든 능력치가 최대 30 증가",
+      "ja": "【特性レベルで強化：最大レベル９９】 全ての能力値が最大で３０増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 모든 능력치가 최대 30 증가",
       "sc": "【随特性等级提升而增强：最高等级99】 全能力值最多增加30",
       "tc": "【用特性等級強化：最高等級99】 全部能力值最多可增加30"
     },
@@ -6018,16 +6018,16 @@
     "name": {
       "en": "Critical Destruction",
       "fr": "Destruction critique",
-      "jp": "会心の破壊力",
-      "kr": "회심의 파괴력",
+      "ja": "会心の破壊力",
+      "ko": "회심의 파괴력",
       "sc": "重击的破坏力",
       "tc": "重擊的破壞力"
     },
     "desc": {
       "en": "[Effect increases with Trait Level: Max level 99] Increases item effects by up to 50% and critical rate by up to 100%.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 99] Augmente les effets d'objet jusqu'à 50 % et le taux critique jusqu'à 100 %.",
-      "jp": "【特性レベルで強化：最大レベル９９】 アイテムの威力が最大で５０％増加し、クリティカルになる確率が最大で１００％増加する",
-      "kr": "【특성레벨로 강화：최대레벨99】 아이템 위력이 최대 50% 증가하고 크리티컬이 될 확률이 최대 100% 증가",
+      "ja": "【特性レベルで強化：最大レベル９９】 アイテムの威力が最大で５０％増加し、クリティカルになる確率が最大で１００％増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 아이템 위력이 최대 50% 증가하고 크리티컬이 될 확률이 최대 100% 증가",
       "sc": "【随特性等级提升而增强：最高等级99】 道具威力最多增加50%，重击率最多提升100%",
       "tc": "【用特性等級強化：最高等級99】 道具的威力最多可增加50%，發生重擊的機率最多可增加100%"
     },
@@ -6050,16 +6050,16 @@
     "name": {
       "en": "Deadly Pursuit",
       "fr": "Poursuite mortelle",
-      "jp": "致命的な追撃",
-      "kr": "치명적인 추격",
+      "ja": "致命的な追撃",
+      "ko": "치명적인 추격",
       "sc": "致命追击",
       "tc": "致命追擊"
     },
     "desc": {
       "en": "[Effect increases with Trait Level: Max level 99] Increases damage to stunned enemies by up to 50% and critical rate by up to 100%.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 99] Augmente les dommages des ennemis étourdis jusqu'à 50 % et le taux critique jusqu'à 100 %.",
-      "jp": "【特性レベルで強化：最大レベル９９】 ブレイク中の対象に与えるダメージが最大で５０％増加し、クリティカルになる確率が最大で１００％増加する",
-      "kr": "【특성레벨로 강화：최대레벨99】 브레이크 상태의 대상에게 주는 대미지가 최대 50% 증가하고 크리티컬이 될 확률이 최대 100% 증가",
+      "ja": "【特性レベルで強化：最大レベル９９】 ブレイク中の対象に与えるダメージが最大で５０％増加し、クリティカルになる確率が最大で１００％増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 브레이크 상태의 대상에게 주는 대미지가 최대 50% 증가하고 크리티컬이 될 확률이 최대 100% 증가",
       "sc": "【随特性等级提升而增强：最高等级99】 对破防状态的目标造成的伤害最多增加50%，重击率最多提升100%",
       "tc": "【用特性等級強化：最高等級99】 對處於破防狀態的對象增加傷害最多可增加50%，發生重擊的機率最多可增加100%"
     },
@@ -6082,16 +6082,16 @@
     "name": {
       "en": "Quick Arts",
       "fr": "Arts rapides",
-      "jp": "クイックアーツ",
-      "kr": "퀵 아츠",
+      "ja": "クイックアーツ",
+      "ko": "퀵 아츠",
       "sc": "神速武力",
       "tc": "神速武力"
     },
     "desc": {
       "en": "[Effect increases with Trait Level: Max level 99] Increases skill damage by up to 50%. Also grants a chance for increased AP gain from normal attacks.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 99] Augmente les dommages de compétences jusqu'à 50 %. Octroie aussi une chance de gain de PA supérieur des attaques normales.",
-      "jp": "【特性レベルで強化：最大レベル９９】 スキルの威力が最大５０％増加する。 さらに通常攻撃で得られるＡＰが一定確率で増加する",
-      "kr": "【특성레벨로 강화：최대레벨99】 스킬 위력이 최대 50% 증가하고 통상공격으로 얻는 AP가 일정확률로 증가",
+      "ja": "【特性レベルで強化：最大レベル９９】 スキルの威力が最大５０％増加する。 さらに通常攻撃で得られるＡＰが一定確率で増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 스킬 위력이 최대 50% 증가하고 통상공격으로 얻는 AP가 일정확률로 증가",
       "sc": "【随特性等级提升而增强：最高等级99】 技能威力最多增加50%,在通常攻击中能够获得的AP将按照一定概率增加",
       "tc": "【用特性等級強化：最高等級99】 技能的威力最多可增加50%， 並且有一定機率增加普通攻擊可獲得之AP"
     },
@@ -6120,16 +6120,16 @@
     "name": {
       "en": "Superior Form",
       "fr": "Forme supérieure",
-      "jp": "スーパーボディ",
-      "kr": "슈퍼 보디",
+      "ja": "スーパーボディ",
+      "ko": "슈퍼 보디",
       "sc": "超级肉体",
       "tc": "超級肉體"
     },
     "desc": {
       "en": "[Effect increases with Trait Level: Max level 99] Increases DEF by up to 50 and greatly heals HP with each action.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 99] Augmente la DÉF jusqu'à 50 et guérit beaucoup les PV avec chaque action.",
-      "jp": "【特性レベルで強化：最大レベル９９】 防御力が最大で５０増加する。 さらに行動するごとにＨＰを大きく回復する",
-      "kr": "【특성레벨로 강화：최대레벨99】 방어력이 최대 50 증가하고 행동할 때마다 HP를 크게 회복",
+      "ja": "【特性レベルで強化：最大レベル９９】 防御力が最大で５０増加する。 さらに行動するごとにＨＰを大きく回復する",
+      "ko": "【특성레벨로 강화：최대레벨99】 방어력이 최대 50 증가하고 행동할 때마다 HP를 크게 회복",
       "sc": "【随特性等级提升而增强：最高等级99】 防御力最多增加50， 并且每次行动可大幅恢复HP",
       "tc": "【用特性等級強化：最高等級99】 防禦力最多可增加50， 並且每次行動可大幅回復HP"
     },
@@ -6157,16 +6157,16 @@
     "name": {
       "en": "Dodge Move",
       "fr": "Mouvement d'esquive",
-      "jp": "ドッジムーブ",
-      "kr": "도지 무브",
+      "ja": "ドッジムーブ",
+      "ko": "도지 무브",
       "sc": "闪避如风",
       "tc": "閃避如風"
     },
     "desc": {
       "en": "[Effect increases with Trait Level: Max level 99] Increases SPD by up to 50 and greatly increases evasion.",
       "fr": "[L'effet augmente avec le niveau de caractéristique : niveau max 99] Augmente la VIT jusqu'à 50 et augmente beaucoup l'esquive.",
-      "jp": "【特性レベルで強化：最大レベル９９】 素早さが最大で５０増加する。 さらに回避率が大きく上昇する",
-      "kr": "【특성레벨로 강화：최대레벨99】 민첩성이 최대 50 증가하고 회피율이 크게 상승",
+      "ja": "【特性レベルで強化：最大レベル９９】 素早さが最大で５０増加する。 さらに回避率が大きく上昇する",
+      "ko": "【특성레벨로 강화：최대레벨99】 민첩성이 최대 50 증가하고 회피율이 크게 상승",
       "sc": "【随特性等级提升而增强：最高等级99】 敏捷最多增加50， 并且可大幅提升回避率",
       "tc": "【用特性等級強化：最高等級99】 敏捷最多可增加50， 並且可大幅提升迴避率"
     },
@@ -6194,16 +6194,16 @@
     "name": {
       "en": "Economy Core",
       "fr": "Noyau économique",
-      "jp": "エコノミーコア",
-      "kr": "이코노미 코어",
+      "ja": "エコノミーコア",
+      "ko": "이코노미 코어",
       "sc": "经济核心",
       "tc": "經濟核心"
     },
     "desc": {
       "en": "Reduces CC consumption of items by 1.",
       "fr": "Réduit la consommation de CF des objets de 1.",
-      "jp": "アイテムの消費ＣＣが１減少する",
-      "kr": "아이템의 소비CC가 1 감소",
+      "ja": "アイテムの消費ＣＣが１減少する",
+      "ko": "아이템의 소비CC가 1 감소",
       "sc": "道具的消耗CC减少1",
       "tc": "道具的消耗CC減少1"
     },
@@ -6230,16 +6230,16 @@
     "name": {
       "en": "Boost Core",
       "fr": "Booster fondamental",
-      "jp": "ブーストコア",
-      "kr": "부스트 코어",
+      "ja": "ブーストコア",
+      "ko": "부스트 코어",
       "sc": "加速核心",
       "tc": "加速核心"
     },
     "desc": {
       "en": "Increases CC consumption of items by 3, but also increases item power by 100%.",
       "fr": "Réduit la consommation de CF des objets de 3, mais augmente aussi la puissance d'objet de 100 %.",
-      "jp": "アイテムの消費ＣＣが３増加する代わりに、威力が１００％増加する",
-      "kr": "아이템의 소비CC가 3 증가하는 대신, 위력이 100% 증가",
+      "ja": "アイテムの消費ＣＣが３増加する代わりに、威力が１００％増加する",
+      "ko": "아이템의 소비CC가 3 증가하는 대신, 위력이 100% 증가",
       "sc": "道具的消耗CC增加3，但威力增加100%",
       "tc": "道具的消耗CC增加3，但威力增加100%"
     },
@@ -6268,16 +6268,16 @@
     "name": {
       "en": "ATK & DEF Charge++",
       "fr": "Boost attaque et défense ++",
-      "jp": "攻防強化＋＋",
-      "kr": "공방 강화＋＋",
+      "ja": "攻防強化＋＋",
+      "ko": "공방 강화＋＋",
       "sc": "攻防强化++",
       "tc": "攻防強化++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 99] Increases ATK and DEF by up to 100.",
       "fr": "[Renforcement du niveau de caractéristiques : niveau maximum 99] Augmente le niveau d'attaque et de défense au maximum jusqu'à 100.",
-      "jp": "【特性レベルで強化：最大レベル９９】 攻撃力と防御力が最大で１００増加する",
-      "kr": "【특성레벨로 강화：최대레벨99】 공격력과 방어력이 최대 100 증가",
+      "ja": "【特性レベルで強化：最大レベル９９】 攻撃力と防御力が最大で１００増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 공격력과 방어력이 최대 100 증가",
       "sc": "【随特性等级提升而增强：最高等级99】 攻击力和防御力最多增加100",
       "tc": "【用特性等級強化：最高等級99】 攻擊力與防禦力最多可增加100"
     },
@@ -6300,16 +6300,16 @@
     "name": {
       "en": "ATK & SPD Charge++",
       "fr": "Boost de vitesse d'attaque ++",
-      "jp": "攻速強化＋＋",
-      "kr": "공속 강화＋＋",
+      "ja": "攻速強化＋＋",
+      "ko": "공속 강화＋＋",
       "sc": "攻速强化++",
       "tc": "攻速強化++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 99] Increases ATK and SPD by up to 100.",
       "fr": "[Renforcement du niveau de caractéristiques : niveau maximum 99] Augmente le niveau d'attaque et de vitesse au maximum jusqu'à 100.",
-      "jp": "【特性レベルで強化：最大レベル９９】 攻撃力と素早さが最大で１００増加する",
-      "kr": "【특성레벨로 강화：최대레벨99】 공격력과 민첩성이 최대 100 증가",
+      "ja": "【特性レベルで強化：最大レベル９９】 攻撃力と素早さが最大で１００増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 공격력과 민첩성이 최대 100 증가",
       "sc": "【随特性等级提升而增强：最高等级99】 攻击力和敏捷最多增加100",
       "tc": "【用特性等級強化：最高等級99】 攻擊力與敏捷最多可增加100"
     },
@@ -6332,16 +6332,16 @@
     "name": {
       "en": "DEF & SPD Charge++",
       "fr": "Boost de vitesse de défense ++",
-      "jp": "防速強化＋＋",
-      "kr": "방속 강화＋＋",
+      "ja": "防速強化＋＋",
+      "ko": "방속 강화＋＋",
       "sc": "防速强化++",
       "tc": "防速強化++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 99] Increases DEF and SPD by up to 100.",
       "fr": "[Renforcement du niveau de caractéristiques : niveau maximum 99] Augmente le niveau de défense et de vitesse au maximum jusqu'à 100.",
-      "jp": "【特性レベルで強化：最大レベル９９】 防御力と素早さが最大で１００増加する",
-      "kr": "【특성레벨로 강화：최대레벨99】 방어력과 민첩성이 최대 100 증가",
+      "ja": "【特性レベルで強化：最大レベル９９】 防御力と素早さが最大で１００増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 방어력과 민첩성이 최대 100 증가",
       "sc": "【随特性等级提升而增强：最高等级99】 防御力和敏捷最多增加100",
       "tc": "【用特性等級強化：最高等級99】 防禦力與敏捷最多可增加100"
     },
@@ -6364,16 +6364,16 @@
     "name": {
       "en": "Stats Charge++",
       "fr": "Boost de toutes les capacités ++",
-      "jp": "全能力強化＋＋",
-      "kr": "전능력 강화＋＋",
+      "ja": "全能力強化＋＋",
+      "ko": "전능력 강화＋＋",
       "sc": "全能力强化++",
       "tc": "全能力強化++"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 99] Increases all stats by up to 50.",
       "fr": "[Renforcement du niveau de caractéristiques : niveau maximum 99] Augmente le niveau de toutes les capacités au maximum jusqu'à 50.",
-      "jp": "【特性レベルで強化：最大レベル９９】 全ての能力値が最大で５０増加する",
-      "kr": "【특성레벨로 강화：최대레벨99】 모든 능력치가 최대 50 증가",
+      "ja": "【特性レベルで強化：最大レベル９９】 全ての能力値が最大で５０増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 모든 능력치가 최대 50 증가",
       "sc": "【随特性等级提升而增强：最高等级99】 全能力值最多增加50",
       "tc": "【用特性等級強化：最高等級99】 全部能力值最多可增加50"
     },
@@ -6394,16 +6394,16 @@
     "name": {
       "en": "Destructive Heart",
       "fr": "Pouvoir destructeur de l'esprit",
-      "jp": "心の破壊力",
-      "kr": "마음의 파괴력",
+      "ja": "心の破壊力",
+      "ko": "마음의 파괴력",
       "sc": "心的破坏力",
       "tc": "心的破壞力"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 99] Increases item power and critical rate by up to 100%.",
       "fr": "[Renforcement du niveau de caractéristiques : niveau maximum 99] Augmente la puissance d'un objet au maximum de 100 % et la probabilité de critique au maximum de 100%.",
-      "jp": "【特性レベルで強化：最大レベル９９】 アイテムの威力が最大で１００％増加し、クリティカルになる確率が最大で１００％増加する",
-      "kr": "【특성레벨로 강화：최대레벨99】 아이템 위력이 최대 100% 증가하고 크리티컬이 될 확률이 최대 100% 증가",
+      "ja": "【特性レベルで強化：最大レベル９９】 アイテムの威力が最大で１００％増加し、クリティカルになる確率が最大で１００％増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 아이템 위력이 최대 100% 증가하고 크리티컬이 될 확률이 최대 100% 증가",
       "sc": "【随特性等级提升而增强：最高等级99】 道具威力最多增加100%，重击率最多提升100%",
       "tc": "【用特性等級強化：最高等級99】 道具的威力最多可增加100%，發生重擊的機率最多可增加100%"
     },
@@ -6426,16 +6426,16 @@
     "name": {
       "en": "Deadly Onslaught",
       "fr": "Poursuite mortelle",
-      "jp": "致命的な猛追撃",
-      "kr": "치명적인 맹추격",
+      "ja": "致命的な猛追撃",
+      "ko": "치명적인 맹추격",
       "sc": "致命猛追击",
       "tc": "致命猛追擊"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 99] Increases damage dealt to stunned targets by up to 100% and increases critical rate by up to 100%.",
       "fr": "[Renforcement du niveau de caractéristiques : niveau maximum 99] Augmente les dommages infligés pendant un étourdissement au maximum de 100 % et la probabilité de critique au maximum de 100 %.",
-      "jp": "【特性レベルで強化：最大レベル９９】 ブレイク中の対象に与えるダメージが最大で１００％増加し、クリティカルになる確率が最大で１００％増加する",
-      "kr": "【특성레벨로 강화：최대레벨99】 브레이크 상태의 대상에게 주는 대미지가 최대 100% 증가하고 크리티컬이 될 확률이 최대 100% 증가",
+      "ja": "【特性レベルで強化：最大レベル９９】 ブレイク中の対象に与えるダメージが最大で１００％増加し、クリティカルになる確率が最大で１００％増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 브레이크 상태의 대상에게 주는 대미지가 최대 100% 증가하고 크리티컬이 될 확률이 최대 100% 증가",
       "sc": "【随特性等级提升而增强：最高等级99】 对破防状态的目标造成的伤害最多增加100%，重击率最多提升100%",
       "tc": "【用特性等級強化：最高等級99】 對處於破防狀態的對象增加傷害最多可增加100%，發生重擊的機率最多可增加100%"
     },
@@ -6458,16 +6458,16 @@
     "name": {
       "en": "Special Arts",
       "fr": "Arts spéciaux",
-      "jp": "スペシャルアーツ",
-      "kr": "스페셜 아츠",
+      "ja": "スペシャルアーツ",
+      "ko": "스페셜 아츠",
       "sc": "特殊武技",
       "tc": "特殊武技"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 99] Increases skill power by up to 100% and gives a chance to gain extra AP from normal attacks.",
       "fr": "[Renforcement du niveau de caractéristiques : niveau maximum 99] Augmente le niveau de destruction des compétences au maximum de 100 %. De plus, il y a une chance d'augmentation des PA obtenables en attaque(s) normale(s).",
-      "jp": "【特性レベルで強化：最大レベル９９】 スキルの威力が最大１００％増加する。 さらに通常攻撃で得られるＡＰが一定確率で増加する",
-      "kr": "【특성레벨로 강화：최대레벨99】 스킬 위력이 최대 100% 증가하고 통상공격으로 얻는 AP가 일정확률로 증가",
+      "ja": "【特性レベルで強化：最大レベル９９】 スキルの威力が最大１００％増加する。 さらに通常攻撃で得られるＡＰが一定確率で増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 스킬 위력이 최대 100% 증가하고 통상공격으로 얻는 AP가 일정확률로 증가",
       "sc": "【随特性等级提升而增强：最高等级99】 技能威力最多增加100%， 在普通攻击中能够获得的AP将按照一定概率增加",
       "tc": "【用特性等級強化：最高等級99】 技能的威力最多可增加100%。 並且有一定機率增加普通攻擊可獲得之AP"
     },
@@ -6496,16 +6496,16 @@
     "name": {
       "en": "Hyper Body",
       "fr": "Super corps",
-      "jp": "ハイパーボディ",
-      "kr": "하이퍼 보디",
+      "ja": "ハイパーボディ",
+      "ko": "하이퍼 보디",
       "sc": "究极肉体",
       "tc": "究極肉體"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 99] Increases DEF by up to 100 and greatly heals HP with every action taken.",
       "fr": "[Renforcement du niveau de caractéristiques : niveau maximum 99] Augmente le niveau de défense au maximum jusqu'à 100. De plus, permet une plus grande récupération de PV en action.",
-      "jp": "【特性レベルで強化：最大レベル９９】 防御力が最大で１００増加する。 さらに行動するごとにＨＰを大きく回復する",
-      "kr": "【특성레벨로 강화：최대레벨99】 방어력이 최대 100 증가하고 행동할 때마다 HP를 크게 회복",
+      "ja": "【特性レベルで強化：最大レベル９９】 防御力が最大で１００増加する。 さらに行動するごとにＨＰを大きく回復する",
+      "ko": "【특성레벨로 강화：최대레벨99】 방어력이 최대 100 증가하고 행동할 때마다 HP를 크게 회복",
       "sc": "【随特性等级提升而增强：最高等级99】 防御力最多增加100。 并且每次行动可大幅恢复HP",
       "tc": "【用特性等級強化：最高等級99】 防禦力最多可增加100。 並且每次行動可大幅回復HP"
     },
@@ -6533,16 +6533,16 @@
     "name": {
       "en": "Flash Move",
       "fr": "Coup éclair",
-      "jp": "フラッシュムーブ",
-      "kr": "플래시 무브",
+      "ja": "フラッシュムーブ",
+      "ko": "플래시 무브",
       "sc": "瞬闪移步",
       "tc": "瞬閃移步"
     },
     "desc": {
       "en": "[Effect increases with trait level: Max level 99] Increases SPD by up to 100 and greatly increases evasion rate.",
       "fr": "[Renforcement du niveau de caractéristiques : niveau maximum 99] Augmente le niveau de vitesse au maximum jusqu'à 100. De plus, augmente fortement le taux d'évasion.",
-      "jp": "【特性レベルで強化：最大レベル９９】 素早さが最大で１００増加する。 さらに回避率が大きく上昇する",
-      "kr": "【특성레벨로 강화：최대레벨99】 민첩성이 최대 100 증가하고 회피율이 크게 상승",
+      "ja": "【特性レベルで強化：最大レベル９９】 素早さが最大で１００増加する。 さらに回避率が大きく上昇する",
+      "ko": "【특성레벨로 강화：최대레벨99】 민첩성이 최대 100 증가하고 회피율이 크게 상승",
       "sc": "【随特性等级提升而增强：最高等级99】 敏捷最多增加100。 并且可大幅提升回避率",
       "tc": "【用特性等級強化：最高等級99】 敏捷最多可增加100。 並且可大幅提升迴避率"
     },

@@ -1,0 +1,137 @@
+---
+import AdvancedDataDisplay from '@app/components/Games/_common/Detail/AdvancedDataDisplay.astro';
+import LevelPopover from '@app/components/Games/_common/Detail/LevelPopover.astro';
+import Trait from '@app/components/Games/_common/Detail/Trait.astro';
+import { traitIconsFor } from '@app/components/Games/_common/trait-filter-config';
+import Badge from '@app/components/Games/_common/Badge.astro';
+
+const { item, lang, mode, game, section } = Astro.props;
+
+interface EmbeddedEffectDetails {
+  index: number;
+  attTag?: string;
+  actTag?: string;
+  values: { label: string; min?: string; max?: string }[];
+}
+
+const advancedRows = [
+  {
+    min: item.advanced?.min_0,
+    max: item.advanced?.max_0,
+    level99: item.advanced?.lv99_max_0,
+    subTag: item.advanced?.subTag_0,
+  },
+  {
+    min: item.advanced?.min_1,
+    max: item.advanced?.max_1,
+    level99: item.advanced?.lv99_max_1,
+    subTag: item.advanced?.subTag_1,
+  },
+].filter(({ min, max, level99, subTag }) => min || max || level99 || subTag);
+
+function formatValue(value: unknown): string {
+  if (typeof value === 'string') return value;
+  if (!value || typeof value !== 'object' || !('tag' in value)) return '';
+
+  const effect = value as { tag: string };
+  return effect.tag;
+}
+
+function getEmbeddedEffectDetails(value: unknown): EmbeddedEffectDetails[] {
+  if (!value || typeof value !== 'object' || !('advanced' in value)) return [];
+
+  const advanced = value.advanced;
+  if (!advanced || typeof advanced !== 'object') return [];
+  const fields = advanced as Record<string, unknown>;
+  const read = (key: string) =>
+    typeof fields[key] === 'string' ? fields[key] as string : undefined;
+
+  return [0, 1]
+    .map((index): EmbeddedEffectDetails => ({
+      index,
+      attTag: read(`attTag_${index}`),
+      actTag: read(`actTag_${index}`),
+      values: [1, 2]
+        .map((valueIndex) => ({
+          label: `Value ${valueIndex}`,
+          min: read(`min_${valueIndex}_${index}`),
+          max: read(`max_${valueIndex}_${index}`),
+        }))
+        .filter(({ min, max }) => Boolean(min || max)),
+    }))
+    .filter(({ attTag, actTag, values }) => attTag || actTag || values.length > 0);
+}
+---
+
+<Trait
+  trait={item}
+  mode={mode}
+  game={game}
+  lang={lang}
+  section={section}
+  icons={traitIconsFor(game)}
+>
+  {item.grade != null && (
+    <div class="card-icon-position" slot="top-level">
+      <LevelPopover lang={lang} />
+      {item.grade}
+      {item.grade > 50 && <Badge text="DLC" />}
+    </div>
+  )}
+
+  {item.item && (
+    <a
+      href={`/${game}/items/${item.item.id}/${lang}`}
+      aria-label={item.item.name?.[lang]}
+      title={item.item.name?.[lang]}
+    >
+      <svg class="trait-item-icon" aria-hidden="true">
+        <use href="/spritesheets/main.svg?v=1#ryza2-material" />
+      </svg>
+      {item.item.name?.[lang]}
+    </a>
+  )}
+
+  {item.desc?.[lang] && <p>{item.desc[lang]}</p>}
+
+  {advancedRows.length > 0 && (
+    <AdvancedDataDisplay mode={mode}>
+      <ul>
+        {advancedRows.map((row, index) => (
+          <li>
+            <b>Effect {index + 1}</b>
+            {row.subTag && <> <code>{row.subTag}</code></>}
+            <ul>
+              {[['Minimum', row.min], ['Maximum', row.max]].map(([label, value]) => value && (
+                <li>
+                  <b>{label}:</b> {formatValue(value)}
+                  {getEmbeddedEffectDetails(value).length > 0 && (
+                    <ul>
+                      {getEmbeddedEffectDetails(value).map((effect) => (
+                        <li>
+                          <b>Effect {effect.index + 1}:</b>{' '}
+                          {[effect.attTag, effect.actTag].filter(Boolean).join(' / ')}
+                          {effect.values.length > 0 && (
+                            <ul>
+                              {effect.values.map((entry) => (
+                                <li>
+                                  <b>{entry.label}:</b>{' '}
+                                  {[entry.min, entry.max].filter(Boolean).join(' - ')}
+                                </li>
+                              ))}
+                            </ul>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </li>
+              ))}
+              {row.level99 && <li><b>Level 99 maximum:</b> {row.level99}</li>}
+            </ul>
+          </li>
+        ))}
+      </ul>
+    </AdvancedDataDisplay>
+  )}
+</Trait>

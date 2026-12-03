@@ -7,6 +7,7 @@ import { shallieData } from '@app/_content/schemas/shallie_schema';
 import { sophie2Data } from '@app/_content/schemas/sophie2_schema';
 import { totoriData } from '@app/_content/schemas/totori_schema';
 import { yumiaData } from '@app/_content/schemas/yumia_schema';
+import { ryza2Data } from './_content/schemas/ryza2_schema';
 
 export const SITE_TITLE = 'Barrel Wisdom';
 export const SITE_DESCRIPTION = 'The source for all things Atelier.';
@@ -18,6 +19,7 @@ export const gameData = [
   ...shallieData,
   ...firisData,
   ...sophie2Data,
+  ...ryza2Data,
   ...reslerianaRWData,
   ...yumiaData,
   // Blue Reflection
@@ -74,6 +76,23 @@ export const pathData: PathConfig[] = [
   { game: 'sophie2', section: 'seeds', detailPath: false, mainClass: "medium-page" },
   { game: 'sophie2', section: 'locations', listPath: false },
 
+  { game: 'ryza2', section: 'items' },
+  { game: 'ryza2', section: 'traits' },
+  { game: 'ryza2', section: 'shopdevelop', detailPath: false, collection: 'shopdevelop', mainClass: 'medium-page' },
+  {
+    game: 'ryza2',
+    section: 'effects',
+    collection: 'effects',
+    filter: (effect) => !effect.forgeType,
+  },
+  {
+    game: 'ryza2',
+    section: 'forge-effects',
+    collection: 'effects',
+    filter: (effect) => Boolean(effect.forgeType),
+  },
+  { game: 'ryza2', section: 'ev-effects', collection: 'ev_effect' },
+
   { game: 'resleriana-red-white', section: 'items' },
   { game: 'resleriana-red-white', section: 'traits' },
   { game: 'resleriana-red-white', section: 'monsters' },
@@ -113,6 +132,7 @@ export const generateCategories: string[] = [
   'shallie',
   'firis',
   'sophie2',
+  'ryza2',
   'resleriana-red-white',
   'yumia',
 ];
