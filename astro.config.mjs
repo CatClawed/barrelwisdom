@@ -5,9 +5,15 @@ import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
 import path from 'path';
 
+const siteUrl =
+	process.env.PUBLIC_SITE_URL?.trim() ||
+	(process.env.CF_SITE_HOST?.trim()
+		? `https://${process.env.CF_SITE_HOST.trim()}`
+		: 'https://test.barrelwisdom.com');
+
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://test.barrelwisdom.com',
+	site: siteUrl,
   integrations: [mdx(), sitemap()],
   vite: {
     resolve: {

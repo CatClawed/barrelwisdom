@@ -114,7 +114,7 @@ p {
     }
 }
 
-@media screen and (max-width: var(--breakpoint-md)) {
+@media screen and (max-width: v.$breakpoint-md) {
     @for $i from 0 through 5 {
         h#{$i+1} {
             font-size: #{math.max(1.7-$i*0.15, 1)}rem;

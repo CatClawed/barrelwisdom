@@ -8,6 +8,8 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "build:cloudflare": "npm run build && node scripts/split-cloudflare-output.mjs",
+    "deploy:cloudflare": "node scripts/deploy-cloudflare.mjs",
     "preview": "astro preview",
     "astro": "astro"
   },
@@ -21,7 +23,8 @@
     "sharp": "^0.35.5"
   },
   "devDependencies": {
-    "sass-embedded": "^1.108.2"
+    "sass-embedded": "^1.108.2",
+    "wrangler": "^4.171.0"
   },
   "allowScripts": {
     "@parcel/watcher@2.6.0": true,

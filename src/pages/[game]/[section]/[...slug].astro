@@ -6,7 +6,7 @@ import MainLayout from '@layouts/MainLayout.astro';
 import type { GetStaticPathsResult } from 'astro';
 import type { CollectionKey } from 'astro:content';
 import { getCollection } from 'astro:content';
-import { getComponentRegistry } from './path-builder';
+import { getComponentRegistry } from '@app/utils/path-builder';
 
 type RouteProps =
   | {

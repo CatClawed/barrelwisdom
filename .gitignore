@@ -17,6 +17,7 @@ Thumbs.db
 .astro/
 .wrangler
 dist/
+cloudflare-dist/
 node_modules/
 
 frontend

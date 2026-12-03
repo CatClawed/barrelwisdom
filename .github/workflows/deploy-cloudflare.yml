@@ -1,0 +1,49 @@
+name: Deploy to Cloudflare
+
+on:
+  push:
+    branches:
+      - prod-testing
+      - v3-main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloudflare-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+      CF_ZONE_NAME: ${{ vars.CF_ZONE_NAME }}
+    steps:
+      - name: Validate deployment branch
+        if: github.ref_name != 'prod-testing' && github.ref_name != 'v3-main'
+        run: |
+          echo "Deployments are only supported from prod-testing (test) or v3-main (production)."
+          exit 1
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Deploy test environment
+        if: github.ref_name == 'prod-testing'
+        env:
+          CF_SITE_HOST: ${{ vars.CF_TEST_SITE_HOST || 'test.barrelwisdom.com' }}
+          CF_PAGES_PROJECT: ${{ vars.CF_TEST_PAGES_PROJECT }}
+          CF_PAGES_BRANCH: ${{ vars.CF_TEST_PAGES_BRANCH || 'prod-testing' }}
+        run: npm run deploy:cloudflare
+      - name: Deploy production environment
+        if: github.ref_name == 'v3-main'
+        env:
+          CF_SITE_HOST: ${{ vars.CF_PROD_SITE_HOST || 'barrelwisdom.com' }}
+          CF_PAGES_PROJECT: ${{ vars.CF_PROD_PAGES_PROJECT }}
+          CF_PAGES_BRANCH: ${{ vars.CF_PROD_PAGES_BRANCH || 'v3-main' }}
+        run: npm run deploy:cloudflare
