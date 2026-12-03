@@ -1,4 +1,5 @@
 import type { NavItem } from "@app/localization/localization"
+import { reinforce_effect_translation } from "../translations/ryza";
 
 export const en: NavItem[] = [
   {
@@ -34,7 +35,7 @@ export const en: NavItem[] = [
         url: "/ryza2/effects/en"
       },
       {
-        name: "Forge Effects",
+        name: reinforce_effect_translation["en"],
         url: "/ryza2/forge-effects/en"
       },
       {
@@ -56,8 +57,8 @@ export const en: NavItem[] = [
 export const fr: NavItem[] = [
   {
     name: "Objets",
-    url: "/ryza2/items/fr/en",
-    svg: "ryza2.svg?v=1#ryza"
+    url: "/ryza2/items/fr",
+    svg: "main.svg?v=1#ryza"
   },
   {
     name: "Caractéristiques",
@@ -68,7 +69,7 @@ export const fr: NavItem[] = [
     url: "/ryza2/effects/fr"
   },
   {
-    name: "Effets de forge",
+    name: reinforce_effect_translation["fr"],
     url: "/ryza2/forge-effects/fr"
   },
   {
@@ -88,8 +89,8 @@ export const fr: NavItem[] = [
 export const ja: NavItem[] = [
   {
     name: "アイテム",
-    url: "/ryza2/items/ja/en",
-    svg: "ryza2.svg?v=1#ryza"
+    url: "/ryza2/items/ja",
+    svg: "main.svg?v=1#ryza"
   },
   {
     name: "特性",
@@ -100,7 +101,7 @@ export const ja: NavItem[] = [
     url: "/ryza2/effects/ja"
   },
   {
-    name: "効果 (Forge)",
+    name: reinforce_effect_translation["ja"],
     url: "/ryza2/forge-effects/ja"
   },
   {
@@ -120,8 +121,8 @@ export const ja: NavItem[] = [
 export const ko: NavItem[] = [
   {
     name: "아이템",
-    url: "/ryza2/items/ko/en",
-    svg: "ryza2.svg?v=1#ryza"
+    url: "/ryza2/items/ko",
+    svg: "main.svg?v=1#ryza"
   },
   {
     name: "특성",
@@ -132,7 +133,7 @@ export const ko: NavItem[] = [
     url: "/ryza2/effects/ko"
   },
   {
-    name: "효과 (Forge)",
+    name: reinforce_effect_translation["ko"],
     url: "/ryza2/forge-effects/ko"
   },
   {
@@ -152,8 +153,8 @@ export const ko: NavItem[] = [
 export const sc: NavItem[] = [
   {
     name: "道具",
-    url: "/ryza2/items/sc/en",
-    svg: "ryza2.svg?v=1#ryza"
+    url: "/ryza2/items/sc",
+    svg: "main.svg?v=1#ryza"
   },
   {
     name: "特性",
@@ -164,7 +165,7 @@ export const sc: NavItem[] = [
     url: "/ryza2/effects/sc"
   },
   {
-    name: "效果 (Forge)",
+    name: reinforce_effect_translation["sc"],
     url: "/ryza2/forge-effects/sc"
   },
   {
@@ -184,8 +185,8 @@ export const sc: NavItem[] = [
 export const tc: NavItem[] = [
   {
     name: "道具",
-    url: "/ryza2/items/tc/en",
-    svg: "ryza2.svg?v=1#ryza"
+    url: "/ryza2/items/tc",
+    svg: "main.svg?v=1#ryza"
   },
   {
     name: "特性",
@@ -196,7 +197,7 @@ export const tc: NavItem[] = [
     url: "/ryza2/effects/tc"
   },
   {
-    name: "效果 (Forge)",
+    name: reinforce_effect_translation["en"],
     url: "/ryza2/forge-effects/tc"
   },
   {

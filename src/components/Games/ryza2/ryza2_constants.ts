@@ -37,12 +37,12 @@ export const effect_section_translation: Record<string, Record<string, string>> 
     tc: '效果',
   },
   'forge-effects': {
-    en: 'Forge Effects',
-    fr: 'Effets de forge',
-    ja: '効果 (Forge)',
-    ko: '효과 (Forge)',
-    sc: '锻冶效果',
-    tc: '鍛冶效果',
+    en: "Reinforce Effects",
+    ja: "強化効果",
+    sc: "强化效果",
+    tc: "強化效果",
+    ko: "강화 효과",
+    fr: "Effets de renforcement",
   },
   'ev-effects': {
     en: 'EV Effects',

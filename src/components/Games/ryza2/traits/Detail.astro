@@ -95,7 +95,7 @@ function getEmbeddedEffectDetails(value: unknown): EmbeddedEffectDetails[] {
   {item.desc?.[lang] && <p>{item.desc[lang]}</p>}
 
   {advancedRows.length > 0 && (
-    <AdvancedDataDisplay mode={mode}>
+    <AdvancedDataDisplay mode={mode} lang={lang}>
       <ul>
         {advancedRows.map((row, index) => (
           <li>

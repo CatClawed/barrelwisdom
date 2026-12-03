@@ -1,6 +1,6 @@
 ---
 import Effect from '@app/components/Games/_common/Detail/Effect.astro';
-import { details_translation, effect_translation, permalink_translation } from '@app/localization/translations/common-strings';
+import { advanced_data_translation, details_translation, effect_translation, permalink_translation } from '@app/localization/translations/common-strings';
 import Popover from '@app/components/Games/_common/Popover.astro';
 import { ev_effect_types } from '../ryza2_constants';
 import AdvancedData from './AdvancedData.astro';
@@ -34,21 +34,10 @@ const typeIcon = ev_effect_types.find(({ filterKey }) => filterKey === item.type
             <Popover title={entry.name[lang]} cls="dotted-link">
               <span slot="trigger">{entry.name[lang]}</span>
               {entry.desc?.[lang] && <p>{entry.desc[lang]}</p>}
-              {entry.parents?.length > 0 && (
-                <ul>
-                  {entry.parents.map((parent) => (
-                    <li>
-                      <a href={`/${game}/effects/${parent.id}/${lang}`}>
-                        {parent.name[lang]}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              )}
               {entry.advanced && (
                 <>
-                  <b>Advanced Data:</b>
-                  <AdvancedData item={entry.advanced} />
+                  <b>{advanced_data_translation[lang]}:</b>
+                  <AdvancedData item={entry.advanced} lang={lang} />
                 </>
               )}
               {entry.id && (
@@ -57,6 +46,21 @@ const typeIcon = ev_effect_types.find(({ filterKey }) => filterKey === item.type
                 </a>
               )}
             </Popover>
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  {item.parents?.length > 0 && (
+    <>
+      <b>Parent Effects:</b>
+      <ul>
+        {item.parents.map((parent) => (
+          <li>
+            <a href={`/${game}/effects/${parent.id}/${lang}`}>
+              {parent.name[lang]}
+            </a>
           </li>
         ))}
       </ul>

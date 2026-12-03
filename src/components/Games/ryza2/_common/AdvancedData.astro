@@ -1,5 +1,7 @@
 ---
-const { item } = Astro.props;
+import { effect_singular_translation } from "@app/localization/translations/common-strings";
+
+const { item, lang='en' } = Astro.props;
 
 const effects = [0, 1]
   .map((index) => ({
@@ -21,7 +23,7 @@ const effects = [0, 1]
   <ul>
     {effects.map((effect) => (
       <li>
-        <b>Effect {effect.index + 1}:</b>{' '}
+        <b>{effect_singular_translation[lang]} {effect.index + 1}:</b>{' '}
         {[effect.attTag, effect.actTag].filter(Boolean).join(' / ')}
         {effect.values.length > 0 && (
           <ul>

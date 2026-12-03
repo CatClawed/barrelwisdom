@@ -4,6 +4,7 @@ import Effect from '@app/components/Games/_common/Detail/Effect.astro';
 import { effect_translation, item_translation } from '@app/localization/translations/common-strings';
 import { forge_effect_types } from '../ryza2_constants';
 import AdvancedData from './AdvancedData.astro';
+import { reinforce_effect_translation } from '@app/localization/translations/ryza';
 
 const { item, lang, mode, game, section } = Astro.props;
 const typeIcon = section === 'forge-effects'
@@ -60,7 +61,7 @@ const typeIcon = section === 'forge-effects'
 
   {item.forgeChildren?.length > 0 && (
     <>
-      <b>Forge Effects:</b>
+      <b>{reinforce_effect_translation[lang]}:</b>
       <ul>
         {item.forgeChildren.map((child) => (
           <li>
@@ -89,7 +90,7 @@ const typeIcon = section === 'forge-effects'
   )}
 
   {item.advanced && (
-    <AdvancedDataDisplay mode={mode}>
+    <AdvancedDataDisplay mode={mode} lang={lang}>
       <AdvancedData item={item.advanced} />
     </AdvancedDataDisplay>
   )}

@@ -2,12 +2,17 @@
 import type { z } from 'astro/zod';
 import type { itemCoordinatesSchema } from '@app/_content/schemas/ryza2_schema';
 import { buildAreas } from './ryza2_map_data';
+import { location_translation, rank_translation } from '@app/localization/translations/common-strings';
 
 interface Props {
   coordinates?: z.infer<typeof itemCoordinatesSchema>[];
   lang?: string;
   tracker?: boolean;
 }
+
+/* Stuff Undone?
+Shops, Fairy Statue reward, event aquisition, lamb roast maybe?
+*/
 
 const { coordinates, lang = 'en', tracker = false } = Astro.props;
 const areas = buildAreas(coordinates, lang);
@@ -20,7 +25,7 @@ const star =
   areas.length > 0 && (
     <div class="r2-map-wrapper">
       <label class="r2-controls">
-        Area
+        <b>{location_translation[lang]} </b>
         <select class="r2-area">
           {areas.map((area) => <option value={area.id}>{area.name}</option>)}
         </select>
@@ -28,7 +33,7 @@ const star =
 
       {hasRank && (
         <p class="r2-legend">
-          Rank:
+          <b>{rank_translation[lang]} </b>
           <span class="rank-1"><Fragment set:html={star} /></span>
           <span class="rank-2"><Fragment set:html={star.repeat(2)} /></span>
           <span class="rank-3"><Fragment set:html={star.repeat(3)} /></span>

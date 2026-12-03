@@ -1,22 +1,24 @@
 ---
 import Popover from '@app/components/Games/_common/Popover.astro';
+import {advanced_data_translation} from '@app/localization/translations/common-strings';
 
 interface Props {
   mode: string;
   restrainWidth?: boolean;
+  lang: string;
 }
 
-const { mode, restrainWidth = false } = Astro.props;
+const { mode, restrainWidth = false, lang = 'en' } = Astro.props;
 ---
 
 {mode === 'list' ? (
   <Popover cls="dashed" restrainWidth={restrainWidth}>
-    <span slot="trigger">Advanced Data</span>
+    <span slot="trigger">{advanced_data_translation[lang]}</span>
     <slot />
   </Popover>
 ) : (
   <>
-    <b>Advanced Data:</b>
+    <b>{advanced_data_translation[lang]}:</b>
     <slot />
   </>
 )}

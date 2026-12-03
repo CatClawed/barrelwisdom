@@ -25,7 +25,7 @@ const { item, lang, mode, game, section } = Astro.props;
       </ul>
   )}
 
-  <AdvancedDataDisplay mode={mode}>
+  <AdvancedDataDisplay mode={mode} lang={lang}>
     <AdvancedData item={item} />
   </AdvancedDataDisplay>
 </Effect>

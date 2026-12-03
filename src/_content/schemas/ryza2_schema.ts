@@ -147,10 +147,10 @@ export const evEffectSchema = z.object({
   effects: z.array(
     nameLinkSchema.extend({
       id: z.coerce.string().optional(), // missing when the effect has no order
-      parents: z.array(nameLinkSchema).optional(),
       advanced: effectAdvancedSchema.optional(),
     }),
   ),
+  parents: z.array(nameLinkSchema).optional(),
   isDlc: flag(), // note the spelling: isDlc here, isDLC elsewhere
 });
 
@@ -275,6 +275,8 @@ export const itemSchema = z.object({
   synthdata: z.array(synthNodeSchema).optional(),
   ev_data: z.array(evDataSchema).optional(),
   isDX: flag(),
+  recipeChain: z.array(nameLinkSchema).optional(),
+  effect: nameLinkSchema.optional(), // for material items
 });
 
 // --- skilltree.json --------------------------------------------------------
