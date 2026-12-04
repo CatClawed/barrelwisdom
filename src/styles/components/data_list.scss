@@ -26,7 +26,7 @@
   max-height: calc(98vh - var(--header-height));
   overflow-y: auto;
   width: 100%;
-  min-width: 350px;
+  min-width: 21.9em;
   display: flex;
   flex-direction: column;
   scrollbar-width: none;
@@ -68,7 +68,7 @@
 
 .list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(18em, 1fr));
   gap: 1rem;
   padding: 0;
   grid-area: list;
@@ -84,6 +84,7 @@
   list-style: none;
   display: flex;
   flex-direction: row;
+  min-width: 18em;
 
   .card {
     flex: 1;
