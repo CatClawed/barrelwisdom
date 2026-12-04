@@ -4,7 +4,7 @@ interface Props {
   using?: boolean;
   colspan?: number;
 }
-const { name, using = false, colspan = 1 } = Astro.props;
+const { name, using = false } = Astro.props;
 ---
 
 <h1>{name}</h1>
@@ -24,7 +24,7 @@ const { name, using = false, colspan = 1 } = Astro.props;
         <table class="tbl outer-borders">
           <thead>
             <tr>
-              <th colspan={colspan}>Items Using Category</th>
+              <th colspan="2">Items Using Category</th>
             </tr>
           </thead>
           <tbody>

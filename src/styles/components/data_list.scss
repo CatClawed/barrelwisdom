@@ -8,7 +8,7 @@
   align-items: start;
   grid-template-rows: auto 1fr;
 
-  @media (max-width: 760px) {
+  @media (max-width: 47.5rem) {
     grid-template-areas:
       "filters"
       "list"
@@ -37,7 +37,7 @@
   }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 47.5rem) {
   .detail-pane {
     position: fixed;
     top: var(--header-height);
@@ -67,7 +67,7 @@
   padding: 0;
   grid-area: list;
 
-  @media (max-width: 1000px) {
+  @media (max-width: 62.5rem) {
     grid-template-columns: 1fr;
   }
 }
@@ -107,7 +107,7 @@
   align-items: center;
   margin-bottom: 0.5rem;
 
-  @media (min-width: 760px) {
+  @media (min-width: 47.5rem) {
     display: none;
   }
 

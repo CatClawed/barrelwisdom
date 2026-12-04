@@ -13,6 +13,9 @@ export async function initPaneController({
   const game = list.dataset.game!;
   const section = list.dataset.section!;
   const pane = document.getElementById('detail-pane')!;
+  const listUrl = window.location.href;
+  let hasDetailHistoryEntry = false;
+  let detailRequest = 0;
 
   let destroyMap: (() => void) | undefined;
   let initMap: ((el: Element | null) => void) | undefined;
@@ -34,6 +37,78 @@ export async function initPaneController({
 
   const parser = new DOMParser();
 
+  async function showDetail(paneSection: string, id: string) {
+    const request = ++detailRequest;
+    pane.classList.add('hide-placeholder');
+    destroyMap?.();
+    pane.querySelector('.content-area')?.remove();
+
+    const response = await fetch(`/${game}/${paneSection}/${id}/${lang}`);
+    if (!response.ok) {
+      throw new Error(
+        `Could not load detail ${game}/${paneSection}/${id}/${lang}: ${response.status}`,
+      );
+    }
+
+    const doc = parser.parseFromString(await response.text(), 'text/html');
+    if (request !== detailRequest) return;
+
+    const cardEl = doc.querySelector('.card');
+    const mapWrapper =
+      game === 'ryza2' ? null : doc.querySelector('.a26-map-wrapper');
+    cardEl?.classList.remove('card');
+
+    pane.insertAdjacentHTML(
+      'beforeend',
+      `<div class="content-area">${cardEl?.outerHTML ?? ''}${mapWrapper?.outerHTML ?? ''}</div>`,
+    );
+    initMap?.(
+      pane.querySelector(
+        game === 'ryza2' ? '.r2-map[data-areas]' : '.a26-map[data-points]',
+      ),
+    );
+    initSearchableSelects(pane);
+    initPopovers(pane);
+  }
+
+  function closeDetailPane() {
+    hasDetailHistoryEntry = false;
+    detailRequest += 1;
+    destroyMap?.();
+    pane.classList.remove('is-open', 'hide-placeholder');
+    pane.querySelector('.content-area')?.remove();
+  }
+
+  function syncPaneToUrl() {
+    const currentUrl = new URL(window.location.href);
+    const originalUrl = new URL(listUrl);
+    const normalizePath = (pathname: string) =>
+      pathname.replace(/\/+$/, '') || '/';
+    if (normalizePath(currentUrl.pathname) === normalizePath(originalUrl.pathname)) {
+      closeDetailPane();
+      return;
+    }
+
+    const parts = currentUrl.pathname.split('/').filter(Boolean);
+    if (
+      parts.length !== 4 ||
+      parts[0] !== game ||
+      parts[3] !== lang ||
+      !parts[2]
+    ) {
+      return;
+    }
+
+    hasDetailHistoryEntry = true;
+    if (window.matchMedia('(max-width: 47.5rem)').matches) {
+      pane.classList.add('is-open');
+    }
+    void showDetail(parts[1], parts[2]);
+  }
+
+  window.addEventListener('popstate', syncPaneToUrl);
+  window.addEventListener('pageshow', syncPaneToUrl);
+
   list.addEventListener('click', async (e) => {
     const anchor = (e.target as HTMLElement).closest('a');
     if (anchor && !anchor.classList.contains('pane-trigger')) {
@@ -48,7 +123,7 @@ export async function initPaneController({
     if (e.button === 0 && !e.ctrlKey && !e.metaKey) {
       e.preventDefault();
 
-      if (window.innerWidth <= 760) {
+      if (window.matchMedia('(max-width: 47.5rem)').matches) {
         pane.classList.add('is-open');
         if (!pane.querySelector('.close-btn')) {
           pane.insertAdjacentHTML(
@@ -57,35 +132,23 @@ export async function initPaneController({
           );
           pane
             .querySelector('.close-btn')!
-            .addEventListener('click', () => pane.classList.remove('is-open'));
+            .addEventListener('click', () => window.history.back());
         }
       }
 
-      pane.classList.add('hide-placeholder');
-      destroyMap?.();
       const id = card.getAttribute('data-id');
+      if (!id) return;
       const paneSection = card.dataset.paneSection || section;
-      pane.querySelector('.content-area')?.remove();
+      const detailUrl =
+        anchor?.href ?? `/${game}/${paneSection}/${id}/${lang}`;
+      if (hasDetailHistoryEntry) {
+        window.history.replaceState(window.history.state, '', detailUrl);
+      } else {
+        window.history.pushState(window.history.state, '', detailUrl);
+        hasDetailHistoryEntry = true;
+      }
 
-      const response = await fetch(`/${game}/${paneSection}/${id}/${lang}`);
-      const doc = parser.parseFromString(await response.text(), 'text/html');
-      const cardEl = doc.querySelector('.card');
-      const mapWrapper = game === 'ryza2'
-        ? null
-        : doc.querySelector('.a26-map-wrapper');
-      cardEl?.classList.remove('card');
-
-      pane.insertAdjacentHTML(
-        'beforeend',
-        `<div class="content-area">${cardEl?.outerHTML ?? ''}${mapWrapper?.outerHTML ?? ''}</div>`,
-      );
-      initMap?.(
-        pane.querySelector(
-          game === 'ryza2' ? '.r2-map[data-areas]' : '.a26-map[data-points]',
-        ),
-      );
-      initSearchableSelects(pane);
-      initPopovers(pane);
+      await showDetail(paneSection, id);
     }
   });
 }

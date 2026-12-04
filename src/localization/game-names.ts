@@ -8,12 +8,14 @@ export const gameNames: Record<string, Record<string, string>> = {
   ryza2: { "en": "Atelier Ryza 2", "fr": "Atelier Ryza 2", "ja": "ライザのアトリエ２", "ko": "라이자의 아틀리에2", "sc": "莱莎的炼金工房２", "tc": "萊莎的鍊金工房２" },
   ryza3: {"en":"Atelier Ryza 3"},
   sophie2: { "en": "Atelier Sophie 2", "ja": "ソフィーのアトリエ２", "ko": "소피의 아틀리에2", "sc": "苏菲的炼金工房２", "tc": "蘇菲的鍊金工房２" },
+  /*
   resleri: {
     "en": "Atelier Resleriana",
     "ja": "レスレリアーナのアトリエ",
     "sc": "蕾斯莱莉娅娜的炼金工房",
     "tc": "蕾斯萊莉婭娜的鍊金工房"
   },
+  */
   "resleriana-red-white": {
     "en": "Atelier Resleriana: The Red Alchemist & the White Guardian",
     "ja": "レスレリアーナのアトリエ 紅の錬金術士と白の守護者",
@@ -41,3 +43,15 @@ export const gameNames: Record<string, Record<string, string>> = {
   },
   noa2: {"en":"Nights of Azure 2"}
 }
+
+export const other_games_translation: Record<string, string> = {
+  en: "Other Games",
+  ja: "その他のゲーム",
+  sc: "其他游戏",
+  tc: "其他遊戲",
+  ko: "다른 게임",
+  de: "Weitere Spiele",
+  fr: "Autres jeux",
+  es: "Otros juegos",
+  ru: "Другие игры",
+};

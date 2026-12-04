@@ -14,9 +14,9 @@ I will not fulfill random requests for saves.
 
 # Instructions
 
-Disable steam cloud. Otherwise the game won't see the changed save. You should be able to re-enable at some point after using the save.
+Disable steam cloud, otherwise the game won't see the changed save. You should be able to re-enable at some point after using the save.
 
-Right click the game in Steam -> properties -> uncheck steam cloud
+Right-click the game in Steam -> properties -> uncheck steam cloud
 
 You can renumber any save that has a number to protect existing saves. Otherwise, just copy into the directory as instructed below. System saves are safe to overwrite, other saves are not.
 

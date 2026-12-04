@@ -6,7 +6,6 @@ export const defaultBreadcrumbs: Record<string, [string, boolean]> = {
   firis: ['items', true],
   sophie2: ['items', true],
   lulua: ['easy-final-boss-guide', false],
-  resleri: ['items', true],
   'resleriana-red-white': ['items', true],
   ryza: ['faq', false],
   ryza2: ['items', true],

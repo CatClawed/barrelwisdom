@@ -16,7 +16,7 @@ This is, furthermore, not an exhaustive list of all the DLC that ever existed. I
 
 Plus and DX versions have DLC from previous versions included, which is why they tend to have short DLC lists (if any). Koei Tecmo acquired Gust between Meruru and Ayesha.
 
-Digital Deluxe is not included in totals, but the price of each one is shown. It includes the game and a set of exclusive DLC  cannot be acquired through any other method (except Lulua). It is **by far** Koei Tecmo's worst DLC practice currently. This punishes people who want physical copies of the game by encouraging them to buy the game a second time digitally. DDX is usually a combo of cosmetic and mild, unnecessary gameplay related items.
+Digital Deluxe is not included in totals, but the price of each one is shown. It includes the game and a set of exclusive DLC cannot be acquired through any other method (except Lulua). It is **by far** Koei Tecmo's worst DLC practice currently. This punishes people who want physical copies of the game by encouraging them to buy the game a second time digitally. DDX is usually a combo of cosmetic and mild, unnecessary gameplay related items.
 
 <table class="tbl-min borders">
   <tr>
@@ -24,7 +24,7 @@ Digital Deluxe is not included in totals, but the price of each one is shown. It
   </tr>
 <tbody>
   <tr>
-    <td>Harvestasha Personalities</td>
+    <td>Harvestasha Personalities </td>
     <td>Free</td>
   </tr>
   <tr>
