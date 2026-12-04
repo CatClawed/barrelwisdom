@@ -2,7 +2,7 @@
 title: "Atelier PC Saves"
 pubDate: "2021-10-26"
 updatedDate: "2025-11-25"
-heroImage: "/media/blog/placeholder.webp"
+heroImage: "/blog/placeholder.webp"
 description: "A collection of saves for various purposes."
 author: "Chloe"
 tags: [Atelier Series]
@@ -30,8 +30,8 @@ Your directory will look more like this:
 
 ### Atelier Meruru DX
 
-* [Clear Save (with nothing on it)](/media/saves/meruru-dx/GAMEDATA00). As close to a new game experience as I could make.
-* [Clear Save (good equipment and loads of cash)](/media/saves/meruru-dx/GAMEDATA01)
+* [Clear Save (with nothing on it)](/saves/meruru-dx/GAMEDATA00). As close to a new game experience as I could make.
+* [Clear Save (good equipment and loads of cash)](/saves/meruru-dx/GAMEDATA01)
 
 Location: `<path to steam installation>/Steam/userdata/<steam id>/936190/remote/SAVEDATA`
 
@@ -41,13 +41,13 @@ This is intended for clearing the game for the best end without the need for NG+
 
 System save unlocks highest difficulty.
 
-* [System save](/media/saves/shallie-dx/SYSDATA.pcsave)
+* [System save](/saves/shallie-dx/SYSDATA.pcsave)
 
 Location: `Documents\KoeiTecmo\Atelier Shallie DX\SAVEDATA`
 
 ### Atelier Sophie DX
 
-* [Pre-Final Boss](/media/saves/sophie-dx/SAVE%20DATA31.pcsave)
+* [Pre-Final Boss](/saves/sophie-dx/SAVE%20DATA31.pcsave)
 
 Location: `Documents\KoeiTecmo\Atelier Sophie DX\SAVEDATA`
 
@@ -55,10 +55,10 @@ Location: `Documents\KoeiTecmo\Atelier Sophie DX\SAVEDATA`
 
 System saves unlock highest difficulty. The Clear saves have nothing on them and are for convenience. They allow you to have all costume effects active at once, rather than equipping each costume as you need it.
 
-* [System save (DX)](/media/saves/firis-dx/SYSTEMDATA.pcsave)
-* [Clear save (DX)](/media/saves/firis-dx/SAVE%20DATA00.pcsave)
-* [System save (original)](/media/saves/firis-original/SYSTEM.DAT)
-* [Clear save (original)](/media/saves/firis-original/GAMEDATA00)
+* [System save (DX)](/saves/firis-dx/SYSTEMDATA.pcsave)
+* [Clear save (DX)](/saves/firis-dx/SAVE%20DATA00.pcsave)
+* [System save (original)](/saves/firis-original/SYSTEM.DAT)
+* [Clear save (original)](/saves/firis-original/GAMEDATA00)
 
 Location (DX): `Documents\KoeiTecmo\Atelier Firis DX\SAVEDATA`
 
@@ -68,8 +68,8 @@ Location (Original): `Documents\KoeiTecmo\A18\SAVEDATA`
 
 System saves unlock highest difficulty.
 
-* [System save (DX)](/media/saves/lysue-dx/SYSTEMDATA.pcsave)
-* [System save (original)](/media/saves/lysue-original/SYSTEMDATA.pcsave)
+* [System save (DX)](/saves/lysue-dx/SYSTEMDATA.pcsave)
+* [System save (original)](/saves/lysue-original/SYSTEMDATA.pcsave)
 
 Location (DX): `Documents\KoeiTecmo\Atelier Lydie and Suelle DX\SAVEDATA`
 
@@ -79,7 +79,7 @@ Location (Original): `Documents\KoeiTecmo\Atelier Lydie and Suelle\SAVEDATA`
 
 System save unlocks highest difficulty.
 
-* [System save](/media/saves/lulua/data.dat)
+* [System save](/saves/lulua/data.dat)
 
 Location: `Documents\KoeiTecmo\Atelier Lulua\SystemData`
 
@@ -87,7 +87,7 @@ Location: `Documents\KoeiTecmo\Atelier Lulua\SystemData`
 
 System save unlocks highest difficulty.
 
-* [System save](/media/saves/ryza/data.dat)
+* [System save](/saves/ryza/data.dat)
 
 Location: `Documents\KoeiTecmo\Atelier Ryza\SystemData`
 
@@ -95,7 +95,7 @@ Location: `Documents\KoeiTecmo\Atelier Ryza\SystemData`
 
 System save unlocks highest difficulty.
 
-* [System save](/media/saves/ryza2/data.dat)
+* [System save](/saves/ryza2/data.dat)
 
 Location: `Documents\KoeiTecmo\Atelier Ryza 2\SystemData`
 
@@ -103,7 +103,7 @@ Location: `Documents\KoeiTecmo\Atelier Ryza 2\SystemData`
 
 System save unlocks highest difficulty. 
 
-* [System save](/media/saves/sophie2/SystemData/data.dat)
+* [System save](/saves/sophie2/SystemData/data.dat)
 
 Location: `Documents\KoeiTecmo\Atelier Sophie 2\SystemData`
 
@@ -113,7 +113,7 @@ You're probably looking here for cosmetic stuff, but they seem to check ID to un
 
 System save unlocks highest difficulty.
 
-* [System save](/media/saves/ryza3/data.dat)
+* [System save](/saves/ryza3/data.dat)
 
 Location: `Documents\KoeiTecmo\Atelier Ryza 3\SystemData`
 
@@ -121,7 +121,7 @@ Location: `Documents\KoeiTecmo\Atelier Ryza 3\SystemData`
 
 System save unlocks highest difficulty.
 
-* [System save](/media/saves/marie-remake/SystemData/data.dat)
+* [System save](/saves/marie-remake/SystemData/data.dat)
 
 Location: `Documents\KoeiTecmo\Atelier Marie Remake\SystemData`
 
@@ -129,7 +129,7 @@ Location: `Documents\KoeiTecmo\Atelier Marie Remake\SystemData`
 
 System save unlocks highest difficulty.
 
-* [System save](/media/saves/yumia/system_data.bin)
+* [System save](/saves/yumia/system_data.bin)
 
 Location: `Documents\KoeiTecmo\Atelier Yumia`
 
@@ -137,7 +137,7 @@ Location: `Documents\KoeiTecmo\Atelier Yumia`
 
 System save unlocks highest difficulty.
 
-* [System save](/media/saves/resleri-rw/system)
+* [System save](/saves/resleri-rw/system)
 
 Windows Location (this is a hidden folder): `C:\users\[your user]\AppData\Local\KoeiTecmo\AtelierReslerianaRW`
 
@@ -145,13 +145,21 @@ Steam Deck: `~/.local/share/Steam/steamapps/compatdata/3259600/pfx/drive_c/users
 
 ### Blue Reflection Second Light
 
-* [System Save](/media/saves/brsl/SystemData/data.dat)
+* [System Save](/saves/brsl/SystemData/data.dat)
   * Location: `Documents\BLUE REFLECTION Second Light\SystemData`
-* [Clear Save](/media/saves/brsl/GameData00/data.dat)
+* [Clear Save](/saves/brsl/GameData00/data.dat)
   * Location: `Documents\BLUE REFLECTION Second Light\GameData00`
   * Or whatever number you want
-* [NG+ Pre Final Boss Save](/media/saves/brsl/GameData01/data.dat)
+* [NG+ Pre Final Boss Save](/saves/brsl/GameData01/data.dat)
   * Location: `Documents\BLUE REFLECTION Second Light\GameData00`
 * Be aware that these are all 'data.dat' files, be sure to not overwrite them with each other.
 
 System Data unlocks hard/deathwish without the need for NG+. Clear Save will allow you to get the NG+ specific ending (changes are small, but you probably do want to see the NG version first) and all dates without playing the game twice. The NG+ Save takes you straight to where the story changes happen.
+
+### Blue Reflection Quartet
+
+* [System Save](/saves/brq/SystemData/data.dat)
+* [Clear Save](/saves/brq/GameData10/data.dat)
+* Be aware that these are both 'data.dat' files, be sure to not overwrite them with each other.
+
+Your reference section will get filled with Ray/Sun info, as those are part of the package.

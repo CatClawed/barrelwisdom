@@ -1,6 +1,8 @@
 ---
 import TextFilter from '@app/components/Games/_common/Filter/TextFilter.astro';
 
+/* TODO: Work out a different display that scales better on mobile. */
+
 const { items, lang, title, game } = Astro.props;
 const major = items[0] ?? {};
 
@@ -148,5 +150,10 @@ const weatherIcons: Record<string, { icon: string; label: string }> = {
   .major-gathering-section h2 .svg-icon {
     width: 2rem;
     height: 2rem;
+  }
+  .major-gathering-section {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
   }
 </style>

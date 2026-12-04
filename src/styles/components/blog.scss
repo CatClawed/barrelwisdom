@@ -1,8 +1,11 @@
 @use '../variables' as v;
 
 .hero-image {
+  display: block;
+  margin: 0.5rem auto;
+  max-width: 100%;
+  height: auto;
   border-radius: 5px;
-  margin: 0.5rem 0;
 }
 
 .tags {

@@ -2,7 +2,7 @@
 title: "A History of Gust DLC"
 pubDate: "2021-06-24"
 updatedDate: "2024-11-14"
-heroImage: "/media/blog/2021/06/dlc/ryza-dlc.webp"
+heroImage: "/blog/2021/06/dlc/ryza-dlc.webp"
 description: "The TL;DR is that the DLC exploded with Blue Reflection's release. The DLC practices remain bad to this day."
 author: "Chloe"
 tags: [Atelier Series, Fairy Tail, Blue Reflection, Nights of Azure]

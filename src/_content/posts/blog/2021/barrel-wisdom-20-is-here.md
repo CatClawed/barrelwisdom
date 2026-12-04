@@ -2,7 +2,7 @@
 title: "Barrel Wisdom 2.0 is here!"
 pubDate: "2021-06-24"
 updatedDate: "2024-11-13"
-heroImage: "/media/blog/2021/06/barrel-2/old-barrel-wisdom.webp"
+heroImage: "/blog/2021/06/barrel-2/old-barrel-wisdom.webp"
 description: "Say goodbye to that old hodgepodge of MediaWiki and Wordpress."
 author: "Chloe"
 tags: [Site News]
@@ -69,7 +69,7 @@ I've seen a number of other amateur websites not even try to get the mobile frie
 
 ### Making the site pretty
 
-<div class="w-25 right"><img src="/media/main/punidead.svg"></div>
+<div class="w-25 right"><img src="/assets/punidead.svg"></div>
 
 For the pretty part of the site, I started with a template (CoreUI). It made a number of decent decisions for me, but was rather plain, so I started learning how to pretty. I didn't have high expectations starting out, considering how utterly bland my previous project was. The first real thing I did was, oddly, the 404 page. But I gotta go back in time for that one: a while ago, I made an Atelier keyboard. The process was basically taking PNGs into Inkscape, converting them to SVGs, placing them over keycaps, and having that printed out. Converting PNG to SVG isn't hard, but it takes fiddling. But one of the things I converted? The Mysterious puni icon.
 

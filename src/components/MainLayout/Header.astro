@@ -35,15 +35,15 @@ function getLangUrl(targetLang: string) {
     <a aria-label="homepage" href="/" class="navigation-brand">
       <picture>
         <source
-          srcset="/media/main/barrelwisdom.svg"
+          srcset="/assets/barrelwisdom.svg"
           media="(min-width: 45.063em)"
-          height="45"
-          width="135"
+          height="96"
+          width="289"
         />
         <img
-          src="/media/main/barrel.svg"
-          height="45"
-          width="35"
+          src="/assets/barrel.svg"
+          height="96"
+          width="74"
           alt="Barrel Wisdom"
         />
       </picture>
@@ -93,7 +93,7 @@ function getLangUrl(targetLang: string) {
         rgba(94, 76, 63, 0.8687675753895308) 100%
       );
     height: var(--header-height);
-    padding: 0;
+    padding: 0 4px;
     width: 100%;
     top: 0;
     display: flex;
@@ -103,50 +103,74 @@ function getLangUrl(targetLang: string) {
   .navigation-brand {
     display: inline-flex;
     align-items: center;
-    width: 9.688em;
-    height: 3.438em;
+    width: auto;
+    min-width: 3.438em;
+    height: 100%;
+    max-height: 96px;
     justify-content: center;
-    margin-right: 1rem;
+    margin-right: 12px;
 
     > picture {
       display: inline-flex;
+      align-items: center;
+      height: 100%;
     }
+  }
+
+  .navigation-brand img {
+    display: block;
+    height: 75%;
+    max-height: 45px;
+    width: auto;
+    margin: auto;
   }
 
   @media screen and (max-width: 45em) {
     .navigation-brand {
-      width: 3.438em;
+      min-width: 2.75em;
+      margin-right: 4px;
     }
   }
 
   .nav-hamburger {
-    padding-left: 0.5rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 8px;
     background: none;
     border: none;
-    height: var(--header-height);
-    width: var(--header-height);
+    height: min(100%, 3.25rem);
+    width: min(var(--header-height), 3.5rem);
+    flex-shrink: 0;
     cursor: pointer;
 
     > svg {
       fill: white;
-      height: 100%;
-      width: 100%;
+      height: 2rem;
+      width: 2rem;
     }
   }
 
   .nav-lang {
     display: flex;
-    width: 9.375em;
-    height: 2.813em;
+    align-items: center;
+    width: auto;
+    min-width: 9.375em;
+    max-width: 14rem;
+    height: min(2.813em, calc(var(--header-height) - 0.75rem));
+    font-size: clamp(0.95rem, 1rem, 1.25rem);
     fill: white;
     color: white;
     background-color: transparent;
-    font-size: 1rem;
     border: none;
-    margin: auto 0.2rem auto auto;
+    margin: auto 4px auto auto;
+    padding: 0 6px;
+    gap: 6px;
+    cursor: pointer;
 
     span {
       margin: auto;
+      font-size: min(1em, 45px);
     }
 
     svg {
@@ -168,19 +192,20 @@ function getLangUrl(targetLang: string) {
   .lang-dropdown[popover] {
     border: var(--table-border);
     border-radius: 5px;
-    padding: 0.5rem;
+    padding: 8px;
     background: white;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     position: fixed;
     top: var(--header-height);
-    right: 1rem;
+    right: 16px;
     left: auto;
-    margin: 0.5rem 0 0 0;
+    margin: 8px 0 0 0;
     min-width: 9.375em;
-    background: white;
-    border: var(--table-border);
-    border-radius: 5px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    max-width: calc(100vw - 2rem);
+    max-height: calc(100dvh - var(--header-height) - 1.5rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    font-size: clamp(0.9rem, 1rem, 1.2rem);
   }
 
   .lang-dropdown ul {
@@ -195,17 +220,21 @@ function getLangUrl(targetLang: string) {
 
   .lang-dropdown a {
     display: block;
-    padding: 0.5rem 1rem;
+    padding: 8px 14px;
     text-decoration: none;
     color: black;
+    white-space: nowrap;
   }
 
   .globe-icon {
-    height: 2.5em;
+    height: 2em;
+    max-height: 100%;
+    width: 2em;
   }
 
   .caret-icon {
-    height: 1.25em;
-    width: 1.25em;
+    height: 1.5em;
+    max-height: 80%;
+    width: 1.5em;
   }
 </style>

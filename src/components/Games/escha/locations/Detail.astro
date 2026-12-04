@@ -24,7 +24,7 @@ const strongMonsters = item.strong ?? [];
   <p><b>Property Levels from Relic Farming:</b> {item.grade}</p>
 )}
 
-<table class="tbl borders">
+<table class="tbl borders tbl-shrink">
   <tbody>
     <tr>
       <th>Relic</th>
@@ -98,78 +98,58 @@ const strongMonsters = item.strong ?? [];
         <h3>{area.subarea}</h3>
       )}
       {area.note && <div set:html={area.note} />}
-      <table class="tbl borders">
-        <tbody>
-          <tr>
-            {hasItems && <th>{item_translation[lang]}</th>}
-            {area.monsters?.length > 0 && <th>{monster_translation[lang]}</th>}
-            {area.fieldevent?.length > 0 && <th>Field Effects</th>}
-          </tr>
-          <tr>
-            {hasItems && (
-              <td>
-                <ul class="hide-bullets">
-                  {(area.items ?? []).map((material: any) => (
-                    <li>
-                      <a href={`/${game}/items/${material.id}/${lang}`}>
-                        {material.name?.[lang]}
-                      </a>
-                    </li>
-                  ))}
-                  {(area.rare ?? []).map((material: any) => (
-                    <li>
-                      <a href={`/${game}/items/${material.id}/${lang}`}>
-                        {material.name?.[lang]}
-                      </a> (Rare)
-                    </li>
-                  ))}
-                  {(area.maxitem ?? []).map((material: any) => (
-                    <li>
-                      <a href={`/${game}/items/${material.id}/${lang}`}>
-                        {material.name?.[lang]}
-                      </a> (Max)
-                    </li>
-                  ))}
-                </ul>
-              </td>
-            )}
-            {area.monsters?.length > 0 && (
-              <td>
-                <ul class="hide-bullets">
-                  {area.monsters.map((monster: any) => (
-                    <li>
-                      <a href={`/${game}/monsters/${monster.id}/${lang}`}>
-                        {monster.name?.[lang]}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </td>
-            )}
-            {area.fieldevent?.length > 0 && (
-              <td>
-                <ul class="hide-bullets">
-                  {area.fieldevent.map((event: any) => <li>{event.name}</li>)}
-                </ul>
-              </td>
-            )}
-          </tr>
-        </tbody>
-      </table>
+      <div class="two-column">
+        {hasItems && (
+          <section>
+            <b>{item_translation[lang]}</b>
+            <ul>
+              {(area.items ?? []).map((material: any) => (
+                <li>
+                  <a href={`/${game}/items/${material.id}/${lang}`}>
+                    {material.name?.[lang]}
+                  </a>
+                </li>
+              ))}
+              {(area.rare ?? []).map((material: any) => (
+                <li>
+                  <a href={`/${game}/items/${material.id}/${lang}`}>
+                    {material.name?.[lang]}
+                  </a> (Rare)
+                </li>
+              ))}
+              {(area.maxitem ?? []).map((material: any) => (
+                <li>
+                  <a href={`/${game}/items/${material.id}/${lang}`}>
+                    {material.name?.[lang]}
+                  </a> (Max)
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {area.monsters?.length > 0 && (
+          <section>
+            <b>{monster_translation[lang]}</b>
+            <ul>
+              {area.monsters.map((monster: any) => (
+                <li>
+                  <a href={`/${game}/monsters/${monster.id}/${lang}`}>
+                    {monster.name?.[lang]}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {area.fieldevent?.length > 0 && (
+          <section>
+            <b>Field Effects</b>
+            <ul>
+              {area.fieldevent.map((event: any) => <li>{event.name}</li>)}
+            </ul>
+          </section>
+        )}
+      </div>
     </>
   );
 })}
-
-<style>
-  .tbl td {
-    text-align: left;
-    vertical-align: top;
-  }
-
-  .hide-bullets {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    text-align: left;
-  }
-</style>

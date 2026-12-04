@@ -1,7 +1,7 @@
 ---
 title: 'The Attestation of Joy: Ar tonelico 2'
 pubDate: "2026-09-27"
-heroImage: "/media/blog/2026/09/attestation/thumb.webp"
+heroImage: "/blog/2026/09/attestation/thumb.webp"
 description: "I am extremely normal about this game. Play it."
 author: "Chloe"
 tags: [Ar tonelico, Exa Pico]
@@ -25,7 +25,7 @@ Is AT2 horny? In a game heavily featuring romantic relationships, you should not
 
 I'm going to drop one of the more notable examples:
 
-<img loading="lazy" src="/media/blog/2026/09/attestation/fanservice.webp">
+<img loading="lazy" src="/blog/2026/09/attestation/fanservice.webp">
 
 Yeah, it's a fetish alright. It's symbolic. Yes, seriously, unironically, but it's also an obvious fetish. This is the game that has you level up girls by having them bathe together, I'm not denying the obvious.
 
@@ -75,7 +75,7 @@ There are five phases to the game. I think the weakest is Phase 2 because it hit
 
 On its face, Ar tonelico as a whole is incredibly *goofy*. You are meant to laugh, and laugh a lot. It's also incredibly Japanese. These traits combined tend to have people write it off as some silly Japanese game, and I think that's a shame. Let it be known: however silly something seems, there is something serious underneath it. Except for the shop synthesis, that's just gags. Shop synthesis is very worth doing, by the way, so be sure to add a few hours to your playtime by doing them all. You'll get sincere stories about the shopkeeps between the item creation gags.
 
-<img loading="lazy" src="/media/blog/2026/09/attestation/gethelp.webp">
+<img loading="lazy" src="/blog/2026/09/attestation/gethelp.webp">
 
 I've told you about the story, but there's another important element I haven't mentioned yet: the music. Yeah, Tsuchiya is a musician, did you think his *baby* wouldn't have good music?
 
@@ -119,11 +119,11 @@ If you're a sicko that likes the JRPG, there's a hard mode that's actually not i
 
 Anyway, you have two Vanguards and two Reyvateils. The Vanguards protect the Reyvateils as they charge up their powerful attacks, heal, or provide other support. Combat is divided into two phases, Attack and Defense.
 
-<img loading="lazy" src="/media/blog/2026/09/attestation/attack.webp">
+<img loading="lazy" src="/blog/2026/09/attestation/attack.webp">
 
 For the Attack Phase, you are given a timer to mash as many attacks as possible in. Each direction you can mash comes with different benefits, and they fill up a gauge in the lower right. It's best to mash up first as this unlocks stronger attacks (once you've leveled up enough to have the second and third stage attacks). Stronger attacks have a recharge timer of their own, and they fill out the gauge faster. After mashing up, I would then tend to mash in the direction required for a Reyvateil's Song Magic to evolve to the next stage, this is indicated by a sparkle on the gauge. Finally, I'd recommend mashing according to your preference and understanding of the mechanics. I picked left most of the time, down when I was feeling extra.
 
-<img loading="lazy" src="/media/blog/2026/09/attestation/defense.webp">
+<img loading="lazy" src="/blog/2026/09/attestation/defense.webp">
 
 In the Defense Phase, you guard the Reyvateils from timed attacks. Doing it successfully reduces or even eliminates damage (when perfect) and increases your burst.
 

@@ -2,7 +2,7 @@
 title: "Legal"
 pubDate: "2021-06-24"
 updatedDate: "2026-11-25"
-heroImage: "/media/blog/placeholder.webp"
+heroImage: "/blog/placeholder.webp"
 description: "Legal stuff."
 ---
 

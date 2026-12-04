@@ -2,6 +2,16 @@
 import type { NavItem } from '@app/localization/localization';
 import { getNavForGame } from '@app/utils/navigation';
 
+/* 
+  TODO: there are some funky interactions with item/monster lists when browser font
+  size is set to 33px or so. Has awkward behavior as you raise the font size. It's
+  possible to get into a pseudo mobile state where the sidebar out out by default,
+  but mobile modals appear. The data columns can be wonky at certain sizes also.
+
+  The solution is mostly to toggle your own navbar for now so it's probably okay
+  to put off.
+*/
+
 const navItems = await getNavForGame(Astro.url.pathname);
 const globalItems = await getNavForGame('global');
 ---
@@ -149,7 +159,7 @@ const globalItems = await getNavForGame('global');
   .sidebar {
     background-color: var(--sidebar-color);
     width: var(--sidebar-width);
-    font-size: 1rem;
+    font-size: min(1rem, 28px);
     z-index: 1500;
     transition: transform 0.3s ease-in-out;
     position: fixed;
@@ -158,6 +168,11 @@ const globalItems = await getNavForGame('global');
     left: 0;
     overflow-y: auto;
     overscroll-behavior: contain;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
   }
 
   .sidebar.hidden {
@@ -237,11 +252,16 @@ const globalItems = await getNavForGame('global');
     text-align: left;
   }
   .expand-toggle {
+    > span {
+      flex: 1;
+    }
+
     .caret-down,
     .caret-up {
       width: 1.5em;
       height: 1.5em;
       margin-left: auto;
+      flex-shrink: 0;
     }
   }
 

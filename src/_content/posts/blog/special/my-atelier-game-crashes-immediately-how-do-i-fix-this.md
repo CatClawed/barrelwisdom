@@ -2,7 +2,7 @@
 title: "My Atelier game crashes immediately, how do I fix this?"
 pubDate: "2021-10-20"
 updatedDate: "2022-08-31"
-heroImage: "/media/blog/2021/10/troubleshooting/thumb.webp"
+heroImage: "/blog/2021/10/troubleshooting/thumb.webp"
 description: "Some can't boot the game at all, and no useful error messages show up. Here's a handful of instructions that should work."
 author: "Chloe"
 tags: [Atelier Series, Troubleshooting]
@@ -61,7 +61,7 @@ You're going to look for events labeled as Error around the time of your game's 
 1. Custom Views -> Administrative Events
 2. Windows Logs -> Application
 
-<div class="col-12"><img src="/media/blog/2021/10/troubleshooting/eventviewer.webp" load="lazy"></div>
+<div class="col-12"><img src="/blog/2021/10/troubleshooting/eventviewer.webp" load="lazy"></div>
 
 Example screenshot is from a random application failure; do not expect your error to look like it. You will most likely see a reference to an executable you would recognize, such as A18.exe or AtelierAyeshaEN.exe.
 

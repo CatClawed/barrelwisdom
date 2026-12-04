@@ -22,3 +22,5 @@ node_modules/
 
 frontend
 src/_content/posts/blog/drafts
+.bzEmpty
+.harper-dictionary.txt

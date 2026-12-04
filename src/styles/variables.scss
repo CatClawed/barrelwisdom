@@ -15,8 +15,8 @@ $breakpoint-lg: 80em;
   --ss-selected-bg: #c0efff;
 
   /* Layout */
-  --header-height: 3.438em;
-  --sidebar-width: 12.5em;
+  --header-height: min(3.5rem, 96px);
+  --sidebar-width: min(12.5em, 300px);
   --blog-width: 45em;
   --main-page-width: 50em;
 
@@ -38,6 +38,6 @@ $breakpoint-lg: 80em;
 
   /* Background */
   /* Background patterns from Toptal Subtle Patterns */
-  --bg-main: url("/media/main/images/ricepaper2.webp");
-  --bg-card: url("/media/main/images/clean_textile.webp");
+  --bg-main: url("/assets/ricepaper2.webp");
+  --bg-card: url("/assets/clean_textile.webp");
 }

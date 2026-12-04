@@ -2,7 +2,7 @@
 title: "Gust Mods"
 pubDate: "2022-01-26"
 updatedDate: "2022-08-28"
-heroImage: "/media/blog/2022/01/gust-mods/thumb.webp"
+heroImage: "/blog/2022/01/gust-mods/thumb.webp"
 description: "A list of Gust game related mods, for graphics, camera tweaks, PS buttons, and more."
 author: "Chloe"
 tags: [Atelier Series, Blue Reflection, Nights of Azure, Gust]

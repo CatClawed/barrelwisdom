@@ -2,7 +2,7 @@
 title: "When can we expect the next Atelier announcement?"
 pubDate: "2021-08-16"
 updatedDate: "2024-11-14"
-heroImage: "/media/blog/2021/08/ryza3-when/ryza3when.webp"
+heroImage: "/blog/2021/08/ryza3-when/ryza3when.webp"
 description: "A look at the history of Atelier announcements."
 author: "Chloe"
 tags: [Atelier Series, Ryza Series]
@@ -155,7 +155,7 @@ First, a primer on Atelier announcements, as far back as I tracked down. I won't
 </tbody>
 </table>
 
-So what can we learn? From Lilie to Escha & Logy the series was released in May or June on a yearly pace. Shallie distrupted this with a delay of one month, and Mysterious slid the schedule back harder, then we came to Lulua and Ryza which just didn't care about timing at all apparently. For many years it wasn't unusual to announce games (usually via Dengeki) a few months ahead of release. This seemed to widen with Firis and now seems to be four to six months out.
+So what can we learn? From Lilie to Escha & Logy the series was released in May or June on a yearly pace. Shallie disrupted this with a delay of one month, and Mysterious slid the schedule back harder, then we came to Lulua and Ryza which just didn't care about timing at all apparently. For many years it wasn't unusual to announce games (usually via Dengeki) a few months ahead of release. This seemed to widen with Firis and now seems to be four to six months out.
 
 Now I'm just going to speculate for a minute, please do not take my word for anything said in this paragraph. My guess for the Ryza 3 announcement is that it'll happen within a month, probably before Tokyo Game Show (end of September). They aren't as reliably yearly as they used to be, but TGS is a major promotion time so I'd expect them to push hard for it. It furthermore would not be surprising to see a January to March release window for the next game, looking at the gap between Ryza 1 and Ryza 2.
 

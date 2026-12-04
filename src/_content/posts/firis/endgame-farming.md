@@ -5,7 +5,7 @@ updatedDate: "2024-11-14"
 description: "Endgame farming guide, maps, trait sources, and drop tables."
 ---
 
-After the exam, a set of special monsters will spawn at specific locations and times of day.  You will need to farm these for the various endgame traits.  Some traits are tied to certain monsters at certain locations, refer to the table for sources.  The materials dropped can also be of the highest (and lowest) natural quality, so you will need to farm for those also if you care about maxing quality.
+After the exam, a set of special monsters will spawn at specific locations and times of day. You will need to farm these for the various endgame traits. Some traits are tied to certain monsters at certain locations, refer to the table for sources. The materials dropped can also be of the highest (and lowest) natural quality, so you will need to farm for those also if you care about maxing quality.
 
 Difficulty should not affect the items and traits dropped, so you can lower it for convenience. 
 
@@ -16,9 +16,9 @@ Difficulty should not affect the items and traits dropped, so you can lower it f
 <a href="/media/games/firis/endgame-farming/Firis_level_70_monster_drops_1920w.png"><img src="/media/games/firis/endgame-farming/Firis_level_70_monster_drops_1920w.png"></a>
 
 Materials dropped by the post-exam monsters at up to 300 quality.<br />
-The entire raw material table is divided roughly evenly across the level 70 monsters in two sets of locations: Weist Plain/South Auoro Snowfield and Traveler's Grove/Silent Labyrinth/Heavenly Tree Einhorn.  The Magmacius/Black Reaver drops are a bit weird, the two leftmost columns are repeated but flipped for Traveler's Grove vs Weist Plain.  There are also 3 columns not represented, you can harvest ~200-260 quality versions of some of these in the DLC areas.
+The entire raw material table is divided roughly evenly across the level 70 monsters in two sets of locations: Weist Plain/South Auoro Snowfield and Traveler's Grove/Silent Labyrinth/Heavenly Tree Einhorn. The Magmacius/Black Reaver drops are a bit weird, the two leftmost columns are repeated but flipped for Traveler's Grove vs Weist Plain. There are also 3 columns not represented, you can harvest ~200-260 quality versions of some of these in the DLC areas.
 
-Below are sources for various useful endgame traits, separated by category.  Additional monsters may drop certain traits, I've only listed ones that I've seen personally.  Traits listed as DLC can also be obtained from monsters, but are more easily harvested on materials from Riesentrain and Vestier.
+Below are sources for various useful endgame traits, separated by category. Additional monsters may drop certain traits, I've only listed ones that I've seen personally. Traits listed as DLC can also be obtained from monsters, but are more easily harvested on materials from Riesentrain and Vestier.
 
 ## Legend
 

@@ -2,7 +2,7 @@
 title: "Gust Sales"
 pubDate: "2021-06-24"
 updatedDate: "2024-11-14"
-heroImage: "/media/blog/2021/06/gust-sales/gust-sales.webp"
+heroImage: "/blog/2021/06/gust-sales/gust-sales.webp"
 description: "A list of the sales of Gust games, as best as can be found from public sources."
 author: "Chloe"
 tags: [Atelier Series, Feature, Fairy Tail, Blue Reflection, Nights of Azure, Surge Concerto, Gust]

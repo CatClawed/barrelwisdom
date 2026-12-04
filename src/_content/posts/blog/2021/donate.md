@@ -2,7 +2,7 @@
 title: "Donate"
 pubDate: "2021-06-24"
 updatedDate: "2025-11-25"
-heroImage: "/media/blog/placeholder.webp"
+heroImage: "/blog/placeholder.webp"
 description: "This is a small hobby site ran by a single person. I could use your help."
 author: "Chloe"
 ---
