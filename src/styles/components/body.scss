@@ -2,6 +2,8 @@
 
 .layout-wrapper {
   display: flex;
+  container-name: layout;
+  container-type: inline-size;
   transition: margin-left 0.3s ease-in-out;
   margin-left: var(--sidebar-width);
   margin-right: auto;

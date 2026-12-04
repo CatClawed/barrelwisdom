@@ -16,6 +16,7 @@ export async function initPaneController({
   const listUrl = window.location.href;
   let hasDetailHistoryEntry = false;
   let detailRequest = 0;
+  const isCompactLayout = () => getComputedStyle(pane).position === 'fixed';
 
   let destroyMap: (() => void) | undefined;
   let initMap: ((el: Element | null) => void) | undefined;
@@ -100,7 +101,7 @@ export async function initPaneController({
     }
 
     hasDetailHistoryEntry = true;
-    if (window.matchMedia('(max-width: 47.5rem)').matches) {
+    if (isCompactLayout()) {
       pane.classList.add('is-open');
     }
     void showDetail(parts[1], parts[2]);
@@ -123,7 +124,7 @@ export async function initPaneController({
     if (e.button === 0 && !e.ctrlKey && !e.metaKey) {
       e.preventDefault();
 
-      if (window.matchMedia('(max-width: 47.5rem)').matches) {
+      if (isCompactLayout()) {
         pane.classList.add('is-open');
         if (!pane.querySelector('.close-btn')) {
           pane.insertAdjacentHTML(

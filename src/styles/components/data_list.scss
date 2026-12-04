@@ -7,8 +7,10 @@
   gap: 1rem;
   align-items: start;
   grid-template-rows: auto 1fr;
+}
 
-  @media (max-width: 47.5rem) {
+@container layout (max-width: 47.5rem) {
+  .master-detail {
     grid-template-areas:
       "filters"
       "list"
@@ -37,7 +39,7 @@
   }
 }
 
-@media (max-width: 47.5rem) {
+@container layout (max-width: 47.5rem) {
   .detail-pane {
     position: fixed;
     top: var(--header-height);
@@ -58,6 +60,10 @@
       display: block;
     }
   }
+
+  .master-detail .close-btn {
+    display: flex;
+  }
 }
 
 .list {
@@ -66,10 +72,6 @@
   gap: 1rem;
   padding: 0;
   grid-area: list;
-
-  @media (max-width: 62.5rem) {
-    grid-template-columns: 1fr;
-  }
 }
 
 .shrink-text {
@@ -103,13 +105,9 @@
   background: none;
   border: 1px solid gray;
   border-radius: 5px;
-  display: flex;
+  display: none;
   align-items: center;
   margin-bottom: 0.5rem;
-
-  @media (min-width: 47.5rem) {
-    display: none;
-  }
 
   svg {
     height: 3em;
