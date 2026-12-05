@@ -3,11 +3,7 @@ import { LanguageData } from '@app/localization/localization';
 import { parseUrl } from '@app/utils/navigation';
 
 const { pathname } = Astro.url;
-const { gameId, lang: currentLang } = parseUrl(pathname);
-
-// Get available languages for this game, fallback to default (en)
-const availableLangs =
-  (LanguageData.languages as any)[gameId] || LanguageData.languages.default;
+const { gameId, lang: currentLang, languages: availableLangs } = parseUrl(pathname);
 const hasMultipleLangs = availableLangs.length > 1;
 
 // Helper to generate the URL for a different language

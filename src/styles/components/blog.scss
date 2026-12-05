@@ -78,7 +78,7 @@
   }
 }
 
-@media screen and (max-width: v.$breakpoint-md) {
+@media screen and (max-width: v.$breakpoint) {
 
   @each $w in 25 33 {
     .w-#{$w} {

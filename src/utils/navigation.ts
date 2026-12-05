@@ -68,14 +68,20 @@ export function parseUrl(pathname: string) {
       ? 'default' : parts[0]
     : 'default';
   const lastPart = parts[parts.length - 1];
-  const supported = LanguageData.languages[gameId] ||
+  const gameLanguages = LanguageData.languages[gameId] ||
     LanguageData.languages.default;
 
-  let lang = "en"
-  if (lastPart && lastPart.length == 2 && supported.includes(lastPart)) {
-    lang = lastPart;
-  }
-  return {lang, gameId};
+  // A page only has the game's translations if its URL ends in one of that
+  // game's language codes (/ryza2/items/en). Pages without one (/ryza2/faq)
+  // exist in the default languages only.
+  const hasLangSegment =
+    !!lastPart && lastPart.length === 2 && gameLanguages.includes(lastPart);
+
+  return {
+    lang: hasLangSegment ? lastPart : 'en',
+    gameId,
+    languages: hasLangSegment ? gameLanguages : LanguageData.languages.default,
+  };
 }
 
 export async function getNavForGame(pathname: string) {

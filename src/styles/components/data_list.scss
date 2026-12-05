@@ -11,7 +11,7 @@
   grid-template-rows: auto 1fr;
 }
 
-@container layout (max-width: 47.5rem) {
+@container layout (max-width: #{v.$breakpoint}) {
   .master-detail {
     grid-template-areas:
       "filters"
@@ -41,14 +41,14 @@
   }
 }
 
-@container layout (max-width: 47.5rem) {
+@container layout (max-width: #{v.$breakpoint}) {
   .detail-pane {
     position: fixed;
     top: var(--header-height);
     left: 0;
     bottom: 0;
     right: 0;
-    width: 100vw;
+    width: 100%;
     max-height: none;
     z-index: 200;
     background: var(--bg-card);
@@ -57,6 +57,7 @@
     display: none; /* Hidden by default */
     flex-shrink: 0;
     overflow-y: auto;
+    overscroll-behavior: contain;
 
     &.is-open {
       display: block;

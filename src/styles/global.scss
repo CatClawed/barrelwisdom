@@ -114,7 +114,7 @@ p {
     }
 }
 
-@media screen and (max-width: v.$breakpoint-md) {
+@media screen and (max-width: v.$breakpoint) {
     @for $i from 0 through 5 {
         h#{$i+1} {
             font-size: #{math.max(1.7-$i*0.15, 1)}rem;
@@ -184,7 +184,7 @@ main {
   margin: 0 auto;
   width: 100%;
 
-  @media(max-width: v.$breakpoint-md) {
+  @media(max-width: v.$breakpoint) {
     padding: calc(var(--header-height) + 0.5rem) 0.5rem 0.5rem 0.5rem;
   }
 }
