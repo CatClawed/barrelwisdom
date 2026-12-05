@@ -13,5 +13,5 @@
 ## Validation
 
 - Run the narrowest relevant check for the change, then run `npm run build` when practical.
-- Report validation failures accurately; don't fix unrelated pre-existing failures as part of an unrelated task.
+- Report validation failures accurately; don't fix unrelated preexisting failures as part of an unrelated task.
 - Run `git diff --check` before finishing, and fix any flagged whitespace or conflict-marker errors.

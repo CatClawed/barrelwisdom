@@ -39,7 +39,7 @@ const statRows = [
   </div>
   <div class="image-desc-display">
     <img
-      src={`/media/games/${game}/${section}/${item.id}.webp?v=1`}
+      src={`/games/${game}/${section}/${item.id}.webp?v=1`}
       alt={item.name[lang]}
       style="aspect-ratio: 1; width: 192px;"
     />
@@ -293,7 +293,7 @@ const statRows = [
           <td>
             {item.chars.map((character: string) => (
               <img
-                src={`/media/games/${game}/equip/equip-${character}.webp?v=1`}
+                src={`/games/${game}/equip/equip-${character}.webp?v=1`}
                 alt={`Can equip: ${character}`}
                 style="aspect-ratio: 111/44; width: 111px;"
               />

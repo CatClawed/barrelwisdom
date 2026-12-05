@@ -67,7 +67,7 @@ export function initMap(el: HTMLDivElement) {
   });
   currentMap = map;
 
-  const tiles = L.tileLayer(`/media/games/yumia/maps/{z}/{x}/{y}.png`, {
+  const tiles = L.tileLayer(`/games/yumia/maps/{z}/{x}/{y}.png`, {
     tms: true,
     tileSize: 256,
     maxZoom: 6,

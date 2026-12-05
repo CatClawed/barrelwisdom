@@ -43,7 +43,7 @@ const disassembledFrom = item.disassembled_by?.flat() ?? [];
   </div>
   <div class="image-desc-display">
     <img
-      src={`/media/games/${game}/${section}/${item.id}.webp?v=1`}
+      src={`/games/${game}/${section}/${item.id}.webp?v=1`}
       alt={item.name[lang]}
       style="aspect-ratio: 1; width: 200px;"
     />
@@ -221,7 +221,7 @@ const disassembledFrom = item.disassembled_by?.flat() ?? [];
       <thead><tr><th>{character_translation[lang]}</th></tr></thead>
       <tbody><tr><td>
         {item.chars.map((character: any) => <img 
-          src={`/media/games/${game}/equip/equip-${character}.webp?v=1`}
+          src={`/games/${game}/equip/equip-${character}.webp?v=1`}
             alt={`Can equip: ${character}`} style="aspect-ratio: 69/70; width: 69px;">)}
         </td></tr>
       </tbody>

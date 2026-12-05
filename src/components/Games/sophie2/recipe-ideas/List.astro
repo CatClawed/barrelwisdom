@@ -62,17 +62,17 @@ const initialTab = groups.some((group) => group.id === normalizedTab)
           ) : group.id === 'shared' ? (
             <>
               <img
-                src="/media/games/sophie2/characters/sophie.webp"
+                src="/games/sophie2/characters/sophie.webp"
                 alt="Sophie"
               />
               <img
-                src="/media/games/sophie2/characters/plachta.webp"
+                src="/games/sophie2/characters/plachta.webp"
                 alt="Plachta"
               />
             </>
           ) : (
             <img
-              src={`/media/games/sophie2/characters/${group.image}.webp`}
+              src={`/games/sophie2/characters/${group.image}.webp`}
               alt={group.character}
             />
           )}
@@ -102,7 +102,7 @@ const initialTab = groups.some((group) => group.id === normalizedTab)
                 <span slot="trigger" class="recipe-cell">
                   <img
                     class="recipe-item-image"
-                    src={`/media/games/${game}/items/${entry.item.id}.webp?v=1`}
+                    src={`/games/${game}/items/${entry.item.id}.webp?v=1`}
                     alt={entry.item.name[lang]}
                     loading="lazy"
                   />

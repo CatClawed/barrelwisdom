@@ -32,24 +32,24 @@ You need the non-transferrable Super Trait, Swordmaster. Yeah, seriously. If you
 
 What you do is simply toss items with this super trait into the weapons, you don't even have to unlock the super trait slot. You will get a symbol that looks like this:
 
-<img loading="lazy" src="/media/games/ryza3/ultimate-swordsmanship/symbol.webp" class="spacer">
+<img loading="lazy" src="/games/ryza3/ultimate-swordsmanship/symbol.webp" class="spacer">
 
 ## Where to turn in
 
 Kurken Island -> Fairystone Lighthouse
 
-<img loading="lazy" src="/media/games/ryza3/ultimate-swordsmanship/kurken.webp" class="spacer">
+<img loading="lazy" src="/games/ryza3/ultimate-swordsmanship/kurken.webp" class="spacer">
 
 Nemed -> Village of Faurre
 
-<img loading="lazy" src="/media/games/ryza3/ultimate-swordsmanship/nemed.webp" class="spacer">
+<img loading="lazy" src="/games/ryza3/ultimate-swordsmanship/nemed.webp" class="spacer">
 
  Sardonica -> Marmo Square
 
-<img loading="lazy" src="/media/games/ryza3/ultimate-swordsmanship/sardonica.webp" class="spacer">
+<img loading="lazy" src="/games/ryza3/ultimate-swordsmanship/sardonica.webp" class="spacer">
 
 ## Reward
 
 Aside from the achievement, you also get the only source of the Drive Boost and Desperate Sword traits in the game.
 
-<img loading="lazy" src="/media/games/ryza3/ultimate-swordsmanship/reward.webp" class="spacer">
+<img loading="lazy" src="/games/ryza3/ultimate-swordsmanship/reward.webp" class="spacer">

@@ -30,7 +30,7 @@ const { item, lang, mode, game, section } = Astro.props;
   </div>
   <div class="image-desc-display">
     <img
-      src={`/media/games/${game}/${section}/${item.id}.webp?v=1`}
+      src={`/games/${game}/${section}/${item.id}.webp?v=1`}
       alt={item.name[lang]}
       style="aspect-ratio: 1; width: 288px;"
     />
@@ -43,7 +43,7 @@ const { item, lang, mode, game, section } = Astro.props;
                 <tr>
                   <td>
                     <img
-                      src={`/media/games/firis/characters/${item[`char${i}`]}.webp?v=1`}
+                      src={`/games/firis/characters/${item[`char${i}`]}.webp?v=1`}
                       alt={item[`char${i}`]}
                     />
                   </td>
@@ -372,7 +372,7 @@ const { item, lang, mode, game, section } = Astro.props;
             <td>
               {item.chars.map((char) => (
                 <img
-                  src={`/media/games/${game}/characters/${char}.webp?v=1`}
+                  src={`/games/${game}/characters/${char}.webp?v=1`}
                   style="aspect-ratio: 1; width: 82px;"
                   alt={char.name}
                 />

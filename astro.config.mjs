@@ -23,15 +23,6 @@ export default defineConfig({
         '@styles': path.resolve('./src/styles'),
         '@app': path.resolve('./src'),
       }
-    },
-    server: {
-     proxy: {
-        '^/media': {
-          target: 'https://media.barrelwisdom.com/file/barrelwisdom',
-          changeOrigin: true,
-          rewrite: (path) => path.replace(/^\/media/, ''),
-        },
-      },
-    },
+    }
   },
 });

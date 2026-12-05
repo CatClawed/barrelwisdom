@@ -202,8 +202,8 @@ The state of breakers being near useless earlier? We are now in a breaker meta. 
 For game content, one of my theories is that they ran out of time for Halloween (which happened around Chapter 19) and released it as a Memoria only banner. The characters depicted on that Memoria – Firis and Ilmeria – would have had partially done assets at the time. This was later completed and released months later in a different event. I'll just show the pictures and you can decide if you agree.
 
 <div class="grid">
-<img loading="lazy" src="/media/games/resleri/characters/full/firis-3.webp" class="grid-6" style="max-height:410px">
-<img loading="lazy" src="/media/games/resleri/memoria/118.webp" class="grid-6">
+<img loading="lazy" src="/blog/2025/02/resleri/firis-3.webp" class="grid-6" style="max-height:410px">
+<img loading="lazy" src="/blog/2025/02/resleri/118.webp" class="grid-6">
 </div>
 
 A number of events released with no story, such as the second Salburg and New Year's. Valentine's *did* have a multipart story, but it was odd in a different way. Last time, we got a clearly on-theme maid Escha. This time, we get Plachta and Klaudia. In their Sophie 2 and Ryza 3 designs. If that wasn't lazy enough, the next banner as of this writing will be Ryza in her Ryza 3 outfit. I'm… not impressed. And y'all. I have the hots for Klaudia. *That* Klaudia specifically. But I ain't about lazy outfits. Something is busted in their dev pipeline, has been for a while. Another notable thing is that a lot of these banners are single character banners; they used to do a lot more two character banners.

@@ -164,7 +164,7 @@ Feel free to leave comments if any part is confusing!
 <li>Crackling Earth Element x2</li>
 <li>Blazing Thunder Element</li>
 </ul>
-</div><div class="grid-4"><img src="/media/games/lulua/final-boss/eternal-spring.png"></div></div>
+</div><div class="grid-4"><img src="/games/lulua/final-boss/eternal-spring.png"></div></div>
 
 ### Money
 
@@ -266,7 +266,7 @@ Feel free to leave comments if any part is confusing!
 <li><strong>Transfer Traits: </strong>Healing Essence, Multiply, Forest Solace</li>
 </ul>
 
-</div><div class="grid-4"><img src="/media/games/lulua/final-boss/healing-bell.png"></div></div>
+</div><div class="grid-4"><img src="/games/lulua/final-boss/healing-bell.png"></div></div>
 
 ### Register
 

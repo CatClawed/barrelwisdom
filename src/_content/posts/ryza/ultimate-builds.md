@@ -39,7 +39,7 @@ The general process to creating equipment is this:
 * Having 999 everywhere helps a lot
 * Rebuild after you've jammed in as many materials as possible to get your effects.
 
-<div class="center"><img src="/media/games/ryza/tutorials/result.jpg"></div> 
+<div class="center"><img src="/games/ryza/tutorials/result.jpg"></div> 
 
 An example of what good results look like. Note that Ryza is in the New Legend role due to the item bonus it grants; Braver is better for combat purposes. Roles max out at 10, but you may have to go slightly out of your way to grab a full 10 of each required for Braver.
 

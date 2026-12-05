@@ -31,7 +31,7 @@ const { item, lang, mode, game, section } = Astro.props;
   </div>
   <div class="image-desc-display">
     <img
-      src={`/media/games/${game}/${section}/${item.id}.webp?v=1`}
+      src={`/games/${game}/${section}/${item.id}.webp?v=1`}
       alt={item.name[lang]}
       style="aspect-ratio: 1; width: 200px;"
     />
@@ -188,7 +188,7 @@ const { item, lang, mode, game, section } = Astro.props;
           <tr>
             <td>
               {item.equip_set[0].chars.map((char) => (
-                <img src={`/media/games/${game}/resources/equip_${char.name}.webp`} alt={`Can equip: ${char.name}`} style="aspect-ratio: 86/85; width: 86px;" />
+                <img src={`/games/${game}/resources/equip_${char.name}.webp`} alt={`Can equip: ${char.name}`} style="aspect-ratio: 86/85; width: 86px;" />
               ))}
             </td>
           </tr>
