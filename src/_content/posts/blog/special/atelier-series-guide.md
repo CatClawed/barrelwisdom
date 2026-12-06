@@ -194,14 +194,32 @@ Atelier Marie Remake is the newest the series has to offer. It does include the 
 
 #### Fan Translations
 
-* [Atelier Marie + Elie (A1 + A2)](https://ateliertraduction.forumgaming.fr/t31-release-of-the-atelier-marie-elie-s-english-patch-on-ps2) <span class="badge bg-primary">PS2</span>
-* [Atelier Lilie Plus (A3)](https://m-mayday.github.io/) <span class="badge bg-primary">PS2</span>
-* [Atelier Marie GB](https://m-mayday.github.io/) (AI/MTL)
-* [Atelier Elie GB](https://m-mayday.github.io/) (AI/MTL)
-* [Atelier Judie (A4)](https://retrogametalk.com/threads/atelier-judie-psp-english-patch.27153/) <span class="badge bg-primary">PSP</span> (AI/MTL)
-* [Atelier Lise (DSA1)](https://romhack.ing/database/content/entry/Wni5GZMfR6qE3FhukK2SBQ/atelier-lise-the-alchemist-of-orde-english-translation) <span class="badge bg-primary">DS</span> (AI/MTL)
-* [Atelier Lina Partial (DSA3)](https://www.romhack.ing/database/content/entry/U_tkxaGKTIa6Hq8kh9LXfQ/atelier-lina-partial-english-translation) <span class="badge bg-primary">DS</span> (AI/MTL)
-* [Nora and the Time Studio](https://www.romhacking.net/translations/6510/) <span class="badge bg-primary">DS</span> Game made by creator of Atelier
+<ul>
+  <li>
+    <a href="https://ateliertraduction.forumgaming.fr/t31-release-of-the-atelier-marie-elie-s-english-patch-on-ps2" target="_blank" rel="noopener noreferrer">Atelier Marie + Elie (A1 + A2)</a> <span class="badge bg-primary">PS2</span>
+  </li>
+  <li>
+    <a href="https://m-mayday.github.io/" target="_blank" rel="noopener noreferrer">Atelier Lilie Plus (A3)</a> <span class="badge bg-primary">PS2</span>
+  </li>
+  <li>
+    <a href="https://m-mayday.github.io/" target="_blank" rel="noopener noreferrer">Atelier Marie GB</a> (AI/MTL)
+  </li>
+  <li>
+    <a href="https://m-mayday.github.io/" target="_blank" rel="noopener noreferrer">Atelier Elie GB</a> (AI/MTL)
+  </li>
+  <li>
+    <a href="https://retrogametalk.com/threads/atelier-judie-psp-english-patch.27153/" target="_blank" rel="noopener noreferrer">Atelier Judie (A4)</a> <span class="badge bg-primary">PSP</span> (AI/MTL)
+  </li>
+  <li>
+    <a href="https://romhack.ing/database/content/entry/Wni5GZMfR6qE3FhukK2SBQ/atelier-lise-the-alchemist-of-orde-english-translation" target="_blank" rel="noopener noreferrer">Atelier Lise (DSA1)</a> <span class="badge bg-primary">DS</span> (AI/MTL)
+  </li>
+  <li>
+    <a href="https://www.romhack.ing/database/content/entry/U_tkxaGKTIa6Hq8kh9LXfQ/atelier-lina-partial-english-translation" target="_blank" rel="noopener noreferrer">Atelier Lina Partial (DSA3)</a> <span class="badge bg-primary">DS</span> (AI/MTL)
+  </li>
+  <li>
+    <a href="https://www.romhacking.net/translations/6510/" target="_blank" rel="noopener noreferrer">Nora and the Time Studio</a> <span class="badge bg-primary">DS</span> Game made by creator of Atelier
+  </li>
+</ul>
 
 As I'm sure you've noticed, a lot are not human translations.
 

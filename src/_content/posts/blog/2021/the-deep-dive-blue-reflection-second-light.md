@@ -48,7 +48,14 @@ In terms of support, Ao is probably better than the others as she enhances weakn
 
 ### Ether
 
-<div class="w-50 right"><div class="card"><div class="aspect-ratio-box"><img src="/blog/2021/11/brsl-deep-dive/sunflower.webp" loading="lazy"></div><div class="headline"><p>Behold, balance!</p></div></div></div></div>
+<div class="w-50 right">
+    <div class="card">
+        <div class="aspect-ratio-box">
+            <img src="/blog/2021/11/brsl-deep-dive/sunflower.webp" loading="lazy">
+        </div>
+        <div class="headline"><p>Behold, balance!</p></div>
+    </div>
+</div>
 
 Oh, did you think I was done talking balance since I ran out of characters? The game isn’t balanced around the idea of ether recovery very well.
 

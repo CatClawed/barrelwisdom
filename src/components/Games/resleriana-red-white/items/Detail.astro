@@ -133,7 +133,7 @@ const { item, lang, mode, game, section } = Astro.props;
                 <svg class="medium-icon svg-pad-right" style="vertical-align:middle;">
                   <use href={`/spritesheets/${game}.svg?v=1#shop`} />
                 </svg>
-                <a href={`/${game}/shops/${lang}#${item.book.shop[0].name}`}>
+                <a href={`/${game}/shops/${lang}#${item.book.shop[0].name[lang]}`}>
                   {item.book.shop[0].name[lang]}
                 </a>
             )}

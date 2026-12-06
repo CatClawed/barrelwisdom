@@ -1,7 +1,7 @@
 ---
 title: "Viorate: Not pronounced how you think"
 pubDate: "2022-01-10"
-updatedDate: "2022-01-10"
+updatedDate: "2026-12-04"
 heroImage: "/blog/2022/01/viorate-pronounce/viorate.webp"
 description: "Not meant to be 'violet' either."
 author: "Chloe"

@@ -10,6 +10,8 @@ import { getNavForGame } from '@app/utils/navigation';
 
   The solution is mostly to toggle your own navbar for now so it's probably okay
   to put off.
+
+  Also figure out why the build CSS is slightly different from dev. 
 */
 
 const navItems = await getNavForGame(Astro.url.pathname);
@@ -192,16 +194,23 @@ const globalItems = await getNavForGame('global');
   .sidebar-items {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: stretch;
+  }
+
+  .nav-group {
+    width: 100%;
   }
 
   .sidebar-item {
-    svg:first-child {
-      width: 1.5em;
-      height: 1.5em;
-      margin-right: 0.5rem;
-    }
+  min-width: 0;
+
+  svg:first-child {
+    width: 1.25em;
+    height: 1.25em;
+    margin-right: 8px;
+    flex-shrink: 0;
   }
+}
 
   .sidebar-item:hover {
     color: white;
@@ -216,6 +225,7 @@ const globalItems = await getNavForGame('global');
   .sidebar-children {
     display: none;
     list-style: none;
+    margin: 0;
     padding: 0;
   }
 
@@ -231,48 +241,44 @@ const globalItems = await getNavForGame('global');
   }
 
   .sidebar-spacer {
-    padding-left: 2.1rem !important;
-  }
+  padding-left: min(2.188em, calc(0.4rem + 1.25em + 0.5rem)) !important;
+}
 
   .expand-toggle {
     appearance: none;
     background: none;
     border: none;
-    padding: 0;
-    margin: auto;
     cursor: pointer;
     font-family: inherit;
     font-size: inherit;
     font-weight: inherit;
-    color: white;
-    width: 100%;
-    width: -webkit-fill-available;
-    width: -moz-available;
-    width: stretch;
     text-align: left;
-  }
-  .expand-toggle {
+
     > span {
-      flex: 1;
+      flex: 1 1 auto;
+      min-width: 0;
+      overflow-wrap: anywhere;
     }
 
     .caret-down,
     .caret-up {
-      width: 1.5em;
-      height: 1.5em;
-      margin-left: auto;
+      width: 1.25em;
+      height: 1.25em;
+      margin-left: 4px;
       flex-shrink: 0;
     }
   }
 
   .sidebar-item,
   .expand-toggle {
-    padding: 0.6rem 0.1rem;
-    margin-right: 0.4rem;
-    margin-left: 0.4rem;
+    box-sizing: border-box;
+    width: calc(100% - 8px);
+    min-width: 0;
+    padding: 8px 6px;
+    margin: 2px 4px;
     color: white;
     fill: white;
-    border-radius: 0.25rem;
+    border-radius: 4px;
     display: flex;
     align-items: center;
     position: relative;

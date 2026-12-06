@@ -33,7 +33,7 @@ mainClass: "medium-page"
 <td> <i>Return to Stellard </i> </td>
 <td> -
 </td></tr>
-</table></div>
+</table>
 <div class="grid">
 <div class="grid-6">
 <table class="tbl-min borders">
@@ -476,7 +476,6 @@ a Jewel item.) By the time you're done, you're going to see how ridiculously use
 not on any equipment or usable items. Use decent items. You want a high effect.
 </p><p>This stuff takes a while, and I made a ton of mistakes in the process myself. Save often, and if you want to cheap out... well, go for it.
 This set is somewhat overkill, but it'll (sort of) get you through one of the hardest areas that you can access at this point.
-</p><p><br />
 </p>
 
  <div class="card spacer">

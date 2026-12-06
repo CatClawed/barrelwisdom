@@ -1,7 +1,7 @@
 ---
 title: "Atelier PC Saves"
 pubDate: "2021-10-26"
-updatedDate: "2025-11-25"
+updatedDate: "2026-12-05"
 heroImage: "/blog/placeholder.webp"
 description: "A collection of saves for various purposes."
 author: "Chloe"
