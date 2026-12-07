@@ -2,16 +2,8 @@
 import type { NavItem } from '@app/localization/localization';
 import { getNavForGame } from '@app/utils/navigation';
 
-/* 
-  TODO: there are some funky interactions with item/monster lists when browser font
-  size is set to 33px or so. Has awkward behavior as you raise the font size. It's
-  possible to get into a pseudo mobile state where the sidebar out out by default,
-  but mobile modals appear. The data columns can be wonky at certain sizes also.
-
-  The solution is mostly to toggle your own navbar for now so it's probably okay
-  to put off.
-
-  Also figure out why the build CSS is slightly different from dev. 
+/*
+  NOTE: Data columns can still be tight at very large browser font sizes (e.g. 33px+).
 */
 
 const navItems = await getNavForGame(Astro.url.pathname);
@@ -100,8 +92,9 @@ const globalItems = await getNavForGame('global');
 </aside>
 <script is:inline>
   const sidebar = document.getElementById('sidebar');
-  const wrapper = document.getElementsByClassName('layout-wrapper')[0];
+  const wrapper = document.querySelector('.layout-wrapper');
   const toggleBtn = document.getElementById('hamburger');
+  const mobileQuery = window.matchMedia('(max-width: 50em)');
 
   const game = window.location.pathname.split('/').filter(Boolean)[0] ?? 'default';
   const storageKey = `barrelwisdom:sidebar:${game}`;
@@ -140,9 +133,93 @@ const globalItems = await getNavForGame('global');
     }
   };
 
+  const isSidebarOpen = () => {
+    if (wrapper?.dataset.sidebar === 'open') return true;
+    if (wrapper?.dataset.sidebar === 'closed') return false;
+    return !mobileQuery.matches;
+  };
+
+  /** @param {boolean} open @param {{ animate?: boolean }} [options] */
+  const setSidebarOpen = (open, { animate = true } = {}) => {
+    if (!wrapper) return;
+    if (!animate) wrapper.classList.add('sidebar-no-transition');
+    wrapper.dataset.sidebar = open ? 'open' : 'closed';
+    if (!animate) {
+      void wrapper.offsetWidth;
+      wrapper.classList.remove('sidebar-no-transition');
+    }
+  };
+
+  const canFitSidebar = () => {
+    if (mobileQuery.matches) return false;
+    const detailPane = document.getElementById('detail-pane');
+    if (!detailPane || !wrapper || !sidebar) return true;
+    const containerBreakpointPx =
+      50 * parseFloat(getComputedStyle(wrapper).fontSize);
+    const widthIfOpen =
+      document.documentElement.getBoundingClientRect().width -
+      sidebar.getBoundingClientRect().width;
+    return widthIfOpen > containerBreakpointPx;
+  };
+
+  let lastFits = canFitSidebar();
+  let userClosedDesktop = false;
+
+  const syncSidebar = ({ initial = false } = {}) => {
+    const fits = canFitSidebar();
+    if (initial) {
+      lastFits = fits;
+      setSidebarOpen(fits, { animate: false });
+      return;
+    }
+
+    if (fits !== lastFits) {
+      lastFits = fits;
+      if (!fits) {
+        setSidebarOpen(false);
+      } else if (!userClosedDesktop) {
+        setSidebarOpen(true);
+      }
+    }
+  };
+
+  document.addEventListener('layout:ready', () => syncSidebar({ initial: true }), {
+    once: true,
+  });
+
+  window.addEventListener('sidebar:set', (e) => {
+    const open = Boolean(e.detail?.open);
+    if (!open && canFitSidebar()) {
+      userClosedDesktop = true;
+    } else if (open) {
+      userClosedDesktop = false;
+    }
+    setSidebarOpen(open);
+    if (open) {
+      window.dispatchEvent(new CustomEvent('sidebar:opened'));
+    }
+  });
+
+  mobileQuery.addEventListener('change', () => syncSidebar());
+  if (typeof ResizeObserver !== 'undefined') {
+    const ro = new ResizeObserver(() => syncSidebar());
+    ro.observe(document.documentElement);
+    if (sidebar) ro.observe(sidebar);
+  } else {
+    window.addEventListener('resize', () => syncSidebar());
+  }
+
   toggleBtn?.addEventListener('click', () => {
-    sidebar?.classList.toggle('hidden');
-    wrapper?.classList.toggle('sidebar-hidden');
+    const nextOpen = !isSidebarOpen();
+    if (!nextOpen && canFitSidebar()) {
+      userClosedDesktop = true;
+    } else if (nextOpen) {
+      userClosedDesktop = false;
+    }
+    setSidebarOpen(nextOpen);
+    if (nextOpen) {
+      window.dispatchEvent(new CustomEvent('sidebar:opened'));
+    }
   });
 
   document.querySelectorAll('.expand-toggle').forEach((btn) => {
@@ -168,6 +245,7 @@ const globalItems = await getNavForGame('global');
     height: calc(100vh - var(--header-height));
     height: calc(100dvh - var(--header-height));
     left: 0;
+    transform: translateX(0);
     overflow-y: auto;
     overscroll-behavior: contain;
     scrollbar-width: none;
@@ -177,18 +255,22 @@ const globalItems = await getNavForGame('global');
     }
   }
 
-  .sidebar.hidden {
+  @media (max-width: v.$breakpoint) {
+    .sidebar {
+      transform: translateX(-100%);
+    }
+  }
+
+  :global(.layout-wrapper[data-sidebar='open']) .sidebar {
+    transform: translateX(0);
+  }
+
+  :global(.layout-wrapper[data-sidebar='closed']) .sidebar {
     transform: translateX(-100%);
   }
 
-  @media (max-width: v.$breakpoint) {
-    .sidebar {
-      margin-left: calc(-1 * var(--sidebar-width));
-    }
-
-    .sidebar.hidden {
-      transform: translateX(100%);
-    }
+  :global(.layout-wrapper.sidebar-no-transition) .sidebar {
+    transition: none !important;
   }
 
   .sidebar-items {

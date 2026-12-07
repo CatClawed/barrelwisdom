@@ -22,6 +22,9 @@ const lang = getHtmlLang(Astro.url.pathname);
         <slot />
       </main>
     </div>
+    <script is:inline>
+      document.dispatchEvent(new Event('layout:ready'));
+    </script>
   </body>
 </html>
 

@@ -15,7 +15,10 @@
   }
 }
 
-.layout-wrapper.sidebar-hidden {
-  transition: margin-left 0.3s ease-in-out;
+.layout-wrapper[data-sidebar='closed'] {
   margin-left: 0;
+}
+
+.layout-wrapper.sidebar-no-transition {
+  transition: none !important;
 }

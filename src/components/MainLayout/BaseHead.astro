@@ -45,9 +45,9 @@ const metaTitle = title
   <meta property="og:description" content={description} />
 )}
 <meta property="og:type" content="website" />
-<meta property="og:url" content={Astro.url} />
+<meta property="og:url" content={canonicalURL} />
 <meta property="og:title" content={metaTitle} />
 {image && (
-  <meta property="og:image" content={image} />
+  <meta property="og:image" content={new URL(image, Astro.site)} />
 )}
-<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />

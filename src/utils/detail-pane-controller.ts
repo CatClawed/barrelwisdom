@@ -13,10 +13,47 @@ export async function initPaneController({
   const game = list.dataset.game!;
   const section = list.dataset.section!;
   const pane = document.getElementById('detail-pane')!;
+  const wrapper = document.querySelector<HTMLElement>('.layout-wrapper');
+  const mobileQuery = window.matchMedia('(max-width: 50em)');
   const listUrl = window.location.href;
   let hasDetailHistoryEntry = false;
   let detailRequest = 0;
   const isCompactLayout = () => getComputedStyle(pane).position === 'fixed';
+
+  const willStayCompactWithoutSidebar = () => {
+    if (mobileQuery.matches || !wrapper) return true;
+    const containerBreakpointPx =
+      50 * parseFloat(getComputedStyle(wrapper).fontSize);
+    return (
+      document.documentElement.getBoundingClientRect().width <=
+      containerBreakpointPx
+    );
+  };
+
+  function ensureCloseButton() {
+    if (!pane.querySelector('.close-btn')) {
+      pane.insertAdjacentHTML(
+        'afterbegin',
+        `<button class="close-btn"><svg><use href="/spritesheets/main.svg?v=1#fa-arrow-left" /></svg></button>`,
+      );
+      pane
+        .querySelector('.close-btn')!
+        .addEventListener('click', () => window.history.back());
+    }
+  }
+
+  function openCompactModalIfNeeded() {
+    if (!isCompactLayout()) return;
+    if (wrapper?.dataset.sidebar === 'open') {
+      window.dispatchEvent(new CustomEvent('sidebar:set', { detail: { open: false } }));
+    }
+    if (willStayCompactWithoutSidebar()) {
+      pane.classList.add('is-open');
+      ensureCloseButton();
+    } else {
+      pane.classList.remove('is-open');
+    }
+  }
 
   let destroyMap: (() => void) | undefined;
   let initMap: ((el: Element | null) => void) | undefined;
@@ -101,14 +138,25 @@ export async function initPaneController({
     }
 
     hasDetailHistoryEntry = true;
-    if (isCompactLayout()) {
-      pane.classList.add('is-open');
-    }
+    openCompactModalIfNeeded();
     void showDetail(parts[1], parts[2]);
   }
 
   window.addEventListener('popstate', syncPaneToUrl);
   window.addEventListener('pageshow', syncPaneToUrl);
+  window.addEventListener('sidebar:opened', () => {
+    if (!pane.classList.contains('is-open')) return;
+    if (hasDetailHistoryEntry) {
+      window.history.back();
+    } else {
+      closeDetailPane();
+    }
+  });
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(() => {
+      if (!isCompactLayout()) pane.classList.remove('is-open');
+    }).observe(pane);
+  }
 
   list.addEventListener('click', async (e) => {
     const anchor = (e.target as HTMLElement).closest('a');
@@ -123,19 +171,7 @@ export async function initPaneController({
 
     if (e.button === 0 && !e.ctrlKey && !e.metaKey) {
       e.preventDefault();
-
-      if (isCompactLayout()) {
-        pane.classList.add('is-open');
-        if (!pane.querySelector('.close-btn')) {
-          pane.insertAdjacentHTML(
-            'afterbegin',
-            `<button class="close-btn"><svg><use href="/spritesheets/main.svg?v=1#fa-arrow-left" /></svg></button>`,
-          );
-          pane
-            .querySelector('.close-btn')!
-            .addEventListener('click', () => window.history.back());
-        }
-      }
+      openCompactModalIfNeeded();
 
       const id = card.getAttribute('data-id');
       if (!id) return;
