@@ -7,6 +7,7 @@
         aspect-ratio: 1;
         margin-top: auto;
         margin-bottom: auto;
+        fill: currentColor;
     }
 }
 
@@ -14,21 +15,21 @@
   height: 1.3em;
   min-width: 1.3em;
   aspect-ratio: 1;
-  fill: black;
+  fill: var(--icon-fill);
 }
 
 .medium-icon {
   height: 1.7em;
   min-width: 1.7em;
   aspect-ratio: 1;
-  fill: black;
+  fill: var(--icon-fill);
 }
 
 .large-icon {
   height: 3em;
   min-width: 3em;
   aspect-ratio: 1;
-  fill: black;
+  fill: var(--icon-fill);
 }
 
 .svg-pad-right {
@@ -38,9 +39,9 @@
 .elements {
   height: 1.5em;
   width: 1.5em;
-  fill: black;
+  fill: var(--icon-fill);
   border-radius: 50%;
-  border: #00000044 1px solid;
+  border: var(--element-border) 1px solid;
   padding: 0.1em;
   margin-right: 0.1em;
 }
@@ -49,7 +50,7 @@
   >svg {
     fill: black !important;
     border-radius: 50%;
-    border: #00000044 1px solid;
+    border: var(--element-border) 1px solid;
     padding: 0.1em;
     background-color: gray;
   }

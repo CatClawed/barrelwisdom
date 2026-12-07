@@ -51,10 +51,11 @@ const { title, href, cls = '', restrainWidth = false } = Astro.props;
     z-index: 2100;
     min-width: min(250px, 80dvw);
     width: min(70dvw, 600px);
-    background: var(--bg-card, white);
+    background-color: var(--bg-surface);
+    background-image: var(--bg-card);
     border: var(--table-border);
     border-radius: 5px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    box-shadow: var(--popover-shadow);
     font-size: 0.9em;
     inset: auto;     /* UA popover style is inset: 0 */
     margin: 0;       /* UA popover style is margin: auto */
@@ -63,7 +64,7 @@ const { title, href, cls = '', restrainWidth = false } = Astro.props;
     color: inherit;
 
     > h4 {
-      background-color: #d3d3d34d;
+      background-color: var(--bg-surface-subtle);
       padding: 0.5rem 1rem 0.1rem;
       margin: 0 0 0.4rem;
     }

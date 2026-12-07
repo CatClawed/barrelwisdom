@@ -4,9 +4,9 @@
     flex-direction: column;
     padding: 1rem;
     border-radius: 5px;
-    background-color: white;
+    background-color: var(--bg-surface);
     background-image: var(--bg-card);
-    box-shadow: 1px 2px 4px 1px grey;
+    box-shadow: var(--card-shadow);
     box-sizing: border-box;
     min-width: 0;
     overflow: clip;
@@ -19,7 +19,7 @@
   box-sizing: border-box;
 
   > :first-child {
-    color: black;
+    color: var(--text-color);
 
   }
   h3 {

@@ -34,7 +34,7 @@ const {
       class={'icon-button ' + extraClass}
       data-filter-key={btn.filterKey}
       data-single={singleOnly ? 'true' : 'false'}
-      style={`--active-button-bg: ${btn.activeColor || 'black'}`}
+      style={`--active-button-bg: ${btn.activeColor || 'var(--text-color)'}`}
     >
       <svg preserveAspectRatio="xMidYMid meet">
         <use
@@ -60,19 +60,19 @@ const {
     svg {
       width: 100%;
       max-height: 100%;
-      fill: gray;
+      fill: var(--text-subtle);
       aspect-ratio: 1;
     }
     &.active svg {
-      fill: var(--active-fill, black);
+      fill: var(--active-fill, var(--text-color));
     }
   }
   .elements {
     height: 1.5em;
     width: 1.5em;
-    fill: black;
+    fill: var(--icon-fill);
     border-radius: 50%;
-    border: #00000044 1px solid;
+    border: var(--element-border) 1px solid;
     padding: 0.1em;
     margin-right: 0.1em;
   }
@@ -81,7 +81,7 @@ const {
     > svg {
       fill: black !important;
       border-radius: 50%;
-      border: #00000044 1px solid;
+      border: var(--element-border) 1px solid;
       padding: 0.1em;
       background-color: gray;
     }

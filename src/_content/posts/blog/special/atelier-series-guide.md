@@ -3,7 +3,7 @@ title: "Atelier Series Guide"
 pubDate: "2021-06-24"
 updatedDate: "2026-11-25"
 heroImage: "/blog/atelier-series-guide/atelier-series-guide.webp"
-description: "In a 26 game series, it's completely understandable to not know where to start.  I'm here to break it down for you."
+description: "In a 27 game series, it's completely understandable to not know where to start.  I'm here to break it down for you."
 author: "Chloe"
 tags: [Atelier Series, Feature]
 ---

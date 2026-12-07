@@ -44,24 +44,40 @@ function getLangUrl(targetLang: string) {
         />
       </picture>
     </a>
-    <button
-      class="nav-lang"
-      aria-label="Language select"
-      disabled={!hasMultipleLangs}
-      popovertarget={hasMultipleLangs ? 'lang-popover' : undefined}
-    >
-      <svg class="globe-icon">
-        <use href="/spritesheets/main.svg?v=1#fa-globe"></use>
-      </svg>
-      <span>{LanguageData.language_codes[currentLang]}</span>
-      {hasMultipleLangs ? (
-        <svg class="caret-icon">
-          <use href="/spritesheets/main.svg?v=1#fa-caret-down" />
+    <div class="nav-actions">
+      <button
+        id="theme-toggle"
+        type="button"
+        class="nav-theme"
+        aria-label="Toggle color theme"
+        aria-pressed="false"
+      >
+        <svg class="icon-sun" aria-hidden="true">
+          <use href="/spritesheets/main.svg?v=1#sun"></use>
         </svg>
-      ) : (
-        <div class="caret-icon" />
-      )}
-    </button>
+        <svg class="icon-moon" aria-hidden="true">
+          <use href="/spritesheets/main.svg?v=1#moon"></use>
+        </svg>
+      </button>
+      <button
+        class="nav-lang"
+        aria-label="Language select"
+        disabled={!hasMultipleLangs}
+        popovertarget={hasMultipleLangs ? 'lang-popover' : undefined}
+      >
+        <svg class="globe-icon">
+          <use href="/spritesheets/main.svg?v=1#fa-globe"></use>
+        </svg>
+        <span>{LanguageData.language_codes[currentLang]}</span>
+        {hasMultipleLangs ? (
+          <svg class="caret-icon">
+            <use href="/spritesheets/main.svg?v=1#fa-caret-down" />
+          </svg>
+        ) : (
+          <div class="caret-icon" />
+        )}
+      </button>
+    </div>
     {hasMultipleLangs && (
       <div id="lang-popover" popover class="lang-dropdown">
         <ul>
@@ -77,6 +93,44 @@ function getLangUrl(targetLang: string) {
     )}
   </nav>
 </header>
+<script is:inline>
+  (() => {
+    const toggle = document.getElementById('theme-toggle');
+    if (!toggle) return;
+
+    const storageKey = 'barrelwisdom:theme';
+    const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+
+    const syncToggleState = () => {
+      const isDark = document.documentElement.dataset.theme === 'dark';
+      toggle.setAttribute('aria-pressed', String(isDark));
+    };
+
+    syncToggleState();
+
+    toggle.addEventListener('click', () => {
+      const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = next;
+      try {
+        localStorage.setItem(storageKey, next);
+      } catch {
+        // Keep the toggle working if storage is unavailable.
+      }
+      syncToggleState();
+    });
+
+    darkQuery.addEventListener('change', (e) => {
+      try {
+        const saved = localStorage.getItem(storageKey);
+        if (saved === 'light' || saved === 'dark') return;
+      } catch {
+        // Fall through to system preference when storage is unavailable.
+      }
+      document.documentElement.dataset.theme = e.matches ? 'dark' : 'light';
+      syncToggleState();
+    });
+  })();
+</script>
 <style>
   .navigation {
     position: fixed;
@@ -85,8 +139,8 @@ function getLangUrl(targetLang: string) {
     background: var(--navbar-color)
       linear-gradient(
         0deg,
-        rgba(71, 58, 48, 1) 0%,
-        rgba(94, 76, 63, 0.8687675753895308) 100%
+        var(--nav-gradient-1) 0%,
+        var(--nav-gradient-2) 100%
       );
     height: var(--header-height);
     padding: 0 4px;
@@ -143,6 +197,55 @@ function getLangUrl(targetLang: string) {
     }
   }
 
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: 4px;
+    gap: 2px;
+    height: 100%;
+  }
+
+  .nav-theme {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: min(3.813em, calc(var(--header-height) - 0.45rem));
+    padding: 0 8px;
+    color: white;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+
+    svg {
+      width: 1.35rem;
+      height: 1.35rem;
+      fill: white;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .icon-sun {
+      display: none;
+    }
+  }
+
+  .nav-theme:hover {
+    background-color: #2f1d12;
+    border-radius: 0.25rem;
+  }
+
+  :global(html[data-theme='dark']) .nav-theme {
+    .icon-sun {
+      display: block;
+    }
+    .icon-moon {
+      display: none;
+    }
+  }
+
   .nav-lang {
     display: flex;
     align-items: center;
@@ -152,7 +255,7 @@ function getLangUrl(targetLang: string) {
     color: white;
     background-color: transparent;
     border: none;
-    margin: auto 4px auto auto;
+    margin: auto 0;
     gap: 6px;
     cursor: pointer;
 
@@ -181,8 +284,9 @@ function getLangUrl(targetLang: string) {
     border: var(--table-border);
     border-radius: 5px;
     padding: 8px;
-    background: white;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    background: var(--bg-surface);
+    color: var(--text-color);
+    box-shadow: var(--popover-shadow);
     position: fixed;
     top: var(--header-height);
     right: 16px;
@@ -202,7 +306,7 @@ function getLangUrl(targetLang: string) {
     margin: 0;
 
     li:hover {
-      background: #f0f0f0;
+      background: var(--bg-surface-subtle);
     }
   }
 
@@ -210,7 +314,7 @@ function getLangUrl(targetLang: string) {
     display: block;
     padding: 8px 14px;
     text-decoration: none;
-    color: black;
+    color: var(--text-color);
     white-space: nowrap;
   }
 
