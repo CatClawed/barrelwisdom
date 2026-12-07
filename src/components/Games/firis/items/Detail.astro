@@ -10,6 +10,7 @@ location_translation,
 monster_translation,
 recipebook_singular_translation,
 shop_translation,
+stat_translation,
 trait_translation
 } from '@app/localization/translations/common-strings';
 import Badge from '@components/Games/_common/Badge.astro';
@@ -330,9 +331,9 @@ const { item, lang, mode, game, section } = Astro.props;
           {[
             { l: 'HP', v: item.equip.hp },
             { l: 'MP', v: item.equip.mp },
-            { l: 'ATK', v: item.equip.atk },
-            { l: 'DEF', v: item.equip.dfn },
-            { l: 'SPD', v: item.equip.spd },
+            { l: stat_translation['atk'][lang], v: item.equip.atk },
+            { l: stat_translation['dfn'][lang], v: item.equip.dfn },
+            { l: stat_translation['spd'][lang], v: item.equip.spd },
           ].map((s) => (
             <tr>
               <td style="padding-top:0.2rem;text-align:right;width:50%;">

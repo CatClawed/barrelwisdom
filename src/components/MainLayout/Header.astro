@@ -99,10 +99,8 @@ function getLangUrl(targetLang: string) {
   .navigation-brand {
     display: inline-flex;
     align-items: center;
-    width: auto;
-    min-width: 3.438em;
+    /* min-width: 3.438em; */
     height: 100%;
-    max-height: 96px;
     justify-content: center;
     margin-right: 12px;
 
@@ -116,14 +114,13 @@ function getLangUrl(targetLang: string) {
   .navigation-brand img {
     display: block;
     height: 75%;
-    max-height: 45px;
     width: auto;
     margin: auto;
   }
 
   @media screen and (max-width: 45em) {
     .navigation-brand {
-      min-width: 2.75em;
+      /* min-width: 2.75em; */
       margin-right: 4px;
     }
   }
@@ -135,38 +132,33 @@ function getLangUrl(targetLang: string) {
     padding: 0 8px;
     background: none;
     border: none;
-    height: min(100%, 3.25rem);
-    width: min(var(--header-height), 3.5rem);
+    height: 100%;
     flex-shrink: 0;
     cursor: pointer;
 
     > svg {
       fill: white;
-      height: 2rem;
-      width: 2rem;
+      height: 60%;
+      aspect-ratio: 1;
     }
   }
 
   .nav-lang {
     display: flex;
     align-items: center;
-    width: auto;
-    min-width: 9.375em;
-    max-width: 14rem;
-    height: min(2.813em, calc(var(--header-height) - 0.75rem));
+    height: min(3.813em, calc(var(--header-height) - 0.45rem));
     font-size: clamp(0.95rem, 1rem, 1.25rem);
     fill: white;
     color: white;
     background-color: transparent;
     border: none;
     margin: auto 4px auto auto;
-    padding: 0 6px;
     gap: 6px;
     cursor: pointer;
 
     span {
       margin: auto;
-      font-size: min(1em, 45px);
+      font-size: min(1em, 35px);
     }
 
     svg {
@@ -225,12 +217,12 @@ function getLangUrl(targetLang: string) {
   .globe-icon {
     height: 2em;
     max-height: 100%;
-    width: 2em;
+    aspect-ratio: 1;
   }
 
   .caret-icon {
     height: 1.5em;
     max-height: 80%;
-    width: 1.5em;
+    aspect-ratio: 1;
   }
 </style>

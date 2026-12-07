@@ -1,13 +1,15 @@
 ---
 title: "How to get the Ultimate Swordsmanship achievement"
 pubDate: "2023-03-27"
-updatedDate: "2023-10-03"
+updatedDate: "2026-12-06"
 description: "This is how to get the most obscure achievement in the game."
 ---
 
 This is how to get the most obscure achievement in the game.
 
 ## The Weapons
+
+Note: I have heard but not personally confirmed that you just need to make lower tier weapons. But the Super Trait still matters.
 
 First, you need access to three weapons:
 

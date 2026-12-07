@@ -1,6 +1,7 @@
 ---
 import Map from '@app/components/Games/yumia/map/Map.astro';
 import {
+item_translation,
   stat_translation,
   trait_translation,
 } from '@app/localization/translations/common-strings';
@@ -44,7 +45,7 @@ const arrows = {
     <div class="grid-6">
       {(item.drop || item.rare || item.trait) && (
         <>
-          <b>Drops:</b>
+          <b>{item_translation[lang]}</b>
           <ul>
             {item.drop && (
               <li>

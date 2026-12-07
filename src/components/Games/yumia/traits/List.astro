@@ -16,11 +16,12 @@ items.sort((a, b) =>
 
 <h1>{title}</h1>
 <div class="filters">
-  <TextFilter gridSize={8} lang={lang} />
+  <TextFilter gridSize={12} lang={lang} />
   <FilterButton
     svg={`${game}.svg?v=1`}
     name="traits"
     list={traitFilterButtonsFor(game)}
+    gridSpan={12}
   />
 </div>
 <ul
