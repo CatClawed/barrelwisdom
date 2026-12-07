@@ -21,7 +21,7 @@ if (missingVariables.length > 0) {
 process.env.CF_ZONE_NAME =
   process.env.CF_ZONE_NAME?.trim() || 'barrelwisdom.com';
 process.env.CF_SITE_HOST =
-  process.env.CF_SITE_HOST?.trim() || `test.${process.env.CF_ZONE_NAME}`;
+  process.env.CF_SITE_HOST?.trim() || process.env.CF_ZONE_NAME;
 process.env.PUBLIC_SITE_URL =
   process.env.PUBLIC_SITE_URL?.trim() || `https://${process.env.CF_SITE_HOST}`;
 

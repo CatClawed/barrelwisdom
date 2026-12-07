@@ -9,7 +9,7 @@ const siteUrl =
 	process.env.PUBLIC_SITE_URL?.trim() ||
 	(process.env.CF_SITE_HOST?.trim()
 		? `https://${process.env.CF_SITE_HOST.trim()}`
-		: 'https://test.barrelwisdom.com');
+		: 'https://barrelwisdom.com');
 
 // https://astro.build/config
 export default defineConfig({

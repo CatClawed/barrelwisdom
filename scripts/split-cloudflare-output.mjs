@@ -20,8 +20,7 @@ const outputDir = path.resolve(
 const markerName = '.generated-by-barrelwisdom-cloudflare-split';
 const fileBudget = Number(process.env.CF_FILE_BUDGET ?? 18_000);
 const zoneName = process.env.CF_ZONE_NAME?.trim() || 'barrelwisdom.com';
-const siteHost =
-  process.env.CF_SITE_HOST?.trim() || `test.${zoneName}`;
+const siteHost = process.env.CF_SITE_HOST?.trim() || zoneName;
 
 if (outputDir === sourceDir || outputDir.startsWith(`${sourceDir}${path.sep}`)) {
   throw new Error('Cloudflare staging output must not be inside the Astro build directory.');
@@ -41,7 +40,7 @@ if (
 }
 if (siteHost !== zoneName && !siteHost.endsWith(`.${zoneName}`)) {
   throw new Error(
-    `CF_SITE_HOST must match CF_ZONE_NAME or be a subdomain of CF_ZONE_NAME (for example ${zoneName} or test.${zoneName}).`,
+    `CF_SITE_HOST must match CF_ZONE_NAME or be a subdomain of CF_ZONE_NAME (for example ${zoneName} or www.${zoneName}).`,
   );
 }
 
