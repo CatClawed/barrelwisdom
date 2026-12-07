@@ -35,50 +35,51 @@ export interface PathConfig {
   mainClass?: string;
   collection?: string;
   filter?: (item: any) => boolean;
+  image?: boolean | string | ((item: any) => boolean | string | undefined);
 }
 
 export const pathData: PathConfig[] = [
   { game: 'totori', section: 'locations', listPath: false, },
-  { game: 'totori', section: 'recipe-books' },
-  { game: 'totori', section: 'items' },
+  { game: 'totori', section: 'recipe-books', image: 'items' },
+  { game: 'totori', section: 'items', image: true },
   { game: 'totori', section: 'traits' },
-  { game: 'totori', section: 'monsters' },
+  { game: 'totori', section: 'monsters', image: true },
   { game: 'totori', section: 'effects' },
 
-  { game: 'escha', section: 'items' },
+  { game: 'escha', section: 'items', image: true },
   { game: 'escha', section: 'properties' },
-  { game: 'escha', section: 'monsters' },
+  { game: 'escha', section: 'monsters', image: true },
   { game: 'escha', section: 'effects' },
-  { game: 'escha', section: 'recipe-books' },
+  { game: 'escha', section: 'recipe-books', image: 'items' },
   { game: 'escha', section: 'locations', listPath: false },
 
-  { game: 'shallie', section: 'items' },
-  { game: 'shallie', section: 'recipe-books' },
+  { game: 'shallie', section: 'items', image: true },
+  { game: 'shallie', section: 'recipe-books', image: 'items' },
   { game: 'shallie', section: 'properties' },
-  { game: 'shallie', section: 'monsters' },
+  { game: 'shallie', section: 'monsters', image: true },
   { game: 'shallie', section: 'effects' },
   { game: 'shallie', section: 'locations', listPath: false },
 
-  { game: 'firis', section: 'items' },
+  { game: 'firis', section: 'items', image: true },
   { game: 'firis', section: 'traits' },
-  { game: 'firis', section: 'monsters' },
+  { game: 'firis', section: 'monsters', image: true },
   { game: 'firis', section: 'effects' },
   { game: 'firis', section: 'shops', detailPath: false, mainClass: "medium-page" },
   { game: 'firis', section: 'catalysts', detailPath: false, collection: 'items' },
   { game: 'firis', section: 'recipe-ideas', detailPath: false, collection: 'items' },
 
-  { game: 'sophie2', section: 'items' },
+  { game: 'sophie2', section: 'items', image: true },
   { game: 'sophie2', section: 'traits' },
-  { game: 'sophie2', section: 'monsters' },
+  { game: 'sophie2', section: 'monsters', image: true },
   { game: 'sophie2', section: 'effects' },
   { game: 'sophie2', section: 'recipe-ideas', detailPath: false },
   { game: 'sophie2', section: 'major-gathering', detailPath: false, mainClass: "medium-page" },
   { game: 'sophie2', section: 'seeds', detailPath: false, mainClass: "medium-page" },
   { game: 'sophie2', section: 'locations', listPath: false },
 
-  { game: 'ryza2', section: 'items' },
+  { game: 'ryza2', section: 'items', image: true },
   { game: 'ryza2', section: 'traits' },
-  { game: 'ryza2', section: 'monsters' },
+  { game: 'ryza2', section: 'monsters', image: true },
   { game: 'ryza2', section: 'shopdevelop', detailPath: false, collection: 'shopdevelop', mainClass: 'medium-page' },
   {
     game: 'ryza2',
@@ -94,16 +95,16 @@ export const pathData: PathConfig[] = [
   },
   { game: 'ryza2', section: 'ev-effects', collection: 'ev_effect' },
 
-  { game: 'resleriana-red-white', section: 'items' },
+  { game: 'resleriana-red-white', section: 'items', image: true },
   { game: 'resleriana-red-white', section: 'traits' },
-  { game: 'resleriana-red-white', section: 'monsters' },
+  { game: 'resleriana-red-white', section: 'monsters', image: true },
   { game: 'resleriana-red-white', section: 'effects' },
   { game: 'resleriana-red-white', section: 'recipe-trees', detailPath: false, mainClass: "medium-page" },
   { game: 'resleriana-red-white', section: 'shops', detailPath: false, mainClass: "medium-page" },
 
-  { game: 'yumia', section: 'items' },
+  { game: 'yumia', section: 'items', image: (item) => item.cats?.[0]?.id != 38 },
   { game: 'yumia', section: 'traits' },
-  { game: 'yumia', section: 'monsters' },
+  { game: 'yumia', section: 'monsters', image: true },
   { game: 'yumia', section: 'effects' },
 
   { game: 'bluereflection', section: 'missions', collection: 'missions', detailPath: false, mainClass: "medium-page" },
@@ -114,9 +115,9 @@ export const pathData: PathConfig[] = [
 
   { game: 'second-light', section: 'fragments-and-dates', detailPath: false },
   { game: 'second-light', section: 'skills', detailPath: false, collection: 'characters', mainClass: "medium-page" },
-  { game: 'second-light', section: 'items' },
-  { game: 'second-light', section: 'demons' },
-  { game: 'second-light', section: 'facilities' },
+  { game: 'second-light', section: 'items', image: true },
+  { game: 'second-light', section: 'demons', image: true },
+  { game: 'second-light', section: 'facilities', image: true },
   { game: 'second-light', section: 'units', detailPath: false, mainClass: "medium-page" },
   {
     game: 'second-light',

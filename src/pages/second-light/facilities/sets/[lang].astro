@@ -19,7 +19,7 @@ const items = itemsEntry?.data ?? [];
 const title = facility_sets_translation[lang];
 ---
 
-<MainLayout title={title}>
+<MainLayout title={title} image={false} description={false}>
   <EffectList
     items={items}
     lang={lang}

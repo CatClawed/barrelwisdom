@@ -23,7 +23,11 @@ export async function getStaticPaths() {
 const { item, lang } = Astro.props;
 ---
 
-<MainLayout title={item.name?.[lang]} mainClass="small-page">
+<MainLayout
+  title={item.name?.[lang]}
+  mainClass="small-page"
+  image={`/games/sophie2/items/${item.id}.webp`}
+>
   <BookDetail
     item={item}
     lang={lang}

@@ -16,7 +16,7 @@ const {
 } = Astro.props;
 ---
 
-<MainLayout title={title} description={description} mainClass={mainClass}>
+<MainLayout title={title} description={description} mainClass={mainClass} image={heroImage ?? false}>
   <article>
     <h1>{title}</h1>
     <span class="svg-inline-text">

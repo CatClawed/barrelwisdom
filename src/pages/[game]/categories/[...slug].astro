@@ -54,6 +54,7 @@ const ItemDetail = (
   title={`${category_translation[lang]} ${item.name[lang]}`}
   description={category_translation[lang]}
   mainClass="medium-page"
+  image={false}
 >
   <Category name={item.name[lang]} using={item.used !== undefined}>
     <Fragment slot="inCategory">

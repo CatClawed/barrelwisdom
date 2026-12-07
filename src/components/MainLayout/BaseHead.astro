@@ -6,8 +6,8 @@ import '@styles/global.scss';
 
 interface Props {
   title: string;
-  description: string;
-  image?: string;
+  description: string | false;
+  image?: string | false;
 }
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
@@ -40,10 +40,14 @@ const metaTitle = title
 <meta name="generator" content={Astro.generator} />
 <link rel="canonical" href={canonicalURL} />
 <title>{metaTitle}</title>
-<meta name="description" content={description} />
+{description && (
+  <meta name="description" content={description} />
+  <meta property="og:description" content={description} />
+)}
 <meta property="og:type" content="website" />
 <meta property="og:url" content={Astro.url} />
 <meta property="og:title" content={metaTitle} />
-<meta property="og:description" content={description} />
-<meta property="og:image" content={image} />
+{image && (
+  <meta property="og:image" content={image} />
+)}
 <meta name="twitter:card" content="summary_large_image" />

@@ -1,6 +1,6 @@
 ---
 title: 'Barrel Wisdom 3.0 Has Arrived'
-pubDate: "2026-12-04"
+pubDate: "2026-12-06"
 heroImage: "/blog/2026/bw-v3-thumb.webp"
 description: "I have some incredibly mixed feelings about this."
 author: "Chloe"

@@ -6,6 +6,8 @@ import MainLayout from '@layouts/MainLayout.astro';
 import type { GetStaticPathsResult } from 'astro';
 import type { CollectionKey } from 'astro:content';
 import { getCollection } from 'astro:content';
+import fs from 'node:fs';
+import path from 'node:path';
 import { getComponentRegistry } from '@app/utils/path-builder';
 
 type RouteProps =
@@ -15,6 +17,7 @@ type RouteProps =
       items: any[];
       mainClass?: string;
       listPath: boolean;
+      image?: string;
     }
   | {
       mode: 'detail';
@@ -22,11 +25,35 @@ type RouteProps =
       item: any;
       mainClass?: string;
       listPath: boolean;
+      image?: string;
     };
 
 export async function buildsectionPaths(
   configs: PathConfig[],
 ): Promise<GetStaticPathsResult> {
+  function resolveDetailImage(
+    game: string,
+    section: string,
+    item: any,
+    itemId: string | number,
+    imageConfig?: PathConfig['image'],
+  ): string | undefined {
+    if (!imageConfig) return undefined;
+
+    const target = typeof imageConfig === 'function' ? imageConfig(item) : imageConfig;
+    if (!target) return undefined;
+
+    const candidatePath =
+      typeof target === 'string'
+        ? target.startsWith('/')
+          ? target
+          : `/games/${game}/${target}/${itemId}.webp`
+        : `/games/${game}/${section}/${itemId}.webp`;
+
+    const diskPath = path.join(process.cwd(), 'public', candidatePath.replace(/^\/+/, ''));
+    return fs.existsSync(diskPath) ? candidatePath : undefined;
+  }
+
   const paths: GetStaticPathsResult = [];
   for (const {
     game,
@@ -36,6 +63,7 @@ export async function buildsectionPaths(
     mainClass,
     collection,
     filter,
+    image,
   } of configs) {
     const collectionName = collection
       ? `${game}_${collection}`
@@ -66,8 +94,9 @@ export async function buildsectionPaths(
 
     if (detailPath) {
       items.forEach((item, index) => {
+        const itemId = item.id ?? item.index ?? index + 1;
+        const resolvedImage = resolveDetailImage(game, section, item, itemId, image);
         langs.forEach((lang) => {
-          const itemId = item.id ?? item.index ?? index + 1;
           paths.push({
             params: {
               game,
@@ -82,6 +111,7 @@ export async function buildsectionPaths(
               mainClass: 'small-page',
               listPath,
               detailPath,
+              image: resolvedImage,
             },
           });
         });
@@ -101,7 +131,7 @@ if (!game || !section) {
 }
 
 const routeProps = Astro.props as RouteProps;
-const { lang, mainClass, listPath } = routeProps;
+const { lang, mainClass, listPath, image = undefined } = routeProps;
 
 function localizedText(value: unknown, language: string): string {
   if (typeof value === 'string') return value;
@@ -121,7 +151,12 @@ const title: string | undefined = listPath
 
 {
   routeProps.mode === 'list' ? (
-    <MainLayout title={title} mainClass={mainClass}>
+    <MainLayout
+      title={title}
+      mainClass={mainClass}
+      image={false}
+      description={false}
+    >
       <ListComponent
         items={routeProps.items}
         lang={lang}
@@ -135,6 +170,7 @@ const title: string | undefined = listPath
       title={localizedText(routeProps.item.name, lang)}
       description={localizedText(routeProps.item.desc, lang) || localizedText(routeProps.item.desc1, lang)}
       mainClass={mainClass}
+      image={image ?? false}
     >
       <DetailComponent
         item={routeProps.item}
