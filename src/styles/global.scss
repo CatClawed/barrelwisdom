@@ -5,7 +5,7 @@
 @import "@fontsource/merriweather/500.css";
 
 html {
-  scroll-padding-top: calc(var(--header-height) + 20px);
+    scroll-padding-top: calc(var(--header-height) + 20px);
 }
 
 a:active,
@@ -114,7 +114,7 @@ p {
     }
 }
 
-@media screen and (max-width: var(--breakpoint-md)) {
+@media screen and (max-width: v.$breakpoint) {
     @for $i from 0 through 5 {
         h#{$i+1} {
             font-size: #{math.max(1.7-$i*0.15, 1)}rem;
@@ -128,28 +128,34 @@ ul {
     margin-top: 0;
     padding-left: 1rem;
 
-    > b {
-      margin-left: -1rem;
+    >b {
+        margin-left: -1rem;
     }
 }
+
 /* blog post specific */
 article {
-  li {
-    padding-left: 0.7rem;
-    text-indent: -1.4rem;
-  }
+    ul {
+        list-style: outside;
+    }
 
-  .badge {
-    text-indent: 0;
-  }
+    ol {
+        li {
+            margin-inline: 0.3rem;
+        }
+    }
+
+    .badge {
+        text-indent: 0;
+    }
 }
 
 ul {
-  list-style: inside;
+    list-style: inside;
 }
 
 li {
-  break-inside: avoid;
+    break-inside: avoid;
 }
 
 table {
@@ -176,15 +182,15 @@ code {
 }
 
 aside {
-  padding-top: var(--header-height);
+    padding-top: var(--header-height);
 }
 
 main {
-  padding: calc(var(--header-height) + 1rem) 1rem 1rem 1rem;
-  margin: 0 auto;
-  width: 100%;
+    padding: calc(var(--header-height) + 1rem) 1rem 1rem 1rem;
+    margin: 0 auto;
+    width: 100%;
 
-  @media(max-width: v.$breakpoint-md) {
-    padding: calc(var(--header-height) + 0.5rem) 0.5rem 0.5rem 0.5rem;
-  }
+    @media(max-width: v.$breakpoint) {
+        padding: calc(var(--header-height) + 0.5rem) 0.5rem 0.5rem 0.5rem;
+    }
 }

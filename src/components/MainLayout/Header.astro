@@ -3,11 +3,7 @@ import { LanguageData } from '@app/localization/localization';
 import { parseUrl } from '@app/utils/navigation';
 
 const { pathname } = Astro.url;
-const { gameId, lang: currentLang } = parseUrl(pathname);
-
-// Get available languages for this game, fallback to default (en)
-const availableLangs =
-  (LanguageData.languages as any)[gameId] || LanguageData.languages.default;
+const { gameId, lang: currentLang, languages: availableLangs } = parseUrl(pathname);
 const hasMultipleLangs = availableLangs.length > 1;
 
 // Helper to generate the URL for a different language
@@ -35,15 +31,15 @@ function getLangUrl(targetLang: string) {
     <a aria-label="homepage" href="/" class="navigation-brand">
       <picture>
         <source
-          srcset="/media/main/barrelwisdom.svg"
-          media="(min-width: 721px)"
-          height="45"
-          width="135"
+          srcset="/assets/barrelwisdom.svg"
+          media="(min-width: 45.063em)"
+          height="96"
+          width="289"
         />
         <img
-          src="/media/main/barrel.svg"
-          height="45"
-          width="35"
+          src="/assets/barrel.svg"
+          height="96"
+          width="74"
           alt="Barrel Wisdom"
         />
       </picture>
@@ -93,7 +89,7 @@ function getLangUrl(targetLang: string) {
         rgba(94, 76, 63, 0.8687675753895308) 100%
       );
     height: var(--header-height);
-    padding: 0;
+    padding: 0 4px;
     width: 100%;
     top: 0;
     display: flex;
@@ -103,50 +99,66 @@ function getLangUrl(targetLang: string) {
   .navigation-brand {
     display: inline-flex;
     align-items: center;
-    width: 155px;
-    height: 55px;
+    /* min-width: 3.438em; */
+    height: 100%;
     justify-content: center;
-    margin-right: 1rem;
+    margin-right: 12px;
 
     > picture {
       display: inline-flex;
+      align-items: center;
+      height: 100%;
     }
   }
 
-  @media screen and (max-width: 720px) {
+  .navigation-brand img {
+    display: block;
+    height: 75%;
+    width: auto;
+    margin: auto;
+  }
+
+  @media screen and (max-width: 45em) {
     .navigation-brand {
-      width: 55px;
+      /* min-width: 2.75em; */
+      margin-right: 4px;
     }
   }
 
   .nav-hamburger {
-    padding-left: 0.5rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 8px;
     background: none;
     border: none;
-    height: var(--header-height);
-    width: var(--header-height);
+    height: 100%;
+    flex-shrink: 0;
     cursor: pointer;
 
     > svg {
       fill: white;
-      height: 100%;
-      width: 100%;
+      height: 60%;
+      aspect-ratio: 1;
     }
   }
 
   .nav-lang {
     display: flex;
-    width: 150px;
-    height: 45px;
+    align-items: center;
+    height: min(3.813em, calc(var(--header-height) - 0.45rem));
+    font-size: clamp(0.95rem, 1rem, 1.25rem);
     fill: white;
     color: white;
     background-color: transparent;
-    font-size: 1rem;
     border: none;
-    margin: auto 0.2rem auto auto;
+    margin: auto 4px auto auto;
+    gap: 6px;
+    cursor: pointer;
 
     span {
       margin: auto;
+      font-size: min(1em, 35px);
     }
 
     svg {
@@ -168,19 +180,20 @@ function getLangUrl(targetLang: string) {
   .lang-dropdown[popover] {
     border: var(--table-border);
     border-radius: 5px;
-    padding: 0.5rem;
+    padding: 8px;
     background: white;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     position: fixed;
     top: var(--header-height);
-    right: 1rem;
+    right: 16px;
     left: auto;
-    margin: 0.5rem 0 0 0;
-    min-width: 150px;
-    background: white;
-    border: var(--table-border);
-    border-radius: 5px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    margin: 8px 0 0 0;
+    min-width: 9.375em;
+    max-width: calc(100vw - 2rem);
+    max-height: calc(100dvh - var(--header-height) - 1.5rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    font-size: clamp(0.9rem, 1rem, 1.2rem);
   }
 
   .lang-dropdown ul {
@@ -195,17 +208,21 @@ function getLangUrl(targetLang: string) {
 
   .lang-dropdown a {
     display: block;
-    padding: 0.5rem 1rem;
+    padding: 8px 14px;
     text-decoration: none;
     color: black;
+    white-space: nowrap;
   }
 
   .globe-icon {
-    height: 40px;
+    height: 2em;
+    max-height: 100%;
+    aspect-ratio: 1;
   }
 
   .caret-icon {
-    height: 20px;
-    width: 20px;
+    height: 1.5em;
+    max-height: 80%;
+    aspect-ratio: 1;
   }
 </style>

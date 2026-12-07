@@ -14,7 +14,7 @@ const { item, lang, mode, game, section } = Astro.props;
     {item.isDLC && <Badge text="DLC" />}
   </div>
   <div class="image-desc-display">
-    <img src={`/media/games/sophie2/items/${item.id}.webp?v=1`} alt="" />
+    <img src={`/games/sophie2/items/${item.id}.webp?v=1`} alt="" />
     <div>
       {item.items?.length > 0 && (
         <>

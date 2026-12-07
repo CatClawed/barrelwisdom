@@ -23,10 +23,10 @@ New item recipes can be acquired in four ways:
 
 The first two are fairly straightforward methods. The third involves making an item and following the material loops all the way to a recipe node. If you meet the required elemental value at the recipe node, you get a new item.
 
-<img class="center" src="/media/games/ryza/synthesis-basics/Recipes.png">
+<img class="center" src="/games/ryza/synthesis-basics/Recipes.png">
 
 <div class="grid">
-<img class="grid-5 left" src="/media/games/ryza/synthesis-basics/Recipes2.png">
+<img class="grid-5 left" src="/games/ryza/synthesis-basics/Recipes2.png">
 <div class="grid-7 right">
 The game is kind enough to note when you have the final materials necessary for a new recipe, as the icon next to it will display white instead of red. This icon will disappear once you’ve made all recipes associated with the item. However, while the game attempts to be kind, it is possible you are missing intermediary ingredients and thus still cannot make the item.
 
@@ -37,7 +37,7 @@ Finally, at the bottom they will simply list what item you can create and which 
 
 Items have six ranks/grades, E, D, C, B, A, and S. These determine their elemental value. D and C have the default value, while the rest have +1 per rank. This is important for synthesis, as it may help you fulfill requirements for effects. E has -1, but it only appears at the very beginning.
 
-<img src="/media/games/ryza/synthesis-basics/Grade.png">
+<img src="/games/ryza/synthesis-basics/Grade.png">
 
 Do note, rank is a combination of quality and item traits. B and A demonstrate this concept; the quality is the same for both, but one has traits. 
 
@@ -45,13 +45,13 @@ Do note, rank is a combination of quality and item traits. B and A demonstrate t
 
 Item used is Red Supplement.
 
-<div class="grid"><div class="grid-6"><img src="/media/games/ryza/synthesis-basics/BasicSynthesis1.png"></div><div class="grid-6">
+<div class="grid"><div class="grid-6"><img src="/games/ryza/synthesis-basics/BasicSynthesis1.png"></div><div class="grid-6">
 
 Three Health Flowers have been chosen at once; you can do this with your R1 equivalent. Each of these has a Fire value of one, totalling three. The effect box in the middle highlights three Fire icons to reflect this. This means I have unlocked a single effect: Synth Quality +5. This effect applies when this Supplement is used in OTHER items, rather than to this item directly (in this case, it is simply called Quality +X instead).
 
 At the bottom, you’ll note Choose Quantity. This is how many items you can use before you are forced to complete the synth. This amount goes up as you level up; do note the picture was done at level 86.
 
-</div></div><div class="grid"><div class="grid-6"><img src="/media/games/ryza/synthesis-basics/BasicSynthesis2.png"></div><div class="grid-6">
+</div></div><div class="grid"><div class="grid-6"><img src="/games/ryza/synthesis-basics/BasicSynthesis2.png"></div><div class="grid-6">
 
 Now note that the three yellow dots at the bottom are filled; this means that this item has met the minimum requirement of three items, and can thus be synthed now (without cramming more materials in). You are not mandated to choose materials outside the initial material loop if you don’t want to; you can complete this item with a few flowers and zero water.
 
@@ -59,7 +59,7 @@ Now note that the three yellow dots at the bottom are filled; this means that th
 
 Each of the material loops has a label. Loops labeled with effect will always appear in the effect list at the bottom right upon activation. On other items, there may be multiple nodes labeled as effect 1; this means you can overwrite what you have in effect 1’s slot for something better. Quality will apply to the item immediately. Traits will unlock trait slots, so traits take effect on the item.
 
-<div class="grid"><div class="grid-6"><img src="/media/games/ryza/synthesis-basics/BasicSynthesis3.png"></div><div class="grid-6">
+<div class="grid"><div class="grid-6"><img src="/games/ryza/synthesis-basics/BasicSynthesis3.png"></div><div class="grid-6">
 
 Materials loops will have the following labels:
 * Effect 1 / 2 / 3  4 (may apply when using as synth item, may only apply during use in battle, depends on effect)
@@ -91,19 +91,19 @@ Explosive Uni has the following
 * Effect 2: Uni Spike (stun gauge damage)
 * Effect 3: Surprise! (turn delay)
 
-<div class="grid"><div class="grid-6"><img src="/media/games/ryza/synthesis-basics/RecipeMorph1.png"></div><div class="grid-6">
+<div class="grid"><div class="grid-6"><img src="/games/ryza/synthesis-basics/RecipeMorph1.png"></div><div class="grid-6">
 
 To be entirely frank, stun and turn delay are broken af, so it’s nice to transfer Uni Spike and Surprise to a Craft, certainly much nicer than the extra damage and debuff Craft has natively. The second thing that makes Craft notable is its low level, so most characters should equip it, even after a mild amount of rebuilding.
 
 To transfer, you start out with the Explosive Uni. Be sure to get as high on Effects 2 / 3 as possible, but Effect 1 can be garbage. It is, secondly, critical that you get all your necessary trait slots here. One is good enough to start out with; you will struggle to get your dream item earlier on.
 
-</div></div><div class="grid"><div class="grid-6"><img src="/media/games/ryza/synthesis-basics/RecipeMorph2.png"></div><div class="grid-6">
+</div></div><div class="grid"><div class="grid-6"><img src="/games/ryza/synthesis-basics/RecipeMorph2.png"></div><div class="grid-6">
 
 By only applying ingredients in the left material loops, we can avoid overriding Effects 2 and 3 with Craft’s native effects, thus keeping the effects from Explosive Uni. Effect 1 has a default effect, so it’s impossible to keep Explosive Uni’s (not that you would want to; it’s weaker).
 
 As can be seen, Effect 3 is blocking the way to the traits loop on a Craft. By unlocking traits on the Explosive Uni, we can still activate traits.
 
-</div></div><div class="grid"><div class="grid-6"><img src="/media/games/ryza/synthesis-basics/RecipeMorph3.png"></div><div class="grid-6">
+</div></div><div class="grid"><div class="grid-6"><img src="/games/ryza/synthesis-basics/RecipeMorph3.png"></div><div class="grid-6">
 
 Crafts are normally Lv. 4 items. Note that the Lv. 2 from Explosive Uni carried over. Having a lower level makes it easy for characters like Lent to equip items that are normally above their dexterity.
 
@@ -122,13 +122,13 @@ To recap, these are the reasons to recipe morph:
 
 ## Item Rebuild
 
-<div class="grid"><div class="grid-6"><img src="/media/games/ryza/synthesis-basics/Rebuild1.png"></div><div class="grid-6">
+<div class="grid"><div class="grid-6"><img src="/games/ryza/synthesis-basics/Rebuild1.png"></div><div class="grid-6">
 
 At some point in the game, you’ll unlock Item Rebuild. It exists to make synthesis easier, actually. Note that you cannot rebuild an item to a higher level than your current alchemy level.
 
 To take the Craft as an example, it has Physical Damage M over its L version. This isn’t great, so let’s fix it. Going in, the level of the Craft is 2, which is important to note.
 
-</div></div><div class="grid"><div class="grid-6"><img src="/media/games/ryza/synthesis-basics/Rebuild2.png"></div><div class="grid-6">
+</div></div><div class="grid"><div class="grid-6"><img src="/games/ryza/synthesis-basics/Rebuild2.png"></div><div class="grid-6">
 
 Now let’s try and add six beehives to get the Craft up to speed, shall we?
 
@@ -136,7 +136,7 @@ The level of the item is now 14, at 2 levels per item. If you look in the top ri
 
 But honestly, six beehives with a value of one aren’t that good. Let’s try three Crimson Ores with a value of two instead.
 
-</div></div><div class="grid"><div class="grid-6"><img src="/media/games/ryza/synthesis-basics/Rebuild3.png"></div><div class="grid-6">
+</div></div><div class="grid"><div class="grid-6"><img src="/games/ryza/synthesis-basics/Rebuild3.png"></div><div class="grid-6">
 
 Now the Craft is level 11, which is 3 levels per item instead of two. The levels added are the element value + 1, so use better materials when possible.
 
@@ -156,7 +156,7 @@ Let’s take a couple traits you’re likely to find or use early in the game. Y
 * Destructive Lv. 2 — [Effect increases with trait level: Max level 15] --- Increases item effects by up to 15%.
 * Rather Devastating — Increases item effects by 10%.
 
-<div class="grid"><div class="grid-6"><img src="/media/games/ryza/synthesis-basics/TraitLeveling1.png"></div><div class="grid-6">
+<div class="grid"><div class="grid-6"><img src="/games/ryza/synthesis-basics/TraitLeveling1.png"></div><div class="grid-6">
 
 Early in the game, you might as well not bother leveling traits for a 5% higher boost. But later, when you get the really good stuff, you will want to level traits. I'll explain why:
 
@@ -168,7 +168,7 @@ Of course, you’ll note that traits you can level end up BETTER once you max ou
 
 We’ll use an extremely basic Speed Charge Lv.2 as the example. It has a max level of 15. Ordinarily you would try to get Add (Gunpowder) and Add (Fuel) on this Supplement so you can have more items to spread it to, but we’ll just take a Cloth as an example next step.
 
-</div></div><div class="grid"><div class="grid-6"><img src="/media/games/ryza/synthesis-basics/TraitLeveling2.png"></div><div class="grid-6">
+</div></div><div class="grid"><div class="grid-6"><img src="/games/ryza/synthesis-basics/TraitLeveling2.png"></div><div class="grid-6">
 
 As can be seen, the two Lv. 2 traits add up to Lv. 4. All you have to do is continue adding until you hit the max level, again 15 in this case. This may take multiple synthesis steps / items. But there is a catch — trait level may not exceed your alchemy level.
 
@@ -178,23 +178,23 @@ To be extra clear, if you threw in three of these supplements, the level would t
 
 ## Spread Materials
 
-<div class="grid"><div class="grid-6"><img src="/media/games/ryza/synthesis-basics/SpreadMaterials1.png"></div><div class="grid-6">
+<div class="grid"><div class="grid-6"><img src="/games/ryza/synthesis-basics/SpreadMaterials1.png"></div><div class="grid-6">
 
 This is not an early game concept,  but it can stretch out your materials to the limit without using item rebuild. You’ll be looking for materials that have the effect called Effect Spread +1/+2/+3. We’ll take Arc en Ciel as an example, though the Compass comes way earlier. Arc en Ciel by default has all elements at a value of 2, so you can see why this is powerful already.
 
-</div></div><div class="grid"><div class="grid-6"><img src="/media/games/ryza/synthesis-basics/SpreadMaterials2.png"></div><div class="grid-6">
+</div></div><div class="grid"><div class="grid-6"><img src="/games/ryza/synthesis-basics/SpreadMaterials2.png"></div><div class="grid-6">
 
 Now to toss it in a Gnardi Ring….
 
 Before applying the Arc en Ciel, it looks like this. The only item added is the central Bronze Eisen.
 
-</div></div><div class="grid"><div class="grid-6"><img src="/media/games/ryza/synthesis-basics/SpreadMaterials3.png"></div><div class="grid-6">
+</div></div><div class="grid"><div class="grid-6"><img src="/games/ryza/synthesis-basics/SpreadMaterials3.png"></div><div class="grid-6">
 
 After…
 
 Since it has a spread of 2, a single Arc en Ciel managed to fill element values for Material Loops two nodes away, such as this highlighted Polish Powder. It did not go to the Material Loops to the right because the unlock condition hasn’t been met. Now let’s add a second Arc en Ciel.
 
-</div></div><div class="grid"><div class="grid-6"><img src="/media/games/ryza/synthesis-basics/SpreadMaterials4.png"></div><div class="grid-6">
+</div></div><div class="grid"><div class="grid-6"><img src="/games/ryza/synthesis-basics/SpreadMaterials4.png"></div><div class="grid-6">
 
 This time it managed to punch through and fill the locked requirements on several Material Loops. It also maxed out the Effect 3 and Traits nodes.
 
@@ -214,7 +214,7 @@ You’ll actually need more Bronze Eisens and many more Staltiums for the optima
 
 You take these ingots to Ryza’s tier one weapon -- and you guessed it, you’re going to use the shortest path to the top tier. This is a bare minimum, raw stats staff. The idea is to use as few low level ingots as possible, and as many higher tier ones  (Goldoterion later in the game) as possible.
 
-<div class="center"><img src="/media/games/ryza/synthesis-basics/Equipment.png"></div>
+<div class="center"><img src="/games/ryza/synthesis-basics/Equipment.png"></div>
 
 For comparison’s sake, a very basic zero effort staff is on the left, and the one with the special ingots is on the right.
 
@@ -345,7 +345,7 @@ Equip Quality is about +1 to ATK/DEF/SPD per point. You can expect 200 equipment
 
 ## Weapon Buff
 
-<div class="grid"><div class="grid-6"><img src="/media/games/ryza/synthesis-basics/Forge.png"></div><div class="grid-6">
+<div class="grid"><div class="grid-6"><img src="/games/ryza/synthesis-basics/Forge.png"></div><div class="grid-6">
 
 Buffing allows you to put special extra effects on weapons. These extra effects are derived from the effects of the usable items you’ve chosen to use. We’ll take the humble Explosive Uni as an example. An Explosive Uni with either Burst or Scatter will give a weapon Surprise Smack… but if you upgrade that to Explosive, you’ll get Terror Crack. Not every effect has an associated forge effect; it’s probably only ‘Effect 1’ lines. This is basically a way to get three extra effects on your weapons, without much effort. You’ll also get stat boosts.
 

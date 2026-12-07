@@ -2,13 +2,13 @@
 title: "The Deep Dive: Blue Reflection Second Light"
 pubDate: "2021-11-21"
 updatedDate: "2024-11-13"
-heroImage: "/media/blog/2021/11/brsl-deep-dive/thumb.webp"
+heroImage: "/blog/2021/11/brsl-deep-dive/thumb.webp"
 description: "Blue Reflection Second Light is the stroke of brilliance that keeps me coming back."
 author: "Chloe"
 tags: [Blue Reflection, Blue Reflection Second Light, Deep Dive]
 ---
 
-Being the weirdo that runs a Gust fansite, you  might think I just adore every single Gust game. That's not quite right. I do generally enjoy their games, wouldn't have stuck around since 2007 otherwise, but I'd frankly say Gust flirts with mediocrity quite a bit.
+Being the weirdo that runs a Gust fansite, you might think I just adore every single Gust game. That's not quite right. I do generally enjoy their games, wouldn't have stuck around since 2007 otherwise, but I'd frankly say Gust flirts with mediocrity quite a bit.
 
 Blue Reflection Second Light is the stroke of brilliance that keeps me coming back.
 
@@ -16,7 +16,7 @@ Spoilers ahead. For a spoiler free review, see [here](/blog/blue-reflection-seco
 
 # Combat
 
-<div class="w-50 right"><img src="/media/blog/2021/11/brsl-deep-dive/battle.webp" loading="lazy" class="spacer"><img src="/media/blog/2021/11/brsl-deep-dive/infight.webp" loading="lazy"></div>
+<div class="w-50 right"><img src="/blog/2021/11/brsl-deep-dive/battle.webp" loading="lazy" class="spacer"><img src="/blog/2021/11/brsl-deep-dive/infight.webp" loading="lazy"></div>
 
 In many regards, the combat felt like a repurposed Ryza system (and it looks like a repurposed Atelier under the hood on top of that), though it has its own identity. It's ATB, much like Ryza, but manages to not feel overwhelming to try and control all three characters because they either auto attack or they wait for your input. In place of wait time you have ether, and in place of a shared tactics level you have gears on each character.
 
@@ -48,7 +48,14 @@ In terms of support, Ao is probably better than the others as she enhances weakn
 
 ### Ether
 
-<div class="w-50 right"><div class="card"><div class="aspect-ratio-box"><img src="/media/blog/2021/11/brsl-deep-dive/sunflower.webp" loading="lazy"></div><div class="headline"><p>Behold, balance!</p></div></div></div></div>
+<div class="w-50 right">
+    <div class="card">
+        <div class="aspect-ratio-box">
+            <img src="/blog/2021/11/brsl-deep-dive/sunflower.webp" loading="lazy">
+        </div>
+        <div class="headline"><p>Behold, balance!</p></div>
+    </div>
+</div>
 
 Oh, did you think I was done talking balance since I ran out of characters? The game isn’t balanced around the idea of ether recovery very well.
 
@@ -74,7 +81,7 @@ Why in the everloving fuck is hard a NG+ difficulty? Stop doing that, Gust! It w
 
 ### Exploration
 
-<div class="w-50 right"><img src="/media/blog/2021/11/brsl-deep-dive/swole.webp" loading="lazy"></div>
+<div class="w-50 right"><img src="/blog/2021/11/brsl-deep-dive/swole.webp" loading="lazy"></div>
 
 This game had some actual effort put in; the environments are varied and suit their story purpose well. The exploration gimmicks were a tad much; they were clearly inspired by Ryza, but watching animations play out is often just not satisfying unless they are lightning quick. I felt this way for NOA2 as well. There were also animations that made me question life. Like okay Kokoro and Hiori are both swole and pick up giant pillars but why is Ao crawling underneath them?! A number of areas being blocked off until you max out their relationship was just weird; a lot of these had no particular rewards for being there. I’m also not that fond of the exploration items that made me go back for little item recipes and some new gatherable items. Rather, I do generally like this sort of feature in a game, but it needs to be more substantial than a tiny patch of grass.
 
@@ -101,9 +108,9 @@ Further minus points to not understanding the ether mechanics and using confusin
 Hats off to the faces. They are so incredibly expressive and cute. Look forward to Sophie 2 if this is what they're cooking up.
 
 <div class="grid">
-<div class="grid-4"><a href="/media/blog/2021/11/brsl-deep-dive/faces1.webp"><img src="/media/blog/2021/11/brsl-deep-dive/faces1.webp" loading="lazy"></a></div>
-<div class="grid-4"><a href="/media/blog/2021/11/brsl-deep-dive/faces2.webp"><img src="/media/blog/2021/11/brsl-deep-dive/faces2.webp" loading="lazy"></a></div>
-<div class="grid-4"><a href="/media/blog/2021/11/brsl-deep-dive/faces3.webp"><img src="/media/blog/2021/11/brsl-deep-dive/faces3.webp" loading="lazy"></a></div>
+<div class="grid-4"><a href="/blog/2021/11/brsl-deep-dive/faces1.webp"><img src="/blog/2021/11/brsl-deep-dive/faces1.webp" loading="lazy"></a></div>
+<div class="grid-4"><a href="/blog/2021/11/brsl-deep-dive/faces2.webp"><img src="/blog/2021/11/brsl-deep-dive/faces2.webp" loading="lazy"></a></div>
+<div class="grid-4"><a href="/blog/2021/11/brsl-deep-dive/faces3.webp"><img src="/blog/2021/11/brsl-deep-dive/faces3.webp" loading="lazy"></a></div>
 </div>
 
 # Writing
@@ -128,7 +135,7 @@ Most of the girls having their memories back stabilizes the world enough that th
 
 The world outside is already gone (fun!), and Oasis was created by the sisters as the last resort. The world not having an Overseer was basically regarded as a glitch and the world system was trying to reformat. They gathered as many people as they could and created it through all their emotions. They weren’t entirely successful; due to the emotional energy involved, it was too difficult to keep all the girls in one piece, so they were ‘broken’ and lost their memories (which themselves are tied to emotional power). As the girls gain more memories – emotions – the world stabilizes, allowing Yuzu and Lime to both regain their memories. But this doesn’t help them with fixing the world outside; it just buys them time. Could all of this had even higher impact? Maybe. The ladies do realize their friends are all dead, but I suppose it just doesn’t them the same way directly seeing it would.
 
-Increasingly, Ao gets a sense that her world isn’t the same as the world these girls come from. There is no world ending disease, just peace. Were her memories manipulated, or is there something else to it? Yuzu and Lime confirm that something is off – there is nobody named Hoshizaki Ao in their world.  They go to her Heartscape to see if anything is strange. It’s a completely normal world – everyday Japan from Ao’s memories of going to school. A stark difference from the other, more exaggerated and symbolic Heartscapes. There aren’t even demons in there, which are formed from their worries. All of the memories shown are recent ones of her new friends, much to her embarrassment. But there is a strange building in the background. While Ao doesn’t recognize it, things in her Heartscape must be things she’s been exposed to. Somewhere inside her, Uta knows what it is – and they risk going to her Heartscape again to uncover it.
+Increasingly, Ao gets a sense that her world isn’t the same as the world these girls come from. There is no world ending disease, just peace. Were her memories manipulated, or is there something else to it? Yuzu and Lime confirm that something is off – there is nobody named Hoshizaki Ao in their world. They go to her Heartscape to see if anything is strange. It’s a completely normal world – everyday Japan from Ao’s memories of going to school. A stark difference from the other, more exaggerated and symbolic Heartscapes. There aren’t even demons in there, which are formed from their worries. All of the memories shown are recent ones of her new friends, much to her embarrassment. But there is a strange building in the background. While Ao doesn’t recognize it, things in her Heartscape must be things she’s been exposed to. Somewhere inside her, Uta knows what it is – and they risk going to her Heartscape again to uncover it.
 
 Uta, being an antagonist to her core in previous days, attained the power of the Sephira and attempted to use it to remake the world as she pleased. To do this, she needed the device that created the world, Origin, which is tied to the world system. It’s unclear how she got godly power and why she failed, I believe these holes are deliberate for the mobile game to fill. Ao realizes that if they can access Origin themselves, they can simply restore the world as it was. Good girl, Ao.
 
@@ -138,7 +145,7 @@ On a first run, you get to the end of the system and she faces her own doubts. I
 
 After defeating the demon that protects the system, Oasis breaks apart after one last day with whichever girl you like best. The ending shows that girl walking down Ao’s neighborhood, where Ao briefly appears and disappears. The very last scene is Ao’s doubts, or the part of her that’s connected to the world system, sending a text to the next loop of Ao – be reborn, starting a time loop.
 
-<div class="w-50 right"><img src="/media/blog/2021/11/brsl-deep-dive/ao.webp" loading="lazy"></div>
+<div class="w-50 right"><img src="/blog/2021/11/brsl-deep-dive/ao.webp" loading="lazy"></div>
 
 On a subsequent run, you can see instead of *one* of Ao’s doubts talking to her, it’s more than ten, and they have a bit more to say. She’s been stuck in this time loop for a while, and I got a greater weight out of this scene than the last. They again insist the way out of the loop is to just end everything, yet they challenge her to overcome the laws of the world with her emotions. If you get any girl to the max relationship level, their bond pulls her out of the loop, and she appears properly in the ending without sending a new ‘be reborn’ text. One view I have is that the past loops are Ao being unable to completely overcome her fears, which build and build over time as the loop repeats. It’s also possible that she was shackled to the Origin system, and only a true bond could break her free and let her reunite with her friends. It’s a bit vague, which gives you some room for interpretation. I rather like this aspect.
 
@@ -150,7 +157,7 @@ I actually glossed over a lot, as a lot of Second Light is character driven, and
 
 ### Returning characters
 
-I’ll just start with the returning characters, of which there are a whopping six.  You’d think this means you need Blue Reflection and Ray knowledge to understand, but you truly do not.
+I’ll just start with the returning characters, of which there are a whopping six. You’d think this means you need Blue Reflection and Ray knowledge to understand, but you truly do not.
 
 From the original game are Hinako, Yuzu, and Lime. Yuzu and Lime aren’t as focused on as the other characters – you cannot take them out on dates and they don’t have nearly as many scenes. They are there for plot reasons, which is acceptable. They had a similar role in Ray as well, handing out rings and being in trouble with whatever the villains were up. The best moment was when Yuzu, who was distant and more formal, suddenly remembered Hinako to call her Hina-chan, and completely flipped her personality to be more personable. The more reserved Lime being the one behind the peppy ‘bot’ that sort of answered questions in group chat was also quite amusing.
 
@@ -166,9 +173,9 @@ One thing that really stands out about Mio is that she’s part of the scrub squ
 
 Mio is also a good chunk of the reason Hiori is so gullible; when Hiori was at her worst, Mio was the one to fill her brain with positive nonsense, like their dad being a superhero and Santa.
 
-<div class="w-50 right"><img src="/media/blog/2021/11/brsl-deep-dive/weak.webp" loading="lazy"></div>
+<div class="w-50 right"><img src="/blog/2021/11/brsl-deep-dive/weak.webp" loading="lazy"></div>
 
-One thing I really dislike about the sisters’ plotline is the resolution with the mother. She was an overwhelmed single mother who thought herself a burden on her children, then stepped out for cigarette-- I mean light bulbs and never came back. Then they play it off as if she actually did it because she loved them so much. Miss me with that shit, trash mother, trash plotline.
+One thing I really dislike about the sisters’ plotline is the resolution with the mother. She was an overwhelmed single mother who thought herself a burden on her children, then stepped out for cigarette– I mean light bulbs and never came back. Then they play it off as if she actually did it because she loved them so much. Miss me with that shit, trash mother, trash plotline.
 
 My favorite thing about Mio is just how weak Ao is to her. Some gay things happen between them and Mio is not afraid to engage. She’s one of a few that actually gets Ao back. It gives me *life*.
 
@@ -184,11 +191,11 @@ In terms of being a member of ‘team scrub’, the people who can’t fight, I 
 
 ### New characters
 
-There are a lot of girls to talk about, but I’m going to push Yuki and Rena to the side for later. Rena is, however, my favorite and it isn’t even close.  For now, they are two of the three girls you see at the beginning of the game. Yuki’s enthusiasm gives energy to everyone else, and Rena is a more strict type that keeps everything together.
+There are a lot of girls to talk about, but I’m going to push Yuki and Rena to the side for later. Rena is, however, my favorite and it isn’t even close. For now, they are two of the three girls you see at the beginning of the game. Yuki’s enthusiasm gives energy to everyone else, and Rena is a more strict type that keeps everything together.
 
 The third you see at the beginning is Kokoro, who introduces you to the Heartscapes you go to in the first place. She was bullied as a child, taking it to the level of making a secret hideout to get away from the bullies. That was quickly destroyed, but someone stood up for her – the next party member, Shiho. This strongly affected her, as she began to be a less of a pushover, hoping to emulate Shiho by helping people in need and allowing herself to rely on others. She really stresses over this, so the unsatisfying conclusion to her arc is showing how she began to allow herself to do that – she asked the bullies for help, not knowing what else to try, and they awkwardly did. She really hates confrontation, and that’s fine, but getting along with the bullies like that feels a bit sour. Honestly, Kokoro doesn’t leave the strongest impact on me. She likes eating, I guess? It all goes to her boobs. Is anyone else distracted by that ridiculous hourglass figure of hers?
 
-<div class="w-50 right"><img src="/media/blog/2021/11/brsl-deep-dive/shiho.webp" loading="lazy"></div>
+<div class="w-50 right"><img src="/blog/2021/11/brsl-deep-dive/shiho.webp" loading="lazy"></div>
 
 Shiho’s story is a direct consequence of her actions in Kokoro’s – she beat up those bullies, and both she and her dad faced repercussions for it. Her dad lost her job and opened a cafe, which filled her with guilt. Instead of asking to be taken to ballet practice, she punished herself by always helping at the family cafe. Despite being so helpful to Kokoro, she doesn’t know how to help herself – and this is where Hinako comes in to give her a push. They bond over ballet and Hinako, who seems like the coolest person in the world, literally takes her on a train to nowhere. The temporary escape was fun, but they realize it’s rather pointless to do that. Shiho is pretty concerned with staying on a ‘path’, but the little train ride shows that she can get off it easily if she thinks it’s a mistake later. 
 
@@ -196,7 +203,7 @@ Shiho decides to face her father and her guilt properly; when she finally asks a
 
 If there’s one bond I wish the game would explore more, it’s that between Shiho and Kokoro. There’s a one off scene where they say they should catch up, but they never do. Meanwhile, Shiho is seen interacting with Kirara a bit. They are more recent friends, so it does make sense. Kokoro is just so early she feels left behind later on, which is funny for the character Ray went out of its way to name drop once. I suppose more with Hiori would have been fine as well, on that note.
 
-<div class="w-50 right"><img src="/media/blog/2021/11/brsl-deep-dive/picture.webp" loading="lazy"></div>
+<div class="w-50 right"><img src="/blog/2021/11/brsl-deep-dive/picture.webp" loading="lazy"></div>
 
 Kirara, initially, was treated as a weird girl since she heard the voices of the Divine, but at some point her father noticed she was telling the truth and used her for political gain. She was pressured into lying for her father, but did the right thing for her friend, and was punished for it by not being allowed to see her again. A fairly sad story, but she’s proud of herself. She struggles with her connection to the Divine; since coming to Oasis, she can’t hear them at all, and attempts to fill that void herself by predicting things. She’s often wrong, but she realizes she can choose to do good things without its help, and accepts herself as having agency without that power.
 
@@ -233,8 +240,8 @@ In terms of the great yuribait question, they play it loose with Ao.
 It is a fact that Ao flirts with women. A lot. **They flirt back.** Sometimes. They get embarrassed and often recognize the flirts for what they are. The game does ultimately dip into friendship for all these girls, but it's pretty clear: Ao constantly thinks they're cute, a number of them think Ao is cute, and they make a point of talking about this a lot depending on your choices. I would say this edges it out of bait, but if you were hoping for something explicit with the protagonist then I suppose you’ll be disappointed.
 
 <div class="grid">
-<div class="grid-6"><img src="/media/blog/2021/11/brsl-deep-dive/uta.webp" loading="lazy"></div>
-<div class="grid-6"><img src="/media/blog/2021/11/brsl-deep-dive/wife.webp" loading="lazy"></div>
+<div class="grid-6"><img src="/blog/2021/11/brsl-deep-dive/uta.webp" loading="lazy"></div>
+<div class="grid-6"><img src="/blog/2021/11/brsl-deep-dive/wife.webp" loading="lazy"></div>
 </div>
 
 By flirt, what do I mean? You can cuddle in bed. You can get uncomfortably close. You can blow in cute girls' ears. You can offer your lap as a pillow. You can hold all the hands like the godless heathen you are. You can turn so many conversations flirty it's unreal. And then you can get your flirting turned around on you by a couple of the girls. Usually Mio, who definitely won't lose a game of gay chicken. I love how weak Ao is to her. I love how weak Ao is to Uta’s existence. I love how many blushes Ao gets out of the girls.
@@ -255,7 +262,7 @@ Yuki’s side to the story is put off for quite a long time, as she first holds 
 
 This Heartscape tells a much less sweet story. So much that Yuki actually runs away the instant her Heartscape appears, and tells everyone to not go any further in it at multiple points. It leads off by showing Yuki in a sterile, lifeless hospital with an incurable disease. She has a nurse telling her that she’ll get through it, and she grumpily calls her a liar, but Yuki quickly replaces her grumpy truth with a happy facade. She's determined to live it up as long as she can, and keeps this facade to those around her; it’s basically the only thing keeping her going. Under these rough circumstances, she meets Rena. It’s clear she’s important to her, as her Heartscape changes to mirror Rena’s later two areas. Maybe it makes the game a smidge more budget feeling, but I really liked it.
 
-When Rena sees the change from the hospital to the beach they met at, she starts gushing on how she saw Yuki at first; sociable, laughed a lot, a good listener. Yuki’s first thoughts about Rena were that she had long legs. Er, that she has a lot, and isn’t sick, but complains and reacts with anger a lot regardless. Yeah, I’ll make a mountain out of that long legs molehill, what are you gonna do about it? I thought it was a bit funny. The game briefly seems like it’ll pull the “I actually hated you” card, but it doesn’t.  On top of being sick, Yuki had some undisclosed prior disease, as the doctor made a reference to her weak immune system, so the way she regarded Rena’s problems makes a lot of sense. Little by little, Rena grew on her, until she rightfully pointed out that Yuki never says what she’s thinking. Yuki was stunned by this; Rena went straight for her weakness. She was pretty mixed on Rena wanting to know her true self; torn between pleasure and agony over it. Despite her constant facade, she felt that Rena actually knew her fairly well just from pointing that out.
+When Rena sees the change from the hospital to the beach they met at, she starts gushing on how she saw Yuki at first; sociable, laughed a lot, a good listener. Yuki’s first thoughts about Rena were that she had long legs. Er, that she has a lot, and isn’t sick, but complains and reacts with anger a lot regardless. Yeah, I’ll make a mountain out of that long legs molehill, what are you gonna do about it? I thought it was a bit funny. The game briefly seems like it’ll pull the “I actually hated you” card, but it doesn’t. On top of being sick, Yuki had some undisclosed prior disease, as the doctor made a reference to her weak immune system, so the way she regarded Rena’s problems makes a lot of sense. Little by little, Rena grew on her, until she rightfully pointed out that Yuki never says what she’s thinking. Yuki was stunned by this; Rena went straight for her weakness. She was pretty mixed on Rena wanting to know her true self; torn between pleasure and agony over it. Despite her constant facade, she felt that Rena actually knew her fairly well just from pointing that out.
 
 At this point, it was time for her to move to a new facility for further treatment. The fact that she was dying made it pretty hard to pursue a relationship, and she wasn’t sure what to do. I obviously can’t say I approve of her ghosting the poor girl, but in the context of her character it makes sense. She couldn’t handle seeing Rena sad at all, so she lied to escape it, thinking it was her best chance at happiness. But she realized that Rena might come looking, and left a note with her nurse – who she apparently talked to about Rena all the time – instead of telling her anything properly.
 
@@ -263,7 +270,7 @@ This is where Yuki actually drops the fact that she’s already dead on everyone
 
 As Yuki finally goes over being made a spy for the world system, she tries pretty hard to play herself up as the villain, but Rena’s having none of that shit, asking if she’s tired of pretending. YOU GET HER RENA. Yuki insists it’s the truth until Rena breaks her by insisting she would lie to protect those she cares about. Understandably, Yuki wants them save themselves by removing the spy, but gives in, rejoining the group as usual.
 
-<div class="card w-50 right"><img src="/media/blog/2021/11/brsl-deep-dive/cute.webp" loading="lazy"><p>Tall and smol. Don't tell Yuki I called her smol though.</p></div>
+<div class="card w-50 right"><img src="/blog/2021/11/brsl-deep-dive/cute.webp" loading="lazy"><p>Tall and smol. Don't tell Yuki I called her smol though.</p></div>
 
 When I said the later two areas of her Heartscape matched Rena’s, this is significant. Yuki never went stargazing, so the last area was influenced by what she saw in Rena’s Heartscape. Ao is the one to interrupt their lovers’ quarrel and point this out. Good girl. Finally, after all her lying, Yuki asks for help out of her predicament and confesses back to Rena.
 

@@ -35,7 +35,7 @@ This is how you win any battle the cheeseball way; the process remains the same,
     * Exploding Spikes L
     * Trait: Rather Devastating
 
-<div class="grid"><div class="grid-6"><img src="/media/games/ryza/tutorials/Boss0.png"></div><div class="grid-6">
+<div class="grid"><div class="grid-6"><img src="/games/ryza/tutorials/Boss0.png"></div><div class="grid-6">
 
 Rather Devastating is a fairly common trait at this point and is one of the few that will be useful to you. Curse Strength / Protection, or anything else you get, is gravy. If you can’t get either trait, don’t worry.  Both of these sets should be fairly straightforward to create; refer to [this page](/ryza/synthesis-basics) for more information on the basics if you need it, and I gave an example of what the Ice Bomb should look like. Just don’t hold back on your decent mats.
 
@@ -51,18 +51,18 @@ Now you can make the most broken item for most of the game: Lightning Bell. Para
 
 You will want to start with a B rank Plajig, so you only have to use one item, as well as two B rank Staltiums. Remember, rank is a combo of traits and quality, regardless of whether traits are activated. So use your better stuff, throw some traits on, and you should be good.  Prioritize filling out effects on your Bell; in particular you want Thunderclap L and Thunder Current. Ignore Multi-Order until you’ve done everything else.
 
-<div class="grid"><div class="grid-6"><img src="/media/games/ryza/tutorials/Boss1.png"></div><div class="grid-6">
+<div class="grid"><div class="grid-6"><img src="/games/ryza/tutorials/Boss1.png"></div><div class="grid-6">
 
 Your item should be pretty similar to this pre-rebuilding. The further you get, the better you’ll be. This will pretty much have to be an item for Ryza, but you can continue to add bells and whistles as the game goes on if you aren’t a high enough alchemy level for this. CC -1 is nice to have, but actually not necessary. Traits still aren't super important, so if you manage Rather Devastating you’re going to be fine.
 
-</div></div><div class="grid"><div class="grid-6"><img src="/media/games/ryza/tutorials/Boss2.png"></div><div class="grid-6">
+</div></div><div class="grid"><div class="grid-6"><img src="/games/ryza/tutorials/Boss2.png"></div><div class="grid-6">
 
 This is a callback to an earlier part of this guide, but the second thing you can do for lower level items is a Craft.
 
 If you need to sacrifice Uni Spike L or Surprise L, do so, but don’t bother picking up traits over effects. From here, throw the supplement in to start the Craft…
 
 
-</div></div><div class="grid"><div class="grid-6"><img src="/media/games/ryza/tutorials/Boss3.png"></div><div class="grid-6">
+</div></div><div class="grid"><div class="grid-6"><img src="/games/ryza/tutorials/Boss3.png"></div><div class="grid-6">
 
 Avoid the top and right paths like the plague. Just do your best to fill up Physical Damage, including in item rebuild.
 

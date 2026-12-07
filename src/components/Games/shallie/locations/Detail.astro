@@ -36,32 +36,24 @@ const fields = item.fields ?? [];
     <>
       <h2 id={field.id}>{field.name?.[lang]}</h2>
       {field.note && <div set:html={field.note} />}
-      {columns.length > 0 && (
-        <table class="tbl borders">
-          <thead>
-            <tr>{columns.map((column) => <th>{column.label}</th>)}</tr>
-          </thead>
-          <tbody>
-            <tr>
-              {columns.map((column) => (
-                <td>
-                  <ul class="hide-bullets">
-                    {field[column.key].map((entry: any) => (
-                      <li>
-                        <a
-                          href={`/${game}/${column.key === 'monsters' ? 'monsters' : 'items'}/${entry.id}/${lang}`}
-                        >
-                          {entry.name?.[lang]}
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </td>
+      <div class="two-column">
+        {columns.map((column) => (
+          <div>
+            <b>{column.label}</b>
+            <ul>
+              {field[column.key].map((entry: any) => (
+                <li>
+                  <a
+                    href={`/${game}/${column.key === 'monsters' ? 'monsters' : 'items'}/${entry.id}/${lang}`}
+                  >
+                    {entry.name?.[lang]}
+                  </a>
+                </li>
               ))}
-            </tr>
-          </tbody>
-        </table>
-      )}
+            </ul>
+            </div>
+        ))}
+      </div>
     </>
   );
 })}

@@ -44,7 +44,7 @@ const iconName = kindMatch?.icon;
 
   <div class="image-desc-display">
     <img
-      src={`/media/games/${game}/${section}/${item.id}.webp?v=1`}
+      src={`/games/${game}/${section}/${item.id}.webp?v=1`}
       alt={item.name?.[lang] ?? item.id}
       style="aspect-ratio: 1; width: 200px;"
     />
@@ -56,7 +56,7 @@ const iconName = kindMatch?.icon;
               <tr>
                 <td>
                   <img
-                    src={`/media/games/${game}/characters/${item[`char${i}`].id}.webp?v=1`}
+                    src={`/games/${game}/characters/${item[`char${i}`].id}.webp?v=1`}
                     alt={item[`char${i}`].name[lang]}
                   />
                 </td>
@@ -325,7 +325,7 @@ const iconName = kindMatch?.icon;
           <td>
             {item.chars.map((character: any) => (
               <img
-                src={`/media/games/${game}/characters/${character.id}.webp`}
+                src={`/games/${game}/characters/${character.id}.webp`}
                 alt={character.id}
                 style="aspect-ratio:1;width:82px;"
               />

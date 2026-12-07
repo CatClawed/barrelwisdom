@@ -1,8 +1,11 @@
 @use '../variables' as v;
 
 .hero-image {
+  display: block;
+  margin: 0.5rem auto;
+  max-width: 100%;
+  height: auto;
   border-radius: 5px;
-  margin: 0.5rem 0;
 }
 
 .tags {
@@ -75,7 +78,7 @@
   }
 }
 
-@media screen and (max-width: v.$breakpoint-md) {
+@media screen and (max-width: v.$breakpoint) {
 
   @each $w in 25 33 {
     .w-#{$w} {

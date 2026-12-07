@@ -7,7 +7,7 @@ description: "Want to know how to start battle at gear 4?"
 
 Ether is a replacement for the speed stat that RPGs normally have, and it determines what gear level (1-5) that your character is in at any moment in battle. It’s shown on the character sheet as “e/s”.
 
-<img src="/media/games/second-light/ether-mechanics/stats.jpg" load="lazy">
+<img src="/games/second-light/ether-mechanics/stats.jpg" load="lazy">
 
 You can also see your character’s current e/s value in battle by pausing and checking her stats.
 
@@ -47,9 +47,9 @@ This one is the most straightforward, as its values are directly reflected on yo
 * The Sunflower Bed facility
 
 </div><div class="grid-6">
-<img class="spacer" src="/media/games/second-light/ether-mechanics/fragment-ether-speed.jpg" load="lazy">
-<img class="spacer" src="/media/games/second-light/ether-mechanics/talent-ether-speed.jpg" load="lazy">
-<img src="/media/games/second-light/ether-mechanics/sunflower.jpg" load="lazy">
+<img class="spacer" src="/games/second-light/ether-mechanics/fragment-ether-speed.jpg" load="lazy">
+<img class="spacer" src="/games/second-light/ether-mechanics/talent-ether-speed.jpg" load="lazy">
+<img src="/games/second-light/ether-mechanics/sunflower.jpg" load="lazy">
 </div></div>
 
 ### Ether recovery speed on skill use

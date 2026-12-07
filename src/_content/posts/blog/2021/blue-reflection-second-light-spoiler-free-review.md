@@ -2,7 +2,7 @@
 title: "Blue Reflection Second Light - Spoiler Free Review"
 pubDate: "2021-11-14"
 updatedDate: "2024-11-13"
-heroImage: "/media/blog/2021/11/brsl-review/thumb.webp"
+heroImage: "/blog/2021/11/brsl-review/thumb.webp"
 description: "The second part of Gust’s multimedia project is here. And it’s completely worth it."
 author: "Chloe"
 tags: [Blue Reflection, Review, Blue Reflection Second Light]
@@ -20,7 +20,7 @@ A whopping six characters are returning, between the first game and the anime, R
 
 # Story
 
-<div class="w-50 right"><img src="/media/blog/2021/11/brsl-review/school.webp" loading="lazy"></div>
+<div class="w-50 right"><img src="/blog/2021/11/brsl-review/school.webp" loading="lazy"></div>
 
 You play as Ao, a pretty normal girl who just dropped her phone and found herself in another world that features a school surrounded by water and not much else. She quickly meets three other girls – Rena, Yuki, and Kokoro, and none of them really know what’s going on either. They didn’t even know there were other people outside of themselves, or an entire world for that matter. It’s clear that they’ve all forgotten everything.
 
@@ -40,28 +40,28 @@ There is also gameplay incentive to do this, as dates give you fragments which a
 
 There does seem to be some sort of NG+ true ending. I have not yet experienced it, but I am, as of this writing, working on it.
 
-Update: The reason to play NG+, as I see it, is to see all the dates. The true ending is a very small, though meaningful, change. You can find it on Youtube if you want. You can check out [this article](/blog/atelier-pc-saves) to grab a PC save that will just start you on NG+. I do, however, recommend seeing both end versions one way or another.
+Update: The reason to play NG+, as I see it, is to see all the dates. The true ending is a very small, though meaningful, change. You can find it on YouTube if you want. You can check out [this article](/blog/atelier-pc-saves) to grab a PC save that will just start you on NG+. I do, however, recommend seeing both end versions one way or another.
 
 # Combat
 
-<div class="w-66 right"><img class="spacer" src="/media/blog/2021/11/brsl-review/battle.webp" loading="lazy"></div>
-<div class="w-66 right"><img src="/media/blog/2021/11/brsl-review/infight.webp" loading="lazy"></div>
+<div class="w-66 right"><img class="spacer" src="/blog/2021/11/brsl-review/battle.webp" loading="lazy"></div>
+<div class="w-66 right"><img src="/blog/2021/11/brsl-review/infight.webp" loading="lazy"></div>
 
 You control three magical girls in battle. They start out at the first ‘gear’ of five. Gear determines a couple things – at the third they transform into a magical girl (and thankfully you can turn off this animation, as you will likely tire of it after a while). The gear affects your movepool at each stage. Many skills get modified to be better, some will disappear, and others will only appear at higher gears. Later in the game, you can actually start battles at the third or fourth gear when you get enough ether boosts going, which gives you great combat momentum.
 
 You get to higher gears through simply using your skills. To do this, the girls charge their ether. How much they can charge depends on what gear they’re at; the max starts at 1000 and caps at 5000. This happens in real time, as it is an ATB system. When they charge enough ether, they will either wait for your input or auto attack. You can freely choose manual or auto at any time. As you attack, you build a combo. The higher your combo, the bigger your damage multiplier. You make pretty short work of most enemies like this.
 
 
-The combat is not mindblowing, but it manages to be good enough, if easy, without getting tiresome at any point. I will, however, bring up my least liked aspect outside of hard being locked to NG+.
+The combat is not mind-blowing, but it manages to be good enough, if easy, without getting tiresome at any point. I will, however, bring up my least liked aspect outside of hard being locked to NG+.
 
 During boss battles, you can be forced into one on one fights. And this should be the coolest aspect of the fights, but it feels awkward every time. Your timing for attacking, dodging, and countering all matter. Since you don’t get to practice these segments much, it can be difficult to get used to timing all these things, especially counterattacks which have the most difficult, animation based timing
 
 # Other regards
 
-<div class="w-66 right"><img class="spacer" src="/media/blog/2021/11/brsl-review/photo-mode.webp" loading="lazy"></div>
-<div class="w-66 right"><img src="/media/blog/2021/11/brsl-review/expressions.webp" loading="lazy"></div>
+<div class="w-66 right"><img class="spacer" src="/blog/2021/11/brsl-review/photo-mode.webp" loading="lazy"></div>
+<div class="w-66 right"><img src="/blog/2021/11/brsl-review/expressions.webp" loading="lazy"></div>
 
-If you happen to know the first Blue Reflection, you might be wondering how this game stacks up. It’s better in almost every way. There are basically two things the original does better – the bosses were more epic and special feeling, and the soundtrack was truly one of the best ever. Asano does score the sequel as well, and does a good job, but I’d say it’s just not as good. Exploration, combat, characters, you name it – it’s all better in Second Light.  The original was a tiny, pretty game on a shoestring budget. Second Light isn’t your massive budget affair, as it has plenty of unvoiced scenes, but it dwarfs the first game. The fanservice is also significantly toned down, which I do prefer.
+If you happen to know the first Blue Reflection, you might be wondering how this game stacks up. It’s better in almost every way. There are basically two things the original does better – the bosses were more epic and special feeling, and the soundtrack was truly one of the best ever. Asano does score the sequel as well, and does a good job, but I’d say it’s just not as good. Exploration, combat, characters, you name it – it’s all better in Second Light. The original was a tiny, pretty game on a shoestring budget. Second Light isn’t your massive budget affair, as it has plenty of unvoiced scenes, but it dwarfs the first game. The fanservice is also significantly toned down, which I do prefer.
 
 Personally, I played the PC version, and I got annoyed that the game would always boot in windowed mode. I also had a few issues with shadows and blur – I played on high settings but would see the low quality versions for some reason. So there are some minor issues with the port, but overall it ran well enough.
 

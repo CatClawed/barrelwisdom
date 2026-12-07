@@ -1,5 +1,4 @@
-$breakpoint-md: 800px;
-$breakpoint-lg: 1280px;
+$breakpoint: 50em;
 
 :root {
   /* Colors */
@@ -15,10 +14,10 @@ $breakpoint-lg: 1280px;
   --ss-selected-bg: #c0efff;
 
   /* Layout */
-  --header-height: 55px;
-  --sidebar-width: 200px;
-  --blog-width: 720px;
-  --main-page-width: 800px;
+  --header-height: min(3.5rem, 96px);
+  --sidebar-width: min(12.5em, 300px);
+  --blog-width: 45em;
+  --main-page-width: 50em;
 
   /* Typography (Fonts) */
   --font-family: 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
@@ -38,6 +37,6 @@ $breakpoint-lg: 1280px;
 
   /* Background */
   /* Background patterns from Toptal Subtle Patterns */
-  --bg-main: url("/media/main/images/ricepaper2.webp");
-  --bg-card: url("/media/main/images/clean_textile.webp");
+  --bg-main: url("/assets/ricepaper2.webp");
+  --bg-card: url("/assets/clean_textile.webp");
 }

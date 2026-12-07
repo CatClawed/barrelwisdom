@@ -1,5 +1,6 @@
 ---
 import {
+item_translation,
   location_translation,
   stat_translation,
 } from '@app/localization/translations/common-strings';
@@ -62,7 +63,7 @@ const resistanceValues: Record<string, string> = {
       )}
       {item.drops?.length > 0 && (
         <>
-          <b>Drops:</b>
+          <b>{item_translation[lang]}</b>
           <ul>
             {item.drops.map((drop) => (
               <li>

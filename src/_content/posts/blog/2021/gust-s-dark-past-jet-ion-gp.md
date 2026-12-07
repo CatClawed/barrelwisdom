@@ -2,7 +2,7 @@
 title: "Gust's Dark Past: Jet Ion GP"
 pubDate: "2021-06-24"
 updatedDate: "2024-11-13"
-heroImage: "/media/blog/2021/06/jet-ion-gp/title-screen.webp"
+heroImage: "/blog/2021/06/jet-ion-gp/title-screen.webp"
 description: "The first localized Gust game is a bit... not good."
 author: "Chloe"
 ---
@@ -39,25 +39,25 @@ Upon learning of this game’s EU release, I got this game myself for giggles (i
 
 Since I emulated, the framerate was mostly 50 FPS as long there weren’t a bunch of vehicles on the screen. I couldn’t play on a real PS2 because my TV does not support PAL, but I have no doubt if I did I’d complain about the framerate like everyone else. It’s not the smoothest game ever.
 
-<div class="center"><img src="/media/blog/2021/06/jet-ion-gp/screen1.webp" alt="In race screenshot of Jet Ion GP."></div>
+<div class="center"><img src="/blog/2021/06/jet-ion-gp/screen1.webp" alt="In race screenshot of Jet Ion GP."></div>
 
 Upon starting, you’ll be expected to pick a vehicle and pilot (or rather, vehicle color), then a weapon or add-on. I liked to go with WILLIAM CHIPS, because I loved that name and I was decent with the ship itself. During the races, you’d follow a colored band, such as the green one pictured above, around the five courses of the game. If you drift too far from the band, you would be slowed down and eventually forcibly (slowly) returned to it. The controls are wobbly enough and the courses narrow enough that you can expect to do this at least once. I pretty much went with the missile weapon because it would lock on, but overall the add-ons didn’t seem to matter much.
 
-<div class="center"><img src="/media/blog/2021/06/jet-ion-gp/screen2.webp" alt="My 'reward' for winning"></div>
+<div class="center"><img src="/blog/2021/06/jet-ion-gp/screen2.webp" alt="My 'reward' for winning"></div>
 
 As you win races, you unlock new ships and “new” courses. I did not bother unlocking all the new ones, but here’s what I determined from what I did play: the first set merely reverse the five courses. The second unlock set presents a few more obstacles in your way. The course is narrow and these obstacles are a bit BLERGH to get around, and this is where I quit. Until this point it wasn’t particularly difficult for this racing noob, but after this point my boredom caused me to not want to actually get decent at the game.
 
-<div class="center"><img  src="/media/blog/2021/06/jet-ion-gp/debug.webp" alt="Debug Menu"></div>
+<div class="center"><img  src="/blog/2021/06/jet-ion-gp/debug.webp" alt="Debug Menu"></div>
 
 Rather, I settled for <a href="https://tcrf.net/Jet_Ion_Grand_Prix" target="_blank">hacking the game instead</a>, and I saw a couple other track variants while looking at the new ships, as well as demo stuff for Famitsu and others. Most importantly I forced the credits to look at the staff!
 
 <div class="grid">
-<div class="grid-6"><img src="/media/blog/2021/06/jet-ion-gp/gust.webp" alt="AKA the Atelier Marie ship"></div>
-<div class="grid-6"><img src="/media/blog/2021/06/jet-ion-gp/atelier-elie.webp" alt="Atelier Elie ship"></div>
+<div class="grid-6"><img src="/blog/2021/06/jet-ion-gp/gust.webp" alt="AKA the Atelier Marie ship"></div>
+<div class="grid-6"><img src="/blog/2021/06/jet-ion-gp/atelier-elie.webp" alt="Atelier Elie ship"></div>
 </div>
 
 I suppose the most interesting thing remaining would be the presence of the Gust ship and its two different colors. The in-game screenshots are pretty fuzzy but if you look closely you can see Atelier Marie and Atelier Elie on them. I only bothered taking a proper screen of the Elie ship.
 
-<div class="center"><img src="/media/blog/2021/06/jet-ion-gp/screen2.webp" alt="I'm definitely not feeling the air"></div>
+<div class="center"><img src="/blog/2021/06/jet-ion-gp/screen2.webp" alt="I'm definitely not feeling the air"></div>
 
 The best part of the game? The music. Miyoko Takaoka (née Kobayashi), you did good.

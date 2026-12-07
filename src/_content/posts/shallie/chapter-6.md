@@ -355,16 +355,14 @@ If you must buy it on your first run, note that she'll later sell it for 20,000 
 <div class="grid">
  <div class="grid-6 card spacer">
  <h4>Money!</h4>
-<p>Start by making a Plant Fertilizer with High Price + (the LV2 property). Then make a second
-one with High Price +, and use the Get Rich skill to make <a href="/shallie/items/high-class-item/en">High Class Item</a>. Make a
-Supplement - Blue using both fertilizers (you may need Ingredient Zero).
-</p><p>Transfer all to a Plant Oil, then make a <a href="/shallie/items/holinic-steel-plate/en">Holinic Steel Plate</a>. Get the LV3 property. Keep Premium Price.
+<p>Start by making a Plant Fertilizer with High Price + (the LV2 property). Then make a second one with High Price +, and use the Get Rich skill (Lotte only) to make <a href="/shallie/items/high-class-item/en">High Class Item</a>. You'll have to find <a href="/shallie/items/high-price/en">High Price</a> elsewhere as Stera. Make a Supplement - Blue using both fertilizers (you may need Ingredient Zero).</p>
+<p>Transfer all to a Plant Oil, then make a <a href="/shallie/items/holinic-steel-plate/en">Holinic Steel Plate</a>. Get the LV3 property. Keep Premium Price.
 Do not keep High Price if you see it. Holinics are kind of a pain, though, so let's find something else.
 </p><p>As it turns out, you can make an <a href="/shallie/items/uni/en">Uni</a> using a steel plate and supplement. You know what to do.
 Disassemble with Miruca, then toss that Broken Item into a Supplement - White.
 </p><p>You are free to optimize this if you wish, but this version is good enough and easy to reproduce via Plant Oil.
 </p>
-Supplement - White is notably better for selling than other kinds of Supplements.
+Supplement - White is notably better for selling than other kinds of Supplements. Precious Stone is better yet.
  </div>
  <div class="grid-6 card spacer">
  <h4>LV 40 Warning (PS3 only)</h4>

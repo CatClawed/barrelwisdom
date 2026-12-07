@@ -1,5 +1,6 @@
-import type { z } from 'astro/zod';
 import type { itemCoordinatesSchema } from '@app/_content/schemas/ryza2_schema';
+import { sortByLocale } from '@app/utils/collator';
+import type { z } from 'astro/zod';
 
 export interface Marker {
   x: number;
@@ -32,7 +33,7 @@ export function buildAreas(
   lang = 'en',
   imageBase = IMAGE_BASE,
 ): Area[] {
-  return (coordinates ?? []).map((entry) => ({
+  const areas = (coordinates ?? []).map((entry) => ({
     id: entry.map,
     name: entry.name[lang] || entry.name.en || entry.map,
     image: `${imageBase}/${entry.map}.webp`,
@@ -54,4 +55,6 @@ export function buildAreas(
       };
     }),
   }));
+
+  return sortByLocale(areas, lang, (area) => area.name);
 }

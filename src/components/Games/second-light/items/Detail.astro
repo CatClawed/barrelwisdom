@@ -17,14 +17,14 @@ const skillEffects = (line: any) => [line.effect1, line.effect2, line.effect3].f
   <div class="image-desc-display">
     <img
       class="card-item-display"
-      src={`/media/games/${game}/${section}/${item.id}.webp?v=1`}
+      src={`/games/${game}/${section}/${item.id}.webp?v=1`}
       alt={item.name?.[lang] ?? item.id}
       style="aspect-ratio: 1; width: 256px;"
     />
     <p>{item.desc?.[lang]}</p>
     {item.char && (
       <img
-        src={`/media/games/${game}/characters/${item.char}.webp?v=1`}
+        src={`/games/${game}/characters/${item.char}.webp?v=1`}
         alt=""
         style="aspect-ratio: 189 / 150; width: 189px; min-width: 100px;"
       />

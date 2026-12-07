@@ -54,3 +54,12 @@ export const reinforce_effect_translation: Record<string, string> = {
     "ko": "강화 효과",
     "fr": "Effets de renforcement",
 }
+
+export const none_translation: Record<string, string> = {
+  tc: '無',
+  fr: 'Aucun',
+  kr: '없음',
+  sc: '无',
+  jp: 'なし',
+  en: 'None',
+};

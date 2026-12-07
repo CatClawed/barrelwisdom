@@ -112,6 +112,7 @@ const toolIcons: Record<string, string> = {
               </ul>
             </>
           )}
+          <div class="gathering-table-bandaid">
           <table class="tbl borders gathering-table">
             <thead>
               <tr>
@@ -178,6 +179,7 @@ const toolIcons: Record<string, string> = {
               })}
             </tbody>
           </table>
+          </div>
         </>
         );
       })}
@@ -233,6 +235,12 @@ const toolIcons: Record<string, string> = {
 
   .gathering-tool .major-tool {
     fill: darkorange;
+  }
+
+  .gathering-table-bandaid {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
   }
 
   .a23-plus-icon {

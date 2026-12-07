@@ -1,7 +1,7 @@
 ---
 title: "How to get the Being Versatile achievement"
 pubDate: "2023-03-26"
-updatedDate: "2023-03-27"
+updatedDate: "2026-12-16"
 description: "This guide will get you all the roles in Ryza 3 for the Being Versatile achievement."
 ---
 
@@ -9,7 +9,7 @@ This guide will get you all the roles in Ryza 3 for the Being Versatile achievem
 
 ## How to Unlock Roles
 
-Just create any piece of equipment with a "Mark" effect unlocked.
+Just create any piece of equipment with a "Mark" effect unlocked. You do not need to equip them all at the same time.
 
 ## Role Guide
 
@@ -23,7 +23,7 @@ Just create any piece of equipment with a "Mark" effect unlocked.
     * Guardian Armor: Mark of Protection
     * Fairy Horn Adornment: Mark of Assistance
     * Ancient Sword: Mark of Aggression
-* **Accel Battler/Mighty Lord/Round Arms/Artisan:** can appear on RARE Keys
+* **Accel Battler/Mighty Master/Round Arms/Artisan:** can appear on RARE Keys
   * Use Pristine Keys with Rarity Up on Landmarks
-* **Braver/Alchemist/Playmaker:** can appear on SUPER RARE Keys
+* **Braver/Alchemist/Play Maker:** can appear on SUPER RARE Keys
   * Use Pristine Keys with Rarity Up - 2 on Landmarks

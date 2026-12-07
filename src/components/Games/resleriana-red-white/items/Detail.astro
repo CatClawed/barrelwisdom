@@ -36,7 +36,7 @@ const { item, lang, mode, game, section } = Astro.props;
   </div>
   <div class="image-desc-display">
     <img
-      src={`/media/games/${game}/${section}/${item.id}.webp?v=1`}
+      src={`/games/${game}/${section}/${item.id}.webp?v=1`}
       alt={item.name[lang]}
       style="aspect-ratio: 1; width: 200px;"
     />
@@ -133,7 +133,7 @@ const { item, lang, mode, game, section } = Astro.props;
                 <svg class="medium-icon svg-pad-right" style="vertical-align:middle;">
                   <use href={`/spritesheets/${game}.svg?v=1#shop`} />
                 </svg>
-                <a href={`/${game}/shops/${lang}#${item.book.shop[0].name}`}>
+                <a href={`/${game}/shops/${lang}#${item.book.shop[0].name[lang]}`}>
                   {item.book.shop[0].name[lang]}
                 </a>
             )}
@@ -309,9 +309,9 @@ const { item, lang, mode, game, section } = Astro.props;
                     <a
                       href={`/${game}/items/${ing.ing.id}/${lang}`}
                     >
-                      <div style={`display: flex; aspect-ratio: 1; max-width: 200px; border-radius: 50%; background-image: url(/media/games/${game}/item-frame.svg); background-size: contain; background-repeat: no-repeat; background-color: #fff5cf; filter: drop-shadow(2px 4px 6px black); margin-bottom: 1.5em;`}>
+                      <div style={`display: flex; aspect-ratio: 1; max-width: 200px; border-radius: 50%; background-image: url(/games/${game}/item-frame.svg); background-size: contain; background-repeat: no-repeat; background-color: #fff5cf; filter: drop-shadow(2px 4px 6px black); margin-bottom: 1.5em;`}>
                         <img
-                          src={`/media/games/${game}/items/${ing.ing.id}.webp?v=1`}
+                          src={`/games/${game}/items/${ing.ing.id}.webp?v=1`}
                           alt={ing.ing.name[lang]}
                           style="aspect-ratio: 1; width: 90%; max-width: 200px; margin: auto;"
                         />

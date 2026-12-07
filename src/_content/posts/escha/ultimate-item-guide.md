@@ -1,7 +1,7 @@
 ---
 title: "Ultimate Item Guide"
 pubDate: "2021-06-17"
-updatedDate: "2024-11-14"
+updatedDate: "2026-12-06"
 description: "Step by step on creating the best items."
 ---
 
@@ -20,6 +20,8 @@ The generic process is:
 * Double Draw with best items possible, use Katla's Support Finisher
 
 ## Farming
+
+Before I begin, there is something important about farming that is not reflected in my game data or other guides. Because I learned different things in different decades and only have so much bandwidth to fix these matters. First, if you're having trouble finding a Property despite all that I've told you, go to the [Property list](/escha/properties/en) and observe the LEVEL. If you are gathering Properties at a significantly different level range, you're never going to find what you're looking for if you keep doing the same thing. Change whether you use Dowsing Rods, whether you use "Check relic change", and what relic you are picking up, as each RELIC has a different range it drops. I don't have the item by item range, but now that I've told you this, nothing is up to luck.
 
 <table class="tbl-min borders">
 <tr>

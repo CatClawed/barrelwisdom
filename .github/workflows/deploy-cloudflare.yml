@@ -1,0 +1,40 @@
+name: Deploy to Cloudflare
+
+on:
+  push:
+    branches:
+      - v3-main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloudflare-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+      CF_ZONE_NAME: ${{ vars.CF_ZONE_NAME }}
+    steps:
+      - name: Validate production branch
+        if: github.ref_name != 'v3-main'
+        run: |
+          echo "Production deployments are only supported from v3-main."
+          exit 1
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Deploy production environment
+        env:
+          CF_SITE_HOST: ${{ vars.CF_SITE_HOST || 'barrelwisdom.com' }}
+          CF_PAGES_PROJECT: ${{ vars.CF_PAGES_PROJECT }}
+          CF_PAGES_BRANCH: ${{ vars.CF_PAGES_BRANCH || 'v3-main' }}
+        run: npm run deploy:cloudflare

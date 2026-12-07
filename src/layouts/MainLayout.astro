@@ -24,3 +24,9 @@ const lang = getHtmlLang(Astro.url.pathname);
     </div>
   </body>
 </html>
+
+<script>
+  import { initHistoryGuard } from '@app/utils/history-guard';
+
+  initHistoryGuard();
+</script>

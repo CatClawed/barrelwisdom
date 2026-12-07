@@ -2,7 +2,7 @@
 title: "SP Guide - Unlock the whole skill tree in 30 minutes"
 pubDate: "2023-03-23"
 updatedDate: "2023-03-24"
-heroImage: "/media/games/ryza3/sp-guide/sp_thumb.webp"
+heroImage: "/games/ryza3/sp-guide/sp_thumb.webp"
 description: "The skill tree in Ryza 3 is very powerful, giving you many ways to improve your alchemy prowess. By following the strategies in this guide, you'll be able to unlock the whole skill tree very quickly."
 ---
 

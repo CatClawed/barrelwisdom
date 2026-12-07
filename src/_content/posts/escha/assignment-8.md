@@ -63,7 +63,7 @@ mainClass: "medium-page"
 </th></tr>
 <tr>
 <td> <b>Grand Breaker </b> </td>
-<td> Slay the <a href="/escha/monsters/red-skin/en">Red Skin</a> at Searing Wastes (Burning River).
+<td> Slay the <a href="/escha/monsters/red-skin/en">Red Skin</a> / Amazing Breaker (Plus) at Searing Wastes (Burning River).
 </td></tr>
 <tr>
 <td> <b>Antique Delivery </b> </td>

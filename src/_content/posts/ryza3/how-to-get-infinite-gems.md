@@ -2,7 +2,7 @@
 title: "How to get infinite gems"
 pubDate: "2023-03-23"
 updatedDate: "2023-03-23"
-heroImage: "/media/games/ryza3/infinite-gems/gems_thumb.webp"
+heroImage: "/games/ryza3/infinite-gems/gems_thumb.webp"
 description: "Gems are a very important currency in Ryza 3. By following this guide, you'll be swimming in them in no time!"
 ---
 

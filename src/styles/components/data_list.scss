@@ -1,14 +1,18 @@
+@use '@styles/variables' as v;
+
 .master-detail {
   display: grid;
   grid-template-areas:
     "filters detail"
     "list detail";
-  grid-template-columns: 1fr min(500px, max(33%, 350px));
+  grid-template-columns: 1fr min(31.25em, max(33%, 21.875em));
   gap: 1rem;
   align-items: start;
   grid-template-rows: auto 1fr;
+}
 
-  @media (max-width: 760px) {
+@container layout (max-width: #{v.$breakpoint}) {
+  .master-detail {
     grid-template-areas:
       "filters"
       "list"
@@ -24,7 +28,7 @@
   max-height: calc(98vh - var(--header-height));
   overflow-y: auto;
   width: 100%;
-  min-width: 350px;
+  min-width: 21.9em;
   display: flex;
   flex-direction: column;
   scrollbar-width: none;
@@ -37,14 +41,14 @@
   }
 }
 
-@media (max-width: 760px) {
+@container layout (max-width: #{v.$breakpoint}) {
   .detail-pane {
     position: fixed;
     top: var(--header-height);
     left: 0;
     bottom: 0;
     right: 0;
-    width: 100vw;
+    width: 100%;
     max-height: none;
     z-index: 200;
     background: var(--bg-card);
@@ -53,23 +57,24 @@
     display: none; /* Hidden by default */
     flex-shrink: 0;
     overflow-y: auto;
+    overscroll-behavior: contain;
 
     &.is-open {
       display: block;
     }
   }
+
+  .master-detail .close-btn {
+    display: flex;
+  }
 }
 
 .list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(18em, 1fr));
   gap: 1rem;
   padding: 0;
   grid-area: list;
-
-  @media (max-width: 1000px) {
-    grid-template-columns: 1fr;
-  }
 }
 
 .shrink-text {
@@ -82,6 +87,7 @@
   list-style: none;
   display: flex;
   flex-direction: row;
+  min-width: 18em;
 
   .card {
     flex: 1;
@@ -103,13 +109,9 @@
   background: none;
   border: 1px solid gray;
   border-radius: 5px;
-  display: flex;
+  display: none;
   align-items: center;
   margin-bottom: 0.5rem;
-
-  @media (min-width: 760px) {
-    display: none;
-  }
 
   svg {
     height: 3em;
@@ -179,7 +181,7 @@
   }
   svg {
     width: 25%;
-    max-width: 256px;
+    max-width: 16em;
     aspect-ratio: 1;
   }
 

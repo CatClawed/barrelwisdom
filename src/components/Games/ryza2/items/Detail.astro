@@ -20,7 +20,8 @@ import {
   recipe_morph_translation,
   skilltree_translation,
   stun_translation,
-  ev_link_translation
+  ev_link_translation,
+none_translation
 } from '@app/localization/translations/ryza';
 import { effect_singular_translation } from '@app/localization/translations/common-strings';
 
@@ -264,7 +265,7 @@ const synthTypeLabel = (type: string, lang: string) => {
                   <li>
                     {effect.none ? (
                       <span>
-                        {effect.name?.[lang] ?? 'None'}
+                        {effect.name?.[lang] ?? none_translation[lang]}
                         {effect.default && <span class="default-marker" aria-label="Default effect" />}
                       </span>
                     ) : effect.name?.[lang] ? (
