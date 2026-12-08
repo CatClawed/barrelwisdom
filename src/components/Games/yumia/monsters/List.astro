@@ -52,7 +52,7 @@ items.sort((a, b) =>
       data-race={i.race.id}
     >
       {i.isDLC && <Badge text="DLC" />}
-      <svg>
+      <svg class="large-icon">
         <use href={`/spritesheets/${game}.svg?v=1#race-${i.race.id}`} />
       </svg>
     </MonsterList>

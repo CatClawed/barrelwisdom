@@ -19,7 +19,7 @@ const typeIcon = ev_effect_types.find(({ filterKey }) => filterKey === item.type
 >
   {typeIcon && (
     <span slot="icon" aria-hidden="true">
-      <svg style="width: 2rem; height: 2rem; fill: black;">
+      <svg class="medium-icon">
         <use href={`/spritesheets/${game}.svg?v=1#${typeIcon}`} />
       </svg>
     </span>

@@ -295,13 +295,13 @@ const globalItems = await getNavForGame('global');
 }
 
   .sidebar-item:hover {
-    color: white;
-    background-color: #20a8d8 !important;
+    color: var(--sidebar-text);
+    background-color: var(--sidebar-hover) !important;
     text-decoration: none;
   }
 
   .sidebar-item.active {
-    background-color: #3c4e5e;
+    background-color: var(--sidebar-active);
   }
 
   .sidebar-children {
@@ -358,8 +358,8 @@ const globalItems = await getNavForGame('global');
     min-width: 0;
     padding: 8px 6px;
     margin: 2px 4px;
-    color: white;
-    fill: white;
+    color: var(--sidebar-text);
+    fill: var(--sidebar-text);
     border-radius: 4px;
     display: flex;
     align-items: center;

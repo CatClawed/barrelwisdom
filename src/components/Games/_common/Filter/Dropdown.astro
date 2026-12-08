@@ -94,6 +94,9 @@ const triggerLabel = selected === '-1' ? placeholder : selectedOption?.label ?? 
     cursor: pointer;
     user-select: none;
     font: inherit;
+    >svg {
+      fill: var(--text-color);
+    }
   }
   .js .searchable-select .ss-trigger {
     display: flex;
@@ -161,6 +164,10 @@ const triggerLabel = selected === '-1' ? placeholder : selectedOption?.label ?? 
     padding: 0.4rem 0.5rem;
     border-radius: 4px;
     cursor: pointer;
+
+    >svg {
+      fill: var(--text-color);
+    }
   }
   .ss-option.is-active,
   li.ss-option:hover {

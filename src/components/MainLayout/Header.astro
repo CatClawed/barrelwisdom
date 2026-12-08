@@ -218,16 +218,12 @@ function getLangUrl(targetLang: string) {
     cursor: pointer;
 
     svg {
-      width: 1.35rem;
-      height: 1.35rem;
+      width: 1.5rem;
+      height: 1.5rem;
       fill: white;
-      stroke: currentColor;
-      stroke-width: 2;
-      stroke-linecap: round;
-      stroke-linejoin: round;
     }
 
-    .icon-sun {
+    .icon-moon {
       display: none;
     }
   }
@@ -239,10 +235,10 @@ function getLangUrl(targetLang: string) {
 
   :global(html[data-theme='dark']) .nav-theme {
     .icon-sun {
-      display: block;
+      display: none;
     }
     .icon-moon {
-      display: none;
+      display: block;
     }
   }
 
