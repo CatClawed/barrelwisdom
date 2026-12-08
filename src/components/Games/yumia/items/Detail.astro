@@ -128,7 +128,7 @@ const activeElements = level0
   {item.comfort_goal && (
     <p class="display-map-icon">
       <b>{comfort_translation[lang]}</b> {item.comfort_goal} (see map)
-      <svg>
+      <svg class="small-icon">
         <use href="/spritesheets/main.svg?v=1#fa-arrow-down" />
       </svg>
     </p>
@@ -301,7 +301,9 @@ const activeElements = level0
     </>
   )}
 </div>
-<Map data={item.location} />
+{item.location && (
+  <Map data={item.location} />
+)}
 <style lang="scss">
   // jank
   .display-map-icon {
@@ -309,10 +311,6 @@ const activeElements = level0
     align-items: center;
     > b {
       padding-right: 0.2rem;
-    }
-    > svg {
-      width: 2rem;
-      aspect-ratio: 1;
     }
   }
 </style>

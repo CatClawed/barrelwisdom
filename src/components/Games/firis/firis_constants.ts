@@ -1,5 +1,5 @@
 export const colors = {
-  white: [`fa-empty-circle`, `black`],
+  white: [`fa-empty-circle`, undefined],
   yellow: [`fa-circle`, `#edc200`],
   violet: [`fa-circle`, `#ac07bb`],
   red: [`fa-circle`, `#ae4641`],
