@@ -1,6 +1,64 @@
 $breakpoint: 50em;
 
+@mixin dark-theme {
+  color-scheme: dark;
+
+  /* Brand & Semantic Colors */
+  --primary-color: #5e4c3f;
+  --secondary-color: #64b3f7;
+  --danger-color: #9e2a2a;
+  --danger-text: #ff7b7b;
+  --success-text: #65d68c;
+  --sidebar-color: #10202f;
+
+  /* 001520 sidebar? */
+
+  /* Surfaces & Text */
+  --bg-main: url("/assets/black-paper.png"); /* https://www.transparenttextures.com/ */
+  --bg-card: url("/assets/slash-it.png"); /* https://www.transparenttextures.com/ */
+  --bg-body: #270d00;
+  --bg-surface: #231512;
+  --bg-surface-subtle: rgba(255, 255, 255, 0.06);
+  --text-color: #ece6e1;
+  --text-muted: rgba(236, 230, 225, 0.72);
+  --text-subtle: #a79990;
+  --navbar-color: #dc894d;
+  --nav-gradient-1: #3a322cde;
+  --nav-gradient-2: #2b2018;
+  --sidebar-text: var(--text-color);
+  --sidebar-hover: #197fa3;
+  --sidebar-active: #31424f;
+
+  /* Borders, Inputs & Shadows */
+  --heading-border: 1px dotted rgba(236, 230, 225, 0.3);
+  --table-border: 1px solid #ccc3;
+  --card-shadow: 1px 2px 4px 1px #111;
+  --card-border: 2px #fff2 solid;
+  --input-bg: #1c1917;
+  --input-border: #fff2;
+  --input-border-hover: #eee4;
+  --input-border-focus: #bbb5;
+  --popover-border: 2px #eee4 solid;
+  --popover-filter: brightness(125%);
+  --control-border: #463f3b;
+
+  /* Dropdowns */
+  --ss-bg: var(--input-bg);
+  --ss-border: var(--control-border);
+  --ss-hover-bg: #322c29;
+  --ss-selected-bg: var(--sidebar-active);
+  --ss-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+
+  /* Icons & Code */
+  --icon-fill: #ece6e1;
+  --icon-muted-fill: #4f4844;
+  --element-border: rgba(255, 255, 255, 0.27);
+  --code-color: #9ddada;
+}
+
 :root {
+  color-scheme: light;
+
   /* Colors */
   --sidebar-color: #14293b;
   --navbar-color: #5e4c3f;
@@ -8,10 +66,47 @@ $breakpoint: 50em;
   --secondary-color: #20a8d8;
   --success-color: #4dbd74;
   --danger-color: darkred;
+  --danger-text: var(--danger-color);
+  --success-text: var(--success-color);
   --add-category-color: hotpink;
 
+  /* Surfaces & Text */
+  --bg-body: #faf6f5;
+  --bg-surface: #ffffff;
+  --bg-surface-subtle: rgba(211, 211, 211, 0.3);
+  --text-color: #000000;
+  --text-muted: rgba(33, 37, 41, 0.75);
+  --text-subtle: gray;
+  --nav-gradient-1: #473a30;
+  --nav-gradient-2: #5e4c3fde;
+  --sidebar-text: white;
+  --sidebar-hover: #197fa3;
+  --sidebar-active: #3c4e5e;
+
+  /* Borders, Inputs & Shadows */
+  --heading-border: 1px dotted black;
+  --table-border: 1px solid lightgray;
+  --card-shadow: 1px 2px 4px 1px grey;
+  --card-border: none;
+  --input-bg: #ffffff;
+  --input-border: gray;
+  --input-border-hover: dimgray;
+  --input-border-focus: black;
+  --control-border: #ccc;
+  --popover-filter: none;
+
+  /* Dropdowns */
+  --ss-bg: var(--bg-surface);
+  --ss-border: var(--control-border);
   --ss-hover-bg: beige;
   --ss-selected-bg: #c0efff;
+  --ss-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+  /* Icons & Code */
+  --icon-fill: black;
+  --icon-muted-fill: lightgray;
+  --element-border: #00000044;
+  --code-color: darkslategray;
 
   /* Layout */
   --header-height: min(3.5rem, 96px);
@@ -31,12 +126,18 @@ $breakpoint: 50em;
   --headings-font-family-tc: 'Noto Serif TC', 'Source Han Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'MingLiU', serif;
   --headings-font-family-ko: 'Noto Serif KR', 'Source Han Serif KR', 'Noto Serif CJK KR', 'AppleMyungjo', 'Batang', serif;
 
-
-  /* Tables */
-  --table-border: 1px solid lightgray;
-
   /* Background */
   /* Background patterns from Toptal Subtle Patterns */
   --bg-main: url("/assets/ricepaper2.webp");
   --bg-card: url("/assets/clean_textile.webp");
+}
+
+:root[data-theme='dark'] {
+  @include dark-theme;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    @include dark-theme;
+  }
 }

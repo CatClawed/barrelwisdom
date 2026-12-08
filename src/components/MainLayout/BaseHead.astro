@@ -27,7 +27,19 @@ const metaTitle = title
 ---
 
 <meta charset="utf-8" />
-<script is:inline>document.documentElement.classList.add('js');</script>
+<script is:inline>
+  document.documentElement.classList.add('js');
+  (() => {
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    try {
+      const saved = localStorage.getItem('barrelwisdom:theme');
+      document.documentElement.dataset.theme =
+        saved === 'light' || saved === 'dark' ? saved : prefersDark ? 'dark' : 'light';
+    } catch {
+      document.documentElement.dataset.theme = prefersDark ? 'dark' : 'light';
+    }
+  })();
+</script>
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <link rel="icon" href="/favicon.ico" />
 <link rel="sitemap" href="/sitemap-index.xml" />

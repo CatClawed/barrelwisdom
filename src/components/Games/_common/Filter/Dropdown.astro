@@ -71,6 +71,7 @@ const triggerLabel = selected === '-1' ? placeholder : selectedOption?.label ?? 
     border: 1px solid var(--ss-border, #ccc);
     border-radius: var(--ss-radius, 6px);
     background: var(--ss-bg, white);
+    color: var(--text-color);
     font-size: inherit;
   }
   .js .searchable-select .ss-native {
@@ -89,9 +90,13 @@ const triggerLabel = selected === '-1' ? placeholder : selectedOption?.label ?? 
     border: 1px solid var(--ss-border, #ccc);
     border-radius: var(--ss-radius, 6px);
     background: var(--ss-bg, white);
+    color: var(--text-color);
     cursor: pointer;
     user-select: none;
     font: inherit;
+    >svg {
+      fill: var(--text-color);
+    }
   }
   .js .searchable-select .ss-trigger {
     display: flex;
@@ -126,6 +131,8 @@ const triggerLabel = selected === '-1' ? placeholder : selectedOption?.label ?? 
   .ss-search {
     border: 1px solid var(--ss-border, #ccc);
     border-radius: var(--ss-radius, 6px);
+    background: var(--input-bg);
+    color: var(--text-color);
     font-size: inherit;
     width: 100%;
     width: -webkit-fill-available;
@@ -142,6 +149,7 @@ const triggerLabel = selected === '-1' ? placeholder : selectedOption?.label ?? 
     max-height: var(--ss-list-max-height, 280px);
     overflow-y: auto;
     background: var(--ss-bg, white);
+    color: var(--text-color);
     border: 1px solid var(--ss-border, #ccc);
     border-radius: var(--ss-radius, 6px);
     box-shadow: var(--ss-shadow, 0 4px 12px rgba(0, 0, 0, 0.1));
@@ -156,6 +164,10 @@ const triggerLabel = selected === '-1' ? placeholder : selectedOption?.label ?? 
     padding: 0.4rem 0.5rem;
     border-radius: 4px;
     cursor: pointer;
+
+    >svg {
+      fill: var(--text-color);
+    }
   }
   .ss-option.is-active,
   li.ss-option:hover {
@@ -174,7 +186,7 @@ const triggerLabel = selected === '-1' ? placeholder : selectedOption?.label ?? 
   }
   .ss-empty {
     padding: 0.5rem;
-    color: var(--gray, #888);
+    color: var(--text-subtle, #888);
     font-style: italic;
   }
 </style>

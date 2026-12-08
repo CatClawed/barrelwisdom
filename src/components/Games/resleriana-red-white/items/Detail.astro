@@ -167,8 +167,7 @@ const { item, lang, mode, game, section } = Astro.props;
                 {area.tool !== 'chest' ? (
                   Array.from({ length: 3 }).map((_, index) => (
                     <svg
-                      class="medium-icon"
-                      style={area.rank >= index + 1 ? '' : 'fill:lightgray;'}
+                      class={"medium-icon" + (area.rank >= index + 1 ? '' : ' a26rw-gather-icon-muted')}
                     >
                       <use
                         href={`/spritesheets/${game}.svg?v=1#${area.tool}`}
@@ -372,5 +371,8 @@ const { item, lang, mode, game, section } = Astro.props;
     text-align: center;
     align-items: center;
   }
+}
+.a26rw-gather-icon-muted {
+  fill: var(--icon-muted-fill);
 }
 </style>

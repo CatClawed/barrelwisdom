@@ -46,7 +46,7 @@ const list = chunk ? chunkArray(icons, chunk) : [icons];
     list.map((iconSet) => (
       <div class="trait-display" style="text-align:center;">
         {iconSet.map((t) => (
-          <svg style={`fill: ${trait[t.key] ? 'black' : 'lightgray'};`}>
+          <svg style={`fill: ${trait[t.key] ? 'var(--icon-fill)' : 'var(--icon-muted-fill)'};`}>
             <use href={`/spritesheets/${game}.svg?v=1#${t.icon}`} />
           </svg>
         ))}

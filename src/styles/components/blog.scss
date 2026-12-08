@@ -19,6 +19,7 @@
         width: 2em;
         margin-top: auto;
         margin-bottom: auto;
+        fill: currentColor;
     }
 
     a {
@@ -110,9 +111,9 @@
 }
 
 .text-danger {
-  color: var(--danger-color);
+  color: var(--danger-text);
 }
 
 .text-success {
-  color: var(--success-color);
+  color: var(--success-text);
 }

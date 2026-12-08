@@ -27,7 +27,8 @@ a:hover {
 
 body {
     background-image: var(--bg-main);
-    background-color: #faf6f5;
+    background-color: var(--bg-body);
+    color: var(--text-color);
     font-family: var(--font-family);
     font-size: 1.1rem;
     margin: 0;
@@ -58,12 +59,12 @@ img {
 
 h1 {
     padding-top: 0;
-    border-bottom: 1px dotted black;
+    border-bottom: var(--heading-border);
 }
 
 h2 {
     padding-top: 0.5em;
-    border-bottom: 1px dotted black;
+    border-bottom: var(--heading-border);
 }
 
 h3 {
@@ -159,7 +160,7 @@ li {
 }
 
 table {
-    background-color: white;
+    background-color: var(--bg-surface);
     background-image: var(--bg-card);
     border-collapse: collapse;
     margin-bottom: 1rem;
@@ -172,13 +173,13 @@ table {
 
 th {
     text-align: center;
-    background-color: rgba(211, 211, 211, 0.3);
+    background-color: var(--bg-surface-subtle);
     border: var(--table-border);
 }
 
 code {
     font-size: 0.9rem;
-    color: darkslategray;
+    color: var(--code-color);
 }
 
 aside {

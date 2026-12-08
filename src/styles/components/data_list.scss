@@ -51,7 +51,8 @@
     width: 100%;
     max-height: none;
     z-index: 200;
-    background: var(--bg-card);
+    background-color: var(--bg-surface);
+    background-image: var(--bg-card);
     padding: 1rem;
     box-sizing: border-box;
     display: none; /* Hidden by default */
@@ -107,15 +108,18 @@
 
 .close-btn {
   background: none;
-  border: 1px solid gray;
+  border: 1px solid var(--input-border);
   border-radius: 5px;
   display: none;
   align-items: center;
   margin-bottom: 0.5rem;
+  color: var(--text-color);
+  cursor: pointer;
 
   svg {
     height: 3em;
     width: 3em;
+    fill: currentColor;
   }
 }
 
@@ -123,7 +127,7 @@
   fill: hotpink;
   margin: auto;
   height: 80dvh;
-  filter: drop-shadow(7px 5px 3px);
+  filter: drop-shadow(7px 5px 3px rgba(100, 100, 100, 0.6));
 }
 .blue-placeholder {
   fill: #2fccff;
@@ -145,7 +149,9 @@
   .searchable-select > button {
     height: 3rem;
     border-radius: 5px;
-    border: 2px solid gray;
+    border: 2px solid var(--input-border);
+    background-color: var(--input-bg);
+    color: var(--text-color);
     font-size: 1.3rem;
     padding: 0 0.5rem;
   }
@@ -154,13 +160,13 @@
   }
   input:hover,
   .searchable-select > button:hover {
-    border: 2px solid dimgray;
+    border: 2px solid var(--input-border-hover);
   }
   input:active,
   input:focus-visible,
   .searchable-select > button:active,
   .searchable-select > button:focus-visible {
-    border: 2px solid black;
+    border: 2px solid var(--input-border-focus);
   }
   input:focus,
   .searchable-select > button {
@@ -196,7 +202,7 @@
 
 .table-of-contents {
   border: var(--table-border);
-  background-color: white;
+  background-color: var(--bg-surface);
   background-image: var(--bg-card);
   padding: 0.8em;
   border-radius: 10px;
