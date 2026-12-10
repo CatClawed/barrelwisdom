@@ -25,6 +25,8 @@ none_translation
 } from '@app/localization/translations/ryza';
 import { effect_singular_translation } from '@app/localization/translations/common-strings';
 
+/* TODO: Look at item Cosmos, 567, probably others like it. */
+
 const { item, lang, mode, game } = Astro.props;
 const currentItemLink = { id: item.id, name: item.name };
 const evLinks = item.ev_data?.map((entry) => {
@@ -348,7 +350,7 @@ const synthTypeLabel = (type: string, lang: string) => {
                 {value?.eValue && <span>× {value.eValue}</span>}
                 {value?.nValue === 'TRUE' && (
                   <svg
-                    class="synthesis-essence-icon"
+                    class="small-icon"
                     aria-label="Essence required"
                     role="img"
                   >
@@ -402,9 +404,4 @@ const synthTypeLabel = (type: string, lang: string) => {
     flex: 0 0 auto;
   }
 
-  .synthesis-essence-icon {
-    width: 1.3em;
-    height: 1.3em;
-    flex: 0 0 auto;
-  }
 </style>

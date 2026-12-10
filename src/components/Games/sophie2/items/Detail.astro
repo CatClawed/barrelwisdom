@@ -19,10 +19,6 @@ import { effectColors, effectIcons, filterButtons } from '@components/Games/soph
 import Component from './Component.astro';
 import ItemAttributeList from './ItemAttributeList.astro';
 
-/* TODO: fix element color, shows black but should be white in dark mode .
-   Probably means making new icons.
-*/
-
 const { item, lang, mode, game, section } = Astro.props;
 
 const allCats = [
@@ -227,7 +223,7 @@ const iconName = kindMatch?.icon;
             <td style="vertical-align:middle;width:2rem;">
               <svg
                 class="medium-icon"
-                style={`fill:#${effectColors[effectLine.elem] ?? '777'}`}
+                style={`fill:white; border-radius:50%;padding: 0.3em; background-color:#${effectColors[effectLine.elem] ?? '777'}`}
               >
                 <use
                   href={`/spritesheets/${game}.svg?v=1#element-${effectIcons[effectLine.elem] ?? 'light'}`}

@@ -14,12 +14,12 @@ const stats = [
 ];
 
 const elements = [
-  { key: 'resist_phys', icon: 'element-physical', color: '#c88401', label: 'Physical' },
-  { key: 'resist_mag', icon: 'element-magic', color: '#5f49ec', label: 'Magic' },
-  { key: 'resist_fire', icon: 'element-fire', color: '#f03a02', label: 'Fire' },
-  { key: 'resist_ice', icon: 'element-ice', color: '#04b5db', label: 'Ice' },
-  { key: 'resist_thun', icon: 'element-lightning', color: '#e3bb05', label: 'Lightning' },
-  { key: 'resist_wind', icon: 'element-wind', color: '#589b1d', label: 'Wind' },
+  { key: 'resist_phys', icon: 'element-physical', color: '#C88701', label: 'Physical' },
+  { key: 'resist_mag', icon: 'element-magic', color: '#6049EE', label: 'Magic' },
+  { key: 'resist_fire', icon: 'element-fire', color: '#EE3D07', label: 'Fire' },
+  { key: 'resist_ice', icon: 'element-ice', color: '#00B5DB', label: 'Ice' },
+  { key: 'resist_thun', icon: 'element-lightning', color: '#E5BB08', label: 'Lightning' },
+  { key: 'resist_wind', icon: 'element-wind', color: '#57991B', label: 'Wind' },
 ];
 
 const resistMap: Record<string, { icon: string; count: number; label: string }> = {
@@ -138,7 +138,7 @@ const resistMap: Record<string, { icon: string; count: number; label: string }> 
           <td>
             <svg
               class="resist-element-icon"
-              style={`fill: ${el.color};`}
+              style={`fill: white;border-radius:50%;background-color:${el.color};padding:0.2em;`}
               aria-label={el.label}
             >
               <use href={`/spritesheets/${game}.svg?v=1#${el.icon}`} />

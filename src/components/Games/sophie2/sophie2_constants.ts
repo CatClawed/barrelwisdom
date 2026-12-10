@@ -14,11 +14,11 @@ export const filterButtons = [
 ];
 
 export const effectColors: Record<string, string> = {
-  '1': '39b4f6',
-  '2': '34d80d',
-  '3': 'f7e331',
-  '4': 'ff8242',
-  '5': 'debee3',
+  '1': '00B5DB',
+  '2': '57991B',
+  '3': 'E5BB08',
+  '4': 'EE3D07',
+  '5': 'BF99C6',
 };
 export const effectIcons: Record<string, string> = {
   '1': 'ice',
