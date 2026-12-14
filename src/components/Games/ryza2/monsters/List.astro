@@ -1,4 +1,5 @@
 ---
+import type { Monster, Race } from '@app/_content/schemas/ryza2_schema';
 import { race_translation } from '@app/localization/translations/common-strings';
 import Badge from '@components/Games/_common/Badge.astro';
 import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
@@ -8,18 +9,26 @@ import MonsterList from '@components/Games/_common/List/MonsterList.astro';
 import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
 import { getCollection, type CollectionKey } from 'astro:content';
 
+interface Props {
+  items: Monster[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
+
 const { items, lang, title, game, section } = Astro.props;
 
 const [racesEntry] = await getCollection('ryza2_races' as CollectionKey);
-const races = racesEntry?.data ?? [];
+const races = (racesEntry?.data ?? []) as Race[];
 
 const raceOptions = races.map((race) => ({
   id: race.icon,
-  label: race.name[lang],
+  label: race.name[lang] ?? '',
   icon: `/spritesheets/${game}.svg?v=1#${race.icon}`,
 }));
 
-items.sort((a, b) =>
+const sortedItems = [...items].sort((a, b) =>
   String(a.id).localeCompare(String(b.id), undefined, { numeric: true }),
 );
 ---
@@ -53,7 +62,7 @@ items.sort((a, b) =>
       ]}
     />
   </div>
-  {items.map((i, index) => (
+  {sortedItems.map((i, index) => (
     <MonsterList
       item={i}
       img={`/games/${game}/${section}/${i.id}.webp`}

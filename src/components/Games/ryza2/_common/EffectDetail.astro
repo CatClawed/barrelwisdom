@@ -1,10 +1,19 @@
 ---
+import type { Effect } from '@app/_content/schemas/ryza2_schema';
 import AdvancedDataDisplay from '@app/components/Games/_common/Detail/AdvancedDataDisplay.astro';
-import Effect from '@app/components/Games/_common/Detail/Effect.astro';
+import EffectCard from '@app/components/Games/_common/Detail/Effect.astro';
 import { effect_translation, item_translation } from '@app/localization/translations/common-strings';
 import { forge_effect_types } from '../ryza2_constants';
 import AdvancedData from './AdvancedData.astro';
 import { reinforce_effect_translation } from '@app/localization/translations/ryza';
+
+interface Props {
+  item: Effect;
+  lang: string;
+  mode: 'list' | 'detail';
+  game: string;
+  section: string;
+}
 
 const { item, lang, mode, game, section } = Astro.props;
 const typeIcon = section === 'forge-effects'
@@ -12,7 +21,7 @@ const typeIcon = section === 'forge-effects'
   : undefined;
 ---
 
-<Effect
+<EffectCard
   name={item.name[lang]}
   desc={item.desc[lang]}
   id={item.id}
@@ -29,7 +38,7 @@ const typeIcon = section === 'forge-effects'
     </span>
   )}
 
-  {item.items?.length > 0 && (
+  {item.items && item.items.length > 0 && (
     <>
       <b>{item_translation[lang]}:</b>
       <ul class="two-column-list">
@@ -44,7 +53,7 @@ const typeIcon = section === 'forge-effects'
     </>
   )}
 
-  {item.forgeParent?.length > 0 && (
+  {item.forgeParent && item.forgeParent.length > 0 && (
     <>
       <b>Parent Effects:</b>
       <ul>
@@ -59,7 +68,7 @@ const typeIcon = section === 'forge-effects'
     </>
   )}
 
-  {item.forgeChildren?.length > 0 && (
+  {item.forgeChildren && item.forgeChildren.length > 0 && (
     <>
       <b>{reinforce_effect_translation[lang]}:</b>
       <ul>
@@ -74,7 +83,7 @@ const typeIcon = section === 'forge-effects'
     </>
   )}
 
-  {item.ev?.length > 0 && (
+  {item.ev && item.ev.length > 0 && (
     <>
       <b>{effect_translation[lang]} (EV):</b>
       <ul>
@@ -91,7 +100,7 @@ const typeIcon = section === 'forge-effects'
 
   {item.advanced && (
     <AdvancedDataDisplay mode={mode} lang={lang}>
-      <AdvancedData item={item.advanced} />
+      <AdvancedData item={item.advanced} lang={lang} />
     </AdvancedDataDisplay>
   )}
-</Effect>
+</EffectCard>

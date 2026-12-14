@@ -58,8 +58,8 @@ export const reinforce_effect_translation: Record<string, string> = {
 export const none_translation: Record<string, string> = {
   tc: '無',
   fr: 'Aucun',
-  kr: '없음',
+  ko: '없음',
   sc: '无',
-  jp: 'なし',
+  ja: 'なし',
   en: 'None',
 };

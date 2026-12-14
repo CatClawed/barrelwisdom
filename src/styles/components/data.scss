@@ -60,6 +60,10 @@
   aspect-ratio: 1;
   fill: gold;
 
+  &.is-empty {
+    fill: var(--stat-star-empty-fill);
+  }
+
   use {
       stroke: black;
       stroke-width: 8%;

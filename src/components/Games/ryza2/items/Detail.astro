@@ -1,4 +1,5 @@
 ---
+import type { Item } from '@app/_content/schemas/ryza2_schema';
 import Popover from '@app/components/Games/_common/Popover.astro';
 import {
   character_translation,
@@ -25,7 +26,12 @@ none_translation
 } from '@app/localization/translations/ryza';
 import { effect_singular_translation } from '@app/localization/translations/common-strings';
 
-/* TODO: Look at item Cosmos, 567, probably others like it. */
+interface Props {
+  item: Item;
+  lang: string;
+  mode: 'list' | 'detail';
+  game: string;
+}
 
 const { item, lang, mode, game } = Astro.props;
 const currentItemLink = { id: item.id, name: item.name };
@@ -78,7 +84,7 @@ const synthTypeLabel = (type: string, lang: string) => {
     case 'level':
       return level_translation[lang];
     default:
-      return 'wtf';
+      return type;
   }
 };
 ---
@@ -112,7 +118,7 @@ const synthTypeLabel = (type: string, lang: string) => {
     mode={mode}
   />
 
-  {item.traits?.length > 0 && (
+  {item.traits && item.traits.length > 0 && (
     <>
       <b>{trait_translation[lang]}</b>
       <ul class="two-column">
@@ -143,15 +149,17 @@ const synthTypeLabel = (type: string, lang: string) => {
     </div>
   )}
 
-  {item.monsters?.length > 0 && (
-    <b>{monster_translation[lang]}</b>
-    <ul class="two-column">
-      {item.monsters.map((monster) => (
-        <li>
-          <a href={`/${game}/monsters/${monster.id}/${lang}`}>{monster.name[lang]}</a>
-        </li>
-      ))}
-    </ul>
+  {item.monsters && item.monsters.length > 0 && (
+    <>
+      <b>{monster_translation[lang]}</b>
+      <ul class="two-column">
+        {item.monsters.map((monster) => (
+          <li>
+            <a href={`/${game}/monsters/${monster.id}/${lang}`}>{monster.name[lang]}</a>
+          </li>
+        ))}
+      </ul>
+    </>
   )}
 
   {item.skilltree && (
@@ -161,25 +169,27 @@ const synthTypeLabel = (type: string, lang: string) => {
   )}
 
   {evLinks.length > 0 && (
-    <b>{ev_link_translation[lang]}</b>
-    <ul>
-      {evLinks.map(({ base, ingredient, result }) => (
-        <li>
-          {base && <a href={`/${game}/items/${base.id}/${lang}`}>{base.name[lang]}</a>}
-          {' + '}
-          {ingredient && (
-            <a href={`/${game}/items/${ingredient.id}/${lang}`}>
-              {ingredient.name[lang]}
-            </a>
-          )}
-          {' = '}
-          {result && <a href={`/${game}/items/${result.id}/${lang}`}>{result.name[lang]}</a>}
-        </li>
-      ))}
-    </ul>
+    <>
+      <b>{ev_link_translation[lang]}</b>
+      <ul>
+        {evLinks.map(({ base, ingredient, result }) => (
+          <li>
+            {base && <a href={`/${game}/items/${base.id}/${lang}`}>{base.name[lang]}</a>}
+            {' + '}
+            {ingredient && (
+              <a href={`/${game}/items/${ingredient.id}/${lang}`}>
+                {ingredient.name[lang]}
+              </a>
+            )}
+            {' = '}
+            {result && <a href={`/${game}/items/${result.id}/${lang}`}>{result.name[lang]}</a>}
+          </li>
+        ))}
+      </ul>
+    </>
   )}
 
-  {item.recipeChain?.length > 0 && (
+  {item.recipeChain && item.recipeChain.length > 0 && (
     <>
       <b>{recipe_morph_translation[lang] ?? 'Recipe Morph'}</b>
       <ol class="two-column">
@@ -213,22 +223,22 @@ const synthTypeLabel = (type: string, lang: string) => {
   {item.stats && (
     <table class="tbl">
       <tbody>
-        {[
-          { key: 'hp', label:  lang === 'fr' ? stat_translation.hp[lang] : 'HP' },
+        {([
+          { key: 'hp', label: lang === 'fr' ? stat_translation.hp[lang] : 'HP' },
           { key: 'atk', label: lang === 'fr' ? stat_translation.atk[lang] : 'ATK' },
           { key: 'def', label: lang === 'fr' ? stat_translation.dfn[lang] : 'DEF' },
           { key: 'spd', label: lang === 'fr' ? stat_translation.spd[lang] : 'SPD' },
-        ].map((stat) => (
+        ] as const).map((stat) => (
           <tr>
             <th scope="row">{stat.label}</th>
-            <td>{item.stats[stat.key]}</td>
+            <td>{item.stats![stat.key]}</td>
           </tr>
         ))}
       </tbody>
     </table>
   )}
 
-  {item.pc?.length > 0 && (
+  {item.pc && item.pc.length > 0 && (
     <table class="tbl">
       <thead>
         <tr><th>{character_translation[lang] ?? 'Characters'}</th></tr>
@@ -241,7 +251,7 @@ const synthTypeLabel = (type: string, lang: string) => {
                 src={`/games/ryza2/chars/${character}.webp`}
                 alt={character}
                 loading="lazy"
-                style="max-width:150px; aspect-ratio:1; width: 4em;"
+                class="item-char-img"
               />
             ))}
           </td>
@@ -250,7 +260,7 @@ const synthTypeLabel = (type: string, lang: string) => {
     </table>
   )}
 
-  {item.effectLines?.length > 0 && (
+  {item.effectLines && item.effectLines.length > 0 && (
     <table class="tbl">
       <thead>
         <tr>
@@ -260,7 +270,7 @@ const synthTypeLabel = (type: string, lang: string) => {
       <tbody>
         {item.effectLines.map((line) => (
           <tr>
-            <td scope="row"><b>{line.id}</b></td>
+            <td><b>{line.id}</b></td>
             <td>
               <ul>
                 {line.effects.map((effect) => (
@@ -311,7 +321,7 @@ const synthTypeLabel = (type: string, lang: string) => {
                 {element_map[node.element] && (
                   <div class="synthesis-material-element">
                     <svg
-                      class="synthesis-element-icon"
+                      class="element-badge synthesis-element-icon"
                       style={`background-color: ${element_map[node.element]};`}
                       aria-label={node.element}
                       role="img"
@@ -339,7 +349,7 @@ const synthTypeLabel = (type: string, lang: string) => {
                 )}
                 {element_map[node.element] && (
                   <svg
-                    class="synthesis-element-icon"
+                    class="element-badge synthesis-element-icon"
                     style={`background-color: ${element_map[node.element]};`}
                     aria-label={node.element}
                     role="img"
@@ -374,8 +384,14 @@ const synthTypeLabel = (type: string, lang: string) => {
     height: 0.7em;
     margin-left: 0.4em;
     border-radius: 50%;
-    background-color: var(--primary-color);
+    background-color: var(--secondary-color);
     vertical-align: middle;
+  }
+
+  .item-char-img {
+    max-width: 150px;
+    aspect-ratio: 1;
+    width: 4em;
   }
 
   .synthesis-material {
@@ -394,14 +410,9 @@ const synthTypeLabel = (type: string, lang: string) => {
   }
 
   .synthesis-element-icon {
+    --element-badge-size: 1.2em;
+    --element-badge-padding: 0.15em;
     display: inline-block;
-    width: 1.2em;
-    height: 1.2em;
-    padding: 0.15em;
-    border: none;
-    border-radius: 50%;
-    fill: white;
-    flex: 0 0 auto;
   }
 
 </style>

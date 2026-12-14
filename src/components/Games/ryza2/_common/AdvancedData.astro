@@ -1,14 +1,20 @@
 ---
-import { effect_singular_translation } from "@app/localization/translations/common-strings";
+import type { Effect } from '@app/_content/schemas/ryza2_schema';
+import { effect_singular_translation } from '@app/localization/translations/common-strings';
 
-const { item, lang='en' } = Astro.props;
+interface Props {
+  item: NonNullable<Effect['advanced']>;
+  lang?: string;
+}
 
-const effects = [0, 1]
+const { item, lang = 'en' } = Astro.props;
+
+const effects = ([0, 1] as const)
   .map((index) => ({
     index,
     attTag: item[`attTag_${index}`],
     actTag: item[`actTag_${index}`],
-    values: [1, 2]
+    values: ([1, 2] as const)
       .map((value) => ({
         index: value,
         min: item[`min_${value}_${index}`],

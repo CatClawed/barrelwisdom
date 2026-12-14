@@ -1,9 +1,17 @@
 ---
+import type { EvEffect } from '@app/_content/schemas/ryza2_schema';
 import Effect from '@app/components/Games/_common/Detail/Effect.astro';
-import { advanced_data_translation, details_translation, effect_translation, permalink_translation } from '@app/localization/translations/common-strings';
+import { advanced_data_translation, details_translation, effect_translation } from '@app/localization/translations/common-strings';
 import Popover from '@app/components/Games/_common/Popover.astro';
 import { ev_effect_types } from '../ryza2_constants';
 import AdvancedData from './AdvancedData.astro';
+
+interface Props {
+  item: EvEffect;
+  lang: string;
+  mode: 'list' | 'detail';
+  game: string;
+}
 
 const { item, lang, mode, game } = Astro.props;
 const typeIcon = ev_effect_types.find(({ filterKey }) => filterKey === item.type)?.icon;
@@ -25,7 +33,7 @@ const typeIcon = ev_effect_types.find(({ filterKey }) => filterKey === item.type
     </span>
   )}
 
-  {item.effects?.length > 0 && (
+  {item.effects.length > 0 && (
     <>
       <b>{effect_translation[lang]}:</b>
       <ul>
@@ -33,7 +41,9 @@ const typeIcon = ev_effect_types.find(({ filterKey }) => filterKey === item.type
           <li>
             <Popover title={entry.name[lang]} cls="dotted-link">
               <span slot="trigger">{entry.name[lang]}</span>
-              {entry.desc?.[lang] && <p>{entry.desc[lang]}</p>}
+              {entry.desc && (
+                <p>{entry.desc[lang]}</p>
+              )}
               {entry.advanced && (
                 <>
                   <b>{advanced_data_translation[lang]}:</b>
@@ -52,7 +62,7 @@ const typeIcon = ev_effect_types.find(({ filterKey }) => filterKey === item.type
     </>
   )}
 
-  {item.parents?.length > 0 && (
+  {item.parents && item.parents.length > 0 && (
     <>
       <b>Parent Effects:</b>
       <ul>

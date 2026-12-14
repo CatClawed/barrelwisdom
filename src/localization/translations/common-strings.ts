@@ -330,3 +330,27 @@ export const advanced_data_translation: Record<string, string> = {
     "es": "Datos avanzados",
     "ru": "Расширенные данные",
 }
+
+export const items_in_category_translation: Record<string, string> = {
+  en: 'Items In Category',
+  ja: 'カテゴリ内のアイテム',
+  sc: '类别中的道具',
+  tc: '類別中的道具',
+  de: 'Gegenstände in Kategorie',
+  fr: 'Objets dans la catégorie',
+  ko: '카테고리 내 아이템',
+  ru: 'Предметы в категории',
+  es: 'Objetos en la categoría',
+};
+
+export const items_using_category_translation: Record<string, string> = {
+  en: 'Items Using Category',
+  ja: 'カテゴリを使うアイテム',
+  sc: '使用该类别的道具',
+  tc: '使用該類別的道具',
+  de: 'Gegenstände, die diese Kategorie nutzen',
+  fr: 'Objets utilisant la catégorie',
+  ko: '카테고리를 사용하는 아이템',
+  ru: 'Предметы, использующие категорию',
+  es: 'Objetos que usan la categoría',
+};

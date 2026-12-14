@@ -1,4 +1,5 @@
 ---
+import type { Category, Item } from '@app/_content/schemas/ryza2_schema';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import ItemList from '@components/Games/_common/List/ItemList.astro';
 import ItemAttributeList from './ItemAttributeList.astro';
@@ -11,14 +12,22 @@ import Badge from '@components/Games/_common/Badge.astro';
 import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
 import { element_map } from '@app/components/Games/ryza2/ryza2_constants';
 
+interface Props {
+  items: Item[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
+
 const { items, lang, title, game, section } = Astro.props;
-items.sort((a, b) => Number(a.id) - Number(b.id));
+const sortedItems = [...items].sort((a, b) => Number(a.id) - Number(b.id));
 const [categoriesEntry] = await getCollection(`${game}_categories` as CollectionKey);
-const categories = categoriesEntry?.data ?? [];
+const categories = (categoriesEntry?.data ?? []) as Category[];
 
 const categoryOptions = categories.map((cat) => ({
   id: cat.id,
-  label: cat.name[lang],
+  label: cat.name[lang] ?? '',
   icon: `/spritesheets/${game}.svg?v=1#${cat.icon}`,
 }));
 ---
@@ -46,7 +55,7 @@ const categoryOptions = categories.map((cat) => ({
     />
   </div>
   {
-    items.map((i, index) => (
+    sortedItems.map((i, index) => (
       <ItemList
         item={i}
         img={`/games/${game}/items/${i.id}.webp`}

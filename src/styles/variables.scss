@@ -52,6 +52,7 @@ $breakpoint: 50em;
   /* Icons & Code */
   --icon-fill: #ece6e1;
   --icon-muted-fill: #4f4844;
+  --stat-star-empty-fill: var(--icon-muted-fill);
   --element-border: rgba(255, 255, 255, 0.27);
   --code-color: #9ddada;
 }
@@ -105,6 +106,7 @@ $breakpoint: 50em;
   /* Icons & Code */
   --icon-fill: black;
   --icon-muted-fill: lightgray;
+  --stat-star-empty-fill: black;
   --element-border: #00000044;
   --code-color: darkslategray;
 

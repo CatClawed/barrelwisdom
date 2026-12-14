@@ -1,11 +1,19 @@
 ---
+import type { Monster } from '@app/_content/schemas/ryza2_schema';
 import {
-item_translation,
+  item_translation,
   location_translation,
   stat_translation,
 } from '@app/localization/translations/common-strings';
 import Badge from '@components/Games/_common/Badge.astro';
 import { element_map } from '@components/Games/ryza2/ryza2_constants';
+
+interface Props {
+  item: Monster;
+  lang: string;
+  game: string;
+  section: string;
+}
 
 const { item, lang, game, section } = Astro.props;
 
@@ -46,7 +54,7 @@ const resistanceValues: Record<string, string> = {
     <img
       src={`/games/${game}/${section}/${item.id}.webp`}
       alt={item.name[lang]}
-      style="aspect-ratio: 1; width: 256px;"
+      class="monster-image"
     />
     {item.desc && <p>{item.desc[lang]}</p>}
   </div>
@@ -87,10 +95,10 @@ const resistanceValues: Record<string, string> = {
             { label: stat_translation.spd[lang], value: item.spd },
           ].map((stat) => (
             <tr>
-              <td style="padding: 0;">
+              <td>
                 <b>{stat.label}</b>
               </td>
-              <td style="padding: 0; padding-left: 0.5em;">
+              <td>
                 {stars(stat.value).filled.map(() => (
                   <svg class="standard-stat-star" aria-hidden="true">
                     <use href="/spritesheets/main.svg?v=1#fa-star" />
@@ -98,8 +106,7 @@ const resistanceValues: Record<string, string> = {
                 ))}
                 {stars(stat.value).empty.map(() => (
                   <svg
-                    class="standard-stat-star"
-                    style="fill: black;"
+                    class="standard-stat-star is-empty"
                     aria-hidden="true"
                   >
                     <use href="/spritesheets/main.svg?v=1#fa-star" />
@@ -119,8 +126,8 @@ const resistanceValues: Record<string, string> = {
         {attacks.map((attack) => (
           <td>
             <svg
-              class="resist-element-icon"
-              style={`background-color: ${attack.color}; fill: white;`}
+              class="element-badge resist-element-icon"
+              style={`background-color: ${attack.color};`}
               aria-label={attack.label}
               role="img"
             >
@@ -130,15 +137,28 @@ const resistanceValues: Record<string, string> = {
         ))}
       </tr>
       <tr>
-        {attacks.map((attack) => (
-          <td>{resistanceValues[item.att?.[attack.key] ?? '']}</td>
-        ))}
+        {attacks.map((attack) => {
+          const resistance = item.att?.[attack.key];
+          return <td>{resistance ? resistanceValues[resistance] : ''}</td>;
+        })}
       </tr>
     </tbody>
   </table>
 </div>
 
 <style>
+  .monster-image {
+    width: 256px;
+  }
+
+  .table-item-data td {
+    padding: 0;
+  }
+
+  .table-item-data td + td {
+    padding-left: 0.5em;
+  }
+
   .monster-resist-table {
     width: 100%;
     table-layout: fixed;
@@ -149,9 +169,6 @@ const resistanceValues: Record<string, string> = {
   }
 
   .resist-element-icon {
-    width: 2em;
-    height: 2em;
-    padding: 0.2em;
-    border-radius: 50%;
+    --element-badge-size: 2em;
   }
 </style>

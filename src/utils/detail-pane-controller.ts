@@ -92,13 +92,11 @@ export async function initPaneController({
     if (request !== detailRequest) return;
 
     const cardEl = doc.querySelector('.card');
-    const mapWrapper =
-      game === 'ryza2' ? null : doc.querySelector('.a26-map-wrapper');
     cardEl?.classList.remove('card');
 
     pane.insertAdjacentHTML(
       'beforeend',
-      `<div class="content-area">${cardEl?.outerHTML ?? ''}${mapWrapper?.outerHTML ?? ''}</div>`,
+      `<div class="content-area">${cardEl?.outerHTML ?? ''}</div>`,
     );
     initMap?.(
       pane.querySelector(

@@ -1,15 +1,24 @@
 ---
+import type { Effect, EvEffect } from '@app/_content/schemas/ryza2_schema';
 import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import { ev_effect_types, forge_effect_types } from '../ryza2_constants';
 import Detail from './EffectDetail.astro';
 import EvDetail from './EvEffectDetail.astro';
 
+interface Props {
+  items: (Effect | EvEffect)[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
+
 const { items, lang, title, game, section } = Astro.props;
 const isForge = section === 'forge-effects';
 const isEv = section === 'ev-effects';
 
-items.sort((a, b) => Number(a.id) - Number(b.id));
+const sortedItems = [...items].sort((a, b) => Number(a.id) - Number(b.id));
 ---
 
 <h1>{title}</h1>
@@ -41,10 +50,14 @@ items.sort((a, b) => Number(a.id) - Number(b.id));
   data-game={game}
   data-section={section}
 >
-  {items.map((item) => {
-    const searchText = `${item.name?.[lang] ?? ''} ${item.desc?.[lang] ?? ''}`;
-    const type = isForge ? item.forgeType : isEv ? item.type : '';
-    const DetailComponent = isEv ? EvDetail : Detail;
+  {sortedItems.map((item) => {
+    const desc = 'desc' in item ? item.desc?.[lang] ?? '' : '';
+    const searchText = `${item.name?.[lang] ?? ''} ${desc}`.trim();
+    const type = isForge && 'forgeType' in item
+      ? item.forgeType
+      : isEv && 'type' in item
+        ? item.type
+        : '';
 
     return (
       <li
@@ -53,13 +66,22 @@ items.sort((a, b) => Number(a.id) - Number(b.id));
         data-search={searchText}
         data-effect-type={type}
       >
-        <DetailComponent
-          item={item}
-          lang={lang}
-          mode="list"
-          game={game}
-          section={section}
-        />
+        {isEv ? (
+          <EvDetail
+            item={item as EvEffect}
+            lang={lang}
+            mode="list"
+            game={game}
+          />
+        ) : (
+          <Detail
+            item={item as Effect}
+            lang={lang}
+            mode="list"
+            game={game}
+            section={section}
+          />
+        )}
       </li>
     );
   })}

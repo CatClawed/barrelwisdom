@@ -1,20 +1,10 @@
 ---
 interface Props {
-  data: { x: number; z: number; label: number }[];
+  data: { x: number; z: number; label?: number }[];
   tracker?: boolean;
-  mapId?: string;
 }
 
-const { data, tracker = false, mapId = 'leafletmap' } = Astro.props;
-
-const width = 136; // 8704 / 128 * 2
-const height = 56; // -3584/8704 * 136
-const bounds = [
-  [-height, 0],
-  [0, width],
-];
-
-const initialCount = 0;
+const { data, tracker = false } = Astro.props;
 const showChestIcon = tracker && !!data[0]?.label;
 ---
 
@@ -31,18 +21,14 @@ const showChestIcon = tracker && !!data[0]?.label;
             <use href="/spritesheets/yumia.svg?v=1#memory-vial" />
           </svg>
         )}
-        <span id={`${mapId}-count`}>{initialCount}</span> / {data.length}
+        <span data-found>0</span> / {data.length}
       </div>
     )
   }
 
   <div
-    id={mapId}
     class="a26-map"
-    data-tracker={tracker}
-    data-bounds={JSON.stringify(bounds)}
-    data-width={width}
-    data-height={height}
+    data-tracker={tracker ? 'true' : 'false'}
     data-points={JSON.stringify(data)}
   >
   </div>
@@ -56,8 +42,6 @@ const showChestIcon = tracker && !!data[0]?.label;
     width: 100%;
     margin-top: 1em;
     border-radius: 10px;
-  }
-  #leafletmap {
     background: #aaa;
   }
   .tracker-count {
@@ -83,17 +67,18 @@ const showChestIcon = tracker && !!data[0]?.label;
   .yellow-icon {
     fill: yellow;
   }
-  .white-div {
-    background-color: white;
-  }
-  .yellow-div {
-    background-color: yellow;
-  }
   .circle {
     border: 2px solid black;
     height: 1em;
     width: 1em;
     border-radius: 50%;
+    background-color: white;
+  }
+  .a26-marker.is-found .map-icon {
+    fill: yellow;
+  }
+  .a26-marker.is-found .circle {
+    background-color: yellow;
   }
 </style>
 

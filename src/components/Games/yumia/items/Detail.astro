@@ -300,10 +300,10 @@ const activeElements = level0
       </table>
     </>
   )}
+  {item.location && (
+    <Map data={item.location} />
+  )}
 </div>
-{item.location && (
-  <Map data={item.location} />
-)}
 <style lang="scss">
   // jank
   .display-map-icon {

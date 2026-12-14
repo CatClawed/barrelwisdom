@@ -1,5 +1,16 @@
 ---
+import type { Item } from '@app/_content/schemas/ryza2_schema';
 import { element_map } from '@app/components/Games/ryza2/ryza2_constants';
+
+interface Props {
+  fire?: Item['fire'];
+  ice?: Item['ice'];
+  bolt?: Item['bolt'];
+  air?: Item['air'];
+  game: string;
+  elemValue?: Item['elemValue'];
+}
+
 const {
   fire,
   ice,
@@ -15,8 +26,8 @@ const activeElements = { fire, ice, bolt, air };
     {elemValue !== undefined && <span class="evalue">{elemValue}</span>}
     {Object.entries(activeElements).map(([element, active]) => active && (
       <svg
-        class="elements"
-        style={`background-color:${element_map[element]}; fill:white;`}
+        class="element-badge"
+        style={`background-color:${element_map[element]};`}
         aria-label={element}
         role="img"
       >
@@ -26,6 +37,9 @@ const activeElements = { fire, ice, bolt, air };
   </div>
 </div>
 <style>
+  .attributes {
+    break-inside: avoid;
+  }
   .element-row {
     display: flex;
     align-items: center;
@@ -33,10 +47,10 @@ const activeElements = { fire, ice, bolt, air };
     flex-wrap: wrap;
     gap: 0.15em;
   }
-  .elements {
+  .evalue {
+    padding-left: 0.2em;
+  }
+  .element-badge {
     display: block;
-    flex: 0 0 auto;
-    border: none;
-    padding: 0.2em;
   }
 </style>

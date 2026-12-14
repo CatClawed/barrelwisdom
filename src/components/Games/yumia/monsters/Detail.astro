@@ -145,9 +145,8 @@ const arrows = {
       </tr>
     </tbody>
   </table>
+  {item.location && <Map data={item.location} />}
 </div>
-
-{item.location && <Map data={item.location} />}
 <style lang="scss">
   .element-icons {
     td {

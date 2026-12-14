@@ -1,18 +1,21 @@
 ---
+import type { Trait } from '@app/_content/schemas/ryza2_schema';
 import AdvancedDataDisplay from '@app/components/Games/_common/Detail/AdvancedDataDisplay.astro';
 import LevelPopover from '@app/components/Games/_common/Detail/LevelPopover.astro';
-import Trait from '@app/components/Games/_common/Detail/Trait.astro';
+import TraitCard from '@app/components/Games/_common/Detail/Trait.astro';
 import { traitIconsFor } from '@app/components/Games/_common/trait-filter-config';
 import Badge from '@app/components/Games/_common/Badge.astro';
+import AdvancedData from '../_common/AdvancedData.astro';
+
+interface Props {
+  item: Trait;
+  lang: string;
+  mode: 'list' | 'detail';
+  game: string;
+  section: string;
+}
 
 const { item, lang, mode, game, section } = Astro.props;
-
-interface EmbeddedEffectDetails {
-  index: number;
-  attTag?: string;
-  actTag?: string;
-  values: { label: string; min?: string; max?: string }[];
-}
 
 const advancedRows = [
   {
@@ -29,41 +32,14 @@ const advancedRows = [
   },
 ].filter(({ min, max, level99, subTag }) => min || max || level99 || subTag);
 
-function formatValue(value: unknown): string {
-  if (typeof value === 'string') return value;
-  if (!value || typeof value !== 'object' || !('tag' in value)) return '';
+type TraitValue = NonNullable<Trait['advanced']>['min_0'];
 
-  const effect = value as { tag: string };
-  return effect.tag;
-}
-
-function getEmbeddedEffectDetails(value: unknown): EmbeddedEffectDetails[] {
-  if (!value || typeof value !== 'object' || !('advanced' in value)) return [];
-
-  const advanced = value.advanced;
-  if (!advanced || typeof advanced !== 'object') return [];
-  const fields = advanced as Record<string, unknown>;
-  const read = (key: string) =>
-    typeof fields[key] === 'string' ? fields[key] as string : undefined;
-
-  return [0, 1]
-    .map((index): EmbeddedEffectDetails => ({
-      index,
-      attTag: read(`attTag_${index}`),
-      actTag: read(`actTag_${index}`),
-      values: [1, 2]
-        .map((valueIndex) => ({
-          label: `Value ${valueIndex}`,
-          min: read(`min_${valueIndex}_${index}`),
-          max: read(`max_${valueIndex}_${index}`),
-        }))
-        .filter(({ min, max }) => Boolean(min || max)),
-    }))
-    .filter(({ attTag, actTag, values }) => attTag || actTag || values.length > 0);
+function formatValue(value: TraitValue): string {
+  return typeof value === 'string' ? value : value?.tag ?? '';
 }
 ---
 
-<Trait
+<TraitCard
   trait={item}
   mode={mode}
   game={game}
@@ -102,28 +78,11 @@ function getEmbeddedEffectDetails(value: unknown): EmbeddedEffectDetails[] {
             <b>Effect {index + 1}</b>
             {row.subTag && <> <code>{row.subTag}</code></>}
             <ul>
-              {[['Minimum', row.min], ['Maximum', row.max]].map(([label, value]) => value && (
+              {([['Minimum', row.min], ['Maximum', row.max]] as const).map(([label, value]) => value && (
                 <li>
                   <b>{label}:</b> {formatValue(value)}
-                  {getEmbeddedEffectDetails(value).length > 0 && (
-                    <ul>
-                      {getEmbeddedEffectDetails(value).map((effect) => (
-                        <li>
-                          <b>Effect {effect.index + 1}:</b>{' '}
-                          {[effect.attTag, effect.actTag].filter(Boolean).join(' / ')}
-                          {effect.values.length > 0 && (
-                            <ul>
-                              {effect.values.map((entry) => (
-                                <li>
-                                  <b>{entry.label}:</b>{' '}
-                                  {[entry.min, entry.max].filter(Boolean).join(' - ')}
-                                </li>
-                              ))}
-                            </ul>
-                          )}
-                        </li>
-                      ))}
-                    </ul>
+                  {typeof value === 'object' && value.advanced && (
+                    <AdvancedData item={value.advanced} lang={lang} />
                   )}
                 </li>
               ))}
@@ -134,4 +93,4 @@ function getEmbeddedEffectDetails(value: unknown): EmbeddedEffectDetails[] {
       </ul>
     </AdvancedDataDisplay>
   )}
-</Trait>
+</TraitCard>

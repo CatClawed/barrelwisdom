@@ -453,6 +453,21 @@
         "air": true
       },
       {
+        "id": 414,
+        "name": {
+          "en": "Holy Drop",
+          "fr": "Drop sacré",
+          "ja": "聖なる雫",
+          "ko": "성스러운 물방울",
+          "sc": "神圣水滴",
+          "tc": "神聖水滴"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 444,
         "name": {
           "en": "Crystal Element",
@@ -467,6 +482,66 @@
         "fire": true,
         "air": true,
         "bolt": true
+      },
+      {
+        "id": 594,
+        "name": {
+          "en": "Mana Liquid",
+          "fr": "Mana liquide",
+          "ja": "マナリキッド",
+          "ko": "마나 리퀴드",
+          "sc": "玛那液体",
+          "tc": "瑪那液體"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 597,
+        "name": {
+          "en": "Plant Food",
+          "fr": "Engrais",
+          "ja": "植物栄養剤",
+          "ko": "식물 영양제",
+          "sc": "植物营养剂",
+          "tc": "植物營養劑"
+        },
+        "elemValue": 1,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 651,
+        "name": {
+          "en": "Sarding",
+          "fr": "Sarding",
+          "ja": "サルディング",
+          "ko": "정어리푸딩",
+          "sc": "沙丁鱼布丁",
+          "tc": "沙丁魚布丁"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 864,
+        "name": {
+          "en": "Fenikis Chemical",
+          "fr": "Sirop phénix",
+          "ja": "フェニキス薬液",
+          "ko": "피닉스 물약",
+          "sc": "菲尼吉斯药水",
+          "tc": "菲尼吉斯藥水"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "isDLC": true,
+        "add": true
       },
       {
         "id": 873,
@@ -1004,6 +1079,20 @@
         "air": true
       },
       {
+        "id": 382,
+        "name": {
+          "en": "Blue Neutralizer",
+          "fr": "Neutraliseur bleu",
+          "ja": "中和剤・青",
+          "ko": "중화제 청",
+          "sc": "中和剂·蓝",
+          "tc": "中和劑‧藍"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "add": true
+      },
+      {
         "id": 396,
         "name": {
           "en": "Cloth",
@@ -1028,6 +1117,37 @@
         },
         "elemValue": 2,
         "fire": true
+      },
+      {
+        "id": 441,
+        "name": {
+          "en": "Glass Flower",
+          "fr": "Fleur de verre",
+          "ja": "ガラスの花",
+          "ko": "유리꽃",
+          "sc": "玻璃花",
+          "tc": "玻璃花"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 444,
+        "name": {
+          "en": "Crystal Element",
+          "fr": "Élément de cristal",
+          "ja": "クリスタルエレメント",
+          "ko": "크리스털 엘리먼트",
+          "sc": "核水晶元素",
+          "tc": "核水晶元素"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "add": true
       },
       {
         "id": 583,
@@ -1056,6 +1176,24 @@
         "ice": true,
         "air": true,
         "isDLC": true
+      },
+      {
+        "id": 869,
+        "name": {
+          "en": "Rainbow Neutralizer",
+          "fr": "Neutralisant arc-en-ciel",
+          "ja": "中和剤・虹",
+          "ko": "중화제 홍",
+          "sc": "中和剂·七彩",
+          "tc": "中和劑‧七彩"
+        },
+        "elemValue": 3,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "isDLC": true,
+        "add": true
       },
       {
         "id": 883,
@@ -1615,6 +1753,20 @@
         "bolt": true
       },
       {
+        "id": 382,
+        "name": {
+          "en": "Blue Neutralizer",
+          "fr": "Neutraliseur bleu",
+          "ja": "中和剤・青",
+          "ko": "중화제 청",
+          "sc": "中和剂·蓝",
+          "tc": "中和劑‧藍"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "add": true
+      },
+      {
         "id": 389,
         "name": {
           "en": "Delphi Rose Incense",
@@ -1627,6 +1779,20 @@
         "elemValue": 3,
         "fire": true,
         "air": true
+      },
+      {
+        "id": 441,
+        "name": {
+          "en": "Glass Flower",
+          "fr": "Fleur de verre",
+          "ja": "ガラスの花",
+          "ko": "유리꽃",
+          "sc": "玻璃花",
+          "tc": "玻璃花"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "add": true
       },
       {
         "id": 616,
@@ -2185,6 +2351,78 @@
         "fire": true
       },
       {
+        "id": 384,
+        "name": {
+          "en": "Green Neutralizer",
+          "fr": "Neutraliseur vert",
+          "ja": "中和剤・緑",
+          "ko": "중화제 녹",
+          "sc": "中和剂·绿",
+          "tc": "中和劑‧綠"
+        },
+        "elemValue": 2,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 389,
+        "name": {
+          "en": "Delphi Rose Incense",
+          "fr": "Encens de rose de Delphi",
+          "ja": "デルフィローズ香",
+          "ko": "델포이 로즈향",
+          "sc": "德尔福玫瑰香",
+          "tc": "德爾福玫瑰香"
+        },
+        "elemValue": 3,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 401,
+        "name": {
+          "en": "Pearl Crystal",
+          "fr": "Cristal perlé",
+          "ja": "パールクリスタル",
+          "ko": "펄 크리스털",
+          "sc": "珍珠核水晶",
+          "tc": "珍珠核水晶"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 407,
+        "name": {
+          "en": "Honey",
+          "fr": "Miel",
+          "ja": "ハチミツ",
+          "ko": "꿀",
+          "sc": "蜂蜜",
+          "tc": "蜂蜜"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 411,
+        "name": {
+          "en": "Super Pure Water",
+          "fr": "Eau super pure",
+          "ja": "超純水",
+          "ko": "초순수",
+          "sc": "超纯水",
+          "tc": "超純水"
+        },
+        "elemValue": 4,
+        "ice": true,
+        "add": true
+      },
+      {
         "id": 413,
         "name": {
           "en": "Healing Chips",
@@ -2227,6 +2465,36 @@
         "air": true
       },
       {
+        "id": 424,
+        "name": {
+          "en": "Cool Gunpowder",
+          "fr": "Poudre à canon fraîche",
+          "ja": "コール火薬",
+          "ko": "콜 화약",
+          "sc": "低温火药",
+          "tc": "低溫火藥"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 429,
+        "name": {
+          "en": "Flour",
+          "fr": "Farine",
+          "ja": "小麦粉",
+          "ko": "밀가루",
+          "sc": "面粉",
+          "tc": "麵粉"
+        },
+        "elemValue": 1,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 430,
         "name": {
           "en": "Gelatin Powder",
@@ -2239,6 +2507,79 @@
         "elemValue": 2,
         "ice": true,
         "fire": true
+      },
+      {
+        "id": 435,
+        "name": {
+          "en": "Dry Powder",
+          "fr": "Poudre sèche",
+          "ja": "乾草剤",
+          "ko": "건초제",
+          "sc": "干草剂",
+          "tc": "乾草劑"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 594,
+        "name": {
+          "en": "Mana Liquid",
+          "fr": "Mana liquide",
+          "ja": "マナリキッド",
+          "ko": "마나 리퀴드",
+          "sc": "玛那液体",
+          "tc": "瑪那液體"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 596,
+        "name": {
+          "en": "Ryza's (Fake) Medicine",
+          "fr": "Remède (faux) de Ryza",
+          "ja": "ライザの偽薬",
+          "ko": "라이자의 위약",
+          "sc": "莱莎的假药",
+          "tc": "萊莎的假藥"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 597,
+        "name": {
+          "en": "Plant Food",
+          "fr": "Engrais",
+          "ja": "植物栄養剤",
+          "ko": "식물 영양제",
+          "sc": "植物营养剂",
+          "tc": "植物營養劑"
+        },
+        "elemValue": 1,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 598,
+        "name": {
+          "en": "Sunlight Soil",
+          "fr": "Sol ensoleillé",
+          "ja": "サンライトソイル",
+          "ko": "선라이트 소일",
+          "sc": "阳光土壤",
+          "tc": "陽光土壤"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "air": true,
+        "add": true
       },
       {
         "id": 607,
@@ -2267,6 +2608,39 @@
         "elemValue": 2,
         "air": true,
         "bolt": true
+      },
+      {
+        "id": 864,
+        "name": {
+          "en": "Fenikis Chemical",
+          "fr": "Sirop phénix",
+          "ja": "フェニキス薬液",
+          "ko": "피닉스 물약",
+          "sc": "菲尼吉斯药水",
+          "tc": "菲尼吉斯藥水"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "isDLC": true,
+        "add": true
+      },
+      {
+        "id": 869,
+        "name": {
+          "en": "Rainbow Neutralizer",
+          "fr": "Neutralisant arc-en-ciel",
+          "ja": "中和剤・虹",
+          "ko": "중화제 홍",
+          "sc": "中和剂·七彩",
+          "tc": "中和劑‧七彩"
+        },
+        "elemValue": 3,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "isDLC": true,
+        "add": true
       },
       {
         "id": 872,
@@ -2312,6 +2686,22 @@
         "ice": true,
         "bolt": true,
         "isDLC": true
+      },
+      {
+        "id": 880,
+        "name": {
+          "en": "Silk Honey",
+          "fr": "Miel soyeux",
+          "ja": "シルクハニー",
+          "ko": "실크 허니",
+          "sc": "丝绸蜂蜜",
+          "tc": "絲綢蜂蜜"
+        },
+        "elemValue": 3,
+        "air": true,
+        "bolt": true,
+        "isDLC": true,
+        "add": true
       },
       {
         "id": 883,
@@ -2917,6 +3307,63 @@
         "bolt": true
       },
       {
+        "id": 401,
+        "name": {
+          "en": "Pearl Crystal",
+          "fr": "Cristal perlé",
+          "ja": "パールクリスタル",
+          "ko": "펄 크리스털",
+          "sc": "珍珠核水晶",
+          "tc": "珍珠核水晶"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 403,
+        "name": {
+          "en": "Spirinite",
+          "fr": "Spirinite",
+          "ja": "スピリナイト",
+          "ko": "스피리나이트",
+          "sc": "精神夜石",
+          "tc": "精神夜石"
+        },
+        "elemValue": 3,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 408,
+        "name": {
+          "en": "Eltz Sugar",
+          "fr": "Sucre Eltz",
+          "ja": "エルツ糖",
+          "ko": "엘츠 설탕",
+          "sc": "爱尔茨糖",
+          "tc": "愛爾茨糖"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 413,
+        "name": {
+          "en": "Healing Chips",
+          "fr": "Copeaux guérisseurs",
+          "ja": "ヒーリングチップ",
+          "ko": "힐링 칩",
+          "sc": "治愈之香",
+          "tc": "治癒之香"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 416,
         "name": {
           "en": "Poison Cube",
@@ -2959,6 +3406,35 @@
         "bolt": true
       },
       {
+        "id": 422,
+        "name": {
+          "en": "Gunpowder Base",
+          "fr": "Base de poudre à canon",
+          "ja": "火薬のもと",
+          "ko": "화약 재료",
+          "sc": "火药之源",
+          "tc": "火藥之源"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 430,
+        "name": {
+          "en": "Gelatin Powder",
+          "fr": "Poudre de gélatine",
+          "ja": "ゼラチンパウダー",
+          "ko": "젤라틴 파우더",
+          "sc": "明胶粉",
+          "tc": "明膠粉"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "fire": true,
+        "add": true
+      },
+      {
         "id": 435,
         "name": {
           "en": "Dry Powder",
@@ -2970,6 +3446,21 @@
         },
         "elemValue": 2,
         "fire": true
+      },
+      {
+        "id": 598,
+        "name": {
+          "en": "Sunlight Soil",
+          "fr": "Sol ensoleillé",
+          "ja": "サンライトソイル",
+          "ko": "선라이트 소일",
+          "sc": "阳光土壤",
+          "tc": "陽光土壤"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "air": true,
+        "add": true
       },
       {
         "id": 615,
@@ -2985,6 +3476,22 @@
         "ice": true,
         "fire": true,
         "air": true
+      },
+      {
+        "id": 872,
+        "name": {
+          "en": "Max Vinegar",
+          "fr": "Vinaigre extra fort",
+          "ja": "マックスビネガー",
+          "ko": "맥스 비니거",
+          "sc": "终极醋",
+          "tc": "終極醋"
+        },
+        "elemValue": 3,
+        "fire": true,
+        "air": true,
+        "isDLC": true,
+        "add": true
       },
       {
         "id": 875,
@@ -3643,6 +4150,38 @@
         "bolt": true
       },
       {
+        "id": 361,
+        "name": {
+          "en": "Wind Shoes",
+          "fr": "Chaussures du vent",
+          "ja": "風の精の靴",
+          "ko": "바람정령의 신발",
+          "sc": "风精灵之靴",
+          "tc": "風精靈之靴"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 405,
+        "name": {
+          "en": "Arc en Ciel",
+          "fr": "Arc-en-ciel",
+          "ja": "アルクァンシェル",
+          "ko": "아크 앙 시엘",
+          "sc": "七光宝石",
+          "tc": "七光寶石"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 414,
         "name": {
           "en": "Holy Drop",
@@ -3655,6 +4194,38 @@
         "elemValue": 2,
         "ice": true,
         "bolt": true
+      },
+      {
+        "id": 417,
+        "name": {
+          "en": "Taboo Drop",
+          "fr": "Drop tabou",
+          "ja": "禁忌の雫",
+          "ko": "금기의 물방울",
+          "sc": "禁忌之滴",
+          "tc": "禁忌水滴"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 442,
+        "name": {
+          "en": "Spirit Bottle",
+          "fr": "Bouteille d'esprits",
+          "ja": "精霊の小瓶",
+          "ko": "정령의 작은 병",
+          "sc": "精灵的小瓶",
+          "tc": "精靈的小瓶"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "add": true
       },
       {
         "id": 445,
@@ -3683,6 +4254,36 @@
         "elemValue": 2,
         "fire": true,
         "air": true
+      },
+      {
+        "id": 594,
+        "name": {
+          "en": "Mana Liquid",
+          "fr": "Mana liquide",
+          "ja": "マナリキッド",
+          "ko": "마나 리퀴드",
+          "sc": "玛那液体",
+          "tc": "瑪那液體"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 597,
+        "name": {
+          "en": "Plant Food",
+          "fr": "Engrais",
+          "ja": "植物栄養剤",
+          "ko": "식물 영양제",
+          "sc": "植物营养剂",
+          "tc": "植物營養劑"
+        },
+        "elemValue": 1,
+        "air": true,
+        "bolt": true,
+        "add": true
       },
       {
         "id": 861,
@@ -4132,6 +4733,64 @@
         "bolt": true
       },
       {
+        "id": 381,
+        "name": {
+          "en": "Red Neutralizer",
+          "fr": "Neutraliseur rouge",
+          "ja": "中和剤・赤",
+          "ko": "중화제 적",
+          "sc": "中和剂·红",
+          "tc": "中和劑‧紅"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 402,
+        "name": {
+          "en": "Amberlite",
+          "fr": "Amberlite",
+          "ja": "アンバーライト",
+          "ko": "앰버라이트",
+          "sc": "琥珀晶石",
+          "tc": "琥珀晶石"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 408,
+        "name": {
+          "en": "Eltz Sugar",
+          "fr": "Sucre Eltz",
+          "ja": "エルツ糖",
+          "ko": "엘츠 설탕",
+          "sc": "爱尔茨糖",
+          "tc": "愛爾茨糖"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 418,
+        "name": {
+          "en": "Poison Powder",
+          "fr": "Poison en poudre",
+          "ja": "ポイズンパウダー",
+          "ko": "포이즌 파우더",
+          "sc": "毒粉",
+          "tc": "毒粉"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 419,
         "name": {
           "en": "Lightning Sand",
@@ -4159,6 +4818,20 @@
         "bolt": true
       },
       {
+        "id": 422,
+        "name": {
+          "en": "Gunpowder Base",
+          "fr": "Base de poudre à canon",
+          "ja": "火薬のもと",
+          "ko": "화약 재료",
+          "sc": "火药之源",
+          "tc": "火藥之源"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "add": true
+      },
+      {
         "id": 444,
         "name": {
           "en": "Crystal Element",
@@ -4173,6 +4846,54 @@
         "fire": true,
         "air": true,
         "bolt": true
+      },
+      {
+        "id": 446,
+        "name": {
+          "en": "Olden Philosopher's Stone",
+          "fr": "Ancienne pierre philosophale",
+          "ja": "古の賢者の石",
+          "ko": "고대 현자의 돌",
+          "sc": "古代贤者之石",
+          "tc": "古代賢者之石"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 598,
+        "name": {
+          "en": "Sunlight Soil",
+          "fr": "Sol ensoleillé",
+          "ja": "サンライトソイル",
+          "ko": "선라이트 소일",
+          "sc": "阳光土壤",
+          "tc": "陽光土壤"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 869,
+        "name": {
+          "en": "Rainbow Neutralizer",
+          "fr": "Neutralisant arc-en-ciel",
+          "ja": "中和剤・虹",
+          "ko": "중화제 홍",
+          "sc": "中和剂·七彩",
+          "tc": "中和劑‧七彩"
+        },
+        "elemValue": 3,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "isDLC": true,
+        "add": true
       },
       {
         "id": 876,
@@ -4523,6 +5244,49 @@
         "bolt": true
       },
       {
+        "id": 384,
+        "name": {
+          "en": "Green Neutralizer",
+          "fr": "Neutraliseur vert",
+          "ja": "中和剤・緑",
+          "ko": "중화제 녹",
+          "sc": "中和剂·绿",
+          "tc": "中和劑‧綠"
+        },
+        "elemValue": 2,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 402,
+        "name": {
+          "en": "Amberlite",
+          "fr": "Amberlite",
+          "ja": "アンバーライト",
+          "ko": "앰버라이트",
+          "sc": "琥珀晶石",
+          "tc": "琥珀晶石"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 419,
+        "name": {
+          "en": "Lightning Sand",
+          "fr": "Sable éclair",
+          "ja": "帯電砂",
+          "ko": "대전 모래",
+          "sc": "带电砂",
+          "tc": "帶電砂"
+        },
+        "elemValue": 3,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 421,
         "name": {
           "en": "Marblestone",
@@ -4548,6 +5312,21 @@
         "elemValue": 2,
         "fire": true,
         "air": true
+      },
+      {
+        "id": 598,
+        "name": {
+          "en": "Sunlight Soil",
+          "fr": "Sol ensoleillé",
+          "ja": "サンライトソイル",
+          "ko": "선라이트 소일",
+          "sc": "阳光土壤",
+          "tc": "陽光土壤"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "air": true,
+        "add": true
       },
       {
         "id": 877,
@@ -4945,6 +5724,106 @@
         "elemValue": 3,
         "fire": true,
         "bolt": true
+      },
+      {
+        "id": 356,
+        "name": {
+          "en": "Grass Sickle​",
+          "fr": "Faucille​",
+          "ja": "草刈り鎌",
+          "ko": "풀베기 낫",
+          "sc": "割草镰",
+          "tc": "割草鐮刀"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 358,
+        "name": {
+          "en": "Bomb Rod",
+          "fr": "Sceptre explosif",
+          "ja": "フラムロッド",
+          "ko": "프람 로드",
+          "sc": "炎烧杖",
+          "tc": "炎燒杖"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 366,
+        "name": {
+          "en": "Silent Sickle",
+          "fr": "Faucille silencieuse",
+          "ja": "サイレントシックル",
+          "ko": "사일런트 시클",
+          "sc": "寂静镰刀",
+          "tc": "寂靜鐮刀"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 383,
+        "name": {
+          "en": "Yellow Neutralizer",
+          "fr": "Neutraliseur jaune",
+          "ja": "中和剤・黄",
+          "ko": "중화제 황",
+          "sc": "中和剂·黄",
+          "tc": "中和劑‧黃"
+        },
+        "elemValue": 2,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 404,
+        "name": {
+          "en": "Saint's Diamond",
+          "fr": "Diamant de saint",
+          "ja": "セイントダイヤ",
+          "ko": "세인트 다이아",
+          "sc": "神圣钻石",
+          "tc": "神聖鑽石"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 421,
+        "name": {
+          "en": "Marblestone",
+          "fr": "Pierre de marbre",
+          "ja": "マーブルストーン",
+          "ko": "마블 스톤",
+          "sc": "大理石",
+          "tc": "大理石"
+        },
+        "elemValue": 2,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 600,
+        "name": {
+          "en": "Crafter's Drill",
+          "fr": "Foret d'artisan",
+          "ja": "クラフタードリル",
+          "ko": "크래프터 드릴",
+          "sc": "工匠钻头",
+          "tc": "工匠鑽頭"
+        },
+        "elemValue": 2,
+        "bolt": true,
+        "add": true
       },
       {
         "id": 614,
@@ -5679,6 +6558,125 @@
         "bolt": true
       },
       {
+        "id": 356,
+        "name": {
+          "en": "Grass Sickle​",
+          "fr": "Faucille​",
+          "ja": "草刈り鎌",
+          "ko": "풀베기 낫",
+          "sc": "割草镰",
+          "tc": "割草鐮刀"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 358,
+        "name": {
+          "en": "Bomb Rod",
+          "fr": "Sceptre explosif",
+          "ja": "フラムロッド",
+          "ko": "프람 로드",
+          "sc": "炎烧杖",
+          "tc": "炎燒杖"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 366,
+        "name": {
+          "en": "Silent Sickle",
+          "fr": "Faucille silencieuse",
+          "ja": "サイレントシックル",
+          "ko": "사일런트 시클",
+          "sc": "寂静镰刀",
+          "tc": "寂靜鐮刀"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 367,
+        "name": {
+          "en": "Golden Axe",
+          "fr": "Hache dorée",
+          "ja": "ゴールデンアックス",
+          "ko": "골든 액스",
+          "sc": "黄金之斧",
+          "tc": "黃金之斧"
+        },
+        "elemValue": 2,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 383,
+        "name": {
+          "en": "Yellow Neutralizer",
+          "fr": "Neutraliseur jaune",
+          "ja": "中和剤・黄",
+          "ko": "중화제 황",
+          "sc": "中和剂·黄",
+          "tc": "中和劑‧黃"
+        },
+        "elemValue": 2,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 420,
+        "name": {
+          "en": "Polishing Sand",
+          "fr": "Sable de polissage",
+          "ja": "磨き砂",
+          "ko": "연마 모래",
+          "sc": "研磨砂",
+          "tc": "研磨砂"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 443,
+        "name": {
+          "en": "Cross Cartridge",
+          "fr": "Cartouche croisée",
+          "ja": "クロスカートリッジ",
+          "ko": "크로스 카트리지",
+          "sc": "交叉能源管",
+          "tc": "交叉能源管"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 444,
+        "name": {
+          "en": "Crystal Element",
+          "fr": "Élément de cristal",
+          "ja": "クリスタルエレメント",
+          "ko": "크리스털 엘리먼트",
+          "sc": "核水晶元素",
+          "tc": "核水晶元素"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 614,
         "name": {
           "en": "Gate Fragment",
@@ -6127,6 +7125,79 @@
         "bolt": true
       },
       {
+        "id": 364,
+        "name": {
+          "en": "Mana Lantern",
+          "fr": "Lanterne de mana",
+          "ja": "マナランタン",
+          "ko": "마나 랜턴",
+          "sc": "玛那灯笼",
+          "tc": "瑪那燈"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 381,
+        "name": {
+          "en": "Red Neutralizer",
+          "fr": "Neutraliseur rouge",
+          "ja": "中和剤・赤",
+          "ko": "중화제 적",
+          "sc": "中和剂·红",
+          "tc": "中和劑‧紅"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 389,
+        "name": {
+          "en": "Delphi Rose Incense",
+          "fr": "Encens de rose de Delphi",
+          "ja": "デルフィローズ香",
+          "ko": "델포이 로즈향",
+          "sc": "德尔福玫瑰香",
+          "tc": "德爾福玫瑰香"
+        },
+        "elemValue": 3,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 403,
+        "name": {
+          "en": "Spirinite",
+          "fr": "Spirinite",
+          "ja": "スピリナイト",
+          "ko": "스피리나이트",
+          "sc": "精神夜石",
+          "tc": "精神夜石"
+        },
+        "elemValue": 3,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 416,
+        "name": {
+          "en": "Poison Cube",
+          "fr": "Cube de poison",
+          "ja": "ポイズンキューブ",
+          "ko": "포이즌 큐브",
+          "sc": "剧毒立方体",
+          "tc": "劇毒立方體"
+        },
+        "elemValue": 2,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 422,
         "name": {
           "en": "Gunpowder Base",
@@ -6169,6 +7240,35 @@
         "air": true
       },
       {
+        "id": 429,
+        "name": {
+          "en": "Flour",
+          "fr": "Farine",
+          "ja": "小麦粉",
+          "ko": "밀가루",
+          "sc": "面粉",
+          "tc": "麵粉"
+        },
+        "elemValue": 1,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 433,
+        "name": {
+          "en": "Stahl Fiber",
+          "fr": "Fibres de Stahl",
+          "ja": "シュタルファイバー",
+          "ko": "스탈 파이버",
+          "sc": "钢铁纤维",
+          "tc": "鋼鐵纖維"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 444,
         "name": {
           "en": "Crystal Element",
@@ -6185,6 +7285,20 @@
         "bolt": true
       },
       {
+        "id": 580,
+        "name": {
+          "en": "Glorious Oil",
+          "fr": "Huile glorieuse",
+          "ja": "グロリアスオイル",
+          "ko": "글로리어스 오일",
+          "sc": "闪耀润滑油",
+          "tc": "閃耀潤滑油"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "add": true
+      },
+      {
         "id": 593,
         "name": {
           "en": "Demolition Bomb",
@@ -6197,6 +7311,24 @@
         "elemValue": 1,
         "fire": true,
         "air": true
+      },
+      {
+        "id": 869,
+        "name": {
+          "en": "Rainbow Neutralizer",
+          "fr": "Neutralisant arc-en-ciel",
+          "ja": "中和剤・虹",
+          "ko": "중화제 홍",
+          "sc": "中和剂·七彩",
+          "tc": "中和劑‧七彩"
+        },
+        "elemValue": 3,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "isDLC": true,
+        "add": true
       },
       {
         "id": 878,
@@ -6727,6 +7859,124 @@
         "air": true
       },
       {
+        "id": 359,
+        "name": {
+          "en": "Bug Net",
+          "fr": "Filet à insectes",
+          "ja": "虫取り網",
+          "ko": "곤충채집망",
+          "sc": "捕虫网",
+          "tc": "捕蟲網"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 361,
+        "name": {
+          "en": "Wind Shoes",
+          "fr": "Chaussures du vent",
+          "ja": "風の精の靴",
+          "ko": "바람정령의 신발",
+          "sc": "风精灵之靴",
+          "tc": "風精靈之靴"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 364,
+        "name": {
+          "en": "Mana Lantern",
+          "fr": "Lanterne de mana",
+          "ja": "マナランタン",
+          "ko": "마나 랜턴",
+          "sc": "玛那灯笼",
+          "tc": "瑪那燈"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 365,
+        "name": {
+          "en": "Air Drop",
+          "fr": "Bulle d'air",
+          "ja": "エアドロップ",
+          "ko": "에어드롭",
+          "sc": "空气糖",
+          "tc": "水中氣囊"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 367,
+        "name": {
+          "en": "Golden Axe",
+          "fr": "Hache dorée",
+          "ja": "ゴールデンアックス",
+          "ko": "골든 액스",
+          "sc": "黄金之斧",
+          "tc": "黃金之斧"
+        },
+        "elemValue": 2,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 369,
+        "name": {
+          "en": "Master Bug Net",
+          "fr": "Filet à insectes maître",
+          "ja": "達人の虫取り網",
+          "ko": "달인의 곤충채집망",
+          "sc": "高手捕虫网",
+          "tc": "高手捕蟲網"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 381,
+        "name": {
+          "en": "Red Neutralizer",
+          "fr": "Neutraliseur rouge",
+          "ja": "中和剤・赤",
+          "ko": "중화제 적",
+          "sc": "中和剂·红",
+          "tc": "中和劑‧紅"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 384,
+        "name": {
+          "en": "Green Neutralizer",
+          "fr": "Neutraliseur vert",
+          "ja": "中和剤・緑",
+          "ko": "중화제 녹",
+          "sc": "中和剂·绿",
+          "tc": "中和劑‧綠"
+        },
+        "elemValue": 2,
+        "air": true,
+        "add": true
+      },
+      {
         "id": 386,
         "name": {
           "en": "Zettel",
@@ -6753,6 +8003,111 @@
         "elemValue": 2,
         "fire": true,
         "bolt": true
+      },
+      {
+        "id": 388,
+        "name": {
+          "en": "Alchemy Paint",
+          "fr": "Peinture d'alchimie",
+          "ja": "アルケミーペイント",
+          "ko": "알케미 페인트",
+          "sc": "炼金油漆",
+          "tc": "鍊金油漆"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 402,
+        "name": {
+          "en": "Amberlite",
+          "fr": "Amberlite",
+          "ja": "アンバーライト",
+          "ko": "앰버라이트",
+          "sc": "琥珀晶石",
+          "tc": "琥珀晶石"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 407,
+        "name": {
+          "en": "Honey",
+          "fr": "Miel",
+          "ja": "ハチミツ",
+          "ko": "꿀",
+          "sc": "蜂蜜",
+          "tc": "蜂蜜"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 413,
+        "name": {
+          "en": "Healing Chips",
+          "fr": "Copeaux guérisseurs",
+          "ja": "ヒーリングチップ",
+          "ko": "힐링 칩",
+          "sc": "治愈之香",
+          "tc": "治癒之香"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 415,
+        "name": {
+          "en": "Medicinal Cocktail",
+          "fr": "Cocktail médicinal",
+          "ja": "薬酒",
+          "ko": "약주",
+          "sc": "药酒",
+          "tc": "藥酒"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 416,
+        "name": {
+          "en": "Poison Cube",
+          "fr": "Cube de poison",
+          "ja": "ポイズンキューブ",
+          "ko": "포이즌 큐브",
+          "sc": "剧毒立方体",
+          "tc": "劇毒立方體"
+        },
+        "elemValue": 2,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 418,
+        "name": {
+          "en": "Poison Powder",
+          "fr": "Poison en poudre",
+          "ja": "ポイズンパウダー",
+          "ko": "포이즌 파우더",
+          "sc": "毒粉",
+          "tc": "毒粉"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
       },
       {
         "id": 423,
@@ -6824,6 +8179,81 @@
         "bolt": true
       },
       {
+        "id": 432,
+        "name": {
+          "en": "Heavenly String",
+          "fr": "Fil du paradis",
+          "ja": "ヘブンズストリング",
+          "ko": "헤븐즈 스트링",
+          "sc": "天国之线",
+          "tc": "天國之線"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 433,
+        "name": {
+          "en": "Stahl Fiber",
+          "fr": "Fibres de Stahl",
+          "ja": "シュタルファイバー",
+          "ko": "스탈 파이버",
+          "sc": "钢铁纤维",
+          "tc": "鋼鐵纖維"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 434,
+        "name": {
+          "en": "Holynut Lumber",
+          "fr": "Bois sacrenoix",
+          "ja": "ホーリーナット",
+          "ko": "홀리 너트",
+          "sc": "圣木",
+          "tc": "聖木"
+        },
+        "elemValue": 3,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 437,
+        "name": {
+          "en": "Feather Draft",
+          "fr": "Brise duveteuse",
+          "ja": "フェザードラフト",
+          "ko": "페더 드래프트",
+          "sc": "轻羽水晶",
+          "tc": "輕羽水晶"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 443,
+        "name": {
+          "en": "Cross Cartridge",
+          "fr": "Cartouche croisée",
+          "ja": "クロスカートリッジ",
+          "ko": "크로스 카트리지",
+          "sc": "交叉能源管",
+          "tc": "交叉能源管"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 580,
         "name": {
           "en": "Glorious Oil",
@@ -6835,6 +8265,20 @@
         },
         "elemValue": 2,
         "ice": true
+      },
+      {
+        "id": 583,
+        "name": {
+          "en": "Great Tree Seedling",
+          "fr": "Semis de grand arbre",
+          "ja": "大樹の苗木",
+          "ko": "거목의 묘목",
+          "sc": "大树树苗",
+          "tc": "大樹樹苗"
+        },
+        "elemValue": 2,
+        "air": true,
+        "add": true
       },
       {
         "id": 650,
@@ -6850,6 +8294,24 @@
         "air": true
       },
       {
+        "id": 869,
+        "name": {
+          "en": "Rainbow Neutralizer",
+          "fr": "Neutralisant arc-en-ciel",
+          "ja": "中和剤・虹",
+          "ko": "중화제 홍",
+          "sc": "中和剂·七彩",
+          "tc": "中和劑‧七彩"
+        },
+        "elemValue": 3,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "isDLC": true,
+        "add": true
+      },
+      {
         "id": 879,
         "name": {
           "en": "Riot Coal",
@@ -6862,6 +8324,22 @@
         "elemValue": 3,
         "fire": true,
         "isDLC": true
+      },
+      {
+        "id": 880,
+        "name": {
+          "en": "Silk Honey",
+          "fr": "Miel soyeux",
+          "ja": "シルクハニー",
+          "ko": "실크 허니",
+          "sc": "丝绸蜂蜜",
+          "tc": "絲綢蜂蜜"
+        },
+        "elemValue": 3,
+        "air": true,
+        "bolt": true,
+        "isDLC": true,
+        "add": true
       },
       {
         "id": 887,
@@ -7297,6 +8775,35 @@
         "fire": true
       },
       {
+        "id": 365,
+        "name": {
+          "en": "Air Drop",
+          "fr": "Bulle d'air",
+          "ja": "エアドロップ",
+          "ko": "에어드롭",
+          "sc": "空气糖",
+          "tc": "水中氣囊"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 401,
+        "name": {
+          "en": "Pearl Crystal",
+          "fr": "Cristal perlé",
+          "ja": "パールクリスタル",
+          "ko": "펄 크리스털",
+          "sc": "珍珠核水晶",
+          "tc": "珍珠核水晶"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "add": true
+      },
+      {
         "id": 429,
         "name": {
           "en": "Flour",
@@ -7350,6 +8857,22 @@
         "elemValue": 2,
         "ice": true,
         "air": true
+      },
+      {
+        "id": 876,
+        "name": {
+          "en": "Jelly Sand",
+          "fr": "Sable gelée",
+          "ja": "ゼリーサンド",
+          "ko": "젤리 샌드",
+          "sc": "果冻砂",
+          "tc": "果凍砂"
+        },
+        "elemValue": 3,
+        "ice": true,
+        "bolt": true,
+        "isDLC": true,
+        "add": true
       },
       {
         "id": 880,
@@ -7709,6 +9232,23 @@
         "elemValue": 1,
         "ice": true,
         "air": true
+      },
+      {
+        "id": 442,
+        "name": {
+          "en": "Spirit Bottle",
+          "fr": "Bouteille d'esprits",
+          "ja": "精霊の小瓶",
+          "ko": "정령의 작은 병",
+          "sc": "精灵的小瓶",
+          "tc": "精靈的小瓶"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "add": true
       },
       {
         "id": 891,
@@ -9064,6 +10604,67 @@
         "air": true
       },
       {
+        "id": 360,
+        "name": {
+          "en": "Fishing Rod",
+          "fr": "Canne à pêche",
+          "ja": "釣り竿",
+          "ko": "낚싯대",
+          "sc": "钓竿",
+          "tc": "釣竿"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 370,
+        "name": {
+          "en": "Divine Fishing Rod",
+          "fr": "Canne à pêche divine",
+          "ja": "神竿バルムヘル",
+          "ko": "신의 낚싯대 바름헬",
+          "sc": "神竿慈悲",
+          "tc": "神竿慈悲"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 402,
+        "name": {
+          "en": "Amberlite",
+          "fr": "Amberlite",
+          "ja": "アンバーライト",
+          "ko": "앰버라이트",
+          "sc": "琥珀晶石",
+          "tc": "琥珀晶石"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 444,
+        "name": {
+          "en": "Crystal Element",
+          "fr": "Élément de cristal",
+          "ja": "クリスタルエレメント",
+          "ko": "크리스털 엘리먼트",
+          "sc": "核水晶元素",
+          "tc": "核水晶元素"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 865,
         "name": {
           "en": "Red Beetle",
@@ -9420,6 +11021,108 @@
         "elemValue": 2,
         "fire": true,
         "air": true
+      },
+      {
+        "id": 359,
+        "name": {
+          "en": "Bug Net",
+          "fr": "Filet à insectes",
+          "ja": "虫取り網",
+          "ko": "곤충채집망",
+          "sc": "捕虫网",
+          "tc": "捕蟲網"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 360,
+        "name": {
+          "en": "Fishing Rod",
+          "fr": "Canne à pêche",
+          "ja": "釣り竿",
+          "ko": "낚싯대",
+          "sc": "钓竿",
+          "tc": "釣竿"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 362,
+        "name": {
+          "en": "Emerald Band",
+          "fr": "Bracelet émeraude",
+          "ja": "エメラルドバンド",
+          "ko": "에메랄드 밴드",
+          "sc": "翠绿绸带",
+          "tc": "綠寶石光帶"
+        },
+        "elemValue": 2,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 369,
+        "name": {
+          "en": "Master Bug Net",
+          "fr": "Filet à insectes maître",
+          "ja": "達人の虫取り網",
+          "ko": "달인의 곤충채집망",
+          "sc": "高手捕虫网",
+          "tc": "高手捕蟲網"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 370,
+        "name": {
+          "en": "Divine Fishing Rod",
+          "fr": "Canne à pêche divine",
+          "ja": "神竿バルムヘル",
+          "ko": "신의 낚싯대 바름헬",
+          "sc": "神竿慈悲",
+          "tc": "神竿慈悲"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 382,
+        "name": {
+          "en": "Blue Neutralizer",
+          "fr": "Neutraliseur bleu",
+          "ja": "中和剤・青",
+          "ko": "중화제 청",
+          "sc": "中和剂·蓝",
+          "tc": "中和劑‧藍"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 383,
+        "name": {
+          "en": "Yellow Neutralizer",
+          "fr": "Neutraliseur jaune",
+          "ja": "中和剤・黄",
+          "ko": "중화제 황",
+          "sc": "中和剂·黄",
+          "tc": "中和劑‧黃"
+        },
+        "elemValue": 2,
+        "bolt": true,
+        "add": true
       },
       {
         "id": 431,
@@ -9838,6 +11541,136 @@
         "bolt": true
       },
       {
+        "id": 356,
+        "name": {
+          "en": "Grass Sickle​",
+          "fr": "Faucille​",
+          "ja": "草刈り鎌",
+          "ko": "풀베기 낫",
+          "sc": "割草镰",
+          "tc": "割草鐮刀"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 357,
+        "name": {
+          "en": "Woodcutter's Axe",
+          "fr": "Hache de bûcheron",
+          "ja": "薪割り斧",
+          "ko": "장작용 도끼",
+          "sc": "劈柴斧",
+          "tc": "劈柴斧"
+        },
+        "elemValue": 1,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 360,
+        "name": {
+          "en": "Fishing Rod",
+          "fr": "Canne à pêche",
+          "ja": "釣り竿",
+          "ko": "낚싯대",
+          "sc": "钓竿",
+          "tc": "釣竿"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 366,
+        "name": {
+          "en": "Silent Sickle",
+          "fr": "Faucille silencieuse",
+          "ja": "サイレントシックル",
+          "ko": "사일런트 시클",
+          "sc": "寂静镰刀",
+          "tc": "寂靜鐮刀"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 367,
+        "name": {
+          "en": "Golden Axe",
+          "fr": "Hache dorée",
+          "ja": "ゴールデンアックス",
+          "ko": "골든 액스",
+          "sc": "黄金之斧",
+          "tc": "黃金之斧"
+        },
+        "elemValue": 2,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 368,
+        "name": {
+          "en": "Blue Bomb Rod",
+          "fr": "Spectre explosif bleu",
+          "ja": "ブルーフラムロッド",
+          "ko": "블루 프람 로드",
+          "sc": "蓝炎烧杖",
+          "tc": "藍炎燒杖"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 370,
+        "name": {
+          "en": "Divine Fishing Rod",
+          "fr": "Canne à pêche divine",
+          "ja": "神竿バルムヘル",
+          "ko": "신의 낚싯대 바름헬",
+          "sc": "神竿慈悲",
+          "tc": "神竿慈悲"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 384,
+        "name": {
+          "en": "Green Neutralizer",
+          "fr": "Neutraliseur vert",
+          "ja": "中和剤・緑",
+          "ko": "중화제 녹",
+          "sc": "中和剂·绿",
+          "tc": "中和劑‧綠"
+        },
+        "elemValue": 2,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 413,
+        "name": {
+          "en": "Healing Chips",
+          "fr": "Copeaux guérisseurs",
+          "ja": "ヒーリングチップ",
+          "ko": "힐링 칩",
+          "sc": "治愈之香",
+          "tc": "治癒之香"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 434,
         "name": {
           "en": "Holynut Lumber",
@@ -9849,6 +11682,20 @@
         },
         "elemValue": 3,
         "air": true
+      },
+      {
+        "id": 583,
+        "name": {
+          "en": "Great Tree Seedling",
+          "fr": "Semis de grand arbre",
+          "ja": "大樹の苗木",
+          "ko": "거목의 묘목",
+          "sc": "大树树苗",
+          "tc": "大樹樹苗"
+        },
+        "elemValue": 2,
+        "air": true,
+        "add": true
       },
       {
         "id": 866,
@@ -10423,6 +12270,106 @@
         "bolt": true
       },
       {
+        "id": 357,
+        "name": {
+          "en": "Woodcutter's Axe",
+          "fr": "Hache de bûcheron",
+          "ja": "薪割り斧",
+          "ko": "장작용 도끼",
+          "sc": "劈柴斧",
+          "tc": "劈柴斧"
+        },
+        "elemValue": 1,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 358,
+        "name": {
+          "en": "Bomb Rod",
+          "fr": "Sceptre explosif",
+          "ja": "フラムロッド",
+          "ko": "프람 로드",
+          "sc": "炎烧杖",
+          "tc": "炎燒杖"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 365,
+        "name": {
+          "en": "Air Drop",
+          "fr": "Bulle d'air",
+          "ja": "エアドロップ",
+          "ko": "에어드롭",
+          "sc": "空气糖",
+          "tc": "水中氣囊"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 368,
+        "name": {
+          "en": "Blue Bomb Rod",
+          "fr": "Spectre explosif bleu",
+          "ja": "ブルーフラムロッド",
+          "ko": "블루 프람 로드",
+          "sc": "蓝炎烧杖",
+          "tc": "藍炎燒杖"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 381,
+        "name": {
+          "en": "Red Neutralizer",
+          "fr": "Neutraliseur rouge",
+          "ja": "中和剤・赤",
+          "ko": "중화제 적",
+          "sc": "中和剂·红",
+          "tc": "中和劑‧紅"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 382,
+        "name": {
+          "en": "Blue Neutralizer",
+          "fr": "Neutraliseur bleu",
+          "ja": "中和剤・青",
+          "ko": "중화제 청",
+          "sc": "中和剂·蓝",
+          "tc": "中和劑‧藍"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 389,
+        "name": {
+          "en": "Delphi Rose Incense",
+          "fr": "Encens de rose de Delphi",
+          "ja": "デルフィローズ香",
+          "ko": "델포이 로즈향",
+          "sc": "德尔福玫瑰香",
+          "tc": "德爾福玫瑰香"
+        },
+        "elemValue": 3,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
         "id": 398,
         "name": {
           "en": "Sorcery Rose",
@@ -10437,6 +12384,20 @@
         "fire": true
       },
       {
+        "id": 411,
+        "name": {
+          "en": "Super Pure Water",
+          "fr": "Eau super pure",
+          "ja": "超純水",
+          "ko": "초순수",
+          "sc": "超纯水",
+          "tc": "超純水"
+        },
+        "elemValue": 4,
+        "ice": true,
+        "add": true
+      },
+      {
         "id": 413,
         "name": {
           "en": "Healing Chips",
@@ -10449,6 +12410,81 @@
         "elemValue": 2,
         "fire": true,
         "bolt": true
+      },
+      {
+        "id": 414,
+        "name": {
+          "en": "Holy Drop",
+          "fr": "Drop sacré",
+          "ja": "聖なる雫",
+          "ko": "성스러운 물방울",
+          "sc": "神圣水滴",
+          "tc": "神聖水滴"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 416,
+        "name": {
+          "en": "Poison Cube",
+          "fr": "Cube de poison",
+          "ja": "ポイズンキューブ",
+          "ko": "포이즌 큐브",
+          "sc": "剧毒立方体",
+          "tc": "劇毒立方體"
+        },
+        "elemValue": 2,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 424,
+        "name": {
+          "en": "Cool Gunpowder",
+          "fr": "Poudre à canon fraîche",
+          "ja": "コール火薬",
+          "ko": "콜 화약",
+          "sc": "低温火药",
+          "tc": "低溫火藥"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 425,
+        "name": {
+          "en": "Mixing Oil",
+          "fr": "Huile de mélange",
+          "ja": "ミックスオイル",
+          "ko": "믹스 오일",
+          "sc": "混合油",
+          "tc": "混合油"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 432,
+        "name": {
+          "en": "Heavenly String",
+          "fr": "Fil du paradis",
+          "ja": "ヘブンズストリング",
+          "ko": "헤븐즈 스트링",
+          "sc": "天国之线",
+          "tc": "天國之線"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "air": true,
+        "add": true
       },
       {
         "id": 436,
@@ -10477,6 +12513,102 @@
         "fire": true,
         "air": true,
         "bolt": true
+      },
+      {
+        "id": 444,
+        "name": {
+          "en": "Crystal Element",
+          "fr": "Élément de cristal",
+          "ja": "クリスタルエレメント",
+          "ko": "크리스털 엘리먼트",
+          "sc": "核水晶元素",
+          "tc": "核水晶元素"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 650,
+        "name": {
+          "en": "Ancient Scroll",
+          "fr": "Ancien parchemin",
+          "ja": "太古のスクロール",
+          "ko": "태고의 스크롤",
+          "sc": "太古卷轴",
+          "tc": "太古卷軸"
+        },
+        "elemValue": 2,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 651,
+        "name": {
+          "en": "Sarding",
+          "fr": "Sarding",
+          "ja": "サルディング",
+          "ko": "정어리푸딩",
+          "sc": "沙丁鱼布丁",
+          "tc": "沙丁魚布丁"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 869,
+        "name": {
+          "en": "Rainbow Neutralizer",
+          "fr": "Neutralisant arc-en-ciel",
+          "ja": "中和剤・虹",
+          "ko": "중화제 홍",
+          "sc": "中和剂·七彩",
+          "tc": "中和劑‧七彩"
+        },
+        "elemValue": 3,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "isDLC": true,
+        "add": true
+      },
+      {
+        "id": 874,
+        "name": {
+          "en": "Medica Solution",
+          "fr": "Liquide de premiers soins",
+          "ja": "メディカ溶液",
+          "ko": "메디카 용액",
+          "sc": "医药溶液",
+          "tc": "醫藥溶液"
+        },
+        "elemValue": 3,
+        "fire": true,
+        "air": true,
+        "isDLC": true,
+        "add": true
+      },
+      {
+        "id": 878,
+        "name": {
+          "en": "Crimson Base",
+          "fr": "Bain cramoisi",
+          "ja": "クリムゾンバース",
+          "ko": "크림슨 버스",
+          "sc": "绯红降生",
+          "tc": "緋紅降生"
+        },
+        "elemValue": 4,
+        "fire": true,
+        "bolt": true,
+        "isDLC": true,
+        "add": true
       },
       {
         "id": 884,
@@ -10886,6 +13018,21 @@
         "air": true
       },
       {
+        "id": 426,
+        "name": {
+          "en": "Golden Oil",
+          "fr": "Huile dorée",
+          "ja": "ゴールデンオイル",
+          "ko": "골든 오일",
+          "sc": "黄金油",
+          "tc": "黃金油"
+        },
+        "elemValue": 3,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 438,
         "name": {
           "en": "Puni Leather",
@@ -10900,6 +13047,36 @@
         "bolt": true
       },
       {
+        "id": 446,
+        "name": {
+          "en": "Olden Philosopher's Stone",
+          "fr": "Ancienne pierre philosophale",
+          "ja": "古の賢者の石",
+          "ko": "고대 현자의 돌",
+          "sc": "古代贤者之石",
+          "tc": "古代賢者之石"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 597,
+        "name": {
+          "en": "Plant Food",
+          "fr": "Engrais",
+          "ja": "植物栄養剤",
+          "ko": "식물 영양제",
+          "sc": "植物营养剂",
+          "tc": "植物營養劑"
+        },
+        "elemValue": 1,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 651,
         "name": {
           "en": "Sarding",
@@ -10912,6 +13089,38 @@
         "elemValue": 2,
         "ice": true,
         "air": true
+      },
+      {
+        "id": 876,
+        "name": {
+          "en": "Jelly Sand",
+          "fr": "Sable gelée",
+          "ja": "ゼリーサンド",
+          "ko": "젤리 샌드",
+          "sc": "果冻砂",
+          "tc": "果凍砂"
+        },
+        "elemValue": 3,
+        "ice": true,
+        "bolt": true,
+        "isDLC": true,
+        "add": true
+      },
+      {
+        "id": 878,
+        "name": {
+          "en": "Crimson Base",
+          "fr": "Bain cramoisi",
+          "ja": "クリムゾンバース",
+          "ko": "크림슨 버스",
+          "sc": "绯红降生",
+          "tc": "緋紅降生"
+        },
+        "elemValue": 4,
+        "fire": true,
+        "bolt": true,
+        "isDLC": true,
+        "add": true
       }
     ]
   },
@@ -11320,6 +13529,36 @@
         "air": true
       },
       {
+        "id": 361,
+        "name": {
+          "en": "Wind Shoes",
+          "fr": "Chaussures du vent",
+          "ja": "風の精の靴",
+          "ko": "바람정령의 신발",
+          "sc": "风精灵之靴",
+          "tc": "風精靈之靴"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 363,
+        "name": {
+          "en": "Spirit Beast Whistle",
+          "fr": "Sifflet de la bête spirituelle",
+          "ja": "霊獣の呼び笛",
+          "ko": "영수의 호각",
+          "sc": "呼唤灵兽的哨子",
+          "tc": "靈獸召喚笛"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 397,
         "name": {
           "en": "Bestial Air",
@@ -11332,6 +13571,37 @@
         "elemValue": 2,
         "air": true,
         "bolt": true
+      },
+      {
+        "id": 432,
+        "name": {
+          "en": "Heavenly String",
+          "fr": "Fil du paradis",
+          "ja": "ヘブンズストリング",
+          "ko": "헤븐즈 스트링",
+          "sc": "天国之线",
+          "tc": "天國之線"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 437,
+        "name": {
+          "en": "Feather Draft",
+          "fr": "Brise duveteuse",
+          "ja": "フェザードラフト",
+          "ko": "페더 드래프트",
+          "sc": "轻羽水晶",
+          "tc": "輕羽水晶"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "add": true
       },
       {
         "id": 438,
@@ -11809,6 +14079,21 @@
         "fire": true
       },
       {
+        "id": 423,
+        "name": {
+          "en": "Blue Flame Ember",
+          "fr": "Braise à flamme bleue",
+          "ja": "蒼炎の種火",
+          "ko": "창염의 불씨",
+          "sc": "苍炎火种",
+          "tc": "蒼炎火種"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
         "id": 439,
         "name": {
           "en": "Master Leather",
@@ -11821,6 +14106,20 @@
         "elemValue": 2,
         "ice": true,
         "air": true
+      },
+      {
+        "id": 600,
+        "name": {
+          "en": "Crafter's Drill",
+          "fr": "Foret d'artisan",
+          "ja": "クラフタードリル",
+          "ko": "크래프터 드릴",
+          "sc": "工匠钻头",
+          "tc": "工匠鑽頭"
+        },
+        "elemValue": 2,
+        "bolt": true,
+        "add": true
       },
       {
         "id": 887,
@@ -13312,6 +15611,155 @@
         "bolt": true
       },
       {
+        "id": 357,
+        "name": {
+          "en": "Woodcutter's Axe",
+          "fr": "Hache de bûcheron",
+          "ja": "薪割り斧",
+          "ko": "장작용 도끼",
+          "sc": "劈柴斧",
+          "tc": "劈柴斧"
+        },
+        "elemValue": 1,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 358,
+        "name": {
+          "en": "Bomb Rod",
+          "fr": "Sceptre explosif",
+          "ja": "フラムロッド",
+          "ko": "프람 로드",
+          "sc": "炎烧杖",
+          "tc": "炎燒杖"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 359,
+        "name": {
+          "en": "Bug Net",
+          "fr": "Filet à insectes",
+          "ja": "虫取り網",
+          "ko": "곤충채집망",
+          "sc": "捕虫网",
+          "tc": "捕蟲網"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 362,
+        "name": {
+          "en": "Emerald Band",
+          "fr": "Bracelet émeraude",
+          "ja": "エメラルドバンド",
+          "ko": "에메랄드 밴드",
+          "sc": "翠绿绸带",
+          "tc": "綠寶石光帶"
+        },
+        "elemValue": 2,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 363,
+        "name": {
+          "en": "Spirit Beast Whistle",
+          "fr": "Sifflet de la bête spirituelle",
+          "ja": "霊獣の呼び笛",
+          "ko": "영수의 호각",
+          "sc": "呼唤灵兽的哨子",
+          "tc": "靈獸召喚笛"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 368,
+        "name": {
+          "en": "Blue Bomb Rod",
+          "fr": "Spectre explosif bleu",
+          "ja": "ブルーフラムロッド",
+          "ko": "블루 프람 로드",
+          "sc": "蓝炎烧杖",
+          "tc": "藍炎燒杖"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 369,
+        "name": {
+          "en": "Master Bug Net",
+          "fr": "Filet à insectes maître",
+          "ja": "達人の虫取り網",
+          "ko": "달인의 곤충채집망",
+          "sc": "高手捕虫网",
+          "tc": "高手捕蟲網"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 388,
+        "name": {
+          "en": "Alchemy Paint",
+          "fr": "Peinture d'alchimie",
+          "ja": "アルケミーペイント",
+          "ko": "알케미 페인트",
+          "sc": "炼金油漆",
+          "tc": "鍊金油漆"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 404,
+        "name": {
+          "en": "Saint's Diamond",
+          "fr": "Diamant de saint",
+          "ja": "セイントダイヤ",
+          "ko": "세인트 다이아",
+          "sc": "神圣钻石",
+          "tc": "神聖鑽石"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 405,
+        "name": {
+          "en": "Arc en Ciel",
+          "fr": "Arc-en-ciel",
+          "ja": "アルクァンシェル",
+          "ko": "아크 앙 시엘",
+          "sc": "七光宝石",
+          "tc": "七光寶石"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 410,
         "name": {
           "en": "Traveler's Water Orb",
@@ -13326,6 +15774,110 @@
         "air": true
       },
       {
+        "id": 414,
+        "name": {
+          "en": "Holy Drop",
+          "fr": "Drop sacré",
+          "ja": "聖なる雫",
+          "ko": "성스러운 물방울",
+          "sc": "神圣水滴",
+          "tc": "神聖水滴"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 415,
+        "name": {
+          "en": "Medicinal Cocktail",
+          "fr": "Cocktail médicinal",
+          "ja": "薬酒",
+          "ko": "약주",
+          "sc": "药酒",
+          "tc": "藥酒"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 418,
+        "name": {
+          "en": "Poison Powder",
+          "fr": "Poison en poudre",
+          "ja": "ポイズンパウダー",
+          "ko": "포이즌 파우더",
+          "sc": "毒粉",
+          "tc": "毒粉"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 420,
+        "name": {
+          "en": "Polishing Sand",
+          "fr": "Sable de polissage",
+          "ja": "磨き砂",
+          "ko": "연마 모래",
+          "sc": "研磨砂",
+          "tc": "研磨砂"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 421,
+        "name": {
+          "en": "Marblestone",
+          "fr": "Pierre de marbre",
+          "ja": "マーブルストーン",
+          "ko": "마블 스톤",
+          "sc": "大理石",
+          "tc": "大理石"
+        },
+        "elemValue": 2,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 423,
+        "name": {
+          "en": "Blue Flame Ember",
+          "fr": "Braise à flamme bleue",
+          "ja": "蒼炎の種火",
+          "ko": "창염의 불씨",
+          "sc": "苍炎火种",
+          "tc": "蒼炎火種"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 426,
+        "name": {
+          "en": "Golden Oil",
+          "fr": "Huile dorée",
+          "ja": "ゴールデンオイル",
+          "ko": "골든 오일",
+          "sc": "黄金油",
+          "tc": "黃金油"
+        },
+        "elemValue": 3,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 432,
         "name": {
           "en": "Heavenly String",
@@ -13338,6 +15890,49 @@
         "elemValue": 2,
         "ice": true,
         "air": true
+      },
+      {
+        "id": 433,
+        "name": {
+          "en": "Stahl Fiber",
+          "fr": "Fibres de Stahl",
+          "ja": "シュタルファイバー",
+          "ko": "스탈 파이버",
+          "sc": "钢铁纤维",
+          "tc": "鋼鐵纖維"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 434,
+        "name": {
+          "en": "Holynut Lumber",
+          "fr": "Bois sacrenoix",
+          "ja": "ホーリーナット",
+          "ko": "홀리 너트",
+          "sc": "圣木",
+          "tc": "聖木"
+        },
+        "elemValue": 3,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 436,
+        "name": {
+          "en": "Mist Liquid",
+          "fr": "Liquide brumeux",
+          "ja": "ミストリキッド",
+          "ko": "미스트 리퀴드",
+          "sc": "雾液",
+          "tc": "霧液"
+        },
+        "elemValue": 2,
+        "air": true,
+        "add": true
       },
       {
         "id": 440,
@@ -13441,6 +16036,35 @@
         "air": true
       },
       {
+        "id": 594,
+        "name": {
+          "en": "Mana Liquid",
+          "fr": "Mana liquide",
+          "ja": "マナリキッド",
+          "ko": "마나 리퀴드",
+          "sc": "玛那液体",
+          "tc": "瑪那液體"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 600,
+        "name": {
+          "en": "Crafter's Drill",
+          "fr": "Foret d'artisan",
+          "ja": "クラフタードリル",
+          "ko": "크래프터 드릴",
+          "sc": "工匠钻头",
+          "tc": "工匠鑽頭"
+        },
+        "elemValue": 2,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 615,
         "name": {
           "en": "Zelepsto Crystal",
@@ -13468,6 +16092,20 @@
         "elemValue": 2,
         "air": true,
         "bolt": true
+      },
+      {
+        "id": 650,
+        "name": {
+          "en": "Ancient Scroll",
+          "fr": "Ancien parchemin",
+          "ja": "太古のスクロール",
+          "ko": "태고의 스크롤",
+          "sc": "太古卷轴",
+          "tc": "太古卷軸"
+        },
+        "elemValue": 2,
+        "air": true,
+        "add": true
       },
       {
         "id": 859,
@@ -13498,6 +16136,22 @@
         "elemValue": 4,
         "air": true,
         "isDLC": true
+      },
+      {
+        "id": 874,
+        "name": {
+          "en": "Medica Solution",
+          "fr": "Liquide de premiers soins",
+          "ja": "メディカ溶液",
+          "ko": "메디카 용액",
+          "sc": "医药溶液",
+          "tc": "醫藥溶液"
+        },
+        "elemValue": 3,
+        "fire": true,
+        "air": true,
+        "isDLC": true,
+        "add": true
       },
       {
         "id": 882,
@@ -14248,6 +16902,38 @@
         "air": true
       },
       {
+        "id": 430,
+        "name": {
+          "en": "Gelatin Powder",
+          "fr": "Poudre de gélatine",
+          "ja": "ゼラチンパウダー",
+          "ko": "젤라틴 파우더",
+          "sc": "明胶粉",
+          "tc": "明膠粉"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 442,
+        "name": {
+          "en": "Spirit Bottle",
+          "fr": "Bouteille d'esprits",
+          "ja": "精霊の小瓶",
+          "ko": "정령의 작은 병",
+          "sc": "精灵的小瓶",
+          "tc": "精靈的小瓶"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 445,
         "name": {
           "en": "Philosopher's Stone",
@@ -14274,6 +16960,20 @@
         "elemValue": 2,
         "fire": true,
         "air": true
+      },
+      {
+        "id": 580,
+        "name": {
+          "en": "Glorious Oil",
+          "fr": "Huile glorieuse",
+          "ja": "グロリアスオイル",
+          "ko": "글로리어스 오일",
+          "sc": "闪耀润滑油",
+          "tc": "閃耀潤滑油"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "add": true
       },
       {
         "id": 869,
@@ -14504,6 +17204,211 @@
         "bolt": true
       },
       {
+        "id": 356,
+        "name": {
+          "en": "Grass Sickle​",
+          "fr": "Faucille​",
+          "ja": "草刈り鎌",
+          "ko": "풀베기 낫",
+          "sc": "割草镰",
+          "tc": "割草鐮刀"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 357,
+        "name": {
+          "en": "Woodcutter's Axe",
+          "fr": "Hache de bûcheron",
+          "ja": "薪割り斧",
+          "ko": "장작용 도끼",
+          "sc": "劈柴斧",
+          "tc": "劈柴斧"
+        },
+        "elemValue": 1,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 359,
+        "name": {
+          "en": "Bug Net",
+          "fr": "Filet à insectes",
+          "ja": "虫取り網",
+          "ko": "곤충채집망",
+          "sc": "捕虫网",
+          "tc": "捕蟲網"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 360,
+        "name": {
+          "en": "Fishing Rod",
+          "fr": "Canne à pêche",
+          "ja": "釣り竿",
+          "ko": "낚싯대",
+          "sc": "钓竿",
+          "tc": "釣竿"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 361,
+        "name": {
+          "en": "Wind Shoes",
+          "fr": "Chaussures du vent",
+          "ja": "風の精の靴",
+          "ko": "바람정령의 신발",
+          "sc": "风精灵之靴",
+          "tc": "風精靈之靴"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 362,
+        "name": {
+          "en": "Emerald Band",
+          "fr": "Bracelet émeraude",
+          "ja": "エメラルドバンド",
+          "ko": "에메랄드 밴드",
+          "sc": "翠绿绸带",
+          "tc": "綠寶石光帶"
+        },
+        "elemValue": 2,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 363,
+        "name": {
+          "en": "Spirit Beast Whistle",
+          "fr": "Sifflet de la bête spirituelle",
+          "ja": "霊獣の呼び笛",
+          "ko": "영수의 호각",
+          "sc": "呼唤灵兽的哨子",
+          "tc": "靈獸召喚笛"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 365,
+        "name": {
+          "en": "Air Drop",
+          "fr": "Bulle d'air",
+          "ja": "エアドロップ",
+          "ko": "에어드롭",
+          "sc": "空气糖",
+          "tc": "水中氣囊"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 366,
+        "name": {
+          "en": "Silent Sickle",
+          "fr": "Faucille silencieuse",
+          "ja": "サイレントシックル",
+          "ko": "사일런트 시클",
+          "sc": "寂静镰刀",
+          "tc": "寂靜鐮刀"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 367,
+        "name": {
+          "en": "Golden Axe",
+          "fr": "Hache dorée",
+          "ja": "ゴールデンアックス",
+          "ko": "골든 액스",
+          "sc": "黄金之斧",
+          "tc": "黃金之斧"
+        },
+        "elemValue": 2,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 368,
+        "name": {
+          "en": "Blue Bomb Rod",
+          "fr": "Spectre explosif bleu",
+          "ja": "ブルーフラムロッド",
+          "ko": "블루 프람 로드",
+          "sc": "蓝炎烧杖",
+          "tc": "藍炎燒杖"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 369,
+        "name": {
+          "en": "Master Bug Net",
+          "fr": "Filet à insectes maître",
+          "ja": "達人の虫取り網",
+          "ko": "달인의 곤충채집망",
+          "sc": "高手捕虫网",
+          "tc": "高手捕蟲網"
+        },
+        "elemValue": 1,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 370,
+        "name": {
+          "en": "Divine Fishing Rod",
+          "fr": "Canne à pêche divine",
+          "ja": "神竿バルムヘル",
+          "ko": "신의 낚싯대 바름헬",
+          "sc": "神竿慈悲",
+          "tc": "神竿慈悲"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 383,
+        "name": {
+          "en": "Yellow Neutralizer",
+          "fr": "Neutraliseur jaune",
+          "ja": "中和剤・黄",
+          "ko": "중화제 황",
+          "sc": "中和剂·黄",
+          "tc": "中和劑‧黃"
+        },
+        "elemValue": 2,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 385,
         "name": {
           "en": "Polishing Powder",
@@ -14573,6 +17478,167 @@
         "air": true
       },
       {
+        "id": 401,
+        "name": {
+          "en": "Pearl Crystal",
+          "fr": "Cristal perlé",
+          "ja": "パールクリスタル",
+          "ko": "펄 크리스털",
+          "sc": "珍珠核水晶",
+          "tc": "珍珠核水晶"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "add": true
+      },
+      {
+        "id": 414,
+        "name": {
+          "en": "Holy Drop",
+          "fr": "Drop sacré",
+          "ja": "聖なる雫",
+          "ko": "성스러운 물방울",
+          "sc": "神圣水滴",
+          "tc": "神聖水滴"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 417,
+        "name": {
+          "en": "Taboo Drop",
+          "fr": "Drop tabou",
+          "ja": "禁忌の雫",
+          "ko": "금기의 물방울",
+          "sc": "禁忌之滴",
+          "tc": "禁忌水滴"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 418,
+        "name": {
+          "en": "Poison Powder",
+          "fr": "Poison en poudre",
+          "ja": "ポイズンパウダー",
+          "ko": "포이즌 파우더",
+          "sc": "毒粉",
+          "tc": "毒粉"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 420,
+        "name": {
+          "en": "Polishing Sand",
+          "fr": "Sable de polissage",
+          "ja": "磨き砂",
+          "ko": "연마 모래",
+          "sc": "研磨砂",
+          "tc": "研磨砂"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 421,
+        "name": {
+          "en": "Marblestone",
+          "fr": "Pierre de marbre",
+          "ja": "マーブルストーン",
+          "ko": "마블 스톤",
+          "sc": "大理石",
+          "tc": "大理石"
+        },
+        "elemValue": 2,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 431,
+        "name": {
+          "en": "Alchemy Fibers",
+          "fr": "Fibres d'alchimie",
+          "ja": "錬金繊維",
+          "ko": "연금 섬유",
+          "sc": "炼金纤维",
+          "tc": "鍊金纖維"
+        },
+        "elemValue": 1,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 432,
+        "name": {
+          "en": "Heavenly String",
+          "fr": "Fil du paradis",
+          "ja": "ヘブンズストリング",
+          "ko": "헤븐즈 스트링",
+          "sc": "天国之线",
+          "tc": "天國之線"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "air": true,
+        "add": true
+      },
+      {
+        "id": 433,
+        "name": {
+          "en": "Stahl Fiber",
+          "fr": "Fibres de Stahl",
+          "ja": "シュタルファイバー",
+          "ko": "스탈 파이버",
+          "sc": "钢铁纤维",
+          "tc": "鋼鐵纖維"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 435,
+        "name": {
+          "en": "Dry Powder",
+          "fr": "Poudre sèche",
+          "ja": "乾草剤",
+          "ko": "건초제",
+          "sc": "干草剂",
+          "tc": "乾草劑"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 436,
+        "name": {
+          "en": "Mist Liquid",
+          "fr": "Liquide brumeux",
+          "ja": "ミストリキッド",
+          "ko": "미스트 리퀴드",
+          "sc": "雾液",
+          "tc": "霧液"
+        },
+        "elemValue": 2,
+        "air": true,
+        "add": true
+      },
+      {
         "id": 442,
         "name": {
           "en": "Spirit Bottle",
@@ -14587,6 +17653,21 @@
         "fire": true,
         "air": true,
         "bolt": true
+      },
+      {
+        "id": 443,
+        "name": {
+          "en": "Cross Cartridge",
+          "fr": "Cartouche croisée",
+          "ja": "クロスカートリッジ",
+          "ko": "크로스 카트리지",
+          "sc": "交叉能源管",
+          "tc": "交叉能源管"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "bolt": true,
+        "add": true
       },
       {
         "id": 596,
@@ -15232,6 +18313,51 @@
         "bolt": true
       },
       {
+        "id": 362,
+        "name": {
+          "en": "Emerald Band",
+          "fr": "Bracelet émeraude",
+          "ja": "エメラルドバンド",
+          "ko": "에메랄드 밴드",
+          "sc": "翠绿绸带",
+          "tc": "綠寶石光帶"
+        },
+        "elemValue": 2,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 363,
+        "name": {
+          "en": "Spirit Beast Whistle",
+          "fr": "Sifflet de la bête spirituelle",
+          "ja": "霊獣の呼び笛",
+          "ko": "영수의 호각",
+          "sc": "呼唤灵兽的哨子",
+          "tc": "靈獸召喚笛"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 364,
+        "name": {
+          "en": "Mana Lantern",
+          "fr": "Lanterne de mana",
+          "ja": "マナランタン",
+          "ko": "마나 랜턴",
+          "sc": "玛那灯笼",
+          "tc": "瑪那燈"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
         "id": 390,
         "name": {
           "en": "Ingot",
@@ -15315,6 +18441,79 @@
         "bolt": true
       },
       {
+        "id": 416,
+        "name": {
+          "en": "Poison Cube",
+          "fr": "Cube de poison",
+          "ja": "ポイズンキューブ",
+          "ko": "포이즌 큐브",
+          "sc": "剧毒立方体",
+          "tc": "劇毒立方體"
+        },
+        "elemValue": 2,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 419,
+        "name": {
+          "en": "Lightning Sand",
+          "fr": "Sable éclair",
+          "ja": "帯電砂",
+          "ko": "대전 모래",
+          "sc": "带电砂",
+          "tc": "帶電砂"
+        },
+        "elemValue": 3,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 420,
+        "name": {
+          "en": "Polishing Sand",
+          "fr": "Sable de polissage",
+          "ja": "磨き砂",
+          "ko": "연마 모래",
+          "sc": "研磨砂",
+          "tc": "研磨砂"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 421,
+        "name": {
+          "en": "Marblestone",
+          "fr": "Pierre de marbre",
+          "ja": "マーブルストーン",
+          "ko": "마블 스톤",
+          "sc": "大理石",
+          "tc": "大理石"
+        },
+        "elemValue": 2,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 426,
+        "name": {
+          "en": "Golden Oil",
+          "fr": "Huile dorée",
+          "ja": "ゴールデンオイル",
+          "ko": "골든 오일",
+          "sc": "黄金油",
+          "tc": "黃金油"
+        },
+        "elemValue": 3,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 428,
         "name": {
           "en": "Ether Engine",
@@ -15327,6 +18526,21 @@
         "elemValue": 3,
         "air": true,
         "bolt": true
+      },
+      {
+        "id": 431,
+        "name": {
+          "en": "Alchemy Fibers",
+          "fr": "Fibres d'alchimie",
+          "ja": "錬金繊維",
+          "ko": "연금 섬유",
+          "sc": "炼金纤维",
+          "tc": "鍊金纖維"
+        },
+        "elemValue": 1,
+        "air": true,
+        "bolt": true,
+        "add": true
       },
       {
         "id": 433,
@@ -15370,6 +18584,20 @@
         "bolt": true
       },
       {
+        "id": 600,
+        "name": {
+          "en": "Crafter's Drill",
+          "fr": "Foret d'artisan",
+          "ja": "クラフタードリル",
+          "ko": "크래프터 드릴",
+          "sc": "工匠钻头",
+          "tc": "工匠鑽頭"
+        },
+        "elemValue": 2,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 870,
         "name": {
           "en": "Alchemy Filter",
@@ -15397,6 +18625,22 @@
         "fire": true,
         "air": true,
         "isDLC": true
+      },
+      {
+        "id": 881,
+        "name": {
+          "en": "Diamond String",
+          "fr": "Ligne de diamant",
+          "ja": "金剛線",
+          "ko": "금강선",
+          "sc": "金刚线",
+          "tc": "金剛線"
+        },
+        "elemValue": 4,
+        "ice": true,
+        "bolt": true,
+        "isDLC": true,
+        "add": true
       },
       {
         "id": 890,
@@ -15709,6 +18953,21 @@
         "bolt": true
       },
       {
+        "id": 364,
+        "name": {
+          "en": "Mana Lantern",
+          "fr": "Lanterne de mana",
+          "ja": "マナランタン",
+          "ko": "마나 랜턴",
+          "sc": "玛那灯笼",
+          "tc": "瑪那燈"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
         "id": 399,
         "name": {
           "en": "Eldrocode",
@@ -15807,6 +19066,21 @@
         "bolt": true
       },
       {
+        "id": 426,
+        "name": {
+          "en": "Golden Oil",
+          "fr": "Huile dorée",
+          "ja": "ゴールデンオイル",
+          "ko": "골든 오일",
+          "sc": "黄金油",
+          "tc": "黃金油"
+        },
+        "elemValue": 3,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 441,
         "name": {
           "en": "Glass Flower",
@@ -15818,6 +19092,38 @@
         },
         "elemValue": 2,
         "ice": true
+      },
+      {
+        "id": 442,
+        "name": {
+          "en": "Spirit Bottle",
+          "fr": "Bouteille d'esprits",
+          "ja": "精霊の小瓶",
+          "ko": "정령의 작은 병",
+          "sc": "精灵的小瓶",
+          "tc": "精靈的小瓶"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "fire": true,
+        "air": true,
+        "bolt": true,
+        "add": true
+      },
+      {
+        "id": 443,
+        "name": {
+          "en": "Cross Cartridge",
+          "fr": "Cartouche croisée",
+          "ja": "クロスカートリッジ",
+          "ko": "크로스 카트리지",
+          "sc": "交叉能源管",
+          "tc": "交叉能源管"
+        },
+        "elemValue": 2,
+        "ice": true,
+        "bolt": true,
+        "add": true
       },
       {
         "id": 445,
@@ -15875,6 +19181,22 @@
         "elemValue": 4,
         "air": true,
         "isDLC": true
+      },
+      {
+        "id": 881,
+        "name": {
+          "en": "Diamond String",
+          "fr": "Ligne de diamant",
+          "ja": "金剛線",
+          "ko": "금강선",
+          "sc": "金刚线",
+          "tc": "金剛線"
+        },
+        "elemValue": 4,
+        "ice": true,
+        "bolt": true,
+        "isDLC": true,
+        "add": true
       },
       {
         "id": 885,
@@ -16160,6 +19482,21 @@
         "ice": true
       },
       {
+        "id": 389,
+        "name": {
+          "en": "Delphi Rose Incense",
+          "fr": "Encens de rose de Delphi",
+          "ja": "デルフィローズ香",
+          "ko": "델포이 로즈향",
+          "sc": "德尔福玫瑰香",
+          "tc": "德爾福玫瑰香"
+        },
+        "elemValue": 3,
+        "fire": true,
+        "air": true,
+        "add": true
+      },
+      {
         "id": 407,
         "name": {
           "en": "Honey",
@@ -16201,6 +19538,21 @@
         "air": true
       },
       {
+        "id": 413,
+        "name": {
+          "en": "Healing Chips",
+          "fr": "Copeaux guérisseurs",
+          "ja": "ヒーリングチップ",
+          "ko": "힐링 칩",
+          "sc": "治愈之香",
+          "tc": "治癒之香"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "bolt": true,
+        "add": true
+      },
+      {
         "id": 415,
         "name": {
           "en": "Medicinal Cocktail",
@@ -16213,6 +19565,34 @@
         "elemValue": 2,
         "fire": true,
         "air": true
+      },
+      {
+        "id": 425,
+        "name": {
+          "en": "Mixing Oil",
+          "fr": "Huile de mélange",
+          "ja": "ミックスオイル",
+          "ko": "믹스 오일",
+          "sc": "混合油",
+          "tc": "混合油"
+        },
+        "elemValue": 2,
+        "fire": true,
+        "add": true
+      },
+      {
+        "id": 596,
+        "name": {
+          "en": "Ryza's (Fake) Medicine",
+          "fr": "Remède (faux) de Ryza",
+          "ja": "ライザの偽薬",
+          "ko": "라이자의 위약",
+          "sc": "莱莎的假药",
+          "tc": "萊莎的假藥"
+        },
+        "elemValue": 1,
+        "ice": true,
+        "add": true
       },
       {
         "id": 872,

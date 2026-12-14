@@ -482854,6 +482854,58 @@
           "tc": "（採集）"
         },
         "icon": "category-tools"
+      },
+      {
+        "id": 10,
+        "name": {
+          "en": "(Ore)",
+          "fr": "(Minerai)",
+          "ja": "（鉱石）",
+          "ko": "(광석)",
+          "sc": "（矿石）",
+          "tc": "（礦石）"
+        },
+        "icon": "category-ore",
+        "add": true
+      },
+      {
+        "id": 11,
+        "name": {
+          "en": "(Gemstones)",
+          "fr": "(Gemmes)",
+          "ja": "（原石）",
+          "ko": "(원석)",
+          "sc": "（原石）",
+          "tc": "（原石）"
+        },
+        "icon": "category-gemstones",
+        "add": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 21,
+        "name": {
+          "en": "(Lumber)",
+          "fr": "(Bois)",
+          "ja": "（木材）",
+          "ko": "(목재)",
+          "sc": "（木材）",
+          "tc": "（木材）"
+        },
+        "icon": "category-lumber",
+        "add": true
       }
     ],
     "effectLines": [
@@ -483541,6 +483593,58 @@
           "tc": "（採集）"
         },
         "icon": "category-tools"
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 21,
+        "name": {
+          "en": "(Lumber)",
+          "fr": "(Bois)",
+          "ja": "（木材）",
+          "ko": "(목재)",
+          "sc": "（木材）",
+          "tc": "（木材）"
+        },
+        "icon": "category-lumber",
+        "add": true
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
       }
     ],
     "effectLines": [
@@ -484197,6 +484301,58 @@
           "tc": "（採集）"
         },
         "icon": "category-tools"
+      },
+      {
+        "id": 11,
+        "name": {
+          "en": "(Gemstones)",
+          "fr": "(Gemmes)",
+          "ja": "（原石）",
+          "ko": "(원석)",
+          "sc": "（原石）",
+          "tc": "（原石）"
+        },
+        "icon": "category-gemstones",
+        "add": true
+      },
+      {
+        "id": 10,
+        "name": {
+          "en": "(Ore)",
+          "fr": "(Minerai)",
+          "ja": "（鉱石）",
+          "ko": "(광석)",
+          "sc": "（矿石）",
+          "tc": "（礦石）"
+        },
+        "icon": "category-ore",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
       }
     ],
     "effectLines": [
@@ -484869,6 +485025,58 @@
           "tc": "（採集）"
         },
         "icon": "category-tools"
+      },
+      {
+        "id": 20,
+        "name": {
+          "en": "(Threads)",
+          "fr": "(Fils)",
+          "ja": "（糸素材）",
+          "ko": "(실소재)",
+          "sc": "（线材）",
+          "tc": "（線材）"
+        },
+        "icon": "category-threads",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
       }
     ],
     "effectLines": [
@@ -485521,6 +485729,58 @@
           "tc": "（採集）"
         },
         "icon": "category-tools"
+      },
+      {
+        "id": 20,
+        "name": {
+          "en": "(Threads)",
+          "fr": "(Fils)",
+          "ja": "（糸素材）",
+          "ko": "(실소재)",
+          "sc": "（线材）",
+          "tc": "（線材）"
+        },
+        "icon": "category-threads",
+        "add": true
+      },
+      {
+        "id": 21,
+        "name": {
+          "en": "(Lumber)",
+          "fr": "(Bois)",
+          "ja": "（木材）",
+          "ko": "(목재)",
+          "sc": "（木材）",
+          "tc": "（木材）"
+        },
+        "icon": "category-lumber",
+        "add": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 19,
+        "name": {
+          "en": "(Bugs)",
+          "fr": "(Bestioles)",
+          "ja": "（虫）",
+          "ko": "(곤충)",
+          "sc": "（虫）",
+          "tc": "（蟲）"
+        },
+        "icon": "category-bugs",
+        "add": true
       }
     ],
     "effectLines": [
@@ -486213,6 +486473,58 @@
           "tc": "（採集）"
         },
         "icon": "category-tools"
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 24,
+        "name": {
+          "en": "(Animal Products)",
+          "fr": "(Produits d'animaux)",
+          "ja": "（動物素材）",
+          "ko": "(동물소재)",
+          "sc": "（动物素材）",
+          "tc": "（動物素材）"
+        },
+        "icon": "category-animal-products",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
+      },
+      {
+        "id": 7,
+        "name": {
+          "en": "(Elixirs)",
+          "fr": "(Élixirs)",
+          "ja": "（エリキシル）",
+          "ko": "(엘릭시르)",
+          "sc": "（万灵药）",
+          "tc": "（萬靈藥）"
+        },
+        "icon": "category-elixirs",
+        "add": true
       }
     ],
     "effectLines": [
@@ -486754,6 +487066,58 @@
           "tc": "（採集）"
         },
         "icon": "category-tools"
+      },
+      {
+        "id": 20,
+        "name": {
+          "en": "(Threads)",
+          "fr": "(Fils)",
+          "ja": "（糸素材）",
+          "ko": "(실소재)",
+          "sc": "（线材）",
+          "tc": "（線材）"
+        },
+        "icon": "category-threads",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 29,
+        "name": {
+          "en": "(Metal)",
+          "fr": "(Métal)",
+          "ja": "（金属）",
+          "ko": "(금속)",
+          "sc": "（金属）",
+          "tc": "（金屬）"
+        },
+        "icon": "category-metal",
+        "add": true
       }
     ],
     "effectLines": [
@@ -487214,6 +487578,58 @@
           "tc": "（採集）"
         },
         "icon": "category-tools"
+      },
+      {
+        "id": 24,
+        "name": {
+          "en": "(Animal Products)",
+          "fr": "(Produits d'animaux)",
+          "ja": "（動物素材）",
+          "ko": "(동물소재)",
+          "sc": "（动物素材）",
+          "tc": "（動物素材）"
+        },
+        "icon": "category-animal-products",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 29,
+        "name": {
+          "en": "(Metal)",
+          "fr": "(Métal)",
+          "ja": "（金属）",
+          "ko": "(금속)",
+          "sc": "（金属）",
+          "tc": "（金屬）"
+        },
+        "icon": "category-metal",
+        "add": true
       }
     ],
     "effectLines": [
@@ -487839,6 +488255,58 @@
           "tc": "（採集）"
         },
         "icon": "category-tools"
+      },
+      {
+        "id": 29,
+        "name": {
+          "en": "(Metal)",
+          "fr": "(Métal)",
+          "ja": "（金属）",
+          "ko": "(금속)",
+          "sc": "（金属）",
+          "tc": "（金屬）"
+        },
+        "icon": "category-metal",
+        "add": true
+      },
+      {
+        "id": 30,
+        "name": {
+          "en": "(Jewels)",
+          "fr": "(Joyaux)",
+          "ja": "（宝石）",
+          "ko": "(보석)",
+          "sc": "（宝石）",
+          "tc": "（寶石）"
+        },
+        "icon": "category-jewels",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
+      },
+      {
+        "id": 12,
+        "name": {
+          "en": "(Gunpowder)",
+          "fr": "(Poudre à canon)",
+          "ja": "（火薬）",
+          "ko": "(화약)",
+          "sc": "（火药）",
+          "tc": "（火藥）"
+        },
+        "icon": "category-gunpowder",
+        "add": true
       }
     ],
     "effectLines": [
@@ -488338,6 +488806,58 @@
           "tc": "（採集）"
         },
         "icon": "category-tools"
+      },
+      {
+        "id": 14,
+        "name": {
+          "en": "(Edibles)",
+          "fr": "(Comestibles)",
+          "ja": "（食材）",
+          "ko": "(식재)",
+          "sc": "（食材）",
+          "tc": "（食材）"
+        },
+        "icon": "category-edibles",
+        "add": true
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
       }
     ],
     "effectLines": [
@@ -488768,6 +489288,58 @@
           "tc": "（採集）"
         },
         "icon": "category-tools"
+      },
+      {
+        "id": 10,
+        "name": {
+          "en": "(Ore)",
+          "fr": "(Minerai)",
+          "ja": "（鉱石）",
+          "ko": "(광석)",
+          "sc": "（矿石）",
+          "tc": "（礦石）"
+        },
+        "icon": "category-ore",
+        "add": true
+      },
+      {
+        "id": 11,
+        "name": {
+          "en": "(Gemstones)",
+          "fr": "(Gemmes)",
+          "ja": "（原石）",
+          "ko": "(원석)",
+          "sc": "（原石）",
+          "tc": "（原石）"
+        },
+        "icon": "category-gemstones",
+        "add": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 21,
+        "name": {
+          "en": "(Lumber)",
+          "fr": "(Bois)",
+          "ja": "（木材）",
+          "ko": "(목재)",
+          "sc": "（木材）",
+          "tc": "（木材）"
+        },
+        "icon": "category-lumber",
+        "add": true
       }
     ],
     "effectLines": [
@@ -489517,6 +490089,58 @@
           "tc": "（採集）"
         },
         "icon": "category-tools"
+      },
+      {
+        "id": 21,
+        "name": {
+          "en": "(Lumber)",
+          "fr": "(Bois)",
+          "ja": "（木材）",
+          "ko": "(목재)",
+          "sc": "（木材）",
+          "tc": "（木材）"
+        },
+        "icon": "category-lumber",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 11,
+        "name": {
+          "en": "(Gemstones)",
+          "fr": "(Gemmes)",
+          "ja": "（原石）",
+          "ko": "(원석)",
+          "sc": "（原石）",
+          "tc": "（原石）"
+        },
+        "icon": "category-gemstones",
+        "add": true
       }
     ],
     "effectLines": [
@@ -490306,6 +490930,58 @@
           "tc": "（採集）"
         },
         "icon": "category-tools"
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 21,
+        "name": {
+          "en": "(Lumber)",
+          "fr": "(Bois)",
+          "ja": "（木材）",
+          "ko": "(목재)",
+          "sc": "（木材）",
+          "tc": "（木材）"
+        },
+        "icon": "category-lumber",
+        "add": true
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
       }
     ],
     "effectLines": [
@@ -491094,6 +491770,58 @@
           "tc": "（採集）"
         },
         "icon": "category-tools"
+      },
+      {
+        "id": 20,
+        "name": {
+          "en": "(Threads)",
+          "fr": "(Fils)",
+          "ja": "（糸素材）",
+          "ko": "(실소재)",
+          "sc": "（线材）",
+          "tc": "（線材）"
+        },
+        "icon": "category-threads",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
       }
     ],
     "effectLines": [
@@ -491969,6 +492697,58 @@
           "tc": "（採集）"
         },
         "icon": "category-tools"
+      },
+      {
+        "id": 20,
+        "name": {
+          "en": "(Threads)",
+          "fr": "(Fils)",
+          "ja": "（糸素材）",
+          "ko": "(실소재)",
+          "sc": "（线材）",
+          "tc": "（線材）"
+        },
+        "icon": "category-threads",
+        "add": true
+      },
+      {
+        "id": 21,
+        "name": {
+          "en": "(Lumber)",
+          "fr": "(Bois)",
+          "ja": "（木材）",
+          "ko": "(목재)",
+          "sc": "（木材）",
+          "tc": "（木材）"
+        },
+        "icon": "category-lumber",
+        "add": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 19,
+        "name": {
+          "en": "(Bugs)",
+          "fr": "(Bestioles)",
+          "ja": "（虫）",
+          "ko": "(곤충)",
+          "sc": "（虫）",
+          "tc": "（蟲）"
+        },
+        "icon": "category-bugs",
+        "add": true
       }
     ],
     "effectLines": [
@@ -492817,6 +493597,58 @@
           "tc": "（中和劑）"
         },
         "icon": "category-neutralizers"
+      },
+      {
+        "id": 12,
+        "name": {
+          "en": "(Gunpowder)",
+          "fr": "(Poudre à canon)",
+          "ja": "（火薬）",
+          "ko": "(화약)",
+          "sc": "（火药）",
+          "tc": "（火藥）"
+        },
+        "icon": "category-gunpowder",
+        "add": true
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
+      },
+      {
+        "id": 8,
+        "name": {
+          "en": "(Sand)",
+          "fr": "(Sable)",
+          "ja": "（砂）",
+          "ko": "(모래)",
+          "sc": "（砂）",
+          "tc": "（砂）"
+        },
+        "icon": "category-sand",
+        "add": true
       }
     ],
     "effectLines": [
@@ -493491,6 +494323,58 @@
           "tc": "（中和劑）"
         },
         "icon": "category-neutralizers"
+      },
+      {
+        "id": 4,
+        "name": {
+          "en": "(Flowers)",
+          "fr": "(Fleurs)",
+          "ja": "（花）",
+          "ko": "(꽃)",
+          "sc": "（花）",
+          "tc": "（花）"
+        },
+        "icon": "category-flowers",
+        "add": true
+      },
+      {
+        "id": 2,
+        "name": {
+          "en": "(Plants)",
+          "fr": "(Plantes)",
+          "ja": "（植物）",
+          "ko": "(식물)",
+          "sc": "（植物）",
+          "tc": "（植物）"
+        },
+        "icon": "category-plants",
+        "add": true
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
+      },
+      {
+        "id": 20,
+        "name": {
+          "en": "(Threads)",
+          "fr": "(Fils)",
+          "ja": "（糸素材）",
+          "ko": "(실소재)",
+          "sc": "（线材）",
+          "tc": "（線材）"
+        },
+        "icon": "category-threads",
+        "add": true
       }
     ],
     "effectLines": [
@@ -494165,6 +495049,58 @@
           "tc": "（中和劑）"
         },
         "icon": "category-neutralizers"
+      },
+      {
+        "id": 10,
+        "name": {
+          "en": "(Ore)",
+          "fr": "(Minerai)",
+          "ja": "（鉱石）",
+          "ko": "(광석)",
+          "sc": "（矿石）",
+          "tc": "（礦石）"
+        },
+        "icon": "category-ore",
+        "add": true
+      },
+      {
+        "id": 11,
+        "name": {
+          "en": "(Gemstones)",
+          "fr": "(Gemmes)",
+          "ja": "（原石）",
+          "ko": "(원석)",
+          "sc": "（原石）",
+          "tc": "（原石）"
+        },
+        "icon": "category-gemstones",
+        "add": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 20,
+        "name": {
+          "en": "(Threads)",
+          "fr": "(Fils)",
+          "ja": "（糸素材）",
+          "ko": "(실소재)",
+          "sc": "（线材）",
+          "tc": "（線材）"
+        },
+        "icon": "category-threads",
+        "add": true
       }
     ],
     "effectLines": [
@@ -494844,6 +495780,58 @@
           "tc": "（中和劑）"
         },
         "icon": "category-neutralizers"
+      },
+      {
+        "id": 21,
+        "name": {
+          "en": "(Lumber)",
+          "fr": "(Bois)",
+          "ja": "（木材）",
+          "ko": "(목재)",
+          "sc": "（木材）",
+          "tc": "（木材）"
+        },
+        "icon": "category-lumber",
+        "add": true
+      },
+      {
+        "id": 5,
+        "name": {
+          "en": "(Medicinal)",
+          "fr": "(Médicinal)",
+          "ja": "（薬の材料）",
+          "ko": "(약재료)",
+          "sc": "（药材）",
+          "tc": "（藥材）"
+        },
+        "icon": "category-medicinal",
+        "add": true
+      },
+      {
+        "id": 9,
+        "name": {
+          "en": "(Stone)",
+          "fr": "(Pierre)",
+          "ja": "（石材）",
+          "ko": "(석재)",
+          "sc": "（石材）",
+          "tc": "（石材）"
+        },
+        "icon": "category-stone",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
       }
     ],
     "effectLines": [
@@ -497388,6 +498376,32 @@
           "tc": "（有毒材料）"
         },
         "icon": "category-poisons"
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
       }
     ],
     "effectLines": [
@@ -498077,6 +499091,58 @@
           "tc": "（花）"
         },
         "icon": "category-flowers"
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
+      },
+      {
+        "id": 12,
+        "name": {
+          "en": "(Gunpowder)",
+          "fr": "(Poudre à canon)",
+          "ja": "（火薬）",
+          "ko": "(화약)",
+          "sc": "（火药）",
+          "tc": "（火藥）"
+        },
+        "icon": "category-gunpowder",
+        "add": true
+      },
+      {
+        "id": 5,
+        "name": {
+          "en": "(Medicinal)",
+          "fr": "(Médicinal)",
+          "ja": "（薬の材料）",
+          "ko": "(약재료)",
+          "sc": "（药材）",
+          "tc": "（藥材）"
+        },
+        "icon": "category-medicinal",
+        "add": true
+      },
+      {
+        "id": 31,
+        "name": {
+          "en": "(Spices)",
+          "fr": "(Épices)",
+          "ja": "（調味料）",
+          "ko": "(조미료)",
+          "sc": "（调味料）",
+          "tc": "（調味料）"
+        },
+        "icon": "category-spices",
+        "add": true
       }
     ],
     "effectLines": [
@@ -506351,6 +507417,58 @@
           "tc": "（寶石）"
         },
         "icon": "category-jewels"
+      },
+      {
+        "id": 5,
+        "name": {
+          "en": "(Medicinal)",
+          "fr": "(Médicinal)",
+          "ja": "（薬の材料）",
+          "ko": "(약재료)",
+          "sc": "（药材）",
+          "tc": "（藥材）"
+        },
+        "icon": "category-medicinal",
+        "add": true
+      },
+      {
+        "id": 6,
+        "name": {
+          "en": "(Poisons)",
+          "fr": "(Poisons)",
+          "ja": "（毒の材料）",
+          "ko": "(독재료)",
+          "sc": "（有毒材料）",
+          "tc": "（有毒材料）"
+        },
+        "icon": "category-poisons",
+        "add": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 14,
+        "name": {
+          "en": "(Edibles)",
+          "fr": "(Comestibles)",
+          "ja": "（食材）",
+          "ko": "(식재)",
+          "sc": "（食材）",
+          "tc": "（食材）"
+        },
+        "icon": "category-edibles",
+        "add": true
       }
     ],
     "effectLines": [
@@ -507056,6 +508174,58 @@
           "tc": "（寶石）"
         },
         "icon": "category-jewels"
+      },
+      {
+        "id": 9,
+        "name": {
+          "en": "(Stone)",
+          "fr": "(Pierre)",
+          "ja": "（石材）",
+          "ko": "(석재)",
+          "sc": "（石材）",
+          "tc": "（石材）"
+        },
+        "icon": "category-stone",
+        "add": true
+      },
+      {
+        "id": 8,
+        "name": {
+          "en": "(Sand)",
+          "fr": "(Sable)",
+          "ja": "（砂）",
+          "ko": "(모래)",
+          "sc": "（砂）",
+          "tc": "（砂）"
+        },
+        "icon": "category-sand",
+        "add": true
+      },
+      {
+        "id": 19,
+        "name": {
+          "en": "(Bugs)",
+          "fr": "(Bestioles)",
+          "ja": "（虫）",
+          "ko": "(곤충)",
+          "sc": "（虫）",
+          "tc": "（蟲）"
+        },
+        "icon": "category-bugs",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
       }
     ],
     "effectLines": [
@@ -507819,6 +508989,32 @@
           "tc": "（寶石）"
         },
         "icon": "category-jewels"
+      },
+      {
+        "id": 6,
+        "name": {
+          "en": "(Poisons)",
+          "fr": "(Poisons)",
+          "ja": "（毒の材料）",
+          "ko": "(독재료)",
+          "sc": "（有毒材料）",
+          "tc": "（有毒材料）"
+        },
+        "icon": "category-poisons",
+        "add": true
+      },
+      {
+        "id": 12,
+        "name": {
+          "en": "(Gunpowder)",
+          "fr": "(Poudre à canon)",
+          "ja": "（火薬）",
+          "ko": "(화약)",
+          "sc": "（火药）",
+          "tc": "（火藥）"
+        },
+        "icon": "category-gunpowder",
+        "add": true
       }
     ],
     "effectLines": [
@@ -508608,6 +509804,32 @@
           "tc": "（寶石）"
         },
         "icon": "category-jewels"
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
+      },
+      {
+        "id": 10,
+        "name": {
+          "en": "(Ore)",
+          "fr": "(Minerai)",
+          "ja": "（鉱石）",
+          "ko": "(광석)",
+          "sc": "（矿石）",
+          "tc": "（礦石）"
+        },
+        "icon": "category-ore",
+        "add": true
       }
     ],
     "effectLines": [
@@ -509548,6 +510770,32 @@
           "tc": "（寶石）"
         },
         "icon": "category-jewels"
+      },
+      {
+        "id": 7,
+        "name": {
+          "en": "(Elixirs)",
+          "fr": "(Élixirs)",
+          "ja": "（エリキシル）",
+          "ko": "(엘릭시르)",
+          "sc": "（万灵药）",
+          "tc": "（萬靈藥）"
+        },
+        "icon": "category-elixirs",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
       }
     ],
     "effectLines": [
@@ -511204,6 +512452,32 @@
           "tc": "（調味料）"
         },
         "icon": "category-spices"
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
+      },
+      {
+        "id": 5,
+        "name": {
+          "en": "(Medicinal)",
+          "fr": "(Médicinal)",
+          "ja": "（薬の材料）",
+          "ko": "(약재료)",
+          "sc": "（药材）",
+          "tc": "（藥材）"
+        },
+        "icon": "category-medicinal",
+        "add": true
       }
     ],
     "effectLines": [
@@ -511855,6 +513129,32 @@
           "tc": "（調味料）"
         },
         "icon": "category-spices"
+      },
+      {
+        "id": 8,
+        "name": {
+          "en": "(Sand)",
+          "fr": "(Sable)",
+          "ja": "（砂）",
+          "ko": "(모래)",
+          "sc": "（砂）",
+          "tc": "（砂）"
+        },
+        "icon": "category-sand",
+        "add": true
+      },
+      {
+        "id": 6,
+        "name": {
+          "en": "(Poisons)",
+          "fr": "(Poisons)",
+          "ja": "（毒の材料）",
+          "ko": "(독재료)",
+          "sc": "（有毒材料）",
+          "tc": "（有毒材料）"
+        },
+        "icon": "category-poisons",
+        "add": true
       }
     ],
     "effectLines": [
@@ -513794,6 +515094,32 @@
           "tc": "（水）"
         },
         "icon": "category-water"
+      },
+      {
+        "id": 5,
+        "name": {
+          "en": "(Medicinal)",
+          "fr": "(Médicinal)",
+          "ja": "（薬の材料）",
+          "ko": "(약재료)",
+          "sc": "（药材）",
+          "tc": "（藥材）"
+        },
+        "icon": "category-medicinal",
+        "add": true
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
       }
     ],
     "effectLines": [
@@ -515281,6 +516607,58 @@
           "tc": "（氣體）"
         },
         "icon": "category-gases"
+      },
+      {
+        "id": 21,
+        "name": {
+          "en": "(Lumber)",
+          "fr": "(Bois)",
+          "ja": "（木材）",
+          "ko": "(목재)",
+          "sc": "（木材）",
+          "tc": "（木材）"
+        },
+        "icon": "category-lumber",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
+      },
+      {
+        "id": 6,
+        "name": {
+          "en": "(Poisons)",
+          "fr": "(Poisons)",
+          "ja": "（毒の材料）",
+          "ko": "(독재료)",
+          "sc": "（有毒材料）",
+          "tc": "（有毒材料）"
+        },
+        "icon": "category-poisons",
+        "add": true
+      },
+      {
+        "id": 31,
+        "name": {
+          "en": "(Spices)",
+          "fr": "(Épices)",
+          "ja": "（調味料）",
+          "ko": "(조미료)",
+          "sc": "（调味料）",
+          "tc": "（調味料）"
+        },
+        "icon": "category-spices",
+        "add": true
       }
     ],
     "effectLines": [
@@ -515974,6 +517352,58 @@
           "tc": "（萬靈藥）"
         },
         "icon": "category-elixirs"
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
+      },
+      {
+        "id": 1,
+        "name": {
+          "en": "(Water)",
+          "fr": "(Eau)",
+          "ja": "（水）",
+          "ko": "(물)",
+          "sc": "（水）",
+          "tc": "（水）"
+        },
+        "icon": "category-water",
+        "add": true
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
       }
     ],
     "effectLines": [
@@ -516920,6 +518350,32 @@
           "tc": "（調味料）"
         },
         "icon": "category-spices"
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
       }
     ],
     "effectLines": [
@@ -517704,6 +519160,58 @@
           "tc": "（有毒材料）"
         },
         "icon": "category-poisons"
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
+      },
+      {
+        "id": 12,
+        "name": {
+          "en": "(Gunpowder)",
+          "fr": "(Poudre à canon)",
+          "ja": "（火薬）",
+          "ko": "(화약)",
+          "sc": "（火药）",
+          "tc": "（火藥）"
+        },
+        "icon": "category-gunpowder",
+        "add": true
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
+      },
+      {
+        "id": 29,
+        "name": {
+          "en": "(Metal)",
+          "fr": "(Métal)",
+          "ja": "（金属）",
+          "ko": "(금속)",
+          "sc": "（金属）",
+          "tc": "（金屬）"
+        },
+        "icon": "category-metal",
+        "add": true
       }
     ],
     "effectLines": [
@@ -518593,6 +520101,32 @@
           "tc": "（有毒材料）"
         },
         "icon": "category-poisons"
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 7,
+        "name": {
+          "en": "(Elixirs)",
+          "fr": "(Élixirs)",
+          "ja": "（エリキシル）",
+          "ko": "(엘릭시르)",
+          "sc": "（万灵药）",
+          "tc": "（萬靈藥）"
+        },
+        "icon": "category-elixirs",
+        "add": true
       }
     ],
     "effectLines": [
@@ -519443,6 +520977,58 @@
           "tc": "（有毒材料）"
         },
         "icon": "category-poisons"
+      },
+      {
+        "id": 8,
+        "name": {
+          "en": "(Sand)",
+          "fr": "(Sable)",
+          "ja": "（砂）",
+          "ko": "(모래)",
+          "sc": "（砂）",
+          "tc": "（砂）"
+        },
+        "icon": "category-sand",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
       }
     ],
     "effectLines": [
@@ -520264,6 +521850,32 @@
           "tc": "（砂）"
         },
         "icon": "category-sand"
+      },
+      {
+        "id": 29,
+        "name": {
+          "en": "(Metal)",
+          "fr": "(Métal)",
+          "ja": "（金属）",
+          "ko": "(금속)",
+          "sc": "（金属）",
+          "tc": "（金屬）"
+        },
+        "icon": "category-metal",
+        "add": true
+      },
+      {
+        "id": 9,
+        "name": {
+          "en": "(Stone)",
+          "fr": "(Pierre)",
+          "ja": "（石材）",
+          "ko": "(석재)",
+          "sc": "（石材）",
+          "tc": "（石材）"
+        },
+        "icon": "category-stone",
+        "add": true
       }
     ],
     "effectLines": [
@@ -521089,6 +522701,58 @@
           "tc": "（砂）"
         },
         "icon": "category-sand"
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 11,
+        "name": {
+          "en": "(Gemstones)",
+          "fr": "(Gemmes)",
+          "ja": "（原石）",
+          "ko": "(원석)",
+          "sc": "（原石）",
+          "tc": "（原石）"
+        },
+        "icon": "category-gemstones",
+        "add": true
+      },
+      {
+        "id": 29,
+        "name": {
+          "en": "(Metal)",
+          "fr": "(Métal)",
+          "ja": "（金属）",
+          "ko": "(금속)",
+          "sc": "（金属）",
+          "tc": "（金屬）"
+        },
+        "icon": "category-metal",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
       }
     ],
     "effectLines": [
@@ -521861,6 +523525,58 @@
           "tc": "（石材）"
         },
         "icon": "category-stone"
+      },
+      {
+        "id": 29,
+        "name": {
+          "en": "(Metal)",
+          "fr": "(Métal)",
+          "ja": "（金属）",
+          "ko": "(금속)",
+          "sc": "（金属）",
+          "tc": "（金屬）"
+        },
+        "icon": "category-metal",
+        "add": true
+      },
+      {
+        "id": 10,
+        "name": {
+          "en": "(Ore)",
+          "fr": "(Minerai)",
+          "ja": "（鉱石）",
+          "ko": "(광석)",
+          "sc": "（矿石）",
+          "tc": "（礦石）"
+        },
+        "icon": "category-ore",
+        "add": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
       }
     ],
     "effectLines": [
@@ -522684,6 +524400,32 @@
           "tc": "（火藥）"
         },
         "icon": "category-gunpowder"
+      },
+      {
+        "id": 6,
+        "name": {
+          "en": "(Poisons)",
+          "fr": "(Poisons)",
+          "ja": "（毒の材料）",
+          "ko": "(독재료)",
+          "sc": "（有毒材料）",
+          "tc": "（有毒材料）"
+        },
+        "icon": "category-poisons",
+        "add": true
+      },
+      {
+        "id": 8,
+        "name": {
+          "en": "(Sand)",
+          "fr": "(Sable)",
+          "ja": "（砂）",
+          "ko": "(모래)",
+          "sc": "（砂）",
+          "tc": "（砂）"
+        },
+        "icon": "category-sand",
+        "add": true
       }
     ],
     "effectLines": [
@@ -523517,6 +525259,32 @@
           "tc": "（燃料）"
         },
         "icon": "category-fuel"
+      },
+      {
+        "id": 25,
+        "name": {
+          "en": "(Dragon Mat.)",
+          "fr": "(Mat. de dragon)",
+          "ja": "（竜素材）",
+          "ko": "(용소재)",
+          "sc": "（龙素材）",
+          "tc": "（龍素材）"
+        },
+        "icon": "category-dragon-mat",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
       }
     ],
     "effectLines": [
@@ -524343,6 +526111,32 @@
           "tc": "（火藥）"
         },
         "icon": "category-gunpowder"
+      },
+      {
+        "id": 5,
+        "name": {
+          "en": "(Medicinal)",
+          "fr": "(Médicinal)",
+          "ja": "（薬の材料）",
+          "ko": "(약재료)",
+          "sc": "（药材）",
+          "tc": "（藥材）"
+        },
+        "icon": "category-medicinal",
+        "add": true
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
       }
     ],
     "effectLines": [
@@ -525164,6 +526958,32 @@
           "tc": "（燃料）"
         },
         "icon": "category-fuel"
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
+      },
+      {
+        "id": 31,
+        "name": {
+          "en": "(Spices)",
+          "fr": "(Épices)",
+          "ja": "（調味料）",
+          "ko": "(조미료)",
+          "sc": "（调味料）",
+          "tc": "（調味料）"
+        },
+        "icon": "category-spices",
+        "add": true
       }
     ],
     "effectLines": [
@@ -525777,6 +527597,58 @@
           "tc": "（燃料）"
         },
         "icon": "category-fuel"
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
+      },
+      {
+        "id": 29,
+        "name": {
+          "en": "(Metal)",
+          "fr": "(Métal)",
+          "ja": "（金属）",
+          "ko": "(금속)",
+          "sc": "（金属）",
+          "tc": "（金屬）"
+        },
+        "icon": "category-metal",
+        "add": true
+      },
+      {
+        "id": 23,
+        "name": {
+          "en": "(Puniballs)",
+          "fr": "(Puniballes)",
+          "ja": "（ぷにぷに）",
+          "ko": "(푸니푸니)",
+          "sc": "（噗尼噗尼）",
+          "tc": "（噗尼噗尼）"
+        },
+        "icon": "category-puniballs",
+        "add": true
+      },
+      {
+        "id": 30,
+        "name": {
+          "en": "(Jewels)",
+          "fr": "(Joyaux)",
+          "ja": "（宝石）",
+          "ko": "(보석)",
+          "sc": "（宝石）",
+          "tc": "（寶石）"
+        },
+        "icon": "category-jewels",
+        "add": true
       }
     ],
     "effectLines": [
@@ -528113,6 +529985,32 @@
           "tc": "（食材）"
         },
         "icon": "category-edibles"
+      },
+      {
+        "id": 12,
+        "name": {
+          "en": "(Gunpowder)",
+          "fr": "(Poudre à canon)",
+          "ja": "（火薬）",
+          "ko": "(화약)",
+          "sc": "（火药）",
+          "tc": "（火藥）"
+        },
+        "icon": "category-gunpowder",
+        "add": true
+      },
+      {
+        "id": 5,
+        "name": {
+          "en": "(Medicinal)",
+          "fr": "(Médicinal)",
+          "ja": "（薬の材料）",
+          "ko": "(약재료)",
+          "sc": "（药材）",
+          "tc": "（藥材）"
+        },
+        "icon": "category-medicinal",
+        "add": true
       }
     ],
     "effectLines": [
@@ -528707,6 +530605,32 @@
           "tc": "（藥材）"
         },
         "icon": "category-medicinal"
+      },
+      {
+        "id": 27,
+        "name": {
+          "en": "(Neutralizers)",
+          "fr": "(Neutraliseurs)",
+          "ja": "（中和剤）",
+          "ko": "(중화제)",
+          "sc": "（中和剂）",
+          "tc": "（中和劑）"
+        },
+        "icon": "category-neutralizers",
+        "add": true
+      },
+      {
+        "id": 6,
+        "name": {
+          "en": "(Poisons)",
+          "fr": "(Poisons)",
+          "ja": "（毒の材料）",
+          "ko": "(독재료)",
+          "sc": "（有毒材料）",
+          "tc": "（有毒材料）"
+        },
+        "icon": "category-poisons",
+        "add": true
       }
     ],
     "effectLines": [
@@ -529239,6 +531163,32 @@
           "tc": "（線材）"
         },
         "icon": "category-threads"
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 29,
+        "name": {
+          "en": "(Metal)",
+          "fr": "(Métal)",
+          "ja": "（金属）",
+          "ko": "(금속)",
+          "sc": "（金属）",
+          "tc": "（金屬）"
+        },
+        "icon": "category-metal",
+        "add": true
       }
     ],
     "effectLines": [
@@ -529924,6 +531874,58 @@
           "tc": "（神祕之力）"
         },
         "icon": "category-magical"
+      },
+      {
+        "id": 24,
+        "name": {
+          "en": "(Animal Products)",
+          "fr": "(Produits d'animaux)",
+          "ja": "（動物素材）",
+          "ko": "(동물소재)",
+          "sc": "（动物素材）",
+          "tc": "（動物素材）"
+        },
+        "icon": "category-animal-products",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
       }
     ],
     "effectLines": [
@@ -530766,6 +532768,58 @@
           "tc": "（金屬）"
         },
         "icon": "category-metal"
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
+      },
+      {
+        "id": 12,
+        "name": {
+          "en": "(Gunpowder)",
+          "fr": "(Poudre à canon)",
+          "ja": "（火薬）",
+          "ko": "(화약)",
+          "sc": "（火药）",
+          "tc": "（火藥）"
+        },
+        "icon": "category-gunpowder",
+        "add": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
       }
     ],
     "effectLines": [
@@ -531547,6 +533601,32 @@
           "tc": "（金屬）"
         },
         "icon": "category-metal"
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
       }
     ],
     "effectLines": [
@@ -532404,6 +534484,32 @@
           "tc": "（有毒材料）"
         },
         "icon": "category-poisons"
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 5,
+        "name": {
+          "en": "(Medicinal)",
+          "fr": "(Médicinal)",
+          "ja": "（薬の材料）",
+          "ko": "(약재료)",
+          "sc": "（药材）",
+          "tc": "（藥材）"
+        },
+        "icon": "category-medicinal",
+        "add": true
       }
     ],
     "effectLines": [
@@ -533087,6 +535193,32 @@
           "tc": "（氣體）"
         },
         "icon": "category-gases"
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
       }
     ],
     "effectLines": [
@@ -533815,6 +535947,32 @@
           "tc": "（氣體）"
         },
         "icon": "category-gases"
+      },
+      {
+        "id": 24,
+        "name": {
+          "en": "(Animal Products)",
+          "fr": "(Produits d'animaux)",
+          "ja": "（動物素材）",
+          "ko": "(동물소재)",
+          "sc": "（动物素材）",
+          "tc": "（動物素材）"
+        },
+        "icon": "category-animal-products",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
       }
     ],
     "effectLines": [
@@ -536880,6 +539038,32 @@
           "tc": "（寶石）"
         },
         "icon": "category-jewels"
+      },
+      {
+        "id": 2,
+        "name": {
+          "en": "(Plants)",
+          "fr": "(Plantes)",
+          "ja": "（植物）",
+          "ko": "(식물)",
+          "sc": "（植物）",
+          "tc": "（植物）"
+        },
+        "icon": "category-plants",
+        "add": true
+      },
+      {
+        "id": 4,
+        "name": {
+          "en": "(Flowers)",
+          "fr": "(Fleurs)",
+          "ja": "（花）",
+          "ko": "(꽃)",
+          "sc": "（花）",
+          "tc": "（花）"
+        },
+        "icon": "category-flowers",
+        "add": true
       }
     ],
     "effectLines": [
@@ -537689,6 +539873,58 @@
           "tc": "（雜貨）"
         },
         "icon": "category-general-goods"
+      },
+      {
+        "id": 30,
+        "name": {
+          "en": "(Jewels)",
+          "fr": "(Joyaux)",
+          "ja": "（宝石）",
+          "ko": "(보석)",
+          "sc": "（宝石）",
+          "tc": "（寶石）"
+        },
+        "icon": "category-jewels",
+        "add": true
+      },
+      {
+        "id": 15,
+        "name": {
+          "en": "(Fruit)",
+          "fr": "(Fruit)",
+          "ja": "（木の実）",
+          "ko": "(나무열매)",
+          "sc": "（树木果实）",
+          "tc": "（樹木果實）"
+        },
+        "icon": "category-fruit",
+        "add": true
+      },
+      {
+        "id": 7,
+        "name": {
+          "en": "(Elixirs)",
+          "fr": "(Élixirs)",
+          "ja": "（エリキシル）",
+          "ko": "(엘릭시르)",
+          "sc": "（万灵药）",
+          "tc": "（萬靈藥）"
+        },
+        "icon": "category-elixirs",
+        "add": true
+      },
+      {
+        "id": 27,
+        "name": {
+          "en": "(Neutralizers)",
+          "fr": "(Neutraliseurs)",
+          "ja": "（中和剤）",
+          "ko": "(중화제)",
+          "sc": "（中和剂）",
+          "tc": "（中和劑）"
+        },
+        "icon": "category-neutralizers",
+        "add": true
       }
     ],
     "effectLines": [
@@ -538592,6 +540828,58 @@
           "tc": "（金屬）"
         },
         "icon": "category-metal"
+      },
+      {
+        "id": 11,
+        "name": {
+          "en": "(Gemstones)",
+          "fr": "(Gemmes)",
+          "ja": "（原石）",
+          "ko": "(원석)",
+          "sc": "（原石）",
+          "tc": "（原石）"
+        },
+        "icon": "category-gemstones",
+        "add": true
+      },
+      {
+        "id": 30,
+        "name": {
+          "en": "(Jewels)",
+          "fr": "(Joyaux)",
+          "ja": "（宝石）",
+          "ko": "(보석)",
+          "sc": "（宝石）",
+          "tc": "（寶石）"
+        },
+        "icon": "category-jewels",
+        "add": true
+      },
+      {
+        "id": 28,
+        "name": {
+          "en": "(General Goods)",
+          "fr": "(Biens divers)",
+          "ja": "（雑貨）",
+          "ko": "(잡화)",
+          "sc": "（杂货）",
+          "tc": "（雜貨）"
+        },
+        "icon": "category-general-goods",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
       }
     ],
     "effectLines": [
@@ -539498,6 +541786,58 @@
           "tc": "（砂）"
         },
         "icon": "category-sand"
+      },
+      {
+        "id": 19,
+        "name": {
+          "en": "(Bugs)",
+          "fr": "(Bestioles)",
+          "ja": "（虫）",
+          "ko": "(곤충)",
+          "sc": "（虫）",
+          "tc": "（蟲）"
+        },
+        "icon": "category-bugs",
+        "add": true
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
+      },
+      {
+        "id": 2,
+        "name": {
+          "en": "(Plants)",
+          "fr": "(Plantes)",
+          "ja": "（植物）",
+          "ko": "(식물)",
+          "sc": "（植物）",
+          "tc": "（植物）"
+        },
+        "icon": "category-plants",
+        "add": true
+      },
+      {
+        "id": 11,
+        "name": {
+          "en": "(Gemstones)",
+          "fr": "(Gemmes)",
+          "ja": "（原石）",
+          "ko": "(원석)",
+          "sc": "（原石）",
+          "tc": "（原石）"
+        },
+        "icon": "category-gemstones",
+        "add": true
       }
     ],
     "effectLines": [
@@ -541511,6 +543851,32 @@
           "tc": "（神祕之力）"
         },
         "icon": "category-magical"
+      },
+      {
+        "id": 8,
+        "name": {
+          "en": "(Sand)",
+          "fr": "(Sable)",
+          "ja": "（砂）",
+          "ko": "(모래)",
+          "sc": "（砂）",
+          "tc": "（砂）"
+        },
+        "icon": "category-sand",
+        "add": true
+      },
+      {
+        "id": 23,
+        "name": {
+          "en": "(Puniballs)",
+          "fr": "(Puniballes)",
+          "ja": "（ぷにぷに）",
+          "ko": "(푸니푸니)",
+          "sc": "（噗尼噗尼）",
+          "tc": "（噗尼噗尼）"
+        },
+        "icon": "category-puniballs",
+        "add": true
       }
     ],
     "effectLines": [
@@ -560389,21 +562755,6 @@
       },
       {
         "material": {
-          "id": 390,
-          "name": {
-            "en": "Ingot",
-            "fr": "Lingot",
-            "ja": "インゴット",
-            "ko": "잉곳",
-            "sc": "金属块",
-            "tc": "金屬塊"
-          }
-        },
-        "element": "",
-        "type": "effect 0"
-      },
-      {
-        "material": {
           "id": 22,
           "name": {
             "en": "(Gases)",
@@ -575705,39 +578056,6 @@
       },
       {
         "material": {
-          "id": 238,
-          "name": {
-            "en": "Dragon Eye",
-            "fr": "Œil de dragon",
-            "ja": "竜眼",
-            "ko": "용의 눈",
-            "sc": "龙之眼",
-            "tc": "龍之眼"
-          }
-        },
-        "element": "fire",
-        "type": "effect 1",
-        "values": [
-          {
-            "eValue": "3",
-            "nValue": "FALSE",
-            "effect": {
-              "en": "Awakening Pulse",
-              "fr": "Impulsion d'éveil",
-              "ja": "覚醒の脈動",
-              "ko": "각성의 맥동",
-              "sc": "觉醒的脉动",
-              "tc": "覺醒的脈動"
-            }
-          },
-          {
-            "eValue": "4",
-            "nValue": "TRUE"
-          }
-        ]
-      },
-      {
-        "material": {
           "id": 38,
           "name": {
             "en": "(Cloth)",
@@ -585539,41 +587857,6 @@
       },
       {
         "material": {
-          "id": 7,
-          "name": {
-            "en": "(Elixirs)",
-            "fr": "(Élixirs)",
-            "ja": "（エリキシル）",
-            "ko": "(엘릭시르)",
-            "sc": "（万灵药）",
-            "tc": "（萬靈藥）"
-          },
-          "cat": true,
-          "icon": "category-elixirs"
-        },
-        "element": "bolt",
-        "type": "effect 2",
-        "values": [
-          {
-            "eValue": "4",
-            "nValue": "FALSE",
-            "effect": {
-              "en": "Thunderclap Spirit Power",
-              "fr": "Puissance d'esprit de tonnerre",
-              "ja": "迅雷の霊力",
-              "ko": "신뢰의 영력",
-              "sc": "迅雷灵力",
-              "tc": "迅雷靈力"
-            }
-          },
-          {
-            "eValue": "6",
-            "nValue": "TRUE"
-          }
-        ]
-      },
-      {
-        "material": {
           "id": 26,
           "name": {
             "en": "(Magical)",
@@ -585612,41 +587895,6 @@
               "sc": "轰风灵力",
               "tc": "轟風靈力"
             }
-          }
-        ]
-      },
-      {
-        "material": {
-          "id": 26,
-          "name": {
-            "en": "(Magical)",
-            "fr": "(Magique)",
-            "ja": "（神秘の力）",
-            "ko": "(신비의힘)",
-            "sc": "（神秘之力）",
-            "tc": "（神祕之力）"
-          },
-          "cat": true,
-          "icon": "category-magical"
-        },
-        "element": "air",
-        "type": "effect 3",
-        "values": [
-          {
-            "eValue": "4",
-            "nValue": "FALSE",
-            "effect": {
-              "en": "Cyclone Spirit Power",
-              "fr": "Puissance d'esprit de cyclone",
-              "ja": "轟風の霊力",
-              "ko": "굉풍의 영력",
-              "sc": "轰风灵力",
-              "tc": "轟風靈力"
-            }
-          },
-          {
-            "eValue": "5",
-            "nValue": "TRUE"
           }
         ]
       },
@@ -589443,56 +591691,6 @@
           "icon": "category-threads"
         },
         "element": "air",
-        "type": "effect 3",
-        "values": [
-          {
-            "eValue": "2",
-            "nValue": "FALSE"
-          },
-          {
-            "eValue": "4",
-            "nValue": "FALSE"
-          }
-        ]
-      },
-      {
-        "material": {
-          "id": 26,
-          "name": {
-            "en": "(Magical)",
-            "fr": "(Magique)",
-            "ja": "（神秘の力）",
-            "ko": "(신비의힘)",
-            "sc": "（神秘之力）",
-            "tc": "（神祕之力）"
-          },
-          "cat": true,
-          "icon": "category-magical"
-        },
-        "element": "ice",
-        "type": "effect 3",
-        "values": [
-          {
-            "eValue": "6",
-            "nValue": "FALSE"
-          }
-        ]
-      },
-      {
-        "material": {
-          "id": 20,
-          "name": {
-            "en": "(Threads)",
-            "fr": "(Fils)",
-            "ja": "（糸素材）",
-            "ko": "(실소재)",
-            "sc": "（线材）",
-            "tc": "（線材）"
-          },
-          "cat": true,
-          "icon": "category-threads"
-        },
-        "element": "air",
         "type": "trait",
         "values": [
           {
@@ -590283,54 +592481,6 @@
       },
       {
         "material": {
-          "id": 100,
-          "name": {
-            "en": "Star Fragment",
-            "fr": "Fragment d'étoile",
-            "ja": "導きの星の欠片",
-            "ko": "길잡이별의 파편",
-            "sc": "引导之星碎片",
-            "tc": "引導之星碎片"
-          }
-        },
-        "element": "bolt",
-        "type": "effect 3",
-        "values": [
-          {
-            "eValue": "2",
-            "nValue": "FALSE"
-          },
-          {
-            "eValue": "4",
-            "nValue": "FALSE"
-          }
-        ]
-      },
-      {
-        "material": {
-          "id": 30,
-          "name": {
-            "en": "(Jewels)",
-            "fr": "(Joyaux)",
-            "ja": "（宝石）",
-            "ko": "(보석)",
-            "sc": "（宝石）",
-            "tc": "（寶石）"
-          },
-          "cat": true,
-          "icon": "category-jewels"
-        },
-        "element": "bolt",
-        "type": "effect 3",
-        "values": [
-          {
-            "eValue": "6",
-            "nValue": "FALSE"
-          }
-        ]
-      },
-      {
-        "material": {
           "id": 30,
           "name": {
             "en": "(Jewels)",
@@ -591024,39 +593174,6 @@
               "sc": "亲爱之证·大",
               "tc": "親愛之證‧大"
             }
-          }
-        ]
-      },
-      {
-        "material": {
-          "id": 402,
-          "name": {
-            "en": "Amberlite",
-            "fr": "Amberlite",
-            "ja": "アンバーライト",
-            "ko": "앰버라이트",
-            "sc": "琥珀晶石",
-            "tc": "琥珀晶石"
-          }
-        },
-        "element": "air",
-        "type": "effect 0",
-        "values": [
-          {
-            "eValue": "3",
-            "nValue": "FALSE",
-            "effect": {
-              "en": "Proof of Affection L",
-              "fr": "Preuve d'affection L",
-              "ja": "親愛の証・大",
-              "ko": "친애의 증표ㆍ대",
-              "sc": "亲爱之证·大",
-              "tc": "親愛之證‧大"
-            }
-          },
-          {
-            "eValue": "4",
-            "nValue": "TRUE"
           }
         ]
       },
@@ -598922,41 +601039,6 @@
       },
       {
         "material": {
-          "id": 7,
-          "name": {
-            "en": "(Elixirs)",
-            "fr": "(Élixirs)",
-            "ja": "（エリキシル）",
-            "ko": "(엘릭시르)",
-            "sc": "（万灵药）",
-            "tc": "（萬靈藥）"
-          },
-          "cat": true,
-          "icon": "category-elixirs"
-        },
-        "element": "bolt",
-        "type": "effect 2",
-        "values": [
-          {
-            "eValue": "4",
-            "nValue": "FALSE",
-            "effect": {
-              "en": "Thunderclap Spirit Power",
-              "fr": "Puissance d'esprit de tonnerre",
-              "ja": "迅雷の霊力",
-              "ko": "신뢰의 영력",
-              "sc": "迅雷灵力",
-              "tc": "迅雷靈力"
-            }
-          },
-          {
-            "eValue": "6",
-            "nValue": "TRUE"
-          }
-        ]
-      },
-      {
-        "material": {
           "id": 26,
           "name": {
             "en": "(Magical)",
@@ -598995,41 +601077,6 @@
               "sc": "轰风灵力",
               "tc": "轟風靈力"
             }
-          }
-        ]
-      },
-      {
-        "material": {
-          "id": 26,
-          "name": {
-            "en": "(Magical)",
-            "fr": "(Magique)",
-            "ja": "（神秘の力）",
-            "ko": "(신비의힘)",
-            "sc": "（神秘之力）",
-            "tc": "（神祕之力）"
-          },
-          "cat": true,
-          "icon": "category-magical"
-        },
-        "element": "air",
-        "type": "effect 3",
-        "values": [
-          {
-            "eValue": "4",
-            "nValue": "FALSE",
-            "effect": {
-              "en": "Cyclone Spirit Power",
-              "fr": "Puissance d'esprit de cyclone",
-              "ja": "轟風の霊力",
-              "ko": "굉풍의 영력",
-              "sc": "轰风灵力",
-              "tc": "轟風靈力"
-            }
-          },
-          {
-            "eValue": "5",
-            "nValue": "TRUE"
           }
         ]
       },
@@ -599574,6 +601621,32 @@
           "tc": "（燃料）"
         },
         "icon": "category-fuel"
+      },
+      {
+        "id": 12,
+        "name": {
+          "en": "(Gunpowder)",
+          "fr": "(Poudre à canon)",
+          "ja": "（火薬）",
+          "ko": "(화약)",
+          "sc": "（火药）",
+          "tc": "（火藥）"
+        },
+        "icon": "category-gunpowder",
+        "add": true
+      },
+      {
+        "id": 27,
+        "name": {
+          "en": "(Neutralizers)",
+          "fr": "(Neutraliseurs)",
+          "ja": "（中和剤）",
+          "ko": "(중화제)",
+          "sc": "（中和剂）",
+          "tc": "（中和劑）"
+        },
+        "icon": "category-neutralizers",
+        "add": true
       }
     ],
     "effectLines": [
@@ -600505,6 +602578,32 @@
           "tc": "（植物）"
         },
         "icon": "category-plants"
+      },
+      {
+        "id": 21,
+        "name": {
+          "en": "(Lumber)",
+          "fr": "(Bois)",
+          "ja": "（木材）",
+          "ko": "(목재)",
+          "sc": "（木材）",
+          "tc": "（木材）"
+        },
+        "icon": "category-lumber",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
       }
     ],
     "effectLines": [
@@ -603430,6 +605529,58 @@
           "tc": "（藥品）"
         },
         "icon": "category-medicine"
+      },
+      {
+        "id": 5,
+        "name": {
+          "en": "(Medicinal)",
+          "fr": "(Médicinal)",
+          "ja": "（薬の材料）",
+          "ko": "(약재료)",
+          "sc": "（药材）",
+          "tc": "（藥材）"
+        },
+        "icon": "category-medicinal",
+        "add": true
+      },
+      {
+        "id": 7,
+        "name": {
+          "en": "(Elixirs)",
+          "fr": "(Élixirs)",
+          "ja": "（エリキシル）",
+          "ko": "(엘릭시르)",
+          "sc": "（万灵药）",
+          "tc": "（萬靈藥）"
+        },
+        "icon": "category-elixirs",
+        "add": true
+      },
+      {
+        "id": 1,
+        "name": {
+          "en": "(Water)",
+          "fr": "(Eau)",
+          "ja": "（水）",
+          "ko": "(물)",
+          "sc": "（水）",
+          "tc": "（水）"
+        },
+        "icon": "category-water",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
       }
     ],
     "effectLines": [
@@ -604198,6 +606349,32 @@
           "tc": "（雜貨）"
         },
         "icon": "category-general-goods"
+      },
+      {
+        "id": 31,
+        "name": {
+          "en": "(Spices)",
+          "fr": "(Épices)",
+          "ja": "（調味料）",
+          "ko": "(조미료)",
+          "sc": "（调味料）",
+          "tc": "（調味料）"
+        },
+        "icon": "category-spices",
+        "add": true
+      },
+      {
+        "id": 5,
+        "name": {
+          "en": "(Medicinal)",
+          "fr": "(Médicinal)",
+          "ja": "（薬の材料）",
+          "ko": "(약재료)",
+          "sc": "（药材）",
+          "tc": "（藥材）"
+        },
+        "icon": "category-medicinal",
+        "add": true
       }
     ],
     "effectLines": [
@@ -604893,6 +607070,58 @@
           "tc": "（雜貨）"
         },
         "icon": "category-general-goods"
+      },
+      {
+        "id": 5,
+        "name": {
+          "en": "(Medicinal)",
+          "fr": "(Médicinal)",
+          "ja": "（薬の材料）",
+          "ko": "(약재료)",
+          "sc": "（药材）",
+          "tc": "（藥材）"
+        },
+        "icon": "category-medicinal",
+        "add": true
+      },
+      {
+        "id": 7,
+        "name": {
+          "en": "(Elixirs)",
+          "fr": "(Élixirs)",
+          "ja": "（エリキシル）",
+          "ko": "(엘릭시르)",
+          "sc": "（万灵药）",
+          "tc": "（萬靈藥）"
+        },
+        "icon": "category-elixirs",
+        "add": true
+      },
+      {
+        "id": 23,
+        "name": {
+          "en": "(Puniballs)",
+          "fr": "(Puniballes)",
+          "ja": "（ぷにぷに）",
+          "ko": "(푸니푸니)",
+          "sc": "（噗尼噗尼）",
+          "tc": "（噗尼噗尼）"
+        },
+        "icon": "category-puniballs",
+        "add": true
+      },
+      {
+        "id": 1,
+        "name": {
+          "en": "(Water)",
+          "fr": "(Eau)",
+          "ja": "（水）",
+          "ko": "(물)",
+          "sc": "（水）",
+          "tc": "（水）"
+        },
+        "icon": "category-water",
+        "add": true
       }
     ],
     "effectLines": [
@@ -605528,6 +607757,58 @@
           "tc": "（雜貨）"
         },
         "icon": "category-general-goods"
+      },
+      {
+        "id": 8,
+        "name": {
+          "en": "(Sand)",
+          "fr": "(Sable)",
+          "ja": "（砂）",
+          "ko": "(모래)",
+          "sc": "（砂）",
+          "tc": "（砂）"
+        },
+        "icon": "category-sand",
+        "add": true
+      },
+      {
+        "id": 9,
+        "name": {
+          "en": "(Stone)",
+          "fr": "(Pierre)",
+          "ja": "（石材）",
+          "ko": "(석재)",
+          "sc": "（石材）",
+          "tc": "（石材）"
+        },
+        "icon": "category-stone",
+        "add": true
+      },
+      {
+        "id": 5,
+        "name": {
+          "en": "(Medicinal)",
+          "fr": "(Médicinal)",
+          "ja": "（薬の材料）",
+          "ko": "(약재료)",
+          "sc": "（药材）",
+          "tc": "（藥材）"
+        },
+        "icon": "category-medicinal",
+        "add": true
+      },
+      {
+        "id": 6,
+        "name": {
+          "en": "(Poisons)",
+          "fr": "(Poisons)",
+          "ja": "（毒の材料）",
+          "ko": "(독재료)",
+          "sc": "（有毒材料）",
+          "tc": "（有毒材料）"
+        },
+        "icon": "category-poisons",
+        "add": true
       }
     ],
     "effectLines": [
@@ -606258,6 +608539,58 @@
           "tc": "（雜貨）"
         },
         "icon": "category-general-goods"
+      },
+      {
+        "id": 10,
+        "name": {
+          "en": "(Ore)",
+          "fr": "(Minerai)",
+          "ja": "（鉱石）",
+          "ko": "(광석)",
+          "sc": "（矿石）",
+          "tc": "（礦石）"
+        },
+        "icon": "category-ore",
+        "add": true
+      },
+      {
+        "id": 29,
+        "name": {
+          "en": "(Metal)",
+          "fr": "(Métal)",
+          "ja": "（金属）",
+          "ko": "(금속)",
+          "sc": "（金属）",
+          "tc": "（金屬）"
+        },
+        "icon": "category-metal",
+        "add": true
+      },
+      {
+        "id": 25,
+        "name": {
+          "en": "(Dragon Mat.)",
+          "fr": "(Mat. de dragon)",
+          "ja": "（竜素材）",
+          "ko": "(용소재)",
+          "sc": "（龙素材）",
+          "tc": "（龍素材）"
+        },
+        "icon": "category-dragon-mat",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
       }
     ],
     "effectLines": [
@@ -608253,26 +610586,6 @@
             "nValue": "FALSE"
           }
         ]
-      },
-      {
-        "material": {
-          "id": 581,
-          "name": {
-            "en": "Solar Oil",
-            "fr": "Huile solaire",
-            "ja": "炎陽の黒油",
-            "ko": "염양의 검은 기름",
-            "sc": "炎阳黑油",
-            "tc": "炎陽黑油"
-          }
-        },
-        "element": "",
-        "type": "effect 0",
-        "values": [
-          {
-            "nValue": "FALSE"
-          }
-        ]
       }
     ]
   },
@@ -608800,6 +611113,32 @@
           "tc": "（燃料）"
         },
         "icon": "category-fuel"
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
       }
     ],
     "effectLines": [
@@ -609469,6 +611808,32 @@
           "tc": "（噗尼噗尼）"
         },
         "icon": "category-puniballs"
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
+      },
+      {
+        "id": 1,
+        "name": {
+          "en": "(Water)",
+          "fr": "(Eau)",
+          "ja": "（水）",
+          "ko": "(물)",
+          "sc": "（水）",
+          "tc": "（水）"
+        },
+        "icon": "category-water",
+        "add": true
       }
     ],
     "effectLines": [
@@ -617536,6 +619901,32 @@
           "tc": "（雜貨）"
         },
         "icon": "category-general-goods"
+      },
+      {
+        "id": 1,
+        "name": {
+          "en": "(Water)",
+          "fr": "(Eau)",
+          "ja": "（水）",
+          "ko": "(물)",
+          "sc": "（水）",
+          "tc": "（水）"
+        },
+        "icon": "category-water",
+        "add": true
+      },
+      {
+        "id": 5,
+        "name": {
+          "en": "(Medicinal)",
+          "fr": "(Médicinal)",
+          "ja": "（薬の材料）",
+          "ko": "(약재료)",
+          "sc": "（药材）",
+          "tc": "（藥材）"
+        },
+        "icon": "category-medicinal",
+        "add": true
       }
     ],
     "effectLines": [
@@ -619718,6 +622109,84 @@
           "tc": "（中和劑）"
         },
         "icon": "category-neutralizers"
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
+      },
+      {
+        "id": 2,
+        "name": {
+          "en": "(Plants)",
+          "fr": "(Plantes)",
+          "ja": "（植物）",
+          "ko": "(식물)",
+          "sc": "（植物）",
+          "tc": "（植物）"
+        },
+        "icon": "category-plants",
+        "add": true
+      },
+      {
+        "id": 12,
+        "name": {
+          "en": "(Gunpowder)",
+          "fr": "(Poudre à canon)",
+          "ja": "（火薬）",
+          "ko": "(화약)",
+          "sc": "（火药）",
+          "tc": "（火藥）"
+        },
+        "icon": "category-gunpowder",
+        "add": true
+      },
+      {
+        "id": 8,
+        "name": {
+          "en": "(Sand)",
+          "fr": "(Sable)",
+          "ja": "（砂）",
+          "ko": "(모래)",
+          "sc": "（砂）",
+          "tc": "（砂）"
+        },
+        "icon": "category-sand",
+        "add": true
+      },
+      {
+        "id": 5,
+        "name": {
+          "en": "(Medicinal)",
+          "fr": "(Médicinal)",
+          "ja": "（薬の材料）",
+          "ko": "(약재료)",
+          "sc": "（药材）",
+          "tc": "（藥材）"
+        },
+        "icon": "category-medicinal",
+        "add": true
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
       }
     ],
     "effectLines": [
@@ -622742,6 +625211,19 @@
           "tc": "（藥材）"
         },
         "icon": "category-medicinal"
+      },
+      {
+        "id": 6,
+        "name": {
+          "en": "(Poisons)",
+          "fr": "(Poisons)",
+          "ja": "（毒の材料）",
+          "ko": "(독재료)",
+          "sc": "（有毒材料）",
+          "tc": "（有毒材料）"
+        },
+        "icon": "category-poisons",
+        "add": true
       }
     ],
     "effectLines": [
@@ -624651,6 +627133,32 @@
           "tc": "（藥材）"
         },
         "icon": "category-medicinal"
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
+      },
+      {
+        "id": 26,
+        "name": {
+          "en": "(Magical)",
+          "fr": "(Magique)",
+          "ja": "（神秘の力）",
+          "ko": "(신비의힘)",
+          "sc": "（神秘之力）",
+          "tc": "（神祕之力）"
+        },
+        "icon": "category-magical",
+        "add": true
       }
     ],
     "effectLines": [
@@ -626654,6 +629162,32 @@
           "tc": "（藥材）"
         },
         "icon": "category-medicinal"
+      },
+      {
+        "id": 14,
+        "name": {
+          "en": "(Edibles)",
+          "fr": "(Comestibles)",
+          "ja": "（食材）",
+          "ko": "(식재)",
+          "sc": "（食材）",
+          "tc": "（食材）"
+        },
+        "icon": "category-edibles",
+        "add": true
+      },
+      {
+        "id": 23,
+        "name": {
+          "en": "(Puniballs)",
+          "fr": "(Puniballes)",
+          "ja": "（ぷにぷに）",
+          "ko": "(푸니푸니)",
+          "sc": "（噗尼噗尼）",
+          "tc": "（噗尼噗尼）"
+        },
+        "icon": "category-puniballs",
+        "add": true
       }
     ],
     "effectLines": [
@@ -628734,6 +631268,32 @@
           "tc": "（水）"
         },
         "icon": "category-water"
+      },
+      {
+        "id": 22,
+        "name": {
+          "en": "(Gases)",
+          "fr": "(Gaz)",
+          "ja": "（気体）",
+          "ko": "(기체)",
+          "sc": "（气体）",
+          "tc": "（氣體）"
+        },
+        "icon": "category-gases",
+        "add": true
+      },
+      {
+        "id": 23,
+        "name": {
+          "en": "(Puniballs)",
+          "fr": "(Puniballes)",
+          "ja": "（ぷにぷに）",
+          "ko": "(푸니푸니)",
+          "sc": "（噗尼噗尼）",
+          "tc": "（噗尼噗尼）"
+        },
+        "icon": "category-puniballs",
+        "add": true
       }
     ],
     "effectLines": [
@@ -630780,6 +633340,32 @@
           "tc": "（調味料）"
         },
         "icon": "category-spices"
+      },
+      {
+        "id": 13,
+        "name": {
+          "en": "(Fuel)",
+          "fr": "(Combustible)",
+          "ja": "（燃料）",
+          "ko": "(연료)",
+          "sc": "（燃料）",
+          "tc": "（燃料）"
+        },
+        "icon": "category-fuel",
+        "add": true
+      },
+      {
+        "id": 5,
+        "name": {
+          "en": "(Medicinal)",
+          "fr": "(Médicinal)",
+          "ja": "（薬の材料）",
+          "ko": "(약재료)",
+          "sc": "（药材）",
+          "tc": "（藥材）"
+        },
+        "icon": "category-medicinal",
+        "add": true
       }
     ],
     "effectLines": [
@@ -631726,6 +634312,32 @@
           "tc": "（雜貨）"
         },
         "icon": "category-general-goods"
+      },
+      {
+        "id": 30,
+        "name": {
+          "en": "(Jewels)",
+          "fr": "(Joyaux)",
+          "ja": "（宝石）",
+          "ko": "(보석)",
+          "sc": "（宝石）",
+          "tc": "（寶石）"
+        },
+        "icon": "category-jewels",
+        "add": true
+      },
+      {
+        "id": 29,
+        "name": {
+          "en": "(Metal)",
+          "fr": "(Métal)",
+          "ja": "（金属）",
+          "ko": "(금속)",
+          "sc": "（金属）",
+          "tc": "（金屬）"
+        },
+        "icon": "category-metal",
+        "add": true
       }
     ],
     "effectLines": [

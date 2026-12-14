@@ -29,6 +29,7 @@ const elementFlags = {
 
 const itemElementLinkSchema = nameLinkSchema.extend({
   elemValue: z.number(),
+  add: flag(),
   ...elementFlags,
 });
 
@@ -242,6 +243,7 @@ export const evDataSchema = z.object({
 
 const itemCategoryLinkSchema = nameLinkSchema.extend({
   icon: z.string(),
+  add: flag(),
 });
 
 const statSchema = z.object({

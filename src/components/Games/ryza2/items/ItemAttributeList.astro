@@ -1,17 +1,14 @@
 ---
+import type { Item } from '@app/_content/schemas/ryza2_schema';
 import Elements from './Elements.astro';
 
 interface Props {
-  cats?: {
-    id: string;
-    name: Record<string, string | undefined>;
-    icon: string;
-  }[];
-  fire?: boolean;
-  ice?: boolean;
-  bolt?: boolean;
-  air?: boolean;
-  elemValue?: number;
+  cats?: Item['categories'];
+  fire?: Item['fire'];
+  ice?: Item['ice'];
+  bolt?: Item['bolt'];
+  air?: Item['air'];
+  elemValue?: Item['elemValue'];
   lang: string;
   mode?: string;
   game: string;
@@ -34,7 +31,9 @@ const {
   <ul class="categories">
     {cats.map((category) => (
       <li class="neat-item-display">
-        <svg class="medium-icon" aria-hidden="true">
+        <svg
+          class={`medium-icon${category.add ? ' is-add-category' : ''}`}
+          aria-hidden="true">
           <use href={`/spritesheets/${game}.svg?v=1#${category.icon}`} />
         </svg>
         {mode === 'detail' ? (
@@ -57,10 +56,6 @@ const {
 </div>
 
 <style>
-  .elements {
-    padding: 0.2em;
-    border: none;
-  }
   .item-attributes {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -70,10 +65,7 @@ const {
     padding-left: 0;
     margin: 0;
   }
-  .attributes {
-    break-inside: avoid;
-  }
-  .evalue {
-    padding-left: 0.2em;
+  .is-add-category {
+    fill: var(--add-category-color);
   }
 </style>

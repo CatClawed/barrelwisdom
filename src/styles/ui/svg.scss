@@ -69,3 +69,12 @@
   padding: 0.15em;
   vertical-align: middle;
 }
+
+.element-badge {
+  width: var(--element-badge-size, 1.5em);
+  height: var(--element-badge-size, 1.5em);
+  padding: var(--element-badge-padding, 0.2em);
+  border-radius: 50%;
+  fill: white;
+  flex: 0 0 auto;
+}

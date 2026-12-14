@@ -1,4 +1,5 @@
 ---
+import type { Trait } from '@app/_content/schemas/ryza2_schema';
 import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import {
@@ -7,9 +8,17 @@ import {
 } from '@components/Games/_common/trait-filter-config';
 import Detail from './Detail.astro';
 
+interface Props {
+  items: Trait[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
+
 const { items, lang, title, game, section } = Astro.props;
 
-items.sort((a, b) => a.id - b.id);
+const sortedItems = [...items].sort((a, b) => Number(a.id) - Number(b.id));
 ---
 
 <h1>{title}</h1>
@@ -28,7 +37,7 @@ items.sort((a, b) => a.id - b.id);
   data-game={game}
   data-section={section}
 >
-  {items.map((trait) => {
+  {sortedItems.map((trait) => {
     const searchText = [
       trait.name?.[lang],
       trait.desc?.[lang],

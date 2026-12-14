@@ -1,17 +1,20 @@
 ---
+import { items_in_category_translation, items_using_category_translation } from '@app/localization/translations/common-strings';
+
 interface Props {
   name: string;
   using?: boolean;
   colspan?: number;
+  lang: string;
 }
-const { name, using = false } = Astro.props;
+const { name, using = false, lang } = Astro.props;
 ---
 
 <h1>{name}</h1>
 <div class="grid adjust-badge">
   <div class="grid-6">
     <table class="tbl outer-borders">
-      <thead><tr><th colspan="2">Items in Category</th></tr></thead>
+      <thead><tr><th colspan="2">{items_in_category_translation[lang]}</th></tr></thead>
       <tbody>
         <slot name="inCategory" />
       </tbody>
@@ -24,7 +27,7 @@ const { name, using = false } = Astro.props;
         <table class="tbl outer-borders">
           <thead>
             <tr>
-              <th colspan="2">Items Using Category</th>
+              <th colspan="2">{items_using_category_translation[lang]}</th>
             </tr>
           </thead>
           <tbody>
