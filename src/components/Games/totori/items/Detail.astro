@@ -1,4 +1,5 @@
 ---
+import type { Item } from '@app/_content/schemas/totori_schema';
 import {
   character_translation,
   effect_translation,
@@ -14,17 +15,25 @@ import Badge from '@components/Games/_common/Badge.astro';
 import Popover from '@components/Games/_common/Popover.astro';
 import ItemAttributeList from './ItemAttributeList.astro';
 
+interface Props {
+  item: Item;
+  lang: string;
+  mode: 'list' | 'detail';
+  game: string;
+  section: string;
+}
+
 const { item, lang, mode, game, section } = Astro.props;
+const equip = item.equip_set?.[0];
 ---
 
 <div class="card">
   <div class="card-title">
-    <h4>{item.name[lang]}</h4>
-    {item.dlc && <Badge text="DLC" />}
-    {item.isDLC && <Badge slot="title-matter" text="DLC" />}
-    {item.isDX && <Badge slot="title-matter" text="DX" />}
+    <h4>{item.name?.[lang]}</h4>
+    {item.isDLC && <Badge text="DLC" />}
+    {item.isDX && <Badge text="DX" />}
     {item.level && (
-      <b slot="title-matter">
+      <b>
         {level_translation[lang]} {item.level}
       </b>
     )}
@@ -32,10 +41,10 @@ const { item, lang, mode, game, section } = Astro.props;
   <div class="image-desc-display">
     <img
       src={`/games/${game}/${section}/${item.id}.webp?v=1`}
-      alt={item.name[lang]}
-      style="aspect-ratio: 1; width: 200px;"
+      alt={item.name?.[lang] ?? ''}
+      class="item-image"
     />
-    <p>{item.desc[lang]}</p>
+    {item.desc?.[lang] && <p>{item.desc[lang]}</p>}
   </div>
   <ItemAttributeList
     cats={item.categories}
@@ -44,7 +53,7 @@ const { item, lang, mode, game, section } = Astro.props;
     mode={mode}
   />
   {
-    item.book_set && (
+    item.book_set && item.book_set.length > 0 && (
       <p>
         <b>{recipebook_singular_translation[lang]} </b>
         <a href={`/${game}/recipe-books/${item.book_set[0].id}/${lang}`}>
@@ -54,7 +63,8 @@ const { item, lang, mode, game, section } = Astro.props;
     )
   }
   {
-    item.locations && (
+    item.locations && item.locations.length > 0 && (
+      <>
         <b>{location_translation[lang]}</b>
         <ul>
           {item.locations.map((loc) => (
@@ -62,36 +72,42 @@ const { item, lang, mode, game, section } = Astro.props;
               <a
                 href={`/${game}/locations/${loc.parent ? loc.parent : loc.id}/${lang}${loc.parent ? `#${loc.id}` : ''}`}
               >
-                {loc.name[lang]}
+                {loc.name?.[lang]}
               </a>
             </li>
           ))}
         </ul>
+      </>
     )
   }
-  {item.monsters && (
-    <b>{monster_translation[lang]}</b>
-    <ul>
-      {item.monsters.map((mon) => (
-        <li><a href={`/${game}/monsters/${mon.id}/${lang}`}>{mon.name[lang]}</a></li>
-      ))}
-    </ul>
+  {item.monsters && item.monsters.length > 0 && (
+    <>
+      <b>{monster_translation[lang]}</b>
+      <ul>
+        {item.monsters.map((mon) => (
+          <li><a href={`/${game}/monsters/${mon.id}/${lang}`}>{mon.name[lang]}</a></li>
+        ))}
+      </ul>
+    </>
   )}
   {item.traits && (
-    <b>{trait_translation[lang]}</b>
-    <ul>
-      <li><a href={`/${game}/traits/${item.traits.id}/${lang}`}>{item.traits.name[lang]}</a></li>
+    <>
+      <b>{trait_translation[lang]}</b>
+      <ul>
+        <li><a href={`/${game}/traits/${item.traits.id}/${lang}`}>{item.traits.name[lang]}</a></li>
+      </ul>
+    </>
+  )}
+  {(item.time || item.mp || item.price || item.uses) && (
+    <ul class="item-meta">
+      {item.time && <li>Time: {item.time}</li>}
+      {item.mp && <li>MP Used: {item.mp}</li>}
+      {item.price && <li>Selling Price: {item.price}</li>}
+      {item.uses && <li>Uses: {item.uses}</li>}
     </ul>
   )}
-  <ul style="list-style:none;padding:0;">
-    {item.time && <li>Time: {item.time}</li>}
-    {item.mp && <li>MP Used: {item.mp}</li>}
-    {item.price && <li>Selling Price: {item.price}</li>}
-    {item.uses && <li>Uses: {item.uses}</li>}
-  </ul>
 
-
-  {item.ingredient_set && (
+  {item.ingredient_set && item.ingredient_set.length > 0 && (
     <table class="tbl">
       <tbody>
         <tr><th>{ingredient_translation[lang]}</th></tr>
@@ -113,25 +129,25 @@ const { item, lang, mode, game, section } = Astro.props;
       </tbody>
     </table>
   )}
-  {item.effectline_set && (
+  {item.effectline_set && item.effectline_set.length > 0 && (
     <table class="tbl">
       <tbody>
         <tr><th colspan="2">{effect_translation[lang]}</th></tr>
         {[1, 2, 3].map((num) => {
-          const effects = item.effectline_set.filter((e) => e.itemnum === num);
+          const effects = item.effectline_set!.filter((e) => e.itemnum === num);
           return effects.length > 0 ? (
             <tr>
               <td>Item {num}</td>
               <td>
-                <ul style="margin-bottom:0;">
-                  {effects.map((eff) => (
+                <ul class="effect-line-list">
+                  {effects.map((eff) => eff.effect && (
                     <li>
                       <Popover
-                        title={eff.effect.name[lang]}
+                        title={eff.effect.name?.[lang]}
                         href={`/${game}/effects/${eff.effect.id}/${lang}`}
                       >
-                        <span slot="trigger">{eff.effect.name[lang]}</span>
-                        <p>{eff.effect.desc[lang]}</p>
+                        <span slot="trigger">{eff.effect.name?.[lang]}</span>
+                        {eff.effect.desc?.[lang] && <p>{eff.effect.desc[lang]}</p>}
                         <a href={`/${game}/effects/${eff.effect.id}/${lang}`}>{permalink_translation[lang]}</a>
                       </Popover>
                     </li>
@@ -145,55 +161,88 @@ const { item, lang, mode, game, section } = Astro.props;
     </table>
   )}
 
-
-  {item.equip_set && (
+  {equip && (
     <>
-      <table class="tbl">
-        <tbody>
-          <tr><th>Materials</th></tr>
-          <tr>
-            <td>
-              <ul>
-                {item.equip_set[0].material.map((mat) => (
-                  <li><a href={`/${game}/items/${mat.id}/${lang}`}>{mat.name[lang]}</a></li>
-                ))}
-              </ul>
-            </td>
-          </tr>
-        </tbody>
-      </table>
+      {equip.material && equip.material.length > 0 && (
+        <table class="tbl">
+          <tbody>
+            <tr><th>Materials</th></tr>
+            <tr>
+              <td>
+                <ul>
+                  {equip.material.map((mat) => (
+                    <li><a href={`/${game}/items/${mat.id}/${lang}`}>{mat.name[lang]}</a></li>
+                  ))}
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      )}
 
       <table class="tbl">
         <tbody>
           <tr><th colspan="2">Stats</th></tr>
           {[
-            { l: 'HP', v: item.equip_set[0].hp },
-            { l: 'MP', v: item.equip_set[0].mp },
-            { l: 'LP', v: item.equip_set[0].lp },
-            { l: 'ATK', v: item.equip_set[0].atk },
-            { l: 'DEF', v: item.equip_set[0].defen },
-            { l: 'SPD', v: item.equip_set[0].spd },
+            { l: 'HP', v: equip.hp },
+            { l: 'MP', v: equip.mp },
+            { l: 'LP', v: equip.lp },
+            { l: 'ATK', v: equip.atk },
+            { l: 'DEF', v: equip.defen },
+            { l: 'SPD', v: equip.spd },
           ].map((s) => (
             <tr>
-              <td style="padding-top:0.2rem;text-align:right;width:50%;"><b>{s.l} </b></td>
-              <td style="padding-top:0.2rem;padding-left:0.5em;">{s.v ?? 0}</td>
+              <td class="equip-stats-label"><b>{s.l} </b></td>
+              <td class="equip-stats-value">{s.v ?? 0}</td>
             </tr>
           ))}
         </tbody>
       </table>
 
-      <table class="tbl">
-        <tbody>
-          <tr><th>{character_translation[lang]}</th></tr>
-          <tr>
-            <td>
-              {item.equip_set[0].chars.map((char) => (
-                <img src={`/games/${game}/resources/equip_${char.name}.webp`} alt={`Can equip: ${char.name}`} style="aspect-ratio: 86/85; width: 86px;" />
-              ))}
-            </td>
-          </tr>
-        </tbody>
-      </table>
+      {equip.chars && equip.chars.length > 0 && (
+        <table class="tbl">
+          <tbody>
+            <tr><th>{character_translation[lang]}</th></tr>
+            <tr>
+              <td>
+                {equip.chars.map((char) => (
+                  <img
+                    src={`/games/${game}/resources/equip_${char.name}.webp`}
+                    alt={`Can equip: ${char.name}`}
+                    class="equip-char-img"
+                  />
+                ))}
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      )}
     </>
   )}
 </div>
+
+<style>
+  .item-image {
+    width: 200px;
+  }
+  .item-meta {
+    list-style: none;
+    padding: 0;
+  }
+  .effect-line-list {
+    margin-bottom: 0;
+  }
+  .equip-stats-label {
+    padding-top: 0.2rem;
+    text-align: right;
+    width: 50%;
+  }
+  .equip-stats-value {
+    padding-top: 0.2rem;
+    padding-left: 0.5em;
+  }
+  .equip-char-img {
+    aspect-ratio: 86/85;
+    width: 86px;
+  }
+</style>

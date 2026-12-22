@@ -1,4 +1,11 @@
 import type { NavItem } from "@app/localization/localization"
+import {
+  item_translation,
+  recipebook_translation,
+  trait_translation,
+  effect_translation,
+  monster_translation,
+} from "@app/localization/translations/common-strings";
 
 export const en: NavItem[] = [
   {
@@ -106,23 +113,23 @@ export const en: NavItem[] = [
     expand: true,
     children: [
       {
-        name: "Items",
+        name: item_translation['en'],
         url: "/totori/items/en"
       },
       {
-        name: "Recipe Books",
+        name: recipebook_translation['en'],
         url: "/totori/recipe-books/en"
       },
       {
-        name: "Traits",
+        name: trait_translation['en'],
         url: "/totori/traits/en"
       },
       {
-        name: "Effects",
+        name: effect_translation['en'],
         url: "/totori/effects/en"
       },
       {
-        name: "Monsters",
+        name: monster_translation['en'],
         url: "/totori/monsters/en"
       }
     ]
@@ -131,24 +138,24 @@ export const en: NavItem[] = [
 
 export const ja: NavItem[] = [
   {
-    name: "アイテム",
+    name: item_translation['ja'],
     svg: "totori.svg?v=1#category-supplement",
     url: "/totori/items/ja"
   },
   {
-    name: "レシピブック",
+    name: recipebook_translation['ja'],
     url: "/totori/recipe-books/ja"
   },
   {
-    name: "特性",
+    name: trait_translation['ja'],
     url: "/totori/traits/ja"
   },
   {
-    name: "効果",
+    name: effect_translation['ja'],
     url: "/totori/effects/ja"
   },
   {
-    name: "モンスター",
+    name: monster_translation['ja'],
     url: "/totori/monsters/ja"
   }
 ];

@@ -1,4 +1,16 @@
 import type { NavItem } from "@app/localization/localization"
+import {
+  item_translation,
+  location_translation,
+} from "@app/localization/translations/common-strings";
+import {
+  fragments_dates_translation,
+  demons_translation,
+  facilities_translation,
+  facility_sets_translation,
+  units_translation,
+  skills_translation,
+} from "@app/localization/translations/br";
 
 export const en: NavItem[] = [
   {
@@ -19,7 +31,7 @@ export const en: NavItem[] = [
         url: "/second-light/ether-mechanics"
       },
       {
-        name: "Fragments & Dates",
+        name: fragments_dates_translation['en'],
         url: "/second-light/fragments-and-dates/en"
       },
       {
@@ -34,33 +46,33 @@ export const en: NavItem[] = [
     expand: true,
     children: [
       {
-        name: "Items",
+        name: item_translation['en'],
         url: "/second-light/items/en"
       },
       {
-        name: "Demons",
+        name: demons_translation['en'],
         url: "/second-light/demons/en"
       },
       {
-        name: "Facilities",
+        name: facilities_translation['en'],
         url: "/second-light/facilities/en"
       },
       {
-        name: "Facility Sets",
+        name: facility_sets_translation['en'],
         url: "/second-light/facilities/sets/en"
       },
       {
-        name: "Units",
+        name: units_translation['en'],
         url: "/second-light/units/en"
       },
       {
-        name: "Skills",
+        name: skills_translation['en'],
         url: "/second-light/skills/en"
       }
     ]
   },
   {
-    name: "Locations",
+    name: location_translation['en'],
     svg: "main.svg?v=1#fa-location",
     url: "/second-light/locations",
     children: [
@@ -110,93 +122,93 @@ export const en: NavItem[] = [
 
 export const ja: NavItem[] = [
   {
-    name: "フラグメント & デート",
+    name: fragments_dates_translation['ja'],
     url: "/second-light/fragments-and-dates/ja"
   },
   {
-    name: "アイテム",
+    name: item_translation['ja'],
     url: "/second-light/items/ja"
   },
   {
-    name: "モンスター",
+    name: demons_translation['ja'],
     url: "/second-light/demons/ja"
   },
   {
-    name: "学校開発",
+    name: facilities_translation['ja'],
     url: "/second-light/facilities/ja"
   },
   {
-    name: "セット",
+    name: facility_sets_translation['ja'],
     url: "/second-light/facilities/sets/ja"
   },
   {
-    name: "ユニット",
+    name: units_translation['ja'],
     url: "/second-light/units/ja"
   },
   {
-    name: "スキル",
+    name: skills_translation['ja'],
     url: "/second-light/skills/ja"
   }
 ];
 
 export const sc: NavItem[] = [
   {
-    name: "意念碎片 & 约会",
+    name: fragments_dates_translation['sc'],
     url: "/second-light/fragments-and-dates/sc"
   },
   {
-    name: "道具",
+    name: item_translation['sc'],
     url: "/second-light/items/sc"
   },
   {
-    name: "魔物",
+    name: demons_translation['sc'],
     url: "/second-light/demons/sc"
   },
   {
-    name: "学校开发",
+    name: facilities_translation['sc'],
     url: "/second-light/facilities/sc"
   },
   {
-    name: "套组",
+    name: facility_sets_translation['sc'],
     url: "/second-light/facilities/sets/sc"
   },
   {
-    name: "团队",
+    name: units_translation['sc'],
     url: "/second-light/units/sc"
   },
   {
-    name: "技能",
+    name: skills_translation['sc'],
     url: "/second-light/skills/sc"
   }
 ];
 
 export const tc: NavItem[] = [
   {
-    name: "意念碎片 & 約會",
+    name: fragments_dates_translation['tc'],
     url: "/second-light/fragments-and-dates/tc"
   },
   {
-    name: "道具",
+    name: item_translation['tc'],
     url: "/second-light/items/tc"
   },
   {
-    name: "魔物",
+    name: demons_translation['tc'],
     url: "/second-light/demons/tc"
   },
   {
-    name: "學校開發",
+    name: facilities_translation['tc'],
     url: "/second-light/facilities/tc"
   },
   {
-    name: "套組",
+    name: facility_sets_translation['tc'],
     url: "/second-light/facilities/sets/tc"
   },
   {
-    name: "團隊",
+    name: units_translation['tc'],
     url: "/second-light/units/tc"
   },
   {
-    name: "技能",
+    name: skills_translation['tc'],
     url: "/second-light/skills/tc"
   }
 ];

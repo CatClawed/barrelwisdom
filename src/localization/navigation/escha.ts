@@ -1,4 +1,12 @@
 import type { NavItem } from "@app/localization/localization"
+import {
+  item_translation,
+  recipebook_translation,
+  properties_translation,
+  effect_translation,
+  monster_translation,
+  location_translation,
+} from "@app/localization/translations/common-strings";
 
 export const en: NavItem[] = [
   {
@@ -88,29 +96,29 @@ export const en: NavItem[] = [
     expand: true,
     children: [
       {
-        name: "Items",
+        name: item_translation['en'],
         url: "/escha/items/en"
       },
       {
-        name: "Recipe Books",
+        name: recipebook_translation['en'],
         url: "/escha/recipe-books/en"
       },
       {
-        name: "Properties",
+        name: properties_translation['en'],
         url: "/escha/properties/en"
       },
       {
-        name: "Effects",
+        name: effect_translation['en'],
         url: "/escha/effects/en"
       },
       {
-        name: "Monsters",
+        name: monster_translation['en'],
         url: "/escha/monsters/en"
       }
     ]
   },
   {
-    name: "Locations",
+    name: location_translation['en'],
     svg: "main.svg?v=1#fa-location",
     children: [
       {
@@ -167,24 +175,24 @@ export const en: NavItem[] = [
 
 export const ja: NavItem[] = [
   {
-    name: "アイテム",
+    name: item_translation['ja'],
     url: "/escha/items/ja",
     svg: "escha.svg?v=1#category-book"
   },
   {
-    name: "レシピブック",
+    name: recipebook_translation['ja'],
     url: "/escha/recipe-books/ja"
   },
   {
-    name: "潜力",
+    name: properties_translation['ja'],
     url: "/escha/properties/ja"
   },
   {
-    name: "効果",
+    name: effect_translation['ja'],
     url: "/escha/effects/ja"
   },
   {
-    name: "モンスター",
+    name: monster_translation['ja'],
     url: "/escha/monsters/ja"
   }
 ];

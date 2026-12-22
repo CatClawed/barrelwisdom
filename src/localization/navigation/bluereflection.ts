@@ -1,4 +1,11 @@
 import type { NavItem } from "@app/localization/localization"
+import { item_translation } from "@app/localization/translations/common-strings";
+import {
+  demons_translation,
+  fragment_effects_translation,
+  missions_translation,
+  skills_translation,
+} from "@app/localization/translations/br";
 
 export const en: NavItem[] = [
   {
@@ -23,23 +30,23 @@ export const en: NavItem[] = [
         url: "/bluereflection/farming-materials"
       },
       {
-        name: "Items",
+        name: item_translation['en'],
         url: "/bluereflection/items/en"
       },
       {
-        name: "Demons",
+        name: demons_translation['en'],
         url: "/bluereflection/demons/en"
       },
       {
-        name: "Fragment Effects",
+        name: fragment_effects_translation['en'],
         url: "/bluereflection/fragment-effects/en"
       },
       {
-        name: "Missions",
+        name: missions_translation['en'],
         url: "/bluereflection/missions/en"
       },
       {
-        name: "Skills",
+        name: skills_translation['en'],
         url: "/bluereflection/skills/en"
       }
     ]

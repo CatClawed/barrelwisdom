@@ -1,11 +1,21 @@
 ---
+import type { Monster } from '@app/_content/schemas/totori_schema';
 import Badge from '@components/Games/_common/Badge.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import MonsterList from '@components/Games/_common/List/MonsterList.astro';
 import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+
+interface Props {
+  items: Monster[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
+
 const { items, lang, title, game, section } = Astro.props;
 
-items.sort((a, b) => a.index - b.index);
+const sortedItems = [...items].sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
 ---
 
 <PaneListWrapper
@@ -19,7 +29,7 @@ items.sort((a, b) => a.index - b.index);
     <TextFilter gridSize={12} lang={lang} />
   </div>
   {
-    items.map((i, index) => (
+    sortedItems.map((i, index) => (
       <MonsterList
         item={i}
         img={`/games/${game}/${section}/${i.id}.webp`}
@@ -28,11 +38,10 @@ items.sort((a, b) => a.index - b.index);
         lang={lang}
         index={index}
         data-id={i.id}
-        data-search={i.name[lang]}
+        data-search={i.name?.[lang] ?? ''}
         data-ind={i.index}
       >
         <span>{i.race}</span>
-        {i.isDLC && <Badge text="DLC" />}
         {i.isDX && <Badge text="DX" />}
       </MonsterList>
     ))

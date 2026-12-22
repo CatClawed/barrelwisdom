@@ -1,4 +1,4 @@
-import { z } from 'astro:content';
+import { z } from 'astro/zod';
 import { nameLinkSchema, indexedDescriptions, languageSchema } from './common_schema';
 
 const giftSchema = z.object({

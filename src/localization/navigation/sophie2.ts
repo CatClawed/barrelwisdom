@@ -1,4 +1,14 @@
 import type { NavItem } from "@app/localization/localization"
+import {
+  recipe_ideas_translation,
+  item_translation,
+  monster_translation,
+  trait_translation,
+  effect_translation,
+  major_gathering_translation,
+  seed_translation,
+  location_translation,
+} from "@app/localization/translations/common-strings";
 
 export const en: NavItem[] = [
   {
@@ -30,37 +40,37 @@ export const en: NavItem[] = [
     expand: true,
     children: [
       {
-        name: "Recipe Ideas",
+        name: recipe_ideas_translation['en'],
         url: "/sophie2/recipe-ideas/en"
       },
       {
-        name: "Items",
+        name: item_translation['en'],
         url: "/sophie2/items/en"
       },
       {
-        name: "Monsters",
+        name: monster_translation['en'],
         url: "/sophie2/monsters/en"
       },
       {
-        name: "Traits",
+        name: trait_translation['en'],
         url: "/sophie2/traits/en"
       },
       {
-        name: "Effects",
+        name: effect_translation['en'],
         url: "/sophie2/effects/en"
       },
       {
-        name: "Major Gathering",
+        name: major_gathering_translation['en'],
         url: "/sophie2/major-gathering/en"
       },
       {
-        name: "Seeds",
+        name: seed_translation['en'],
         url: "/sophie2/seeds/en"
       }
     ]
   },
   {
-    name: "Locations",
+    name: location_translation['en'],
     svg: "main.svg?v=1#fa-location",
     children: [
       {
@@ -149,124 +159,124 @@ export const en: NavItem[] = [
 
 export const ja: NavItem[] = [
   {
-    name: "レシピ発想",
+    name: recipe_ideas_translation['ja'],
     url: "/sophie2/recipe-ideas/ja"
   },
   {
-    name: "アイテム",
+    name: item_translation['ja'],
     url: "/sophie2/items/ja"
   },
   {
-    name: "モンスター",
+    name: monster_translation['ja'],
     url: "/sophie2/monsters/ja"
   },
   {
-    name: "特性",
+    name: trait_translation['ja'],
     url: "/sophie2/traits/ja"
   },
   {
-    name: "効果",
+    name: effect_translation['ja'],
     url: "/sophie2/effects/ja"
   },
   {
-    name: "大採取",
+    name: major_gathering_translation['ja'],
     url: "/sophie2/major-gathering/ja"
   },
   {
-    name: "種",
+    name: seed_translation['ja'],
     url: "/sophie2/seeds/ja"
   }
 ];
 
 export const ko: NavItem[] = [
   {
-    name: "레시피 발상",
+    name: recipe_ideas_translation['ko'],
     url: "/sophie2/recipe-ideas/ko"
   },
   {
-    name: "아이템",
+    name: item_translation['ko'],
     url: "/sophie2/items/ko"
   },
   {
-    name: "몬스터",
+    name: monster_translation['ko'],
     url: "/sophie2/monsters/ko"
   },
   {
-    name: "특성",
+    name: trait_translation['ko'],
     url: "/sophie2/traits/ko"
   },
   {
-    name: "효과",
+    name: effect_translation['ko'],
     url: "/sophie2/effects/ko"
   },
   {
-    name: "대채집",
+    name: major_gathering_translation['ko'],
     url: "/sophie2/major-gathering/ko"
   },
   {
-    name: "씨앗",
+    name: seed_translation['ko'],
     url: "/sophie2/seeds/ko"
   }
 ];
 
 export const sc: NavItem[] = [
   {
-    name: "构思配方",
+    name: recipe_ideas_translation['sc'],
     url: "/sophie2/recipe-ideas/sc"
   },
   {
-    name: "道具",
+    name: item_translation['sc'],
     url: "/sophie2/items/sc"
   },
   {
-    name: "魔物",
+    name: monster_translation['sc'],
     url: "/sophie2/monsters/sc"
   },
   {
-    name: "特性",
+    name: trait_translation['sc'],
     url: "/sophie2/traits/sc"
   },
   {
-    name: "效果",
+    name: effect_translation['sc'],
     url: "/sophie2/effects/sc"
   },
   {
-    name: "大采集",
+    name: major_gathering_translation['sc'],
     url: "/sophie2/major-gathering/sc"
   },
   {
-    name: "种子",
+    name: seed_translation['sc'],
     url: "/sophie2/seeds/sc"
   }
 ];
 
 export const tc: NavItem[] = [
   {
-    name: "構思配方",
+    name: recipe_ideas_translation['tc'],
     url: "/sophie2/recipe-ideas/tc"
   },
   {
-    name: "道具",
+    name: item_translation['tc'],
     url: "/sophie2/items/tc"
   },
   {
-    name: "魔物",
+    name: monster_translation['tc'],
     url: "/sophie2/monsters/tc"
   },
   {
-    name: "特性",
+    name: trait_translation['tc'],
     url: "/sophie2/traits/tc"
   },
   {
-    name: "效果",
+    name: effect_translation['tc'],
     url: "/sophie2/effects/tc"
   },
   {
-    name: "大採集",
+    name: major_gathering_translation['tc'],
     url: "/sophie2/major-gathering/tc"
   },
   {
-    name: "種子",
+    name: seed_translation['tc'],
     url: "/sophie2/seeds/tc"
   }
 ];

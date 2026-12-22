@@ -1,5 +1,15 @@
 import type { NavItem } from "@app/localization/localization"
-import { reinforce_effect_translation } from "../translations/ryza";
+import {
+  item_translation,
+  trait_translation,
+  effect_translation,
+  monster_translation,
+} from "../translations/common-strings";
+import {
+  reinforce_effect_translation,
+  ev_effect_translation,
+  shop_develop_translation,
+} from "../translations/ryza";
 
 export const en: NavItem[] = [
   {
@@ -23,15 +33,15 @@ export const en: NavItem[] = [
     expand: true,
     children: [
       {
-        name: "Items",
+        name: item_translation["en"],
         url: "/ryza2/items/en"
       },
       {
-        name: "Traits",
+        name: trait_translation["en"],
         url: "/ryza2/traits/en"
       },
       {
-        name: "Effects",
+        name: effect_translation["en"],
         url: "/ryza2/effects/en"
       },
       {
@@ -39,15 +49,15 @@ export const en: NavItem[] = [
         url: "/ryza2/forge-effects/en"
       },
       {
-        name: "EV Effects",
+        name: ev_effect_translation["en"],
         url: "/ryza2/ev-effects/en"
       },
       {
-        name: "Monsters",
+        name: monster_translation["en"],
         url: "/ryza2/monsters/en"
       },
       {
-        name: "Shop Development",
+        name: shop_develop_translation["en"],
         url: "/ryza2/shopdevelop/en"
       }
     ]
@@ -56,16 +66,16 @@ export const en: NavItem[] = [
 
 export const fr: NavItem[] = [
   {
-    name: "Objets",
+    name: item_translation["fr"],
     url: "/ryza2/items/fr",
     svg: "main.svg?v=1#ryza"
   },
   {
-    name: "Caractéristiques",
+    name: trait_translation["fr"],
     url: "/ryza2/traits/fr"
   },
   {
-    name: "Effets",
+    name: effect_translation["fr"],
     url: "/ryza2/effects/fr"
   },
   {
@@ -73,31 +83,31 @@ export const fr: NavItem[] = [
     url: "/ryza2/forge-effects/fr"
   },
   {
-    name: "Effets EV",
+    name: ev_effect_translation["fr"],
     url: "/ryza2/ev-effects/fr"
   },
   {
-    name: "Monstres",
+    name: monster_translation["fr"],
     url: "/ryza2/monsters/fr"
   },
   {
-    name: "Développement",
+    name: shop_develop_translation["fr"],
     url: "/ryza2/shopdevelop/fr"
   }
 ];
 
 export const ja: NavItem[] = [
   {
-    name: "アイテム",
+    name: item_translation["ja"],
     url: "/ryza2/items/ja",
     svg: "main.svg?v=1#ryza"
   },
   {
-    name: "特性",
+    name: trait_translation["ja"],
     url: "/ryza2/traits/ja"
   },
   {
-    name: "効果",
+    name: effect_translation["ja"],
     url: "/ryza2/effects/ja"
   },
   {
@@ -105,31 +115,31 @@ export const ja: NavItem[] = [
     url: "/ryza2/forge-effects/ja"
   },
   {
-    name: "EV効果",
+    name: ev_effect_translation["ja"],
     url: "/ryza2/ev-effects/ja"
   },
   {
-    name: "モンスター",
+    name: monster_translation["ja"],
     url: "/ryza2/monsters/ja"
   },
   {
-    name: "開発",
+    name: shop_develop_translation["ja"],
     url: "/ryza2/shopdevelop/ja"
   }
 ];
 
 export const ko: NavItem[] = [
   {
-    name: "아이템",
+    name: item_translation["ko"],
     url: "/ryza2/items/ko",
     svg: "main.svg?v=1#ryza"
   },
   {
-    name: "특성",
+    name: trait_translation["ko"],
     url: "/ryza2/traits/ko"
   },
   {
-    name: "효과",
+    name: effect_translation["ko"],
     url: "/ryza2/effects/ko"
   },
   {
@@ -137,31 +147,31 @@ export const ko: NavItem[] = [
     url: "/ryza2/forge-effects/ko"
   },
   {
-    name: "EV효과",
+    name: ev_effect_translation["ko"],
     url: "/ryza2/ev-effects/ko"
   },
   {
-    name: "몬스터",
+    name: monster_translation["ko"],
     url: "/ryza2/monsters/ko"
   },
   {
-    name: "개발",
+    name: shop_develop_translation["ko"],
     url: "/ryza2/shopdevelop/ko"
   }
 ];
 
 export const sc: NavItem[] = [
   {
-    name: "道具",
+    name: item_translation["sc"],
     url: "/ryza2/items/sc",
     svg: "main.svg?v=1#ryza"
   },
   {
-    name: "特性",
+    name: trait_translation["sc"],
     url: "/ryza2/traits/sc"
   },
   {
-    name: "效果",
+    name: effect_translation["sc"],
     url: "/ryza2/effects/sc"
   },
   {
@@ -169,47 +179,47 @@ export const sc: NavItem[] = [
     url: "/ryza2/forge-effects/sc"
   },
   {
-    name: "EV效果",
+    name: ev_effect_translation["sc"],
     url: "/ryza2/ev-effects/sc"
   },
   {
-    name: "魔物",
+    name: monster_translation["sc"],
     url: "/ryza2/monsters/sc"
   },
   {
-    name: "开发",
+    name: shop_develop_translation["sc"],
     url: "/ryza2/shopdevelop/sc"
   }
 ];
 
 export const tc: NavItem[] = [
   {
-    name: "道具",
+    name: item_translation["tc"],
     url: "/ryza2/items/tc",
     svg: "main.svg?v=1#ryza"
   },
   {
-    name: "特性",
+    name: trait_translation["tc"],
     url: "/ryza2/traits/tc"
   },
   {
-    name: "效果",
+    name: effect_translation["tc"],
     url: "/ryza2/effects/tc"
   },
   {
-    name: reinforce_effect_translation["en"],
+    name: reinforce_effect_translation["tc"],
     url: "/ryza2/forge-effects/tc"
   },
   {
-    name: "EV效果",
+    name: ev_effect_translation["tc"],
     url: "/ryza2/ev-effects/tc"
   },
   {
-    name: "魔物",
+    name: monster_translation["tc"],
     url: "/ryza2/monsters/tc"
   },
   {
-    name: "開發",
+    name: shop_develop_translation["tc"],
     url: "/ryza2/shopdevelop/tc"
   }
 ];

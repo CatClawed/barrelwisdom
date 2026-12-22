@@ -1,4 +1,12 @@
 import type { NavItem } from "@app/localization/localization"
+import {
+  item_translation,
+  recipebook_translation,
+  properties_translation,
+  effect_translation,
+  monster_translation,
+  location_translation,
+} from "@app/localization/translations/common-strings";
 
 export const en: NavItem[] = [
   {
@@ -84,23 +92,23 @@ export const en: NavItem[] = [
     expand: true,
     children: [
       {
-        name: "Items",
+        name: item_translation['en'],
         url: "/shallie/items/en"
       },
       {
-        name: "Recipe Books",
+        name: recipebook_translation['en'],
         url: "/shallie/recipe-books/en"
       },
       {
-        name: "Properties",
+        name: properties_translation['en'],
         url: "/shallie/properties/en"
       },
       {
-        name: "Effects",
+        name: effect_translation['en'],
         url: "/shallie/effects/en"
       },
       {
-        name: "Monsters",
+        name: monster_translation['en'],
         url: "/shallie/monsters/en"
       },
       {
@@ -132,7 +140,7 @@ export const en: NavItem[] = [
     ]
   },
   {
-    name: "Locations",
+    name: location_translation['en'],
     svg: "main.svg?v=1#fa-location",
     children: [
       {
@@ -161,24 +169,24 @@ export const en: NavItem[] = [
 
 export const ja: NavItem[] = [
   {
-    name: "アイテム",
+    name: item_translation['ja'],
     url: "/shallie/items/ja",
     svg: "shallie.svg?v=1#race-slag"
   },
   {
-    name: "レシピブック",
+    name: recipebook_translation['ja'],
     url: "/shallie/recipe-books/ja"
   },
   {
-    name: "潜力",
+    name: properties_translation['ja'],
     url: "/shallie/properties/ja"
   },
   {
-    name: "効果",
+    name: effect_translation['ja'],
     url: "/shallie/effects/ja"
   },
   {
-    name: "モンスター",
+    name: monster_translation['ja'],
     url: "/shallie/monsters/ja"
   }
 ];

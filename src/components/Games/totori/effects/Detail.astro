@@ -1,25 +1,35 @@
 ---
-import Effect from '@app/components/Games/_common/Detail/Effect.astro';
+import type { Effect } from '@app/_content/schemas/totori_schema';
+import EffectCard from '@app/components/Games/_common/Detail/Effect.astro';
 import { item_translation } from '@app/localization/translations/common-strings';
 
-const { item, lang, mode, game, section } = Astro.props;
+interface Props {
+  item: Effect;
+  lang: string;
+  mode: 'list' | 'detail';
+  game: string;
+}
+
+const { item, lang, mode, game } = Astro.props;
 ---
 
-<Effect
-  name={item.name[lang]}
+<EffectCard
+  name={item.name?.[lang]}
   game={game}
   mode={mode}
-  desc={item.desc[lang]}
+  desc={item.desc?.[lang]}
   id={item.id}
   lang={lang}
 >
-
-  {item.effectline_set && (
-      <b style="margin-top: 1em;">{item_translation[lang]}:</b>
+  {item.effectline_set && item.effectline_set.length > 0 && (
+    <>
+      <b>{item_translation[lang]}:</b>
       <ul class="two-column-list">
-        {item.effectline_set.map((i: any) => (
+        {item.effectline_set.map((i) => (
           <li><a href={`/${game}/items/${i.id}/${lang}`}>{i.name[lang]}</a></li>
         ))}
       </ul>
+    </>
   )}
-</Effect>
+</EffectCard>
+

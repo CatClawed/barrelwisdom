@@ -1,14 +1,25 @@
 ---
+import type { Item } from '@app/_content/schemas/totori_schema';
+
+type CategoryItem = NonNullable<Item['categories']>[number] & { add?: boolean };
+
+interface Props {
+  cats?: CategoryItem[];
+  lang: string;
+  game: string;
+  mode?: string;
+}
+
 const { cats, lang, game, mode = 'list' } = Astro.props;
 ---
 
-<ul style="padding-left: 0;height:100%;columns:2;">
+<ul class="totori-categories">
   {
-    cats?.map((cat: any) => (
+    cats?.map((cat) => (
       <li class="neat-item-display">
         <svg
-          class="medium-icon"
-          style={cat.add ? 'fill:var(--add-category-color);' : undefined}
+          class={`medium-icon${cat.add ? ' is-add-category' : ''}`}
+          aria-hidden="true"
         >
           <use href={`/spritesheets/${game}.svg?v=1#category-${cat.id}`} />
         </svg>
@@ -21,3 +32,14 @@ const { cats, lang, game, mode = 'list' } = Astro.props;
     ))
   }
 </ul>
+
+<style>
+  .totori-categories {
+    padding-left: 0;
+    height: 100%;
+    columns: 2;
+  }
+  .is-add-category {
+    fill: var(--add-category-color);
+  }
+</style>

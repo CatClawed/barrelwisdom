@@ -1,4 +1,4 @@
-import { z } from 'astro:content';
+import { z } from 'astro/zod';
 import { languageSchema, nameLinkSchema } from './common_schema';
 
 export const traitSchema = z.object({
@@ -114,13 +114,21 @@ export const areaDataSchema = z.object({
   id: z.string(),
   fields: z.array(fieldDataSchema).optional(),
 });
-const categorySchema = z.object({
+export const categorySchema = z.object({
   in_cat: z.array(itemSchema).optional(),
   used: z.array(itemSchema).optional(),
   name: languageSchema.optional(),
   icon: z.string().optional(),
   id: z.string().optional(),
 });
+
+export type Trait = z.infer<typeof traitSchema>;
+export type Effect = z.infer<typeof effectSchema>;
+export type Monster = z.infer<typeof monsterSchema>;
+export type Item = z.infer<typeof itemSchema>;
+export type Book = z.infer<typeof bookSchema>;
+export type AreaData = z.infer<typeof areaDataSchema>;
+export type Category = z.infer<typeof categorySchema>;
 
 export const totoriData = [
   { game: 'totori', type: 'locations',  schema: areaDataSchema },

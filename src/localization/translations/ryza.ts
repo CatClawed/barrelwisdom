@@ -55,11 +55,38 @@ export const reinforce_effect_translation: Record<string, string> = {
     "fr": "Effets de renforcement",
 }
 
+export const ev_effect_translation: Record<string, string> = {
+    en: 'EV Effects',
+    fr: 'Effets EV',
+    ja: 'EV効果',
+    ko: 'EV 효과',
+    sc: 'EV效果',
+    tc: 'EV效果',
+}
+
 export const none_translation: Record<string, string> = {
-  tc: '無',
-  fr: 'Aucun',
-  ko: '없음',
-  sc: '无',
-  ja: 'なし',
-  en: 'None',
+    tc: '無',
+    fr: 'Aucun',
+    ko: '없음',
+    sc: '无',
+    ja: 'なし',
+    en: 'None',
+};
+
+export const shop_develop_bonus_translation: Record<string, string> = {
+    en: 'Bonus',
+    fr: 'Bonus',
+    ja: 'ボーナス',
+    ko: '보너스',
+    sc: '奖励',
+    tc: '獎勵',
+};
+
+export const shop_develop_translation: Record<string, string> = {
+    en: 'Shop Development',
+    fr: 'Développement',
+    ja: '開発',
+    ko: '개발',
+    sc: '开发',
+    tc: '開發',
 };

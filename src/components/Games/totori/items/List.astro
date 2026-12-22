@@ -1,4 +1,5 @@
 ---
+import type { Category, Item } from '@app/_content/schemas/totori_schema';
 import {
   category_translation,
   level_translation,
@@ -12,18 +13,26 @@ import type { CollectionKey } from 'astro:content';
 import { getCollection } from 'astro:content';
 import ItemAttributeList from './ItemAttributeList.astro';
 
+interface Props {
+  items: Item[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
+
 const { items, lang, title, game, section } = Astro.props;
 
 const [categoriesEntry] = await getCollection(`${game}_categories` as CollectionKey);
-const categories = categoriesEntry?.data ?? [];
+const categories = (categoriesEntry?.data ?? []) as Category[];
 
 const categoryOptions = categories.map((cat) => ({
-  id: cat.id,
-  label: cat.name[lang],
+  id: cat.id ?? '',
+  label: cat.name?.[lang] ?? '',
   icon: `/spritesheets/${game}.svg?v=1#category-${cat.id}`,
 }));
 
-items.sort((a, b) => a.index - b.index);
+const sortedItems = [...items].sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
 ---
 
 <PaneListWrapper title={title} section={section} game={game} lang={lang}>
@@ -37,7 +46,7 @@ items.sort((a, b) => a.index - b.index);
     />
   </div>
   {
-    items.map((i, index) => (
+    sortedItems.map((i, index) => (
       <ItemList
         item={i}
         img={`/games/${game}/${section}/${i.id}.webp`}
@@ -46,7 +55,7 @@ items.sort((a, b) => a.index - b.index);
         lang={lang}
         game={game}
         data-id={i.id}
-        data-search={i.name[lang]}
+        data-search={i.name?.[lang] ?? ''}
         data-category={i.categories?.map((c) => c.id).join(',')}
       >
         {i.isDLC && (

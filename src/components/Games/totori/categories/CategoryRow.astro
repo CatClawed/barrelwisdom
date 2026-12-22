@@ -1,13 +1,20 @@
 ---
+import type { Item } from '@app/_content/schemas/totori_schema';
 import { level_translation } from '@app/localization/translations/common-strings';
 import Badge from '@components/Games/_common/Badge.astro';
+
+interface Props {
+  item: Item;
+  lang: string;
+  game: string;
+}
 
 const { item, lang, game } = Astro.props;
 ---
 
 <tr>
   <td>
-    <a href={`/${game}/items/${item.id}/${lang}`}>{item.name[lang]}</a>
+    <a href={`/${game}/items/${item.id}/${lang}`}>{item.name?.[lang]}</a>
     {item.level && ` (${level_translation[lang]} ${item.level})`}
     {item.isDLC && <Badge text="DLC" />}
     {item.isDX && <Badge text="DX" />}

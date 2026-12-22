@@ -1,18 +1,27 @@
 ---
+import type { Effect } from '@app/_content/schemas/totori_schema';
 import EffectList from '@components/Games/_common/List/EffectList.astro';
 import Detail from './Detail.astro';
 
+interface Props {
+  items: Effect[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
+
 const { items, lang, title, game, section } = Astro.props;
-items.sort((a, b) => a.index - b.index);
+const sortedItems = [...items].sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
 ---
 
 <EffectList
-  items={items}
+  items={sortedItems}
   lang={lang}
   title={title}
   game={game}
   section={section}
   DetailComponent={Detail}
-  getSearchText={(data: any, language: string) =>
-    `${data.name[language].toLowerCase()} ^ ${data.desc[language].toLowerCase()}`}
+  getSearchText={(data: Effect, language: string) =>
+    `${data.name?.[language]?.toLowerCase() ?? ''} ^ ${data.desc?.[language]?.toLowerCase() ?? ''}`.trim()}
 />

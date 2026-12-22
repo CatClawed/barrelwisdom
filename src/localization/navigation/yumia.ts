@@ -1,4 +1,13 @@
 import type { NavItem } from "@app/localization/localization"
+import {
+  item_translation,
+  trait_translation,
+  effect_translation,
+} from "@app/localization/translations/common-strings";
+import {
+  memoryvial_translation,
+  monster_translation,
+} from "@app/localization/translations/yumia";
 
 export const de: NavItem[] = [
   {
@@ -7,27 +16,27 @@ export const de: NavItem[] = [
     svg: "yumia.svg?v=1#treasure-trove"
   },
   {
-    name: "Erinnerungsphiole",
+    name: memoryvial_translation['de'],
     url: "/yumia/memory-vial-locations/de",
     svg: "yumia.svg?v=1#flammi"
   },
   {
-    name: "Gegenstände",
+    name: item_translation['de'],
     url: "/yumia/items/de",
     svg: "yumia.svg?v=1#items"
   },
   {
-    name: "Eigenschaften",
+    name: trait_translation['de'],
     url: "/yumia/traits/de",
     svg: "yumia.svg?v=1#trait"
   },
   {
-    name: "Effekte",
+    name: effect_translation['de'],
     url: "/yumia/effects/de",
     svg: "yumia.svg?v=1#effect"
   },
   {
-    name: "Monster",
+    name: monster_translation['de'],
     url: "/yumia/monsters/de",
     svg: "yumia.svg?v=1#puni"
   }
@@ -40,27 +49,27 @@ export const en: NavItem[] = [
     svg: "yumia.svg?v=1#treasure-trove"
   },
   {
-    name: "Memory Vials",
+    name: memoryvial_translation['en'],
     url: "/yumia/memory-vial-locations/en",
     svg: "yumia.svg?v=1#flammi"
   },
   {
-    name: "Items",
+    name: item_translation['en'],
     url: "/yumia/items/en",
     svg: "yumia.svg?v=1#items"
   },
   {
-    name: "Traits",
+    name: trait_translation['en'],
     url: "/yumia/traits/en",
     svg: "yumia.svg?v=1#trait"
   },
   {
-    name: "Effects",
+    name: effect_translation['en'],
     url: "/yumia/effects/en",
     svg: "yumia.svg?v=1#effect"
   },
   {
-    name: "Monsters",
+    name: monster_translation['en'],
     url: "/yumia/monsters/en",
     svg: "yumia.svg?v=1#puni"
   }
@@ -73,27 +82,27 @@ export const es: NavItem[] = [
     svg: "yumia.svg?v=1#treasure-trove"
   },
   {
-    name: "Vial de recuerdos",
+    name: memoryvial_translation['es'],
     url: "/yumia/memory-vial-locations/es",
     svg: "yumia.svg?v=1#flammi"
   },
   {
-    name: "Objetos",
+    name: item_translation['es'],
     url: "/yumia/items/es",
     svg: "yumia.svg?v=1#items"
   },
   {
-    name: "Atributos",
+    name: trait_translation['es'],
     url: "/yumia/traits/es",
     svg: "yumia.svg?v=1#trait"
   },
   {
-    name: "Efectos",
+    name: effect_translation['es'],
     url: "/yumia/effects/es",
     svg: "yumia.svg?v=1#effect"
   },
   {
-    name: "Monstruos",
+    name: monster_translation['es'],
     url: "/yumia/monsters/es",
     svg: "yumia.svg?v=1#puni"
   }
@@ -106,12 +115,12 @@ export const fr: NavItem[] = [
     svg: "yumia.svg?v=1#treasure-trove"
   },
   {
-    name: "Fiole de mémoire",
+    name: memoryvial_translation['fr'],
     url: "/yumia/memory-vial-locations/fr",
     svg: "yumia.svg?v=1#flammi"
   },
   {
-    name: "Objets",
+    name: item_translation['fr'],
     url: "/yumia/items/fr",
     svg: "yumia.svg?v=1#items"
   },
@@ -121,12 +130,12 @@ export const fr: NavItem[] = [
     svg: "yumia.svg?v=1#trait"
   },
   {
-    name: "Effets",
+    name: effect_translation['fr'],
     url: "/yumia/effects/fr",
     svg: "yumia.svg?v=1#effect"
   },
   {
-    name: "Monstres",
+    name: monster_translation['fr'],
     url: "/yumia/monsters/fr",
     svg: "yumia.svg?v=1#puni"
   }
@@ -139,27 +148,27 @@ export const ja: NavItem[] = [
     svg: "yumia.svg?v=1#treasure-trove"
   },
   {
-    name: "伝想器",
+    name: memoryvial_translation['ja'],
     url: "/yumia/memory-vial-locations/ja",
     svg: "yumia.svg?v=1#flammi"
   },
   {
-    name: "アイテム",
+    name: item_translation['ja'],
     url: "/yumia/items/ja",
     svg: "yumia.svg?v=1#items"
   },
   {
-    name: "特性",
+    name: trait_translation['ja'],
     url: "/yumia/traits/ja",
     svg: "yumia.svg?v=1#trait"
   },
   {
-    name: "効果",
+    name: effect_translation['ja'],
     url: "/yumia/effects/ja",
     svg: "yumia.svg?v=1#effect"
   },
   {
-    name: "魔物",
+    name: monster_translation['ja'],
     url: "/yumia/monsters/ja",
     svg: "yumia.svg?v=1#puni"
   }
@@ -172,27 +181,27 @@ export const ko: NavItem[] = [
     svg: "yumia.svg?v=1#treasure-trove"
   },
   {
-    name: "전상기",
+    name: memoryvial_translation['ko'],
     url: "/yumia/memory-vial-locations/ko",
     svg: "yumia.svg?v=1#flammi"
   },
   {
-    name: "아이템",
+    name: item_translation['ko'],
     url: "/yumia/items/ko",
     svg: "yumia.svg?v=1#items"
   },
   {
-    name: "특성",
+    name: trait_translation['ko'],
     url: "/yumia/traits/ko",
     svg: "yumia.svg?v=1#trait"
   },
   {
-    name: "효과",
+    name: effect_translation['ko'],
     url: "/yumia/effects/ko",
     svg: "yumia.svg?v=1#effect"
   },
   {
-    name: "몬스터",
+    name: monster_translation['ko'],
     url: "/yumia/monsters/ko",
     svg: "yumia.svg?v=1#puni"
   }
@@ -205,27 +214,27 @@ export const ru: NavItem[] = [
     svg: "yumia.svg?v=1#treasure-trove"
   },
   {
-    name: "Сосуд памяти",
+    name: memoryvial_translation['ru'],
     url: "/yumia/memory-vial-locations/ru",
     svg: "yumia.svg?v=1#flammi"
   },
   {
-    name: "Предметы",
+    name: item_translation['ru'],
     url: "/yumia/items/ru",
     svg: "yumia.svg?v=1#items"
   },
   {
-    name: "Черты",
+    name: trait_translation['ru'],
     url: "/yumia/traits/ru",
     svg: "yumia.svg?v=1#trait"
   },
   {
-    name: "Эффекты",
+    name: effect_translation['ru'],
     url: "/yumia/effects/ru",
     svg: "yumia.svg?v=1#effect"
   },
   {
-    name: "Чудовища",
+    name: monster_translation['ru'],
     url: "/yumia/monsters/ru",
     svg: "yumia.svg?v=1#puni"
   }
@@ -238,27 +247,27 @@ export const sc: NavItem[] = [
     svg: "yumia.svg?v=1#treasure-trove"
   },
   {
-    name: "传忆器",
+    name: memoryvial_translation['sc'],
     url: "/yumia/memory-vial-locations/sc",
     svg: "yumia.svg?v=1#flammi"
   },
   {
-    name: "道具",
+    name: item_translation['sc'],
     url: "/yumia/items/sc",
     svg: "yumia.svg?v=1#items"
   },
   {
-    name: "特性",
+    name: trait_translation['sc'],
     url: "/yumia/traits/sc",
     svg: "yumia.svg?v=1#trait"
   },
   {
-    name: "效果",
+    name: effect_translation['sc'],
     url: "/yumia/effects/sc",
     svg: "yumia.svg?v=1#effect"
   },
   {
-    name: "魔物",
+    name: monster_translation['sc'],
     url: "/yumia/monsters/sc",
     svg: "yumia.svg?v=1#puni"
   }
@@ -271,27 +280,27 @@ export const tc: NavItem[] = [
     svg: "yumia.svg?v=1#treasure-trove"
   },
   {
-    name: "傳憶器",
+    name: memoryvial_translation['tc'],
     url: "/yumia/memory-vial-locations/tc",
     svg: "yumia.svg?v=1#flammi"
   },
   {
-    name: "道具",
+    name: item_translation['tc'],
     url: "/yumia/items/tc",
     svg: "yumia.svg?v=1#items"
   },
   {
-    name: "特性",
+    name: trait_translation['tc'],
     url: "/yumia/traits/tc",
     svg: "yumia.svg?v=1#trait"
   },
   {
-    name: "效果",
+    name: effect_translation['tc'],
     url: "/yumia/effects/tc",
     svg: "yumia.svg?v=1#effect"
   },
   {
-    name: "魔物",
+    name: monster_translation['tc'],
     url: "/yumia/monsters/tc",
     svg: "yumia.svg?v=1#puni"
   }

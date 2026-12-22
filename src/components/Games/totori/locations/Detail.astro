@@ -1,21 +1,30 @@
 ---
+import type { AreaData } from '@app/_content/schemas/totori_schema';
 import {
   item_translation,
   monster_translation,
 } from '@app/localization/translations/common-strings';
 
+interface Props {
+  item: AreaData;
+  lang: string;
+  game: string;
+  section: string;
+}
+
 const { item, lang, game, section } = Astro.props;
+const fields = item.fields ?? [];
 ---
 
-<h1>{item.name[lang]}</h1>
+<h1>{item.name?.[lang]}</h1>
 
 <div class="table-of-contents">
   <ol>
     {
-      item.fields.map((area) => (
+      fields.map((area) => (
         <li>
           <a href={`/${game}/${section}/${item.id}/${lang}#${area.id}`}>
-            {area.name[lang]}
+            {area.name?.[lang]}
           </a>
         </li>
       ))
@@ -24,9 +33,9 @@ const { item, lang, game, section } = Astro.props;
 </div>
 
 {
-  item.fields.map((area) => (
+  fields.map((area) => (
     <>
-      <h2 id={area.id}>{area.name[lang]}</h2>
+      <h2 id={area.id}>{area.name?.[lang]}</h2>
       {area.unlock && (
         <p>
           <b>Unlock:</b> {area.unlock}

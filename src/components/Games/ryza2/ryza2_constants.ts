@@ -1,3 +1,6 @@
+import { effect_translation } from "@app/localization/translations/common-strings";
+import { ev_effect_translation, reinforce_effect_translation, shop_develop_translation } from "@app/localization/translations/ryza";
+
 export const element_map: Record<string, string> = {
   fire: '#f03a01',
   ice: '#00b5db',
@@ -19,46 +22,9 @@ export const ev_effect_types = [
   { filterKey: 'accessory', icon: 'type-accessory' },
 ];
 
-export const effect_section_translation: Record<string, Record<string, string>> = {
-  shopdevelop: {
-    en: 'Shop Development',
-    fr: 'Développement',
-    ja: '開発',
-    ko: '개발',
-    sc: '开发',
-    tc: '開發',
-  },
-  effects: {
-    en: 'Effects',
-    fr: 'Effets',
-    ja: '効果',
-    ko: '효과',
-    sc: '效果',
-    tc: '效果',
-  },
-  'forge-effects': {
-    en: "Reinforce Effects",
-    ja: "強化効果",
-    sc: "强化效果",
-    tc: "強化效果",
-    ko: "강화 효과",
-    fr: "Effets de renforcement",
-  },
-  'ev-effects': {
-    en: 'EV Effects',
-    fr: 'Effets EV',
-    ja: 'EV効果',
-    ko: 'EV 효과',
-    sc: 'EV效果',
-    tc: 'EV效果',
-  },
-};
-
-export const shop_develop_bonus_translation: Record<string, string> = {
-  en: 'Bonus',
-  fr: 'Bonus',
-  ja: 'ボーナス',
-  ko: '보너스',
-  sc: '奖励',
-  tc: '獎勵',
+export const ryza2_section_translation: Record<string, Record<string, string>> = {
+  shopdevelop: shop_develop_translation,
+  effects: effect_translation,
+  'forge-effects': reinforce_effect_translation,
+  'ev-effects': ev_effect_translation
 };
