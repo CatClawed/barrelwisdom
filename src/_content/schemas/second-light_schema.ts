@@ -235,6 +235,23 @@ export const regionSchema = z.object({
 
 export const locationSchema = z.union([regionSchema, languageSchema]);
 
+// --- Types -----------------------------------------------------------------
+
+export type Category = z.infer<typeof categorySchema>;
+export type Fragment = z.infer<typeof fragmentSchema>;
+export type Event = z.infer<typeof eventSchema>;
+export type Demon = z.infer<typeof demonSchema>;
+export type Effect = z.infer<typeof effectSchema>;
+export type Facility = z.infer<typeof facilitySchema>;
+export type FacilitySet = z.infer<typeof facilitySetSchema>;
+export type Character = z.infer<typeof characterSchema>;
+export type SkillData = z.infer<typeof skillDataSchema>;
+export type Item = z.infer<typeof itemSchema>;
+export type Region = z.infer<typeof regionSchema>;
+export type Area = z.infer<typeof areaSchema>;
+export type Location = z.infer<typeof locationSchema>;
+export type Unit = z.infer<typeof unitSchema>;
+
 export const secondLightData = [
   { game: 'second-light', type: 'categories', schema: categorySchema },
   { game: 'second-light', type: 'characters', schema: characterSchema },

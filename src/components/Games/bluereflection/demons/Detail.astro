@@ -1,4 +1,18 @@
 ---
+import type { Demon } from '@app/_content/schemas/bluereflection_schema';
+import {
+  item_translation,
+  location_translation,
+} from '@app/localization/translations/common-strings';
+
+interface Props {
+  item: Demon;
+  lang: string;
+  mode: 'list' | 'detail';
+  game: string;
+  section: string;
+}
+
 const { item, lang, mode, game, section } = Astro.props;
 ---
 
@@ -16,20 +30,20 @@ const { item, lang, mode, game, section } = Astro.props;
 
   {mode !== 'list' && item.flavor?.[lang] && <p>{item.flavor[lang]}</p>}
 
-  {item.locations?.length > 0 && (
+  {item.locations && item.locations.length > 0 && (
     <>
-      <b>Locations:</b>
+      <b>{location_translation[lang]}:</b>
       <ul>
-        {item.locations.map((location: any) => <li>{location.name?.[lang]}</li>)}
+        {item.locations.map((location) => <li>{location.name?.[lang]}</li>)}
       </ul>
     </>
   )}
 
-  {item.item_set?.length > 0 && (
+  {item.item_set && item.item_set.length > 0 && (
     <>
-      <b>Items:</b>
+      <b>{item_translation[lang]}:</b>
       <ul>
-        {item.item_set.map((drop: any) => (
+        {item.item_set.map((drop) => (
           <li>
             <a href={`/${game}/items/${drop.id}/${lang}`}>
               {drop.name?.[lang]}
@@ -40,7 +54,7 @@ const { item, lang, mode, game, section } = Astro.props;
     </>
   )}
 
-  <table class="tbl" style="padding: 0; text-align: center;">
+  <table class="tbl demon-table">
     <tbody>
       <tr><td>HP</td><td>ATK</td><td>DEF</td><td>AGI</td><td>LUK</td></tr>
       <tr>
@@ -50,19 +64,30 @@ const { item, lang, mode, game, section } = Astro.props;
     </tbody>
   </table>
 
-  <table class="tbl" style="padding: 0; text-align: center;">
+  <table class="tbl demon-table resist-table">
     <tbody>
       <tr>
-        <td style="width: 25%;">Slash</td>
-        <td style="width: 25%;">Impact</td>
-        <td style="width: 25%;">Pierce</td>
-        <td style="width: 25%;">Heart</td>
+        <td>Slash</td>
+        <td>Impact</td>
+        <td>Pierce</td>
+        <td>Heart</td>
       </tr>
       <tr>
         {[item.slash, item.impact, item.pierce, item.heart].map((resistance) => (
-          <td style="width: 25%;">{resistance || '-'}</td>
+          <td>{resistance || '-'}</td>
         ))}
       </tr>
     </tbody>
   </table>
 </div>
+
+<style>
+  .demon-table {
+    padding: 0;
+    text-align: center;
+  }
+
+  .resist-table td {
+    width: 25%;
+  }
+</style>

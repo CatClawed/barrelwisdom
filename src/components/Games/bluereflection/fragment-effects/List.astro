@@ -1,9 +1,17 @@
 ---
+import type { FragmentEffect } from '@app/_content/schemas/bluereflection_schema';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
+
+interface Props {
+  items: FragmentEffect[];
+  lang: string;
+  title: string;
+  game: string;
+}
 
 const { items, lang, title, game } = Astro.props;
 const sortedItems = [...items].sort((a, b) =>
-  a.name?.[lang]?.localeCompare(b.name?.[lang] ?? '', lang),
+  (a.name?.[lang] ?? '').localeCompare(b.name?.[lang] ?? '', lang),
 );
 ---
 
@@ -14,15 +22,20 @@ const sortedItems = [...items].sort((a, b) =>
 </div>
 <ul class="list" id="item-list" data-lang={lang} data-game={game} data-section="fragment-effects">
   {sortedItems.map((entry) => (
-    <li class="list-container" id={entry.id} data-id={entry.id} data-search={`${entry.name?.[lang] ?? ''} ${entry.effect?.[lang] ?? ''}`}>
+    <li
+      class="list-container"
+      id={entry.id}
+      data-id={entry.id}
+      data-search={`${entry.name?.[lang] ?? ''} ${entry.effect?.[lang] ?? ''}`}
+    >
       <div class="card">
         <h4 class="card-title">{entry.name?.[lang]}</h4>
         <p>{entry.effect?.[lang]}</p>
-        {entry.upgrades?.length > 0 && (
+        {entry.upgrades && entry.upgrades.length > 0 && (
           <>
             <b>Upgrade:</b>
             <ul>
-              {entry.upgrades.map((upgrade: any) => (
+              {entry.upgrades.map((upgrade) => (
                 <li>
                   <a href={`/${game}/items/${upgrade.item.id}/${lang}`}>
                     {upgrade.item.name?.[lang]}

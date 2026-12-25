@@ -9,13 +9,13 @@ const indexedSchema = descSchema.extend({
   char4: z.string().optional(),
 })
 
-const componentSchema = z.object({
+export const componentSchema = z.object({
   name: languageSchema.optional(),
   color: z.string().optional(),
   value: z.number().optional(),
 });
 
-const advDataSchema = z.object({
+export const advDataSchema = z.object({
   attTag0: z.string().optional(),
   actTag0: z.string().optional(),
   min_1_0: z.string().optional(),
@@ -85,8 +85,10 @@ export const ingredientSchema: z.ZodType<any> = z.lazy(() =>
   })
 );
 
-const catItemSchema = nameLinkSchema.extend({
+export const catItemSchema = nameLinkSchema.extend({
   add: z.boolean().optional(),
+  isDLC: z.boolean().optional(),
+  isDX: z.boolean().optional(),
 });
 
 export const categorySchema = z.object({
@@ -238,6 +240,20 @@ export const shopSchema = z.object({
   name: languageSchema.optional(),
   shopslots: z.array(shopSlotSchema).optional(),
 });
+
+// --- Types -----------------------------------------------------------------
+
+export type Category = z.infer<typeof categorySchema>;
+export type CatItem = z.infer<typeof catItemSchema>;
+export type Item = z.infer<typeof itemSchema>;
+export type Effect = z.infer<typeof effectSchema>;
+export type Trait = z.infer<typeof traitSchema>;
+export type Monster = z.infer<typeof monsterSchema>;
+export type Shop = z.infer<typeof shopSchema>;
+export type Race = z.infer<typeof raceSchema>;
+export type RecipeIdea = z.infer<typeof recipeIdeaSchema>;
+export type AdvData = z.infer<typeof advDataSchema>;
+export type Component = z.infer<typeof componentSchema>;
 
 export const firisData = [
   { game: 'firis', type: 'monsters', schema: monsterSchema },

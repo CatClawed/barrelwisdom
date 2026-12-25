@@ -1,40 +1,55 @@
 ---
+import type { Mission } from '@app/_content/schemas/bluereflection_schema';
+
+interface Props {
+  items: Mission[];
+  lang: string;
+  title: string;
+}
+
 const { items, lang, title } = Astro.props;
-const missions = items;
 ---
 
 <h1>{title}</h1>
 {
-  missions.map((mission: any) => (
-    <div
-      id={mission.id}
-      class="card"
-      style="margin-left: auto; margin-right: auto; margin-bottom: 1em;"
-    >
+  items.map((mission) => (
+    <div id={mission.id} class="card mission-card">
       <div class="flex">
         <h4>{mission.name?.[lang]}</h4>
         <div>
           <b>{mission.character?.[lang]}</b>
-          {mission.chapter && <><br /><b>Ch.{mission.chapter}</b></>}
+          {mission.chapter !== undefined && <><br /><b>Ch.{mission.chapter}</b></>}
         </div>
       </div>
 
-      {(mission.reward?.[lang] || mission.points) && <b>Reward:</b>}
-      {(mission.reward?.[lang] || mission.points) && (
-        <ul>
-          {mission.points > 0 && <li>{mission.points} points</li>}
-          {mission.reward?.[lang] && <li>{mission.reward[lang]}</li>}
-        </ul>
+      {(mission.reward?.[lang] || mission.points > 0) && (
+        <>
+          <b>Reward:</b>
+          <ul>
+            {mission.points > 0 && <li>{mission.points} points</li>}
+            {mission.reward?.[lang] && <li>{mission.reward[lang]}</li>}
+          </ul>
+        </>
       )}
 
       {mission.location?.[lang] && <p>{mission.location[lang]}</p>}
-      {mission.details?.[lang] && <b>Details:</b>}
-      {mission.details?.[lang] && <div set:html={mission.details[lang]} />}
+      {mission.details?.[lang] && (
+        <>
+          <b>Details:</b>
+          <div set:html={mission.details[lang]} />
+        </>
+      )}
     </div>
   ))
 }
 
 <style>
+  .mission-card {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 1em;
+  }
+
   .flex {
     display: flex;
     align-items: center;

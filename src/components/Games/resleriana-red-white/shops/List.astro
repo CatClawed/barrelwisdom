@@ -1,9 +1,18 @@
 ---
+import type { Shop } from '@app/_content/schemas/resleriana-red-white_schema';
 import {
-level_translation,
-trait_translation,
+  level_translation,
+  trait_translation,
 } from '@app/localization/translations/common-strings';
 import Badge from '@components/Games/_common/Badge.astro';
+
+interface Props {
+  items: Shop[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
 
 const { items, lang, title, game, section } = Astro.props;
 ---
@@ -14,8 +23,8 @@ const { items, lang, title, game, section } = Astro.props;
     {
       items.map((shop) => (
         <li>
-          <a href={`/${game}/${section}/${lang}#${shop.name[lang]}`}>
-            {shop.name[lang]}
+          <a href={`/${game}/${section}/${lang}#${shop.name?.[lang]}`}>
+            {shop.name?.[lang]}
           </a>
         </li>
       ))
@@ -25,40 +34,47 @@ const { items, lang, title, game, section } = Astro.props;
 
 {
   items.map((shop) => (
-    <div class="card" style="max-width: 1000px; margin-top: 2em;">
-      <h4 class="card-title" id={shop.name[lang]}>
-        {shop.name[lang]}
+    <div class="card shop-card">
+      <h4 class="card-title" id={shop.name?.[lang]}>
+        {shop.name?.[lang]}
       </h4>
-      <ul class="two-column">
-        {shop.slots.map((slot) => (
-          <li>
-            {slot.item.visible ? (
-              <a href={`/${game}/items/${slot.item.id}/${lang}`}>
-                {slot.item.name[lang]}
-              </a>
-            ) : (
-              slot.item.name[lang]
-            )}
-            {slot.item.dlc && (
-              <Badge text="DLC" style="margin-left: 0.5em;" />
-            )}
-            <ul>
-              <li>Cole: {slot.price}</li>
-              {slot.level_min && (
-                <li>
-                  {level_translation[lang]}: {slot.level_min} - {slot.level_max}
-                </li>
+      {shop.slots && shop.slots.length > 0 && (
+        <ul class="two-column adjust-badge">
+          {shop.slots.map((slot) => slot.item && (
+            <li>
+              {slot.item.visible ? (
+                <a href={`/${game}/items/${slot.item.id}/${lang}`}>
+                  {slot.item.name[lang]}
+                </a>
+              ) : (
+                slot.item.name[lang]
               )}
-              {slot.grade && (
-                <li>
-                  {trait_translation[lang]} {level_translation[lang]}:{' '}
-                  {slot.grade}
-                </li>
-              )}
-            </ul>
-          </li>
-        ))}
-      </ul>
+              {slot.item.dlc && <Badge text="DLC" />}
+              <ul>
+                <li>Cole: {slot.price}</li>
+                {slot.level_min !== undefined && (
+                  <li>
+                    {level_translation[lang]}: {slot.level_min} - {slot.level_max}
+                  </li>
+                )}
+                {slot.grade !== undefined && (
+                  <li>
+                    {trait_translation[lang]} {level_translation[lang]}:{' '}
+                    {slot.grade}
+                  </li>
+                )}
+              </ul>
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   ))
 }
+
+<style>
+  .shop-card {
+    max-width: 1000px;
+    margin-top: 2em;
+  }
+</style>

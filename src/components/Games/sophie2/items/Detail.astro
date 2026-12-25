@@ -1,4 +1,5 @@
 ---
+import type { Category, CategoryNameLink, Item } from '@app/_content/schemas/sophie2_schema';
 import {
   character_translation,
   details_translation,
@@ -19,16 +20,31 @@ import { effectColors, effectIcons, filterButtons } from '@components/Games/soph
 import Component from './Component.astro';
 import ItemAttributeList from './ItemAttributeList.astro';
 
+interface Props {
+  item: Item;
+  lang: string;
+  mode: 'list' | 'detail';
+  game: string;
+  section: string;
+}
+
 const { item, lang, mode, game, section } = Astro.props;
 
-const allCats = [
-  ...(item.categories ?? []).map((c: any) => ({ ...c, add: false })),
-  ...(item.add ?? []).map((c: any) => ({ ...c, add: true })),
+const allCats: CategoryNameLink[] = [
+  ...(item.categories ?? []).map((c: Category) => ({ id: c.id, name: c.name ?? {}, add: false })),
+  ...(item.add ?? []).map((c: Category) => ({ id: c.id, name: c.name ?? {}, add: true })),
 ];
 
 const kindMatch = filterButtons.find((btn) => btn.filterKey === item.kind);
 const spritesheet = kindMatch?.diffsvg || `${game}.svg?v=1`;
 const iconName = kindMatch?.icon;
+
+const charComments = [
+  { char: item.char1, desc: item.desc1?.[lang] },
+  { char: item.char2, desc: item.desc2?.[lang] },
+  { char: item.char3, desc: item.desc3?.[lang] },
+  { char: item.char4, desc: item.desc4?.[lang] },
+].filter((entry) => Boolean(entry.char));
 ---
 
 <div class="card">
@@ -36,7 +52,7 @@ const iconName = kindMatch?.icon;
     <h4>{item.name?.[lang]}</h4>
     {item.isDLC && <Badge text="DLC" />}
     {iconName && (
-      <svg class="medium-icon">
+      <svg class="medium-icon" aria-hidden="true">
         <use href={`/spritesheets/${spritesheet}#${iconName}`} />
       </svg>
     )}
@@ -46,34 +62,31 @@ const iconName = kindMatch?.icon;
     <img
       src={`/games/${game}/${section}/${item.id}.webp?v=1`}
       alt={item.name?.[lang] ?? item.id}
-      style="aspect-ratio: 1; width: 200px;"
+      class="item-image"
     />
     <table class="tbl-transparent blabber-gabber">
       <tbody>
-        {[1, 2, 3, 4].map(
-          (i) =>
-            item[`char${i}`] && (
-              <tr>
-                <td>
-                  <img
-                    src={`/games/${game}/characters/${item[`char${i}`].id}.webp?v=1`}
-                    alt={item[`char${i}`].name[lang]}
-                  />
-                </td>
-                <td>{item[`desc${i}`][lang]}</td>
-              </tr>
-            ),
-        )}
+        {charComments.map((entry) => (
+          <tr>
+            <td>
+              <img
+                src={`/games/${game}/characters/${entry.char.id}.webp?v=1`}
+                alt={entry.char.name?.[lang] ?? entry.char.id}
+              />
+            </td>
+            <td>{entry.desc}</td>
+          </tr>
+        ))}
       </tbody>
     </table>
   </div>
 
   <ItemAttributeList cats={allCats} lang={lang} game={game} mode={mode} />
 
-  {item.traits?.length > 0 && (
+  {item.traits && item.traits.length > 0 && (
     <p>
       <b>{trait_translation[lang]}: </b>
-      {item.traits.map((trait: any, index: number) => (
+      {item.traits.map((trait: { id: string; name?: Record<string, string | undefined> }, index: number) => (
         <>
           <a href={`/${game}/traits/${trait.id}/${lang}`}>
             {trait.name?.[lang]}
@@ -110,7 +123,7 @@ const iconName = kindMatch?.icon;
     </p>
   )}
 
-  {item.shop && (
+  {item.shop?.[lang] && (
     <p>
       <b>{shop_translation[lang]}: </b>
       {item.shop[lang]}
@@ -118,20 +131,20 @@ const iconName = kindMatch?.icon;
   )}
 
   {(item.price || item.wt || item.quantity || item.uses || item.range) && (
-    <ul style="list-style:none;padding-left:0;column-count:2;">
-      {item.price && <li>Cole: {item.price}</li>}
-      {item.wt && <li>WT: {item.wt}</li>}
-      {item.quantity && <li>Quantity: {item.quantity}</li>}
-      {item.uses && <li>Uses: {item.uses}</li>}
+    <ul class="hide-bullets item-meta-list">
+      {item.price !== undefined && <li>Cole: {item.price}</li>}
+      {item.wt !== undefined && <li>WT: {item.wt}</li>}
+      {item.quantity !== undefined && <li>Quantity: {item.quantity}</li>}
+      {item.uses !== undefined && <li>Uses: {item.uses}</li>}
       {item.range && <li>Range: {item.range}</li>}
     </ul>
   )}
 
-  {item.locations?.length > 0 && (
+  {item.locations && item.locations.length > 0 && (
     <>
       <b>{location_translation[lang]}</b>
       <ul class="two-column">
-        {item.locations.map((location: any) => (
+        {item.locations.map((location: { id: string; name?: Record<string, string | undefined> }) => (
           <li>
             <a
               href={`/${game}/locations/${location.id}/${lang}?item=${encodeURIComponent(item.name?.[lang] ?? '')}`}
@@ -144,7 +157,7 @@ const iconName = kindMatch?.icon;
     </>
   )}
 
-  {item.ideas?.length > 0 && (
+  {item.ideas && item.ideas.length > 0 && (
     <>
       <a
         href={`/${game}/recipe-ideas/${lang}?tab=${item.char?.id ?? 'shared'}`}
@@ -153,17 +166,18 @@ const iconName = kindMatch?.icon;
       </a>
       <ul>
         {item.ideas.map(
-          (idea: any) => idea.text?.[lang] && <li set:html={idea.text[lang]} />,
+          (idea: { text?: Record<string, string | undefined> }) =>
+            idea.text?.[lang] && <li set:html={idea.text[lang]} />,
         )}
       </ul>
     </>
   )}
 
-  {item.monsters?.length > 0 && (
+  {item.monsters && item.monsters.length > 0 && (
     <>
       <b>{monster_translation[lang]}</b>
       <ul class="two-column">
-        {item.monsters.map((monster: any) => (
+        {item.monsters.map((monster: { id: string; name?: Record<string, string | undefined> }) => (
           <li>
             <a href={`/${game}/monsters/${monster.id}/${lang}`}>
               {monster.name?.[lang]}
@@ -174,7 +188,7 @@ const iconName = kindMatch?.icon;
     </>
   )}
 
-  {item.ingredient?.length > 0 && (
+  {item.ingredient && item.ingredient.length > 0 && (
     <table class="tbl">
       <tbody>
         <tr>
@@ -183,7 +197,12 @@ const iconName = kindMatch?.icon;
         <tr>
           <td>
             <ul>
-              {item.ingredient.map((ingredient: any) => (
+              {item.ingredient.map((ingredient: {
+                cat?: { id: string; name?: Record<string, string | undefined> };
+                item?: { id: string; name?: Record<string, string | undefined> };
+                synth?: { item?: { id: string; name?: Record<string, string | undefined> } };
+                quantity?: number;
+              }) => (
                 <li>
                   {ingredient.cat ? (
                     <a
@@ -212,52 +231,65 @@ const iconName = kindMatch?.icon;
     </table>
   )}
 
-  {item.effects?.length > 0 && (
+  {item.effects && item.effects.length > 0 && (
     <table class="tbl">
       <tbody>
         <tr>
           <th colspan="2">{effect_translation[lang]}</th>
         </tr>
-        {item.effects.map((effectLine: any) => (
+        {item.effects.map((effectLine: {
+          elem?: string;
+          maxlv?: number;
+          restrict?: number;
+          data?: Array<{
+            num?: number;
+            effect?: { id: string; name?: Record<string, string | undefined>; desc?: Record<string, string | undefined> };
+            component?: { name?: Record<string, string | undefined>; code?: string };
+          }>;
+        }) => (
           <tr>
-            <td style="vertical-align:middle;width:2rem;">
+            <td class="effect-elem-cell">
               <svg
-                class="medium-icon"
-                style={`fill:white; border-radius:50%;padding: 0.3em; background-color:#${effectColors[effectLine.elem] ?? '777'}`}
+                class="element-badge effect-elem-icon"
+                style={`background-color:#${effectColors[effectLine.elem ?? ''] ?? '777'};`}
+                aria-label={effectIcons[effectLine.elem ?? ''] ?? 'light'}
+                role="img"
               >
                 <use
-                  href={`/spritesheets/${game}.svg?v=1#element-${effectIcons[effectLine.elem] ?? 'light'}`}
+                  href={`/spritesheets/${game}.svg?v=1#element-${effectIcons[effectLine.elem ?? ''] ?? 'light'}`}
                 />
               </svg>
             </td>
             <td>
-              <ul style="list-style:none;padding-left:0;">
-                {effectLine.data?.map((entry: any, index: number) => (
+              <ul class="hide-bullets">
+                {effectLine.data?.map((entry, index) => (
                   <li>
                     {entry.effect ? (
                       <Popover
-                        title={entry.effect.name[lang]}
+                        title={entry.effect.name?.[lang]}
                         href={`/${game}/effects/${entry.effect.id}/${lang}`}
                       >
-                        <p>{entry.effect.desc[lang]}</p>
+                        {entry.effect.desc?.[lang] && <p>{entry.effect.desc[lang]}</p>}
                         <a href={`/${game}/effects/${entry.effect.id}/${lang}`}>
                           {details_translation[lang]}
                         </a>
-                        <span slot="trigger">{entry.effect.name[lang]}</span>
+                        <span slot="trigger">{entry.effect.name?.[lang]}</span>
                       </Popover>
-                    ) : (
-                      <Popover title={entry.component.name[lang]}>
+                    ) : entry.component ? (
+                      <Popover title={entry.component.name?.[lang]}>
                         <Component
                           components={[entry.component]}
                           game={game}
                         />
-                        <span slot="trigger">{entry.component.name[lang]}</span>
+                        <span slot="trigger">{entry.component.name?.[lang]}</span>
                       </Popover>
-                    )}
+                    ) : null}
                     <span
                       class:list={{
                         maxed:
-                          effectLine.maxlv && entry.num >= effectLine.maxlv,
+                          effectLine.maxlv !== undefined &&
+                          entry.num !== undefined &&
+                          entry.num >= effectLine.maxlv,
                         restricted:
                           effectLine.restrict != null &&
                           index >= effectLine.restrict,
@@ -275,7 +307,7 @@ const iconName = kindMatch?.icon;
     </table>
   )}
 
-  {item.components?.length > 0 && (
+  {item.components && item.components.length > 0 && (
     <table class="tbl">
       <tbody>
         <tr>
@@ -301,12 +333,10 @@ const iconName = kindMatch?.icon;
         </tr>
         {(['hp', 'mp', 'atk', 'dfn', 'spd'] as const).map((stat) => (
           <tr>
-            <td style="text-align:right;width:50%;padding-top:0.2rem;">
-              <>
-                <b>{stat_translation[stat]?.[lang] ?? stat.toUpperCase()} </b>
-              </>
+            <td class="equip-stat-label">
+              <b>{stat_translation[stat]?.[lang] ?? stat.toUpperCase()} </b>
             </td>
-            <td style="padding-left:0.5em;padding-top:0.2rem;">
+            <td class="equip-stat-value">
               {item.equip[stat] ?? 0}
             </td>
           </tr>
@@ -315,7 +345,7 @@ const iconName = kindMatch?.icon;
     </table>
   )}
 
-  {item.chars?.length > 0 && (
+  {item.chars && item.chars.length > 0 && (
     <table class="tbl">
       <tbody>
         <tr>
@@ -323,11 +353,12 @@ const iconName = kindMatch?.icon;
         </tr>
         <tr>
           <td>
-            {item.chars.map((character: any) => (
+            {item.chars.map((character: { id: string }) => (
               <img
                 src={`/games/${game}/characters/${character.id}.webp`}
                 alt={character.id}
-                style="aspect-ratio:1;width:82px;"
+                loading="lazy"
+                class="item-char-img"
               />
             ))}
           </td>
@@ -338,9 +369,44 @@ const iconName = kindMatch?.icon;
 </div>
 
 <style lang="scss">
+  .item-image {
+    width: 200px;
+  }
+
+  .item-meta-list {
+    column-count: 2;
+  }
+
+  .effect-elem-cell {
+    vertical-align: middle;
+    width: 2rem;
+  }
+
+  .effect-elem-icon {
+    --element-badge-size: 1.7em;
+    --element-badge-padding: 0.3em;
+  }
+
+  .equip-stat-label {
+    text-align: right;
+    width: 50%;
+    padding-top: 0.2rem;
+  }
+
+  .equip-stat-value {
+    padding-left: 0.5em;
+    padding-top: 0.2rem;
+  }
+
+  .item-char-img {
+    aspect-ratio: 1;
+    width: 82px;
+  }
+
   .maxed {
     color: darkgray;
   }
+
   .restricted {
     color: red;
   }

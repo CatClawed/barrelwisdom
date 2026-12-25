@@ -1,12 +1,24 @@
 ---
+import type { Monster } from '@app/_content/schemas/resleriana-red-white_schema';
 import Badge from '@components/Games/_common/Badge.astro';
 import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import MonsterList from '@components/Games/_common/List/MonsterList.astro';
 import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+
+interface Props {
+  items: Monster[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
+
 const { items, lang, title, game, section } = Astro.props;
 
-items.sort((a, b) => String(a.id).localeCompare(String(b.id), undefined, { numeric: true }));
+const sortedItems = [...items].sort((a, b) =>
+  String(a.id).localeCompare(String(b.id), undefined, { numeric: true }),
+);
 ---
 
 <PaneListWrapper
@@ -31,7 +43,7 @@ items.sort((a, b) => String(a.id).localeCompare(String(b.id), undefined, { numer
     />
   </div>
   {
-    items.map((i, index) => (
+    sortedItems.map((i, index) => (
       <MonsterList
         item={i}
         img={`/games/${game}/${section}/${i.id}.webp`}
@@ -40,10 +52,9 @@ items.sort((a, b) => String(a.id).localeCompare(String(b.id), undefined, { numer
         lang={lang}
         index={index}
         data-id={i.id}
-        data-search={i.name[lang]}
-        data-ind={i.index}
+        data-search={i.name?.[lang]}
         data-kinds={
-          i.index < 500 ? 'small' : i.index < 1000 ? 'large' : 'boss'
+          (i.index ?? 0) < 500 ? 'small' : (i.index ?? 0) < 1000 ? 'large' : 'boss'
         }
       >
         {i.dlc && <Badge text="DLC" />}

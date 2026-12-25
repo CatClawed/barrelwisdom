@@ -1,19 +1,26 @@
 ---
+import type { RegionData } from '@app/_content/schemas/escha_schema';
 import {
-item_translation,
-monster_translation,
+  item_translation,
+  monster_translation,
 } from '@app/localization/translations/common-strings';
 
-const { item, lang, game } = Astro.props as any;
+interface Props {
+  item: RegionData;
+  lang: string;
+  game: string;
+}
+
+const { item, lang, game } = Astro.props;
 const areas = item.areas ?? [];
 const relics = item.relics ?? [];
 const strongMonsters = item.strong ?? [];
 ---
 
-<h1>{item.name[lang]}</h1>
+<h1>{item.name?.[lang]}</h1>
 <div class="table-of-contents">
   <ol>
-    {areas.filter((area: any) => !area.subarea).map((area: any) => (
+    {areas.filter((area) => !area.subarea).map((area) => (
       <li><a href={`#${area.id}`}>{area.name?.[lang]}</a></li>
     ))}
   </ol>
@@ -31,24 +38,24 @@ const strongMonsters = item.strong ?? [];
       <th>Disassembly</th>
       <th>Area</th>
     </tr>
-    {relics.map((relic: any) => {
+    {relics.map((relic) => {
       const disassembly = (relic.item?.disassembly_set ?? []).flat();
       return (
         <tr>
           <td>
             {relic.item && (
               <a href={`/${game}/items/${relic.item.id}/${lang}`}>
-                {relic.item.name?.[lang]}
+                {relic.item.name[lang]}
               </a>
             )}
           </td>
           <td>
             {disassembly.length > 0 && (
               <ul class="hide-bullets">
-                {disassembly.map((material: any) => (
+                {disassembly.map((material) => (
                   <li>
                     <a href={`/${game}/items/${material.id}/${lang}`}>
-                      {material.name?.[lang]}
+                      {material.name[lang]}
                     </a>
                   </li>
                 ))}
@@ -56,9 +63,9 @@ const strongMonsters = item.strong ?? [];
             )}
           </td>
           <td>
-            {relic.area?.length > 0 && (
+            {relic.area && relic.area.length > 0 && (
               <ul class="hide-bullets">
-                {relic.area.map((area: any) => <li>{area.name?.[lang]}</li>)}
+                {relic.area.map((area) => <li>{area.name[lang]}</li>)}
               </ul>
             )}
           </td>
@@ -73,8 +80,8 @@ const strongMonsters = item.strong ?? [];
     <tr><th>Strong Monsters</th></tr>
     <tr>
       <td>
-        <ul class="hide-bullets" style="column-count: 3;">
-          {strongMonsters.map((monster: any) => (
+        <ul class="hide-bullets strong-monsters-list">
+          {strongMonsters.map((monster) => (
             <li>
               <a href={`/${game}/monsters/${monster.id}/${lang}`}>
                 {monster.name?.[lang]}
@@ -88,8 +95,8 @@ const strongMonsters = item.strong ?? [];
   </tbody>
 </table>
 
-{areas.map((area: any) => {
-  const hasItems = area.items?.length || area.rare?.length || area.maxitem?.length;
+{areas.map((area) => {
+  const hasItems = Boolean(area.items?.length || area.rare?.length || area.maxitem?.length);
   return (
     <>
       {!area.subarea ? (
@@ -103,49 +110,49 @@ const strongMonsters = item.strong ?? [];
           <section>
             <b>{item_translation[lang]}</b>
             <ul>
-              {(area.items ?? []).map((material: any) => (
+              {(area.items ?? []).map((material) => (
                 <li>
                   <a href={`/${game}/items/${material.id}/${lang}`}>
-                    {material.name?.[lang]}
+                    {material.name[lang]}
                   </a>
                 </li>
               ))}
-              {(area.rare ?? []).map((material: any) => (
+              {(area.rare ?? []).map((material) => (
                 <li>
                   <a href={`/${game}/items/${material.id}/${lang}`}>
-                    {material.name?.[lang]}
+                    {material.name[lang]}
                   </a> (Rare)
                 </li>
               ))}
-              {(area.maxitem ?? []).map((material: any) => (
+              {(area.maxitem ?? []).map((material) => (
                 <li>
                   <a href={`/${game}/items/${material.id}/${lang}`}>
-                    {material.name?.[lang]}
+                    {material.name[lang]}
                   </a> (Max)
                 </li>
               ))}
             </ul>
           </section>
         )}
-        {area.monsters?.length > 0 && (
+        {area.monsters && area.monsters.length > 0 && (
           <section>
             <b>{monster_translation[lang]}</b>
             <ul>
-              {area.monsters.map((monster: any) => (
+              {area.monsters.map((monster) => (
                 <li>
                   <a href={`/${game}/monsters/${monster.id}/${lang}`}>
-                    {monster.name?.[lang]}
+                    {monster.name[lang]}
                   </a>
                 </li>
               ))}
             </ul>
           </section>
         )}
-        {area.fieldevent?.length > 0 && (
+        {area.fieldevent && area.fieldevent.length > 0 && (
           <section>
             <b>Field Effects</b>
             <ul>
-              {area.fieldevent.map((event: any) => <li>{event.name}</li>)}
+              {area.fieldevent.map((event) => <li>{event.name}</li>)}
             </ul>
           </section>
         )}
@@ -153,3 +160,9 @@ const strongMonsters = item.strong ?? [];
     </>
   );
 })}
+
+<style>
+  .strong-monsters-list {
+    column-count: 3;
+  }
+</style>

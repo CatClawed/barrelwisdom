@@ -1,18 +1,15 @@
 ---
 interface Props {
   count?: number;
-  game: string;
 }
 
-const { count = 0, game } = Astro.props;
+const { count = 0 } = Astro.props;
 ---
 
 {count > 0 && (
   <div class="slot-icons">
     {Array.from({ length: count }, () => (
-      <>
-        <span class="slot-card" aria-hidden="true" />
-      </>
+      <span class="slot-card" aria-hidden="true" />
     ))}
   </div>
 )}
@@ -24,6 +21,7 @@ const { count = 0, game } = Astro.props;
     gap: 0.25rem;
     margin-top: 0.5rem;
   }
+
   .slot-card {
     position: relative;
     display: inline-block;
@@ -33,6 +31,7 @@ const { count = 0, game } = Astro.props;
     border-radius: 0.2em;
     background: #6b93a6;
   }
+
   .slot-card::before {
     position: absolute;
     top: 50%;

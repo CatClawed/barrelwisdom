@@ -1,11 +1,18 @@
 ---
+import type { Book } from '@app/_content/schemas/sophie2_schema';
 import {
   item_translation,
   shop_translation,
 } from '@app/localization/translations/common-strings';
 import Badge from '@components/Games/_common/Badge.astro';
 
-const { item, lang, mode, game, section } = Astro.props;
+interface Props {
+  item: Book;
+  lang: string;
+  game: string;
+}
+
+const { item, lang, game } = Astro.props;
 ---
 
 <div class="card">
@@ -14,16 +21,16 @@ const { item, lang, mode, game, section } = Astro.props;
     {item.isDLC && <Badge text="DLC" />}
   </div>
   <div class="image-desc-display">
-    <img src={`/games/sophie2/items/${item.id}.webp?v=1`} alt="" />
+    <img src={`/games/${game}/items/${item.id}.webp?v=1`} alt={item.name?.[lang] ?? ''} />
     <div>
-      {item.items?.length > 0 && (
+      {item.items && item.items.length > 0 && (
         <>
           <b>{item_translation[lang]}</b>
           <ul>
-            {item.items.map((item: any) => (
+            {item.items.map((linkedItem) => (
               <li>
-                <a href={`/sophie2/items/${item.id}/${lang}`}>
-                  {item.name?.[lang]}
+                <a href={`/${game}/items/${linkedItem.id}/${lang}`}>
+                  {linkedItem.name?.[lang]}
                 </a>
               </li>
             ))}
@@ -31,7 +38,7 @@ const { item, lang, mode, game, section } = Astro.props;
         </>
       )}
 
-      {(item.shop || item.note || item.chest?.length > 0) && (
+      {(item.shop || item.note || (item.chest && item.chest.length > 0)) && (
         <p>
           <b>Acquisition: </b>
           {item.shop && (
@@ -41,7 +48,7 @@ const { item, lang, mode, game, section } = Astro.props;
             </>
           )}
           {item.note && <>{item.note}</>}
-          {item.chest?.map((chest: any, index: number) => (
+          {item.chest?.map((chest, index) => (
             <>
               {index > 0 && ', '}
               {chest.region?.[lang]}

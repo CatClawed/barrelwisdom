@@ -1,26 +1,36 @@
 ---
+import type { Monster, Race } from '@app/_content/schemas/firis_schema';
 import { race_translation } from '@app/localization/translations/common-strings';
 import Badge from '@components/Games/_common/Badge.astro';
 import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import MonsterList from '@components/Games/_common/List/MonsterList.astro';
 import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+import type { CollectionKey } from 'astro:content';
 import { getCollection } from 'astro:content';
 
+interface Props {
+  items: Monster[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
+
 const { items, lang, title, game, section } = Astro.props;
-const [racesEntry] = await getCollection('firis_races');
-const races = (racesEntry?.data ?? []).map((race: any) => ({
+const [racesEntry] = await getCollection('firis_races' as CollectionKey);
+const races = ((racesEntry?.data ?? []) as Race[]).map((race) => ({
   ...race,
-  id: race.name?.en?.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+  id: race.name?.en?.toLowerCase().replace(/[^a-z0-9]+/g, '-') ?? '',
 }));
 
 const raceOptions = races.map((race) => ({
   id: race.id,
-  label: race.name[lang],
+  label: race.name?.[lang] ?? '',
   icon: `/spritesheets/${game}.svg?v=1#race-${race.icon}`,
 }));
 
-items.sort((a, b) => a.index - b.index);
+const sortedItems = [...items].sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
 ---
 
 <PaneListWrapper
@@ -40,7 +50,7 @@ items.sort((a, b) => a.index - b.index);
     />
   </div>
   {
-    items.map((i, index) => (
+    sortedItems.map((i, index) => (
       <MonsterList
         item={i}
         img={`/games/${game}/${section}/${i.id}.webp`}
@@ -49,14 +59,15 @@ items.sort((a, b) => a.index - b.index);
         lang={lang}
         index={index}
         data-id={i.id}
-        data-search={i.name[lang]}
-        data-ind={i.index}
+        data-search={i.name?.[lang]}
         data-race={i.kind}
       >
         {i.isDX && <Badge text="DX" />}
-        <svg class="large-icon">
-          <use href={`/spritesheets/${game}.svg?v=1#race-${i.kind}`} />
-        </svg>
+        {i.kind && (
+          <svg class="large-icon" aria-label={i.kind} role="img">
+            <use href={`/spritesheets/${game}.svg?v=1#race-${i.kind}`} />
+          </svg>
+        )}
       </MonsterList>
     ))
   }

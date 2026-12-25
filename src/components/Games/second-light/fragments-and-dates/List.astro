@@ -1,23 +1,34 @@
 ---
+import type { Character, Event } from '@app/_content/schemas/second-light_schema';
 import { fragments_translation } from '@app/localization/translations/br';
-import { character_translation, location_translation } from '@app/localization/translations/common-strings';
+import {
+  character_translation,
+  location_translation,
+} from '@app/localization/translations/common-strings';
 import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import Popover from '@components/Games/_common/Popover.astro';
-import { getCollection } from 'astro:content';
+import { getCollection, type CollectionKey } from 'astro:content';
+
+interface Props {
+  items: Event[];
+  lang: string;
+  title: string;
+  game: string;
+}
 
 const { items, lang, title, game } = Astro.props;
-items.sort((a, b) => a.index - b.index);
+const sortedEvents = [...items].sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
 
-const [charactersEntry] = await getCollection('second-light_characters');
-const characters = charactersEntry?.data ?? [];
+const [charactersEntry] = await getCollection('second-light_characters' as CollectionKey);
+const characters = (charactersEntry?.data ?? []) as Character[];
 const charOptions = characters
   .filter((c) => c.id !== 'fragment' && c.id !== 'ao')
-  .sort((a, b) => a.index - b.index)
-  .map((c) => ({ id: c.id, label: c.name[lang] }));
+  .sort((a, b) => (a.index ?? 0) - (b.index ?? 0))
+  .map((c) => ({ id: c.id, label: c.name?.[lang] ?? c.id }));
 
 const locationSet = new Set<string>();
-items.forEach((evt) => {
+sortedEvents.forEach((evt) => {
   const loc = evt.location?.[lang];
   if (loc) locationSet.add(loc);
 });
@@ -50,15 +61,16 @@ const locationOptions = [...locationSet]
 
 <ul class="list" id="item-list" data-lang={lang} data-game={game}>
   {
-    items.map((evt) => {
-      const d = evt;
+    sortedEvents.map((d) => {
       const charName = d.character?.name?.[lang] ?? '';
       const locName = d.location?.[lang] ?? '';
-      const fragmentSearchText = d.fragment
-        .flatMap((f: any) => [f.name?.[lang], f.eff?.[lang], f.desc?.[lang]])
+      const fragments = d.fragment ?? [];
+      const fragmentSearchText = fragments
+        .flatMap((f) => [f.name?.[lang], f.eff?.[lang], f.desc?.[lang]])
         .filter(Boolean)
         .join(' ');
       const searchText = `${charName} ${locName} ${fragmentSearchText}`;
+      const isDatePair = fragments.length === 2;
 
       return (
         <li
@@ -84,184 +96,73 @@ const locationOptions = [...locationSet]
                 <tr>
                   <th>{fragments_translation[lang]}</th>
                 </tr>
-                {d.fragment.length === 2 ? (
-                  <>
-                    <tr>
-                      <td>
-                        <svg class="small-icon" aria-label="Top choices">
-                          <use href="/spritesheets/main.svg?v=1#fa-arrow-up" />
-                        </svg>
-                        <svg class="small-icon" aria-label="Top choices">
-                          <use href="/spritesheets/main.svg?v=1#fa-arrow-up" />
-                        </svg>{' '}
-                        {d.fragment[0].name[lang]}
-                        <br />
-                        <Popover title={d.fragment[0].eff[lang]} cls="dotted-link">
-                          <span slot="trigger">
-                            {d.fragment[0].eff[lang]}
-                          </span>
-                          <p>{d.fragment[0].desc[lang]}</p>
-                          {d.fragment[0].actTag0 && (
-                            <ul>
+                {fragments.map((frag, index) => (
+                  <tr>
+                    <td>
+                      {isDatePair && (
+                        <>
+                          {Array.from({ length: 2 }, () => (
+                            <svg
+                              class="small-icon"
+                              aria-label={index === 0 ? 'Top choices' : 'Bottom choices'}
+                              role="img"
+                            >
+                              <use
+                                href={`/spritesheets/main.svg?v=1#${index === 0 ? 'fa-arrow-up' : 'fa-arrow-down'}`}
+                              />
+                            </svg>
+                          ))}
+                          {' '}
+                        </>
+                      )}
+                      {frag.name?.[lang]}
+                      <br />
+                      <Popover title={frag.eff?.[lang]} cls="dotted-link">
+                        <span slot="trigger">{frag.eff?.[lang]}</span>
+                        {frag.desc?.[lang] && <p>{frag.desc[lang]}</p>}
+                        {frag.actTag0 && (
+                          <ul>
+                            <li>
+                              {frag.actTag0}
+                              {frag.min1_0 && (
+                                <ul>
+                                  <li>
+                                    Value 1: {frag.min1_0}
+                                    {frag.min1_0 !== frag.max1_0 &&
+                                      ` - ${frag.max1_0}`}
+                                  </li>
+                                  {frag.min2_0 && (
+                                    <li>
+                                      Value 2: {frag.min2_0}
+                                      {frag.min2_0 !== frag.max2_0 &&
+                                        ` - ${frag.max2_0}`}
+                                    </li>
+                                  )}
+                                </ul>
+                              )}
+                            </li>
+                            {frag.actTag1 && (
                               <li>
-                                {d.fragment[0].actTag0}
-                                {d.fragment[0].min1_0 && (
+                                {frag.actTag1}
+                                {frag.min1_1 && (
                                   <ul>
                                     <li>
-                                      Value 1: {d.fragment[0].min1_0}
-                                      {d.fragment[0].min1_0 !==
-                                        d.fragment[0].max1_0 &&
-                                        ` - ${d.fragment[0].max1_0}`}
+                                      Value 1: {frag.min1_1}
+                                      {frag.min1_1 !== frag.max1_1 &&
+                                        ` - ${frag.max1_1}`}
                                     </li>
-                                    {d.fragment[0].min2_0 && (
-                                      <li>
-                                        Value 2: {d.fragment[0].min2_0}
-                                        {d.fragment[0].min2_0 !==
-                                          d.fragment[0].max2_0 &&
-                                          ` - ${d.fragment[0].max2_0}`}
-                                      </li>
-                                    )}
                                   </ul>
                                 )}
                               </li>
-                              {d.fragment[0].actTag1 && (
-                                <li>
-                                  {d.fragment[0].actTag1}
-                                  {d.fragment[0].min1_1 && (
-                                    <ul>
-                                      <li>
-                                        Value 1: {d.fragment[0].min1_1}
-                                        {d.fragment[0].min1_1 !==
-                                          d.fragment[0].max1_1 &&
-                                          ` - ${d.fragment[0].max1_1}`}
-                                      </li>
-                                    </ul>
-                                  )}
-                                </li>
-                              )}
-                            </ul>
-                          )}
-                        </Popover>
-                        <br />
-                        Size: {d.fragment[0].size} | Gear: {d.fragment[0].gear}
-                      </td>
-                    </tr>
-                    <tr>
-                      <td>
-                        <svg class="small-icon" aria-label="Bottom choices">
-                          <use href="/spritesheets/main.svg?v=1#fa-arrow-down" />
-                        </svg>
-                        <svg class="small-icon" aria-label="Bottom choices">
-                          <use href="/spritesheets/main.svg?v=1#fa-arrow-down" />
-                        </svg>{' '}
-                        {d.fragment[1].name[lang]}
-                        <br />
-                        <Popover title={d.fragment[1].eff[lang]} cls="dotted-link">
-                          <span slot="trigger">
-                            {d.fragment[1].eff[lang]}
-                          </span>
-                          <p>{d.fragment[1].desc[lang]}</p>
-                          {d.fragment[1].actTag0 && (
-                            <ul>
-                              <li>
-                                {d.fragment[1].actTag0}
-                                {d.fragment[1].min1_0 && (
-                                  <ul>
-                                    <li>
-                                      Value 1: {d.fragment[1].min1_0}
-                                      {d.fragment[1].min1_0 !==
-                                        d.fragment[1].max1_0 &&
-                                        ` - ${d.fragment[1].max1_0}`}
-                                    </li>
-                                    {d.fragment[1].min2_0 && (
-                                      <li>
-                                        Value 2: {d.fragment[1].min2_0}
-                                        {d.fragment[1].min2_0 !==
-                                          d.fragment[1].max2_0 &&
-                                          ` - ${d.fragment[1].max2_0}`}
-                                      </li>
-                                    )}
-                                  </ul>
-                                )}
-                              </li>
-                              {d.fragment[1].actTag1 && (
-                                <li>
-                                  {d.fragment[1].actTag1}
-                                  {d.fragment[1].min1_1 && (
-                                    <ul>
-                                      <li>
-                                        Value 1: {d.fragment[1].min1_1}
-                                        {d.fragment[1].min1_1 !==
-                                          d.fragment[1].max1_1 &&
-                                          ` - ${d.fragment[1].max1_1}`}
-                                      </li>
-                                    </ul>
-                                  )}
-                                </li>
-                              )}
-                            </ul>
-                          )}
-                        </Popover>
-                        <br />
-                        Size: {d.fragment[1].size} | Gear: {d.fragment[1].gear}
-                      </td>
-                    </tr>
-                  </>
-                ) : (
-                  d.fragment.map((frag: any) => (
-                    <tr>
-                      <td>
-                        {frag.name[lang]}
-                        <br />
-                        <Popover title={frag.eff[lang]} cls="dotted-link">
-                          <span slot="trigger">
-                            {frag.eff[lang]}
-                          </span>
-                          <p>{frag.desc[lang]}</p>
-                          {frag.actTag0 && (
-                            <ul>
-                              <li>
-                                {frag.actTag0}
-                                {frag.min1_0 && (
-                                  <ul>
-                                    <li>
-                                      Value 1: {frag.min1_0}
-                                      {frag.min1_0 !== frag.max1_0 &&
-                                        ` - ${frag.max1_0}`}
-                                    </li>
-                                    {frag.min2_0 && (
-                                      <li>
-                                        Value 2: {frag.min2_0}
-                                        {frag.min2_0 !== frag.max2_0 &&
-                                          ` - ${frag.max2_0}`}
-                                      </li>
-                                    )}
-                                  </ul>
-                                )}
-                              </li>
-                              {frag.actTag1 && (
-                                <li>
-                                  {frag.actTag1}
-                                  {frag.min1_1 && (
-                                    <ul>
-                                      <li>
-                                        Value 1: {frag.min1_1}
-                                        {frag.min1_1 !== frag.max1_1 &&
-                                          ` - ${frag.max1_1}`}
-                                      </li>
-                                    </ul>
-                                  )}
-                                </li>
-                              )}
-                            </ul>
-                          )}
-                        </Popover>
-                        <br />
-                        Size: {frag.size} | Gear: {frag.gear}
-                      </td>
-                    </tr>
-                  ))
-                )}
+                            )}
+                          </ul>
+                        )}
+                      </Popover>
+                      <br />
+                      Size: {frag.size} | Gear: {frag.gear}
+                    </td>
+                  </tr>
+                ))}
               </tbody>
             </table>
 
@@ -272,7 +173,7 @@ const locationOptions = [...locationSet]
                     <th class="choices-header">
                       Choices
                       <button class="chevron-button" aria-label="Toggle choices">
-                        <svg class="small-icon">
+                        <svg class="small-icon" aria-hidden="true">
                           <use href="/spritesheets/main.svg?v=1#fa-chevron-up" />
                         </svg>
                       </button>
@@ -282,11 +183,11 @@ const locationOptions = [...locationSet]
                     <tr class="choice-row" hidden>
                       <td>
                         <ul>
-                          {d.choices[row * 2] && (
-                            <li>{d.choices[row * 2].choice[lang]}</li>
+                          {d.choices?.[row * 2] && (
+                            <li>{d.choices[row * 2].choice?.[lang]}</li>
                           )}
-                          {d.choices[row * 2 + 1] && (
-                            <li>{d.choices[row * 2 + 1].choice[lang]}</li>
+                          {d.choices?.[row * 2 + 1] && (
+                            <li>{d.choices[row * 2 + 1].choice?.[lang]}</li>
                           )}
                         </ul>
                       </td>
@@ -335,9 +236,11 @@ const locationOptions = [...locationSet]
   .card {
     height: min-content;
   }
+
   .choices-header {
     position: relative;
   }
+
   .chevron-button {
     position: absolute;
     right: 0.5rem;
@@ -349,6 +252,7 @@ const locationOptions = [...locationSet]
     padding: 0.25rem;
     color: inherit;
   }
+
   .chevron-button .small-icon {
     width: 1em;
     height: 1em;

@@ -1,7 +1,16 @@
 ---
+import type { MajorGather } from '@app/_content/schemas/sophie2_schema';
 import TextFilter from '@app/components/Games/_common/Filter/TextFilter.astro';
+import { weatherIcons } from '@components/Games/sophie2/sophie2_constants';
 
 /* TODO: Work out a different display that scales better on mobile. */
+
+interface Props {
+  items: MajorGather[];
+  lang: string;
+  title: string;
+  game: string;
+}
 
 const { items, lang, title, game } = Astro.props;
 const major = items[0] ?? {};
@@ -14,13 +23,6 @@ const tools = [
   { key: 'shot', id: 'slingshot', label: 'Slingshot', icon: 'tool-slingshot' },
   { key: 'hammer', id: 'hammer', label: 'Hammer', icon: 'tool-hammer' },
 ] as const;
-
-const weatherIcons: Record<string, { icon: string; label: string }> = {
-  sun: { icon: 'fa-sun', label: 'Sun' },
-  rain: { icon: 'fa-rain', label: 'Rain' },
-  snow: { icon: 'fa-snow', label: 'Snow' },
-  thunder: { icon: 'fa-lightning', label: 'Thunder' },
-};
 ---
 
 <h1>{title}</h1>
@@ -75,9 +77,9 @@ const weatherIcons: Record<string, { icon: string; label: string }> = {
             </tr>
           </thead>
           <tbody>
-            {nodes.map((node: any) => {
+            {nodes.map((node) => {
               const itemNames =
-                node.items?.map((gatheredItem: any) =>
+                node.items?.map((gatheredItem) =>
                   (gatheredItem.name?.[lang] ?? '').toLowerCase(),
                 ) ?? [];
               const weather = weatherIcons[node.weather ?? ''];
@@ -94,7 +96,7 @@ const weatherIcons: Record<string, { icon: string; label: string }> = {
                     {weather && (
                       <>
                         {' '}
-                        <svg class="small-icon" aria-label={weather.label}>
+                        <svg class="small-icon" aria-label={weather.label} role="img">
                           <use
                             href={`/spritesheets/${game}.svg?v=1#${weather.icon}`}
                           />
@@ -108,7 +110,7 @@ const weatherIcons: Record<string, { icon: string; label: string }> = {
                       {node.area?.name?.[lang]}
                     </a>
                   </td>
-                  {node.items?.map((gatheredItem: any) => (
+                  {node.items?.map((gatheredItem) => (
                     <td>
                       <a href={`/${game}/items/${gatheredItem.id}/${lang}`}>
                         {gatheredItem.name?.[lang]}

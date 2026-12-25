@@ -1,28 +1,44 @@
 ---
+import type { CategoryNameLink } from '@app/_content/schemas/sophie2_schema';
+
 interface Props {
-  cats: { id: string; name: string; add: boolean }[];
+  cats?: CategoryNameLink[];
   lang: string;
   game: string;
-  mode?: string;
+  mode?: 'list' | 'detail';
 }
 
-const { cats, lang, game, mode = 'list' } = Astro.props;
+const { cats = [], lang, game, mode = 'list' } = Astro.props;
 ---
 
-<ul style="padding-left: 0;height:100%;columns:2;">
-  {cats?.map((cat: any) => (
-    <li class="neat-item-display">
-      <svg
-        class="medium-icon"
-        style={cat.add ? 'fill:var(--add-category-color);' : undefined}
-      >
-        <use href={`/spritesheets/${game}.svg?v=1#category-${cat.id}`} />
-      </svg>
-      {mode === 'list' ? (
-        cat.name[lang]
-      ) : (
-        <a href={`/${game}/categories/${cat.id}/${lang}`}>{cat.name[lang]}</a>
-      )}
-    </li>
-  ))}
-</ul>
+{cats.length > 0 && (
+  <ul class="attribute-list">
+    {cats.map((cat) => (
+      <li class="neat-item-display">
+        <svg
+          class={`medium-icon${cat.add ? ' is-add-category' : ''}`}
+          aria-hidden="true"
+        >
+          <use href={`/spritesheets/${game}.svg?v=1#category-${cat.id}`} />
+        </svg>
+        {mode === 'list' ? (
+          cat.name?.[lang]
+        ) : (
+          <a href={`/${game}/categories/${cat.id}/${lang}`}>{cat.name?.[lang]}</a>
+        )}
+      </li>
+    ))}
+  </ul>
+)}
+
+<style>
+  .attribute-list {
+    padding-left: 0;
+    height: 100%;
+    columns: 2;
+  }
+
+  .is-add-category {
+    fill: var(--add-category-color);
+  }
+</style>

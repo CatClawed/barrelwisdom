@@ -1,4 +1,5 @@
 ---
+import type { Category, Item } from '@app/_content/schemas/second-light_schema';
 import { category_translation } from '@app/localization/translations/common-strings';
 import Badge from '@components/Games/_common/Badge.astro';
 import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
@@ -8,13 +9,21 @@ import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astr
 import type { CollectionKey } from 'astro:content';
 import { getCollection } from 'astro:content';
 
+interface Props {
+  items: Item[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
+
 const { items, lang, title, game, section } = Astro.props;
 const [categoriesEntry] = await getCollection(`${game}_categories` as CollectionKey);
-const categories = categoriesEntry?.data ?? [];
+const categories = (categoriesEntry?.data ?? []) as Category[];
 const categoryOptions = categories
   .map((category) => ({
     id: category.id,
-    label: category.name[lang],
+    label: category.name?.[lang] ?? category.id,
   }))
   .sort((a, b) => a.label.localeCompare(b.label, lang));
 const itemTypes = ['Materials', 'Use', 'Craft', 'Key Items'];
@@ -38,12 +47,11 @@ const sortedItems = [...items].sort((a, b) =>
   </div>
 
   {sortedItems.map((entry, index) => {
-    const item = entry;
-    const categoriesForItem = item.category ?? [];
+    const categoriesForItem = entry.category ?? [];
     const searchText = [
-      item.name?.[lang],
-      item.desc?.[lang],
-      item.note,
+      entry.name?.[lang],
+      entry.desc?.[lang],
+      entry.note,
       ...categoriesForItem.map((category) => category.name?.[lang]),
     ]
       .filter(Boolean)
@@ -60,10 +68,10 @@ const sortedItems = [...items].sort((a, b) =>
         data-id={entry.id}
         data-search={searchText}
         data-category={categoriesForItem.map((category) => category.id).join(',')}
-        data-type={item.itemtype ?? ''}
+        data-type={entry.itemtype ?? ''}
       >
-        {item.isDLC && <Badge slot="title-matter" text="DLC" />}
-        <ul class="item-categories two-column">
+        {entry.isDLC && <Badge slot="title-matter" text="DLC" />}
+        <ul class="hide-bullets two-column">
           {categoriesForItem.map((category) => <li>{category.name?.[lang]}</li>)}
         </ul>
       </ItemList>
@@ -83,10 +91,3 @@ const sortedItems = [...items].sort((a, b) =>
   });
   initPaneController();
 </script>
-
-<style>
-  .item-categories {
-    list-style: none;
-    padding-left: 0;
-  }
-</style>

@@ -1,12 +1,20 @@
 ---
+import type { Book } from '@app/_content/schemas/shallie_schema';
 import Badge from '@components/Games/_common/Badge.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import ItemList from '@components/Games/_common/List/ItemList.astro';
 import StandardData from './StandardData.astro';
 
-const { items, lang, title, game, section } = Astro.props;
+interface Props {
+  items: Book[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
 
-items.sort((a, b) => a.index - b.index);
+const { items, lang, title, game, section } = Astro.props;
+const sortedItems = [...items].sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
 ---
 
 <h1>{title}</h1>
@@ -22,7 +30,7 @@ items.sort((a, b) => a.index - b.index);
     data-section={section}
   >
     {
-      items.map((i, index) => (
+      sortedItems.map((i, index) => (
         <ItemList
           item={i}
           img={`/games/${game}/items/${i.id}.webp`}
@@ -31,14 +39,12 @@ items.sort((a, b) => a.index - b.index);
           lang={lang}
           game={game}
           data-id={i.id}
-          data-search={`${i.name[lang].toLowerCase()} ^ ${i.items.map((it) => it.name[lang].toLowerCase())}`}
+          data-search={[i.name?.[lang], ...(i.items ?? []).map((it) => it.name[lang])]
+            .filter(Boolean)
+            .join(' ')}
         >
-          {i.isDLC && (
-            <Badge slot="title-matter" text="DLC" />
-          )}
-          {i.isDX && (
-            <Badge slot="title-matter" text="DX" />
-          )}
+          {i.isDLC && <Badge slot="title-matter" text="DLC" />}
+          {i.isDX && <Badge slot="title-matter" text="DX" />}
           <StandardData book={i} lang={lang} game={game} />
         </ItemList>
       ))

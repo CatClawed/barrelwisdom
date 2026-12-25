@@ -93,6 +93,16 @@ export const skillCharacterSchema = z.object({
 
 export const skillsSchema = z.record(z.string(), skillCharacterSchema);
 
+// --- Types -----------------------------------------------------------------
+
+export type Demon = z.infer<typeof demonSchema>;
+export type Item = z.infer<typeof itemSchema>;
+export type Mission = z.infer<typeof missionSchema>;
+export type FragmentEffect = z.infer<typeof fragmentEffectSchema>;
+export type Skill = z.infer<typeof skillSchema>;
+export type SkillCharacter = z.infer<typeof skillCharacterSchema>;
+export type Skills = z.infer<typeof skillsSchema>;
+
 export const blueReflectionData = [
   { game: 'bluereflection', type: 'demons', schema: demonSchema },
   { game: 'bluereflection', type: 'items', schema: itemSchema },

@@ -1,15 +1,24 @@
 ---
+import type { Trait as TraitData } from '@app/_content/schemas/resleriana-red-white_schema';
 import AdvancedDataDisplay from '@app/components/Games/_common/Detail/AdvancedDataDisplay.astro';
 import LevelPopover from '@app/components/Games/_common/Detail/LevelPopover.astro';
 import Trait from '@app/components/Games/_common/Detail/Trait.astro';
 import { traitIconsFor } from '@app/components/Games/_common/trait-filter-config';
-import { colorHex } from '@app/components/Games/resleriana-red-white/rw_constants';
+import { colorHex } from '@components/Games/resleriana-red-white/rw_constants';
 import Badge from '@components/Games/_common/Badge.astro';
 
-const { item, lang, mode, game, section } = Astro.props;
+interface Props {
+  item: TraitData;
+  lang: string;
+  mode: 'list' | 'detail';
+  game: string;
+  section: string;
+}
 
+const { item, lang, mode, game, section } = Astro.props;
 const traitIcons = traitIconsFor(game);
 ---
+
 <Trait
   trait={item}
   mode={mode}
@@ -25,12 +34,12 @@ const traitIcons = traitIconsFor(game);
     {item.grade}
   </div>
   {
-    item.combo1 && (
+    item.combo1 && item.combo2 && (
       <div>
         <a href={`/${game}/traits/${item.combo1.id}/${lang}`}>
           {item.combo1.name[lang]}
         </a>
-        x{' '}
+        {' x '}
         <a href={`/${game}/traits/${item.combo2.id}/${lang}`}>
           {item.combo2.name[lang]}
         </a>
@@ -41,7 +50,7 @@ const traitIcons = traitIconsFor(game);
   {
     item.item && (
       <a href={`/${game}/items/${item.item.id}/${lang}`}>
-        <svg class="trait-item-icon">
+        <svg class="trait-item-icon" aria-hidden="true">
           <use href={`/spritesheets/${game}.svg?v=1#guide-ingredients`} />
         </svg>
         {item.item.name[lang]}
@@ -49,23 +58,24 @@ const traitIcons = traitIconsFor(game);
     )
   }
 
-  <p>{item.desc[lang]}</p>
+  {item.desc?.[lang] && <p>{item.desc[lang]}</p>}
 
   {
-    item.gift && (
-      <ul style="list-style-type:none; padding: 0;">
+    item.gift && item.gift.length > 0 && (
+      <ul class="hide-bullets">
         {item.gift.map((g) => (
-          <li style="display: flex; line-height: 1.8em;">
-            <svg class="color-frame" style={`fill:${colorHex[g.lc]};`}>
+          <li class="gift-item">
+            <svg class="color-frame" style={`fill:${colorHex[g.lc ?? ''] || 'gray'};`} aria-hidden="true">
               <use href={`/spritesheets/${game}.svg?v=1#color-l`} />
             </svg>
             <svg
-              class="color-frame"
-              style={`margin-right: 0.5em; fill:${colorHex[g.rc]};`}
+              class="color-frame gift-color-right"
+              style={`fill:${colorHex[g.rc ?? ''] || 'gray'};`}
+              aria-hidden="true"
             >
               <use href={`/spritesheets/${game}.svg?v=1#color-r`} />
             </svg>
-            {g.character[lang]}
+            {g.character?.[lang]}
           </li>
         ))}
       </ul>
@@ -73,16 +83,25 @@ const traitIcons = traitIconsFor(game);
   }
 
   <AdvancedDataDisplay mode={mode} lang={lang}>
-      <ul>
-        {item.val1_1 && <li>Value 1: {item.val1_1}</li>}
-        {item.val2_1 && <li>Value 2: {item.val2_1}</li>}
-      </ul>
+    <ul>
+      {item.val1_1 !== undefined && <li>Value 1: {item.val1_1}</li>}
+      {item.val2_1 !== undefined && <li>Value 2: {item.val2_1}</li>}
+    </ul>
   </AdvancedDataDisplay>
 </Trait>
 
 <style>
+  .gift-item {
+    display: flex;
+    line-height: 1.8em;
+  }
+
   .color-frame {
     width: 0.9em;
     height: 1.8em;
+  }
+
+  .gift-color-right {
+    margin-right: 0.5em;
   }
 </style>

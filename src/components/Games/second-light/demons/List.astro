@@ -1,7 +1,16 @@
 ---
+import type { Demon } from '@app/_content/schemas/second-light_schema';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import MonsterList from '@components/Games/_common/List/MonsterList.astro';
 import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+
+interface Props {
+  items: Demon[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
 
 const { items, lang, title, game, section } = Astro.props;
 const sortedItems = [...items].sort(

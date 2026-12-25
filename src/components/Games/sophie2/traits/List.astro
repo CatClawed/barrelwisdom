@@ -1,12 +1,23 @@
 ---
+import type { Trait } from '@app/_content/schemas/sophie2_schema';
 import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
-import { traitFilterButtonsFor, traitFilterValues } from '@components/Games/_common/trait-filter-config';
+import {
+  traitFilterButtonsFor,
+  traitFilterValues,
+} from '@components/Games/_common/trait-filter-config';
 import Detail from './Detail.astro';
 
-const { items, lang, title, game, section } = Astro.props;
+interface Props {
+  items: Trait[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
 
-items.sort((a, b) => a.index - b.index);
+const { items, lang, title, game, section } = Astro.props;
+const sortedItems = [...items].sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
 ---
 
 <h1>{title}</h1>
@@ -26,8 +37,7 @@ items.sort((a, b) => a.index - b.index);
   data-game={game}
   data-section={section}
 >
-  {items.map((entry: any) => {
-    const trait = entry;
+  {sortedItems.map((trait) => {
     const searchText = [
       trait.name?.[lang],
       trait.desc?.[lang],
@@ -39,7 +49,7 @@ items.sort((a, b) => a.index - b.index);
     return (
       <li
         class="list-container"
-        data-id={entry.id}
+        data-id={trait.id}
         data-search={searchText}
         data-traits={filterValues}
       >

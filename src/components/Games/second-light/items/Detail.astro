@@ -1,11 +1,25 @@
 ---
+import type { Item } from '@app/_content/schemas/second-light_schema';
 import { demons_translation } from '@app/localization/translations/br';
-import { effect_translation, ingredient_translation, location_translation } from '@app/localization/translations/common-strings';
+import {
+  effect_translation,
+  ingredient_translation,
+  location_translation,
+} from '@app/localization/translations/common-strings';
 import Badge from '@components/Games/_common/Badge.astro';
 import EffectPopover from './EffectPopover.astro';
 
+interface Props {
+  item: Item;
+  lang: string;
+  mode?: 'list' | 'detail';
+  game?: string;
+  section?: string;
+}
+
 const { item, lang, mode = 'detail', game = 'second-light', section = 'items' } = Astro.props;
-const skillEffects = (line: any) => [line.effect1, line.effect2, line.effect3].filter(Boolean);
+const skillEffects = (line: NonNullable<Item['skillline_set']>[number]) =>
+  [line.effect1, line.effect2, line.effect3].filter(Boolean);
 ---
 
 <div class={mode === 'detail' ? 'card' : undefined}>
@@ -16,34 +30,33 @@ const skillEffects = (line: any) => [line.effect1, line.effect2, line.effect3].f
 
   <div class="image-desc-display">
     <img
-      class="card-item-display"
+      class="card-item-display item-image"
       src={`/games/${game}/${section}/${item.id}.webp?v=1`}
       alt={item.name?.[lang] ?? item.id}
-      style="aspect-ratio: 1; width: 256px;"
     />
     <p>{item.desc?.[lang]}</p>
     {item.char && (
       <img
         src={`/games/${game}/characters/${item.char}.webp?v=1`}
-        alt=""
-        style="aspect-ratio: 189 / 150; width: 189px; min-width: 100px;"
+        alt={item.char}
+        class="char-portrait"
       />
     )}
   </div>
 
   {item.note && <p><b>Acquisition:</b> {item.note}</p>}
 
-  {item.category?.length > 0 && (
-    <ul class="item-categories two-column">
-      {item.category.map((category: any) => <li>{category.name?.[lang]}</li>)}
+  {item.category && item.category.length > 0 && (
+    <ul class="hide-bullets two-column">
+      {item.category.map((category) => <li>{category.name?.[lang]}</li>)}
     </ul>
   )}
 
-  {item.ingredient_set?.length > 0 && (
+  {item.ingredient_set && item.ingredient_set.length > 0 && (
     <>
       <b>{ingredient_translation[lang]}</b>
       <ul>
-        {item.ingredient_set.map((ingredient: any) => (
+        {item.ingredient_set.map((ingredient) => (
           <li>
             {ingredient.item && (
               <>
@@ -60,11 +73,11 @@ const skillEffects = (line: any) => [line.effect1, line.effect2, line.effect3].f
     </>
   )}
 
-  {item.region_set?.length > 0 && (
+  {item.region_set && item.region_set.length > 0 && (
     <>
       <b>{location_translation[lang]}</b>
       <ul>
-        {item.region_set.map((location: any) => (
+        {item.region_set.map((location) => (
           <li>
             <a href={`/${game}/locations/${location.id}/${lang}`}>
               {location.name?.[lang]}
@@ -75,11 +88,11 @@ const skillEffects = (line: any) => [line.effect1, line.effect2, line.effect3].f
     </>
   )}
 
-  {item.demon_set?.length > 0 && (
+  {item.demon_set && item.demon_set.length > 0 && (
     <>
       <b>{demons_translation[lang]}</b>
       <ul>
-        {item.demon_set.map((drop: any) => (
+        {item.demon_set.map((drop) => (
           <li>
             <a href={`/${game}/demons/${drop.id}/${lang}`}>
               {drop.name?.[lang]}
@@ -90,16 +103,16 @@ const skillEffects = (line: any) => [line.effect1, line.effect2, line.effect3].f
     </>
   )}
 
-  {item.effline_set?.length > 0 && (
+  {item.effline_set && item.effline_set.length > 0 && (
     <table class="tbl">
       <tbody>
         <tr><th colspan="2">{effect_translation[lang]}</th></tr>
-        {item.effline_set.map((line: any) => (
+        {item.effline_set.map((line) => (
           <tr>
             <td class="effect-line-name">{line.line?.name?.[lang]}</td>
             <td>
-              {line.effectdata?.map((entry: any) => (
-                <ol start={entry.number ?? 1} style="margin-bottom: 0;">
+              {line.effectdata?.map((entry) => (
+                <ol start={entry.number ?? 1} class="effect-order-list">
                   <li><EffectPopover effect={entry.effect} lang={lang} /></li>
                 </ol>
               ))}
@@ -110,34 +123,43 @@ const skillEffects = (line: any) => [line.effect1, line.effect2, line.effect3].f
     </table>
   )}
 
-  {item.skillline_set?.length > 0 && (
-
-      <table class="tbl">
-        <tbody>
-          <tr><th colspan="2">Skill Effects</th></tr>
-          {item.skillline_set.map((line: any) => (
-            <tr>
-              <td class="effect-line-name">{line.line?.name?.[lang]}</td>
-              <td>
-                <ol>
-                  {skillEffects(line).map((effect: any) => (
-                    <li><EffectPopover effect={effect} lang={lang} /></li>
-                  ))}
-                </ol>
-              </td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
+  {item.skillline_set && item.skillline_set.length > 0 && (
+    <table class="tbl">
+      <tbody>
+        <tr><th colspan="2">Skill Effects</th></tr>
+        {item.skillline_set.map((line) => (
+          <tr>
+            <td class="effect-line-name">{line.line?.name?.[lang]}</td>
+            <td>
+              <ol>
+                {skillEffects(line).map((effect) => (
+                  <li><EffectPopover effect={effect} lang={lang} /></li>
+                ))}
+              </ol>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
   )}
 </div>
 
 <style>
+  .item-image {
+    width: 256px;
+  }
+
+  .char-portrait {
+    aspect-ratio: 189 / 150;
+    width: 189px;
+    min-width: 100px;
+  }
+
   .effect-line-name {
     width: 50%;
   }
-  .item-categories {
-    list-style: none;
-    padding-left: 0;
+
+  .effect-order-list {
+    margin-bottom: 0;
   }
 </style>

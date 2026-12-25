@@ -85,12 +85,12 @@ export const monsterSchema = indexedDescriptions(4).extend({
   dlc: z.boolean().optional(),
 });
 
-const catSchema = nameLinkSchema.extend({
+export const catSchema = nameLinkSchema.extend({
   dlc: z.boolean().optional(),
   add: z.boolean().optional(),
 })
 
-const categorySchema = z.object({
+export const categorySchema = z.object({
   in_cat: z.array(catSchema).optional(),
   used: z.array(catSchema).optional(),
   name: languageSchema.optional(),
@@ -117,7 +117,7 @@ const questDataSchema = z.object({
   char: languageSchema.optional(),
 });
 
-const treeSchema = z.object({
+export const treeSchema = z.object({
   row: z.number().optional(),
   down: z.boolean().optional(),
   left: z.boolean().optional(),
@@ -128,7 +128,7 @@ const treeSchema = z.object({
   hide: z.boolean().optional(),
 });
 
-const colorSchema = z.object({
+export const colorSchema = z.object({
   l: z.string().optional(),
   r: z.string().optional(),
 });
@@ -155,7 +155,7 @@ export const itemSchema = indexedDescriptions(4).extend({
 });
 
 const slotSchema = z.object({
-  item: nameLinkSchema.optional(),
+  item: catSchema.optional(),
   price: z.number().optional(),
   level_min: z.number().optional(),
   level_max: z.number().optional(),
@@ -171,6 +171,19 @@ export const treesSchema = z.object({
   name: languageSchema.optional(),
   nodes: z.array(treeSchema).optional(),
 });
+
+// --- Types -----------------------------------------------------------------
+
+export type Trait = z.infer<typeof traitSchema>;
+export type Effect = z.infer<typeof effectSchema>;
+export type Monster = z.infer<typeof monsterSchema>;
+export type Category = z.infer<typeof categorySchema>;
+export type CatItem = z.infer<typeof catSchema>;
+export type Item = z.infer<typeof itemSchema>;
+export type Shop = z.infer<typeof shopSchema>;
+export type RecipeTree = z.infer<typeof treesSchema>;
+export type TreeNode = z.infer<typeof treeSchema>;
+export type ColorPair = z.infer<typeof colorSchema>;
 
 export const reslerianaRWData = [
   { game: 'resleriana-red-white', type: 'shops', schema: shopSchema },

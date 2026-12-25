@@ -1,4 +1,5 @@
 ---
+import type { Category, Item } from '@app/_content/schemas/resleriana-red-white_schema';
 import { category_translation } from '@app/localization/translations/common-strings';
 import Badge from '@components/Games/_common/Badge.astro';
 import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
@@ -11,21 +12,31 @@ import { getCollection } from 'astro:content';
 import ColorPicker from './ColorPicker.astro';
 import ItemAttributeList from './ItemAttributeList.astro';
 
+interface Props {
+  items: Item[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
+
 const { items, lang, title, game, section } = Astro.props;
 
 const [categoriesEntry] = await getCollection(`${game}_categories` as CollectionKey);
-const categories = (categoriesEntry?.data ?? []).map((category: any, index: number) => ({
+const categories = ((categoriesEntry?.data ?? []) as Category[]).map((category, index) => ({
   ...category,
   id: index + 1,
 }));
 
 const categoryOptions = categories.map((cat) => ({
-  id: cat.id,
-  label: cat.name[lang],
+  id: String(cat.id),
+  label: cat.name?.[lang] ?? '',
   icon: `/spritesheets/${game}.svg?v=1#category-${cat.id}`,
 }));
 
-items.sort((a, b) => String(a.id).localeCompare(String(b.id), undefined, { numeric: true }));
+const sortedItems = [...items].sort((a, b) =>
+  String(a.id).localeCompare(String(b.id), undefined, { numeric: true }),
+);
 ---
 
 <PaneListWrapper title={title} section={section} game={game} lang={lang}>
@@ -46,10 +57,7 @@ items.sort((a, b) => String(a.id).localeCompare(String(b.id), undefined, { numer
       list={[
         { filterKey: 'guide-ingredients', icon: 'guide-ingredients' },
         { filterKey: 'category-41', icon: 'category-41' },
-        {
-          filterKey: 'guide-consumable-color',
-          icon: 'guide-consumable-color',
-        },
+        { filterKey: 'guide-consumable-color', icon: 'guide-consumable-color' },
         { filterKey: 'guide-equip', icon: 'guide-equip' },
         { filterKey: 'guide-search-color', icon: 'guide-search-color' },
         { filterKey: 'guide-synthesis-color', icon: 'guide-synthesis-color' },
@@ -58,7 +66,7 @@ items.sort((a, b) => String(a.id).localeCompare(String(b.id), undefined, { numer
     />
   </div>
   {
-    items.map((i, index) => (
+    sortedItems.map((i, index) => (
       <ItemList
         item={i}
         cls="shrink-text"
@@ -68,18 +76,18 @@ items.sort((a, b) => String(a.id).localeCompare(String(b.id), undefined, { numer
         lang={lang}
         game={game}
         data-id={i.id}
-        data-search={i.name[lang]}
-        data-category={i.categories.map((c) => c.id).join(',')}
+        data-search={i.name?.[lang]}
+        data-category={i.categories?.map((c) => c.id).join(',')}
         data-kind={i.icon}
         data-color-r={i.colors?.map((c) => c.r).join(',')}
         data-color-l={i.colors?.map((c) => c.l).join(',')}
       >
-        {i.dlc && (
-          <Badge slot="title-matter" text="DLC" />
+        {i.dlc && <Badge slot="title-matter" text="DLC" />}
+        {i.icon && (
+          <svg slot="title-matter" class="medium-icon" aria-hidden="true">
+            <use href={`/spritesheets/${game}.svg?v=1#${i.icon}`} />
+          </svg>
         )}
-        <svg slot="title-matter" class="medium-icon">
-          <use href={`/spritesheets/${game}.svg?v=1#${i.icon}`} />
-        </svg>
         <ItemAttributeList
           cats={i.categories}
           colors={i.colors}

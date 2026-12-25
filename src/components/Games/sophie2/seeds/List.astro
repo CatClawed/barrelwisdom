@@ -1,8 +1,15 @@
 ---
+import type { Seed } from '@app/_content/schemas/sophie2_schema';
 import { seed_translation } from '@app/localization/translations/common-strings';
 
+interface Props {
+  items: Seed[];
+  lang: string;
+  game: string;
+}
+
 const { items, lang, game } = Astro.props;
-const seeds = items.sort((a, b) => a.index - b.index);
+const seeds = [...items].sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
 const seedGroups = [seeds.slice(0, 2), seeds.slice(2, 4), seeds.slice(4)];
 ---
 
@@ -32,7 +39,7 @@ const seedGroups = [seeds.slice(0, 2), seeds.slice(2, 4), seeds.slice(4)];
             {group.map((seed) => (
               <th>
                 <a href={`/${game}/items/${seed.id}/${lang}`}>
-                  {seed.name[lang]}
+                  {seed.name?.[lang]}
                 </a>
               </th>
             ))}
@@ -40,7 +47,7 @@ const seedGroups = [seeds.slice(0, 2), seeds.slice(2, 4), seeds.slice(4)];
           <tr>
             {group.map((seed) => (
               <td>
-                <ul>
+                <ul class="hide-bullets">
                   {seed.items?.map((item) => (
                     <li>
                       <a href={`/${game}/items/${item.id}/${lang}`}>
@@ -72,11 +79,6 @@ const seedGroups = [seeds.slice(0, 2), seeds.slice(2, 4), seeds.slice(4)];
 
   .seed-groups table:last-child {
     grid-column: span 12;
-  }
-
-  .seed-groups ul {
-    list-style: none;
-    padding-left: 0;
   }
 
   @media (max-width: v.$breakpoint) {

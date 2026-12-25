@@ -1,5 +1,11 @@
 ---
+import type { Effect } from '@app/_content/schemas/second-light_schema';
 import Popover from '@components/Games/_common/Popover.astro';
+
+interface Props {
+  effect?: Effect;
+  lang: string;
+}
 
 const { effect, lang } = Astro.props;
 ---
