@@ -1,0 +1,50 @@
+---
+import type { Item } from '@app/_content/schemas/shallie_schema';
+import { itemElements } from '@app/components/Games/shallie/shallie_constants';
+
+interface Props {
+  fire?: Item['fire'];
+  water?: Item['water'];
+  wind?: Item['wind'];
+  earth?: Item['earth'];
+  evalue?: Item['evalue'];
+  game: string;
+}
+
+const { fire, water, wind, earth, evalue, game } = Astro.props;
+const activeElements = { fire, water, wind, earth };
+---
+
+<div class="attributes">
+  <div class="element-row">
+    {itemElements.map((element) => activeElements[element.id] && (
+      <svg
+        class="dusk-elements"
+        style={`background-color:${element.color};`}
+        aria-label={element.id}
+        role="img"
+      >
+        <use href={`/spritesheets/${game}.svg?v=1#element-${element.id}`} />
+      </svg>
+    ))}
+    {evalue !== undefined && <span class="evalue">{evalue}</span>}
+  </div>
+</div>
+
+<style>
+  .attributes {
+    break-inside: avoid;
+  }
+
+  .element-row {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 0.15em;
+  }
+
+  .evalue {
+    padding-left: 0.2em;
+  }
+</style>
