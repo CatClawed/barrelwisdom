@@ -86,6 +86,8 @@ export function initMap(el: HTMLDivElement) {
   data.forEach((d, index) => {
     const marker = L.marker([-HEIGHT * d.z, WIDTH * d.x], {
       icon: makeIcon(d, tracker),
+      interactive: tracker,
+      keyboard: tracker,
     }).addTo(map);
 
     if (tracker) {

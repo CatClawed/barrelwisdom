@@ -318,20 +318,6 @@ const disassembledFrom = item.disassembled_by ?? [];
     </>
   )}
   {item.shop?.[lang] && <p><b>{shop_translation[lang]}: </b>{item.shop[lang]}</p>}
-  {item.homunculus && (
-    <p>
-      <b>Homunculus: </b>
-      {item.homunculus.days && <>Every {item.homunculus.days} days</>}
-      {item.homunculus.sweet && (
-        <>
-          {' — '}
-          <a href={`/${game}/items/${item.homunculus.sweet.id}/${lang}`}>
-            {item.homunculus.sweet.name[lang]}
-          </a>
-        </>
-      )}
-    </p>
-  )}
 </div>
 
 <style>
