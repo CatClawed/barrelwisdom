@@ -6,8 +6,17 @@ item_translation,
   trait_translation,
 } from '@app/localization/translations/common-strings';
 import { element_map } from '@components/Games/yumia/yumia_constants';
+import type { Monster } from '@app/_content/schemas/yumia_schema';
 
-const { item, lang, mode, game, section } = Astro.props;
+interface Props {
+  item: Monster;
+  lang: string;
+  mode: 'list' | 'detail';
+  game: string;
+  section: string;
+}
+
+const { item, lang, game, section } = Astro.props;
 
 // Helper to generate star arrays
 const stars = (count: number) => ({
@@ -15,7 +24,7 @@ const stars = (count: number) => ({
   empty: Array.from({ length: 5 - count }),
 });
 
-const elements: string[] = ['fire', 'ice', 'bolt', 'air'];
+const elements = ['fire', 'ice', 'bolt', 'air'] as const;
 
 const arrows = {
   resist: 'fa-arrow-down',
@@ -25,17 +34,17 @@ const arrows = {
 
 <div class="card">
   <div class="card-title">
-    <h3>{item.name[lang]}</h3>
+    <h3>{item.name?.[lang] ?? ''}</h3>
     <div class="card-icon-position">
       <svg class="large-icon">
-        <use href={`/spritesheets/${game}.svg?v=1#race-${item.race.id}`}></use>
+        <use href={`/spritesheets/${game}.svg?v=1#race-${item.race?.id ?? ''}`}></use>
       </svg>
     </div>
   </div>
   <div class="image-desc-display">
     <img
       src={`/games/${game}/${section}/${item.id}.webp?v=1`}
-      alt={item.name[lang]}
+      alt={item.name?.[lang] ?? ''}
       style="aspect-ratio: 1; width: 256px;"
     />
     {item.desc && <p>{item.desc[lang]}</p>}
@@ -89,12 +98,12 @@ const arrows = {
                 <b>{stat.label}</b>
               </td>
               <td style="padding:0; padding-left:0.5em;">
-                {stars(stat.val).filled.map(() => (
+                {stars(stat.val ?? 0).filled.map(() => (
                   <svg class="standard-stat-star">
                     <use href="/spritesheets/main.svg?v=1#fa-star" />
                   </svg>
                 ))}
-                {stars(stat.val).empty.map(() => (
+                {stars(stat.val ?? 0).empty.map(() => (
                   <svg class="standard-stat-star" style="fill:black;">
                     <use href="/spritesheets/main.svg?v=1#fa-star" />
                   </svg>
@@ -137,7 +146,7 @@ const arrows = {
           <td>
             {item[e] && (
               <svg>
-                <use href={`/spritesheets/main.svg?v=1#${arrows[item[e]]}`} />
+                <use href={`/spritesheets/main.svg?v=1#${item[e] === 'weak' ? arrows.weak : item[e] === 'resist' ? arrows.resist : ''}`} />
               </svg>
             )}
           </td>

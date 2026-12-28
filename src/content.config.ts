@@ -6,7 +6,7 @@ import { gameData } from './consts';
 
 const blog = defineCollection({
 	loader: glob({ base: './src/_content/posts', pattern: '**/*.md' }),
-	schema: ({ image }) =>
+  schema: () =>
   z.object({
   		title: z.string(),
       description: z.string(),

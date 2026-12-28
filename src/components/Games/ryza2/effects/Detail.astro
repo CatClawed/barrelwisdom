@@ -1,5 +1,15 @@
 ---
 import EffectDetail from '../_common/EffectDetail.astro';
+import type { Effect } from '@app/_content/schemas/ryza2_schema';
+
+interface Props {
+  item: Effect;
+  lang: string;
+  mode: 'list' | 'detail';
+  game: string;
+  section: string;
+}
+
 const props = Astro.props;
 ---
 

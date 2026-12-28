@@ -19,9 +19,19 @@ import {
 } from '@app/localization/translations/yumia';
 import Badge from '@components/Games/_common/Badge.astro';
 import ItemAttributeList from './ItemAttributeList.astro';
+import type { Item } from '@app/_content/schemas/yumia_schema';
+
+interface Props {
+  item: Item;
+  lang: string;
+  mode: 'list' | 'detail';
+  game: string;
+  section: string;
+}
+
 const { item, lang, mode, game, section } = Astro.props;
 
-const level0 = item.recipe?.level[0];
+const level0 = item.recipe?.level?.[0];
 const activeElements = level0
   ? [
       { id: 'fire', active: level0.fire },
@@ -34,15 +44,15 @@ const activeElements = level0
 
 <div class={mode === 'detail' ? `card` : undefined}>
   <div class="card-title">
-    <h3>{item.name[lang]}</h3>
+    <h3>{item.name?.[lang] ?? ''}</h3>
     {item.isDLC && <Badge text="DLC" />}
   </div>
 
   <div class="image-desc-display">
-    {item.cats[0].id != 38 && (
+    {item.cats?.[0]?.id !== '38' && (
       <img
         src={`/games/${game}/${section}/${item.id}.webp`}
-        alt={item.name[lang]}
+        alt={item.name?.[lang] ?? ''}
       />
     )}
 
@@ -52,7 +62,7 @@ const activeElements = level0
   {item.quest && (
     <p>
       {item.quest.extra && <b>{item.quest.extra[lang]} </b>}
-      {item.quest.name[lang]}
+      {item.quest.name?.[lang]}
     </p>
   )}
 
@@ -95,18 +105,18 @@ const activeElements = level0
       </ul>
     </>
   )}
-  {(item.mons?.length > 0 || item.rare?.length > 0) && (
+  {((item.mons?.length ?? 0) > 0 || (item.rare?.length ?? 0) > 0) && (
     <>
       <b>{monster_translation[lang]}</b>
       <ul>
         {item.mons?.map((mon) => (
           <li>
-            <a href={`/${game}/monsters/${mon.id}/${lang}`}>{mon.name[lang]}</a>
+            <a href={`/${game}/monsters/${mon.id}/${lang}`}>{mon.name?.[lang] ?? ''}</a>
           </li>
         ))}
         {item.rare?.map((mon) => (
           <li>
-            <a href={`/${game}/monsters/${mon.id}/${lang}`}>{mon.name[lang]}</a>
+            <a href={`/${game}/monsters/${mon.id}/${lang}`}>{mon.name?.[lang] ?? ''}</a>
           </li>
         ))}
       </ul>
@@ -116,9 +126,9 @@ const activeElements = level0
     <>
       <b>{material_translation[lang]}</b>
       <ul>
-        {item.material.recipe.map((r) => (
+        {item.material.recipe?.map((r) => (
           <li>
-            {r.mat.name[lang]} x{r.num}
+            {r.mat?.name?.[lang]} x{r.num}
           </li>
         ))}
       </ul>
@@ -150,27 +160,27 @@ const activeElements = level0
                   <b>{quality_translation[lang]}: </b>
                   {rank.quality}
                 </li>
-                {rank.eff?.map((e) => (
+                {rank.eff?.map((e) => e.eff && (
                   <li>
                     <Popover
-                      title={e.eff.name[lang]}
+                      title={e.eff.name?.[lang]}
                       href={`/${game}/effects/${e.eff.id}/${lang}`}
                     >
                       <span slot="trigger">
-                        {e.eff.name[lang]} {e.lv}
+                        {e.eff.name?.[lang]} {e.lv}
                       </span>
 
                       {!e.eff.desc2 ? (
-                        <p>{e.eff.desc1[lang]}</p>
+                        <p>{e.eff.desc1?.[lang]}</p>
                       ) : (
                         <>
                           <p>
                             <b>{inner_translation[lang]}: </b>
-                            {e.eff.desc1[lang]}
+                            {e.eff.desc1?.[lang]}
                           </p>
                           <p>
                             <b>{outer_translation[lang]}: </b>
-                            {e.eff.desc2[lang]}
+                            {e.eff.desc2?.[lang]}
                           </p>
                         </>
                       )}
@@ -215,43 +225,43 @@ const activeElements = level0
           <tr>
             <td>
               <ul>
-                {item.recipe.recipe.map((ing: any) => (
+                {item.recipe.recipe?.map((ing) => (
                   <li>
                     {ing.item ? (
                       <a href={`/${game}/items/${ing.item.id}/${lang}`}>
-                        {ing.item.name[lang]}
+                        {ing.item.name?.[lang]}
                       </a>
-                    ) : (
+                    ) : ing.cat ? (
                       <a href={`/${game}/categories/${ing.cat.id}/${lang}`}>
-                        {ing.cat.name[lang]}
+                        {ing.cat.name?.[lang]}
                       </a>
-                    )}
+                    ) : null}
                   </li>
                 ))}
               </ul>
             </td>
             <td>
               <ul>
-                {item.recipe.recipe.map(
-                  (ing: any) =>
+                {item.recipe.recipe?.map(
+                  (ing) =>
                     ing.eff && (
                       <li>
                         <Popover
-                          title={ing.eff.name[lang]}
+                          title={ing.eff.name?.[lang]}
                           href={`/${game}/effects/${ing.eff.id}/${lang}`}
                         >
-                          <span slot="trigger">{ing.eff.name[lang]}</span>
+                          <span slot="trigger">{ing.eff.name?.[lang]}</span>
                           {!ing.eff.desc2 ? (
-                            <p>{ing.eff.desc1[lang]}</p>
+                            <p>{ing.eff.desc1?.[lang]}</p>
                           ) : (
                             <>
                               <p>
                                 <b>{inner_translation[lang]}: </b>
-                                {ing.eff.desc1[lang]}
+                                {ing.eff.desc1?.[lang]}
                               </p>
                               <p>
                                 <b>{outer_translation[lang]}: </b>
-                                {ing.eff.desc2[lang]}
+                                {ing.eff.desc2?.[lang]}
                               </p>
                             </>
                           )}
@@ -291,10 +301,10 @@ const activeElements = level0
             </div>
           </th>
         </tr>
-        {item.recipe.level.map((lvl) => (
+        {item.recipe.level?.map((lvl) => (
           <tr>
             <td>{lvl.lv}</td>
-            <td>{lvl.reward[lang]}</td>
+            <td>{lvl.reward?.[lang]}</td>
           </tr>
         ))}
       </table>

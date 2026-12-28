@@ -23,6 +23,9 @@ export const IMAGE_BASE = '/games/ryza2/maps';
 // 800 px square map textures, with each coordinate as one image pixel.
 export const MAP_SIZE = 800;
 
+export const STAR_SVG =
+  '<svg class="r2-star" viewBox="0 0 10 10" aria-hidden="true"><path d="M5 .4l1.4 3.2 3.4.3-2.6 2.3.8 3.4L5 7.8 2 9.6l.8-3.4L.2 3.9l3.4-.3z"/></svg>';
+
 // The dump's index is zero-based: 0, 1, 2 are ranks 1, 2, 3.
 export const RANK_OFFSET = 1;
 const MAX_RANK = 3;

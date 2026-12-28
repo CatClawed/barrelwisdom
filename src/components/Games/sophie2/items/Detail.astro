@@ -66,7 +66,7 @@ const charComments = [
     />
     <table class="tbl-transparent blabber-gabber">
       <tbody>
-        {charComments.map((entry) => (
+        {charComments.map((entry) => entry.char && (
           <tr>
             <td>
               <img
@@ -91,7 +91,7 @@ const charComments = [
           <a href={`/${game}/traits/${trait.id}/${lang}`}>
             {trait.name?.[lang]}
           </a>
-          {index < item.traits.length - 1 && ', '}
+          {index < (item.traits?.length ?? 0) - 1 && ', '}
         </>
       ))}
     </p>
@@ -325,7 +325,9 @@ const charComments = [
     </table>
   )}
 
-  {item.equip && (
+  {item.equip && (() => {
+    const equipment = item.equip;
+    return (
     <table class="tbl">
       <tbody>
         <tr>
@@ -337,13 +339,14 @@ const charComments = [
               <b>{stat_translation[stat]?.[lang] ?? stat.toUpperCase()} </b>
             </td>
             <td class="equip-stat-value">
-              {item.equip[stat] ?? 0}
+              {equipment[stat] ?? 0}
             </td>
           </tr>
         ))}
       </tbody>
     </table>
-  )}
+    );
+  })()}
 
   {item.chars && item.chars.length > 0 && (
     <table class="tbl">

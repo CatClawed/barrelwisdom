@@ -76,6 +76,7 @@ export const effectSchema = z.object({
   min_2_0: z.string().optional(),
   max_2_0: z.string().optional(),
   actTag1: z.string().optional(),
+  attTag1: z.string().optional(),
   min_1_1: z.string().optional(),
   max_1_1: z.string().optional(),
 });

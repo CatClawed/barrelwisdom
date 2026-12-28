@@ -39,7 +39,7 @@ const {
         <svg>
           <use href="/spritesheets/main.svg#fa-tag" />
         </svg>
-        {tags.map((tag) => (
+        {tags.map((tag: string) => (
           <a href={`/tags/${tag.toLowerCase().replace(/\s+/g, '-')}`}>{tag}</a>
         ))}
       </div>

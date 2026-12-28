@@ -8,7 +8,7 @@ interface Props {
   lang: string;
 }
 const { lang } = Astro.props;
-const colorKeys = ['red', 'blue', 'green', 'yellow', 'purple'];
+const colorKeys = ['red', 'blue', 'green', 'yellow', 'purple'] as const;
 ---
 
 <div class="color-picker grid-2">

@@ -2,8 +2,8 @@
 import { category_to_icon, element_map } from '@app/components/Games/yumia/yumia_constants';
 
 interface Props {
-  cats: { id: string; name: string }[];
-  mats?: { id: string; name: string }[];
+  cats?: { id: string | number; name: Record<string, string | undefined> }[];
+  mats?: { id: string | number; name: Record<string, string | undefined> }[];
   mode: string;
   lang: string;
   resonance?: number;
@@ -41,7 +41,7 @@ const elements = [
 <div class="two-column" style={mode !== 'list' ? 'margin-bottom: 1rem;' : 'height: 100%;'}>
   <ul style="padding-left: 0; list-style: none;">
     {
-      cats.map((item) => (
+      cats?.map((item) => (
         <li class="neat-display">
           <svg class="medium-icon">
             <use

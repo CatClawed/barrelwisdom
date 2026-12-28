@@ -2,6 +2,7 @@ export interface NavItem {
   name: string;
   url?: string;
   svg?: string;
+  icon?: string;
   children?: NavItem[];
   expand?: boolean;
   external?: boolean;

@@ -1,7 +1,8 @@
 import * as L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import type { Area, Marker } from './ryza2_map_data';
-import { MAP_SIZE } from './ryza2_map_data';
+import { MAP_SIZE, STAR_SVG } from './ryza2_map_data';
+import { bindTrackedMarker } from '@app/utils/map_client';
 
 // Each coordinate is already a pixel on the 800 x 800 map texture.
 // Leaflet's y axis points up, so z is negated.
@@ -21,9 +22,6 @@ const TOOL_ICONS: Record<string, string> = {
   dig: 'race-weasel-king',
 };
 
-const STAR =
-  '<svg class="r2-star" viewBox="0 0 10 10" aria-hidden="true"><path d="M5 .4l1.4 3.2 3.4.3-2.6 2.3.8 3.4L5 7.8 2 9.6l.8-3.4L.2 3.9l3.4-.3z"/></svg>';
-
 const instances = new Map<HTMLDivElement, L.Map>();
 
 // Tool names come from game data, so only let safe characters into a class.
@@ -33,11 +31,11 @@ function makeIcon(d: Marker) {
   const tool = d.tool?.toLowerCase();
   const symbol = tool ? TOOL_ICONS[tool] : undefined;
   const body = symbol
-    ? `<svg class="r2-glyph" aria-hidden="true"><use href="${SPRITESHEET}#${symbol}"></use></svg>`
-    : '<span class="r2-dot"></span>';
-  const stars = d.rank ? `<span class="r2-stars">${STAR.repeat(d.rank)}</span>` : '';
+    ? `<svg class="bw-map-marker-icon" aria-hidden="true"><use href="${SPRITESHEET}#${symbol}"></use></svg>`
+    : '<span class="bw-map-marker-dot"></span>';
+  const stars = d.rank ? `<span class="r2-stars">${STAR_SVG.repeat(d.rank)}</span>` : '';
   return L.divIcon({
-    className: ['r2-marker', tool && `tool-${slug(tool)}`, d.rank && `rank-${d.rank}`]
+    className: ['bw-map-marker', 'r2-marker', tool && `tool-${slug(tool)}`, d.rank && `rank-${d.rank}`]
       .filter(Boolean)
       .join(' '),
     iconSize: [28, 28], // Leaflet centres the icon on the point
@@ -56,7 +54,7 @@ export function initMap(el: HTMLDivElement) {
   const tracker = el.dataset.tracker === 'true';
   const wrapper = el.closest('.r2-map-wrapper');
   const select = wrapper?.querySelector<HTMLSelectElement>('.r2-area');
-  const foundEl = wrapper?.querySelector('[data-found]');
+  const foundEl = wrapper?.querySelector<HTMLElement>('[data-found]');
   const totalEl = wrapper?.querySelector('[data-total]');
 
   // Leaflet rebuilds marker elements, so "found" state has to live here.
@@ -82,13 +80,7 @@ export function initMap(el: HTMLDivElement) {
       keyboard: tracker,
     });
     if (tracker) {
-      const paint = () => m.getElement()?.classList.toggle('is-found', areaFound.has(index));
-      m.on('add', paint);
-      m.on('click', () => {
-        if (!areaFound.delete(index)) areaFound.add(index);
-        paint();
-        if (foundEl) foundEl.textContent = String(areaFound.size);
-      });
+      bindTrackedMarker(m, index, areaFound, foundEl);
     }
     return m;
   }
@@ -120,5 +112,3 @@ export function destroyMap() {
 }
 
 document.querySelectorAll<HTMLDivElement>('.r2-map[data-areas]').forEach(initMap);
-(window as any).initMap = initMap;
-(window as any).destroyMap = destroyMap;

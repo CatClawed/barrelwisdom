@@ -1,20 +1,29 @@
 ---
 import { race_translation } from '@app/localization/translations/common-strings';
-import Badge from '@components/Games/_common/Badge.astro';
 import Dropdown from '@components/Games/_common/Filter/Dropdown.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import MonsterList from '@components/Games/_common/List/MonsterList.astro';
 import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
 import { getCollection } from 'astro:content';
+import type { Monster } from '@app/_content/schemas/yumia_schema';
+import type { NameLink } from '@app/_content/schemas/common_schema';
+
+interface Props {
+  items: Monster[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
 
 const { items, lang, title, game, section } = Astro.props;
 
 const [racesEntry] = await getCollection('yumia_races');
-const races = racesEntry?.data ?? [];
+const races = (racesEntry?.data ?? []) as NameLink[];
 
 const raceOptions = races.map((race) => ({
   id: race.id,
-  label: race.name[lang],
+  label: race.name?.[lang] ?? race.id,
   icon: `/spritesheets/${game}.svg?v=1#race-${race.id}`,
 }));
 
@@ -48,13 +57,14 @@ items.sort((a, b) =>
       lang={lang}
       index={index}
       data-id={i.id}
-      data-search={i.name[lang]}
-      data-race={i.race.id}
+      data-search={i.name?.[lang] ?? ''}
+      data-race={i.race?.id ?? '-1'}
     >
-      {i.isDLC && <Badge text="DLC" />}
-      <svg class="large-icon">
-        <use href={`/spritesheets/${game}.svg?v=1#race-${i.race.id}`} />
-      </svg>
+      {i.race && (
+        <svg class="large-icon">
+          <use href={`/spritesheets/${game}.svg?v=1#race-${i.race.id}`} />
+        </svg>
+      )}
     </MonsterList>
   ))}
 </PaneListWrapper>

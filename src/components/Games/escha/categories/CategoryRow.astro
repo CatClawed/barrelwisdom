@@ -1,9 +1,10 @@
 ---
 import { itemElements } from '@app/components/Games/escha/escha_constants';
 import { level_translation } from '@app/localization/translations/common-strings';
+import type { Item } from '@app/_content/schemas/escha_schema';
 
 interface Props {
-  item;
+  item: Item;
   lang: string;
   game: string;
 }
@@ -21,7 +22,7 @@ const activeElements = {
   <td>
     <div class="category-item-row">
       <div class="item-info">
-        <a href={`/${game}/items/${item.id}/${lang}`}>{item.name[lang]}</a>
+        <a href={`/${game}/items/${item.id}/${lang}`}>{item.name?.[lang] ?? item.id}</a>
         <b>{level_translation[lang]} {item.level}</b>
       </div>
       <div class="item-elements">

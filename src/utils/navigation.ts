@@ -109,6 +109,6 @@ export const HTML_LANG_MAP: Record<string, string> = {
 };
 
 export function getHtmlLang(pathname: string): string {
-  const { lang, gameId } = parseUrl(pathname)
+  const { lang } = parseUrl(pathname)
   return HTML_LANG_MAP[lang] || 'en';
 }
