@@ -1,0 +1,54 @@
+---
+import type { Item } from '@app/_content/schemas/ryza1_schema';
+import { element_map } from '@app/components/Games/ryza/ryza_constants';
+
+interface Props {
+  fire?: Item['fire'];
+  ice?: Item['ice'];
+  bolt?: Item['bolt'];
+  air?: Item['air'];
+  elemValue?: Item['evalue'];
+}
+
+const {
+  fire,
+  ice,
+  bolt,
+  air,
+  elemValue,
+} = Astro.props;
+const activeElements = { fire, ice, bolt, air };
+---
+<div class="attributes">
+  <div class="element-row">
+    {elemValue !== undefined && <span class="evalue">{elemValue}</span>}
+    {Object.entries(activeElements).map(([element, active]) => active && (
+      <svg
+        class="element-badge"
+        style={`background-color:${element_map[element]};`}
+        aria-label={element}
+        role="img"
+      >
+        <use href={`/spritesheets/ryza2.svg?v=1#${element}`} />
+      </svg>
+    ))}
+  </div>
+</div>
+<style>
+  .attributes {
+    break-inside: avoid;
+  }
+  .element-row {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 0.15em;
+  }
+  .evalue {
+    padding-left: 0.2em;
+  }
+  .element-badge {
+    display: block;
+  }
+</style>

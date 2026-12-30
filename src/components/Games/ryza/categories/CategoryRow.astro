@@ -1,0 +1,32 @@
+---
+import type { Category } from '@app/_content/schemas/ryza1_schema';
+import { effect_singular_translation } from '@app/localization/translations/common-strings';
+import Badge from '@components/Games/_common/Badge.astro';
+import Elements from '@components/Games/ryza/items/Elements.astro';
+
+interface Props {
+  item: Category['in_cat'][number];
+  lang: string;
+  game: string;
+}
+
+const { item, lang, game } = Astro.props;
+---
+
+<tr>
+  <td>
+    <a href={`/${game}/items/${item.id}/${lang}`}>{item.name[lang]}</a>
+    {item.add && ` (${effect_singular_translation[lang]})`}
+    {item.isDLC && !item.isDX && <Badge text="DLC" />}
+    {item.isDX && <Badge text="DX" />}
+  </td>
+  <td>
+    <Elements
+      fire={item.fire}
+      ice={item.ice}
+      bolt={item.bolt}
+      air={item.air}
+      elemValue={item.elemValue}
+    />
+  </td>
+</tr>

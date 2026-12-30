@@ -1,0 +1,145 @@
+[
+  {
+    "id": 1,
+    "enum": "RACE_PUNI",
+    "name": {
+      "en": "Puni",
+      "ja": "ぷに",
+      "ko": "푸니",
+      "sc": "噗尼",
+      "tc": "噗尼"
+    }
+  },
+  {
+    "id": 2,
+    "enum": "RACE_WEASEL",
+    "name": {
+      "en": "Weasel",
+      "ja": "イタチ",
+      "ko": "족제비",
+      "sc": "鼬",
+      "tc": "鼬"
+    }
+  },
+  {
+    "id": 3,
+    "enum": "RACE_SPIRIT",
+    "name": {
+      "en": "Spirit",
+      "ja": "スピリット",
+      "ko": "스피릿",
+      "sc": "妖精",
+      "tc": "妖精"
+    }
+  },
+  {
+    "id": 4,
+    "enum": "RACE_MINIGOLEM",
+    "name": {
+      "en": "Golem",
+      "ja": "ゴーレム",
+      "ko": "골렘",
+      "sc": "魔巨人",
+      "tc": "魔巨人"
+    }
+  },
+  {
+    "id": 5,
+    "enum": "RACE_KNIGHT",
+    "name": {
+      "en": "Knight",
+      "ja": "騎士",
+      "ko": "기사",
+      "sc": "骑士",
+      "tc": "騎士"
+    }
+  },
+  {
+    "id": 6,
+    "enum": "RACE_SCORPION",
+    "name": {
+      "en": "Scorpion",
+      "ja": "サソリ",
+      "ko": "전갈",
+      "sc": "蝎子",
+      "tc": "蠍子"
+    }
+  },
+  {
+    "id": 7,
+    "enum": "RACE_RAT",
+    "name": {
+      "en": "Hedgehog",
+      "ja": "ハリネズミ",
+      "ko": "고슴도치",
+      "sc": "刺猬",
+      "tc": "刺蝟"
+    }
+  },
+  {
+    "id": 8,
+    "enum": "RACE_MINIDRAGON",
+    "name": {
+      "en": "Wyrm",
+      "ja": "翼竜",
+      "ko": "익룡",
+      "sc": "翼龙",
+      "tc": "翼龍"
+    }
+  },
+  {
+    "id": 9,
+    "enum": "RACE_SHARK",
+    "name": {
+      "en": "Shark",
+      "ja": "サメ",
+      "ko": "상어",
+      "sc": "鲨鱼",
+      "tc": "鯊魚"
+    }
+  },
+  {
+    "id": 10,
+    "enum": "RACE_BEETLE",
+    "name": {
+      "en": "Beetle",
+      "ja": "甲虫",
+      "ko": "갑충",
+      "sc": "甲虫",
+      "tc": "甲蟲"
+    }
+  },
+  {
+    "id": 11,
+    "enum": "RACE_WYVERN",
+    "name": {
+      "en": "Wyvern",
+      "ja": "ワイバーン",
+      "ko": "와이번",
+      "sc": "双足飞龙",
+      "tc": "雙足飛龍"
+    }
+  },
+  {
+    "id": 12,
+    "enum": "RACE_ELEMENT",
+    "name": {
+      "en": "Spirit",
+      "ja": "精霊",
+      "ko": "정령",
+      "sc": "精灵",
+      "tc": "精靈"
+    }
+  },
+  {
+    "id": 13,
+    "enum": "RACE_MANTIS",
+    "name": {
+      "en": "Mantis",
+      "ja": "カマキリ",
+      "ko": "사마귀",
+      "sc": "螳螂",
+      "tc": "螳螂"
+    }
+  }
+]

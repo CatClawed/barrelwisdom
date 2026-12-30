@@ -7,6 +7,7 @@ import { shallieData } from '@app/_content/schemas/shallie_schema';
 import { sophie2Data } from '@app/_content/schemas/sophie2_schema';
 import { totoriData } from '@app/_content/schemas/totori_schema';
 import { yumiaData } from '@app/_content/schemas/yumia_schema';
+import { ryza1Data } from './_content/schemas/ryza1_schema';
 import { ryza2Data } from './_content/schemas/ryza2_schema';
 
 export const SITE_TITLE = 'Barrel Wisdom';
@@ -19,6 +20,7 @@ export const gameData = [
   ...shallieData,
   ...firisData,
   ...sophie2Data,
+  ...ryza1Data,
   ...ryza2Data,
   ...reslerianaRWData,
   ...yumiaData,
@@ -134,6 +136,7 @@ export const generateCategories: string[] = [
   'shallie',
   'firis',
   'sophie2',
+  'ryza',
   'ryza2',
   'resleriana-red-white',
   'yumia',
