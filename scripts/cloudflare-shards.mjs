@@ -14,6 +14,7 @@ export const cloudflareShards = [
       'ryza2/ev-effects',
     ],
   },
+  { name: 'ryza1', routePrefixes: ['ryza'] },
   { name: 'yumia', routePrefixes: ['yumia'] },
   { name: 'sophie2', routePrefixes: ['sophie2'] },
   {
