@@ -1,25 +1,35 @@
 ---
+import type { Monster } from '@app/_content/schemas/shallie_schema';
 import {
   item_translation,
   location_translation,
 } from '@app/localization/translations/common-strings';
 
-const { item, lang, game, section } = Astro.props as any;
+interface Props {
+  item: Monster;
+  lang: string;
+  game: string;
+  section: string;
+}
+
+const { item, lang, game, section } = Astro.props;
 ---
 
 <div class="card">
   <div class="card-title">
-    <h3>{item.name[lang]}</h3>
-    <svg class="medium-icon" aria-label={item.kind}>
-      <use href={`/spritesheets/${game}.svg?v=1#race-${item.kind}`} />
-    </svg>
+    <h3>{item.name?.[lang]}</h3>
+    {item.kind && (
+      <svg class="medium-icon" aria-label={item.kind} role="img">
+        <use href={`/spritesheets/${game}.svg?v=1#race-${item.kind}`} />
+      </svg>
+    )}
   </div>
 
   <div class="image-desc-display">
     <img
       src={`/games/${game}/${section}/${item.id}.webp?v=1`}
-      alt={item.name[lang]}
-      style="aspect-ratio: 1; width: 218px;"
+      alt={item.name?.[lang] ?? ''}
+      class="monster-image"
     />
     <div>
       {item.desc?.[lang] && <p>{item.desc[lang]}</p>}
@@ -29,11 +39,11 @@ const { item, lang, game, section } = Astro.props as any;
 
   <div class="grid">
     <div class="grid-6">
-      {item.locations?.length > 0 && (
+      {item.locations && item.locations.length > 0 && (
         <>
           <b>{location_translation[lang]}</b>
           <ul>
-            {item.locations.map((location: any) => (
+            {item.locations.map((location) => (
               <li>
                 <a
                   href={`/${game}/locations/${location.parent ?? location.id}/${lang}${location.parent ? `#${location.id}` : ''}`}
@@ -45,11 +55,11 @@ const { item, lang, game, section } = Astro.props as any;
           </ul>
         </>
       )}
-      {item.drops?.length > 0 && (
+      {item.drops && item.drops.length > 0 && (
         <>
           <b>{item_translation[lang]}</b>
           <ul>
-            {item.drops.map((drop: any) => (
+            {item.drops.map((drop) => (
               <li>
                 <a href={`/${game}/items/${drop.id}/${lang}`}>
                   {drop.name[lang]}
@@ -76,3 +86,9 @@ const { item, lang, game, section } = Astro.props as any;
     </div>
   </div>
 </div>
+
+<style>
+  .monster-image {
+    width: 218px;
+  }
+</style>

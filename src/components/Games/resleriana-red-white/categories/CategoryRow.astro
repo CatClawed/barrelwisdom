@@ -1,6 +1,13 @@
 ---
+import type { CatItem } from '@app/_content/schemas/resleriana-red-white_schema';
 import { effect_singular_translation } from '@app/localization/translations/common-strings';
 import Badge from '@components/Games/_common/Badge.astro';
+
+interface Props {
+  item: CatItem;
+  lang: string;
+  game: string;
+}
 
 const { item, lang, game } = Astro.props;
 ---

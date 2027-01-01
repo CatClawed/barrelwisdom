@@ -7,13 +7,32 @@ import MainLayout from '@layouts/MainLayout.astro';
 import type { CollectionKey } from 'astro:content';
 import { getCollection } from 'astro:content';
 
+interface CategoryLink {
+  id: string | number;
+  name?: Record<string, string | undefined>;
+}
+
+interface CategoryData {
+  id?: string | number;
+  name?: Record<string, string | undefined>;
+  in_cat?: CategoryLink[];
+  used?: CategoryLink[];
+}
+
+interface Props {
+  game: string;
+  type: 'detail';
+  item: CategoryData;
+  lang: string;
+}
+
 export async function getStaticPaths() {
   const paths: any[] = [];
 
   for (const gameId of generateCategories) {
     let categoryIdByName = new Map<string, string>();
     const [categoriesEntry] = await getCollection(`${gameId}_categories` as CollectionKey);
-    const categories = categoriesEntry?.data ?? [];
+    const categories = (categoriesEntry?.data ?? []) as CategoryData[];
     if (gameId === 'yumia') {
       const [itemsEntry] = await getCollection('yumia_items');
       for (const item of itemsEntry?.data ?? []) {
@@ -26,7 +45,7 @@ export async function getStaticPaths() {
 
     const langs = LanguageData.languages[gameId];
 
-    categories.forEach((item: any, index: number) => {
+    categories.forEach((item, index) => {
       const itemId = gameId === 'resleriana-red-white'
         ? index + 1
         : gameId === 'yumia'
@@ -43,7 +62,7 @@ export async function getStaticPaths() {
   return paths;
 }
 const { game } = Astro.params;
-const { type, item, lang } = Astro.props;
+const { item, lang } = Astro.props;
 
 const ItemDetail = (
   await import(`@components/Games/${game}/categories/CategoryRow.astro`)
@@ -51,15 +70,15 @@ const ItemDetail = (
 ---
 
 <MainLayout
-  title={`${category_translation[lang]} ${item.name[lang]}`}
+  title={`${category_translation[lang]} ${item.name?.[lang] ?? item.id ?? ''}`}
   description={category_translation[lang]}
   mainClass="medium-page"
   image={false}
 >
-  <Category name={item.name[lang]} using={item.used !== undefined} lang={lang}>
+  <Category name={item.name?.[lang] ?? item.id?.toString() ?? ''} using={item.used !== undefined} lang={lang}>
     <Fragment slot="inCategory">
       {
-        item.in_cat.map((i) => (
+        item.in_cat?.map((i) => (
           <ItemDetail item={i} lang={lang} game={game} />
         ))
       }

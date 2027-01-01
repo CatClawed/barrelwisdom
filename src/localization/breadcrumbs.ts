@@ -7,7 +7,7 @@ export const defaultBreadcrumbs: Record<string, [string, boolean]> = {
   sophie2: ['items', true],
   lulua: ['easy-final-boss-guide', false],
   'resleriana-red-white': ['items', true],
-  ryza: ['faq', false],
+  ryza: ['items', true],
   ryza2: ['items', true],
   ryza3: ['how-to-get-infinite-gems', false],
   yumia: ['items', true],

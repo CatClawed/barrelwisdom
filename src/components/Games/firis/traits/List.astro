@@ -1,11 +1,23 @@
 ---
+import type { Trait } from '@app/_content/schemas/firis_schema';
 import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
-import { traitFilterButtonsFor, traitFilterValues } from '@components/Games/_common/trait-filter-config';
+import {
+  traitFilterButtonsFor,
+  traitFilterValues,
+} from '@components/Games/_common/trait-filter-config';
 import Detail from './Detail.astro';
 
+interface Props {
+  items: Trait[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
+
 const { items, lang, title, game, section } = Astro.props;
-items.sort((a, b) => a.index - b.index);
+const sortedItems = [...items].sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
 ---
 
 <h1>{title}</h1>
@@ -26,11 +38,16 @@ items.sort((a, b) => a.index - b.index);
   data-section={section}
 >
   {
-    items.map((i, index) => (
+    sortedItems.map((i) => (
       <li
         class="list-container"
         data-id={i.id}
-        data-search={`${i.name[lang].toLowerCase()} ^ ${i.desc[lang].toLowerCase()} _ ${i.combo1 ? i.combo1.name[lang].toLowerCase() : ''} x ${i.combo2 ? i.combo2.name[lang].toLowerCase() : ''}`}
+        data-search={[
+          i.name?.[lang],
+          i.desc?.[lang],
+          i.combo1?.name[lang],
+          i.combo2?.name[lang],
+        ].filter(Boolean).join(' ')}
         data-traits={traitFilterValues(i, game)}
       >
         <Detail

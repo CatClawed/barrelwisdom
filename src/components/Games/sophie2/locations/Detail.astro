@@ -1,14 +1,17 @@
 ---
+import type { Region } from '@app/_content/schemas/sophie2_schema';
 import TextFilter from '@app/components/Games/_common/Filter/TextFilter.astro';
 import Popover from '@app/components/Games/_common/Popover.astro';
+import { weatherIcons } from '@components/Games/sophie2/sophie2_constants';
+
+interface Props {
+  item: Region;
+  lang: string;
+  game: string;
+}
 
 const { item: region, lang, game } = Astro.props;
-const weatherIcons: Record<string, { icon: string; label: string }> = {
-  sun: { icon: 'fa-sun', label: 'Sun' },
-  rain: { icon: 'fa-rain', label: 'Rain' },
-  snow: { icon: 'fa-snow', label: 'Snow' },
-  thunder: { icon: 'fa-lightning', label: 'Thunder' },
-};
+
 const toolIcons: Record<string, string> = {
   HAND: 'tool-gather',
   ROD: 'tool-staff',
@@ -21,14 +24,14 @@ const toolIcons: Record<string, string> = {
 };
 ---
 
-<h1>{region.name[lang]}</h1>
+<h1>{region.name?.[lang]}</h1>
 
 <nav class="table-of-contents" aria-label="Areas">
   <ol>
     {
       region.areas?.map((area) => (
         <li>
-          <a href={`#${area.id}`}>{area.name[lang]}</a>
+          <a href={`#${area.id}`}>{area.name?.[lang]}</a>
           {area.climate && area.climate.length > 1 && (
             <ul>
               {area.climate.map((climate) => {
@@ -63,7 +66,7 @@ const toolIcons: Record<string, string> = {
 {
   region.areas?.map((area) => (
     <section class="location-area" id={area.id}>
-      <h2>{area.name[lang]}</h2>
+      <h2>{area.name?.[lang]}</h2>
       {area.chests && area.chests.length > 0 && (
         <>
           <b>Chest:</b>
@@ -98,89 +101,89 @@ const toolIcons: Record<string, string> = {
                 </svg>
               </h3>
             )}
-          {climate.mons && climate.mons.length > 0 && (
-            <>
-              <b>Monsters:</b>
-              <ul>
-                {climate.mons.map((monster) => (
-                  <li>
-                    <a href={`/${game}/monsters/${monster.id}/${lang}`}>
-                      {monster.name?.[lang]}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </>
-          )}
-          <div class="gathering-table-bandaid">
-          <table class="tbl borders gathering-table">
-            <thead>
-              <tr>
-                <th>Tool</th>
-                {[1, 2, 3].map((rank) => (
-                  <th aria-label={`Rank ${rank}`}>
-                    {Array.from({ length: rank }, () => (
-                      <svg class="small-icon" aria-hidden="true">
-                        <use href="/spritesheets/main.svg?v=1#fa-star" />
-                      </svg>
-                    ))}
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {climate.nodes?.map((node) => {
-                const itemNames = node.items?.map((gatheredItem) =>
-                  (gatheredItem.name?.[lang] ?? '').toLowerCase(),
-                ) ?? [];
-                const toolIcon = toolIcons[node.tool ?? ''];
-
-                return (
-                  <tr
-                    data-gathering-node
-                    data-item-names={JSON.stringify(itemNames)}
-                  >
-                    <td class="gathering-tool">
-                      {toolIcon ? (
-                        <svg
-                          class:list={[
-                            'svg-icon',
-                            { 'major-tool': node.kind?.startsWith('major') },
-                          ]}
-                          aria-label={node.tool}
-                        >
-                          <use href={`/spritesheets/${game}.svg?v=1#${toolIcon}`} />
-                        </svg>
-                      ) : (
-                        node.tool
-                      )}
-                      <Popover title="Gather Type" restrainWidth={false}>
-                        <svg
-                          slot="trigger"
-                          class="a23-plus-icon"
-                          aria-label="Gather type details"
-                        >
-                          <use href={`/spritesheets/${game}.svg?v=1#fa-square-plus`} />
-                        </svg>
-                        {node.kind}
-                      </Popover>
-                    </td>
-                    {node.items?.map((gatheredItem) => (
-                      <td>
-                        <a href={`/${game}/items/${gatheredItem.id}/${lang}`}>
-                          {gatheredItem.name?.[lang]}
-                        </a>
-                        <br />
-                        {gatheredItem.priority}%
-                      </td>
+            {climate.mons && climate.mons.length > 0 && (
+              <>
+                <b>Monsters:</b>
+                <ul>
+                  {climate.mons.map((monster) => (
+                    <li>
+                      <a href={`/${game}/monsters/${monster.id}/${lang}`}>
+                        {monster.name?.[lang]}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+            <div class="gathering-table-bandaid">
+              <table class="tbl borders gathering-table">
+                <thead>
+                  <tr>
+                    <th>Tool</th>
+                    {[1, 2, 3].map((rank) => (
+                      <th aria-label={`Rank ${rank}`}>
+                        {Array.from({ length: rank }, () => (
+                          <svg class="small-icon" aria-hidden="true">
+                            <use href="/spritesheets/main.svg?v=1#fa-star" />
+                          </svg>
+                        ))}
+                      </th>
                     ))}
                   </tr>
-                );
-              })}
-            </tbody>
-          </table>
-          </div>
-        </>
+                </thead>
+                <tbody>
+                  {climate.nodes?.map((node) => {
+                    const itemNames = node.items?.map((gatheredItem) =>
+                      (gatheredItem.name?.[lang] ?? '').toLowerCase(),
+                    ) ?? [];
+                    const toolIcon = toolIcons[node.tool ?? ''];
+
+                    return (
+                      <tr
+                        data-gathering-node
+                        data-item-names={JSON.stringify(itemNames)}
+                      >
+                        <td class="gathering-tool">
+                          {toolIcon ? (
+                            <svg
+                              class:list={[
+                                'svg-icon',
+                                { 'major-tool': node.kind?.startsWith('major') },
+                              ]}
+                              aria-label={node.tool}
+                            >
+                              <use href={`/spritesheets/${game}.svg?v=1#${toolIcon}`} />
+                            </svg>
+                          ) : (
+                            node.tool
+                          )}
+                          <Popover title="Gather Type" restrainWidth={false}>
+                            <svg
+                              slot="trigger"
+                              class="a23-plus-icon"
+                              aria-label="Gather type details"
+                            >
+                              <use href={`/spritesheets/${game}.svg?v=1#fa-square-plus`} />
+                            </svg>
+                            {node.kind}
+                          </Popover>
+                        </td>
+                        {node.items?.map((gatheredItem) => (
+                          <td>
+                            <a href={`/${game}/items/${gatheredItem.id}/${lang}`}>
+                              {gatheredItem.name?.[lang]}
+                            </a>
+                            <br />
+                            {gatheredItem.priority}%
+                          </td>
+                        ))}
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </>
         );
       })}
     </section>

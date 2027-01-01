@@ -6,6 +6,15 @@ import {
   traitFilterValues,
 } from '@components/Games/_common/trait-filter-config';
 import Detail from './Detail.astro';
+import type { Trait } from '@app/_content/schemas/yumia_schema';
+
+interface Props {
+  items: Trait[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
 
 const { items, lang, title, game, section } = Astro.props;
 
@@ -31,11 +40,11 @@ items.sort((a, b) =>
   data-game={game}
   data-section={section}
 >
-  {items.map((i, index) => (
+  {items.map((i) => (
     <li
       class="list-container"
       data-id={i.id}
-      data-search={`${i.name[lang].toLowerCase()} ^ ${i.desc1[lang].toLowerCase()} ${i.desc2?.[lang]?.toLowerCase() ?? ''}`}
+      data-search={`${i.name?.[lang]?.toLowerCase() ?? ''} ^ ${i.desc1?.[lang]?.toLowerCase() ?? ''} ${i.desc2?.[lang]?.toLowerCase() ?? ''}`}
       data-traits={traitFilterValues(i, game)}
     >
       <Detail item={i} lang={lang} mode="list" game={game} section={section} />

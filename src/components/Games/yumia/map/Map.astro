@@ -27,7 +27,7 @@ const showChestIcon = tracker && !!data[0]?.label;
   }
 
   <div
-    class="a26-map"
+    class="a26-map bw-map"
     data-tracker={tracker ? 'true' : 'false'}
     data-points={JSON.stringify(data)}
   >
@@ -36,12 +36,9 @@ const showChestIcon = tracker && !!data[0]?.label;
   {tracker && <p>Note: Changes made to map do not save between sessions.</p>}
 </div>
 
-<style is:global>
+<style is:global lang="scss">
+  @use '@styles/components/map.scss';
   .a26-map {
-    height: max(50vh, 600px);
-    width: 100%;
-    margin-top: 1em;
-    border-radius: 10px;
     background: #aaa;
   }
   .tracker-count {
@@ -54,7 +51,7 @@ const showChestIcon = tracker && !!data[0]?.label;
     width: 2em;
     padding-right: 0.5em;
   }
-  .map-icon {
+  .a26-map .map-icon {
     height: 2rem;
     width: 2rem;
     margin-top: 6px;
@@ -67,18 +64,8 @@ const showChestIcon = tracker && !!data[0]?.label;
   .yellow-icon {
     fill: yellow;
   }
-  .circle {
-    border: 2px solid black;
-    height: 1em;
-    width: 1em;
-    border-radius: 50%;
-    background-color: white;
-  }
-  .a26-marker.is-found .map-icon {
-    fill: yellow;
-  }
-  .a26-marker.is-found .circle {
-    background-color: yellow;
+  .a26-map .bw-map-marker-dot {
+    --bw-map-dot-size: calc(1em + 4px);
   }
 </style>
 

@@ -1,8 +1,9 @@
 ---
+import type { RecipeIdea } from '@app/_content/schemas/firis_schema';
 import { recipe_idea_translation } from '@app/localization/translations/common-strings';
 
 interface Props {
-  ideas: any[];
+  ideas?: RecipeIdea[];
   lang: string;
   game: string;
   hideTranslation?: boolean;
@@ -12,7 +13,7 @@ const { ideas, lang, game, hideTranslation = false } = Astro.props;
 ---
 
 {
-  ideas && (
+  ideas && ideas.length > 0 && (
     <table class="tbl">
       <tbody>
         {ideas.map((idea, index) => (
@@ -23,12 +24,12 @@ const { ideas, lang, game, hideTranslation = false } = Astro.props;
                 {index + 1}
               </th>
             </tr>
-            {idea.unlocks.map((unlock) => (
+            {idea.unlocks?.map((unlock) => (
               <>
                 {(unlock.level === 1 || unlock.level === 4) && (
                   <tr>
                     <td>
-                      <svg class="medium-icon">
+                      <svg class="medium-icon" aria-hidden="true">
                         <use
                           href={`/spritesheets/${unlock.level === 1 ? 'firis.svg?v=1#fa-quest' : 'main.svg?v=1#fa-unlock'}`}
                         />
@@ -36,9 +37,9 @@ const { ideas, lang, game, hideTranslation = false } = Astro.props;
                     </td>
                     <td>
                       <ul>
-                        {unlock.condition.map((condition) => (
+                        {unlock.condition?.map((condition) => (
                           <li>
-                            {condition.condition[lang]}
+                            {condition.condition?.[lang]}
                             {lang === 'en' && <span>&nbsp;</span>}
                             {condition.item && (
                               <a
@@ -62,9 +63,9 @@ const { ideas, lang, game, hideTranslation = false } = Astro.props;
                               </a>
                             )}
                             {condition.race && (
-                              <span>{condition.race.name[lang]}</span>
+                              <span>{condition.race.name?.[lang]}</span>
                             )}
-                            {condition.number && (
+                            {condition.number !== undefined && (
                               <span>x{condition.number}</span>
                             )}
                           </li>

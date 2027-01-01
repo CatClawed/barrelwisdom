@@ -1,5 +1,12 @@
 ---
+import type { Book } from '@app/_content/schemas/shallie_schema';
 import { item_translation } from '@app/localization/translations/common-strings';
+
+interface Props {
+  book: Book;
+  lang: string;
+  game: string;
+}
 
 const { book, lang, game } = Astro.props;
 ---
@@ -10,13 +17,15 @@ const { book, lang, game } = Astro.props;
   </p>
 )}
 
-<b>{item_translation[lang]}</b>
-<ul class="two-column-list">
-  {
-    book.items.map((item) => (
-      <li>
-        <a href={`/${game}/items/${item.id}/${lang}`}>{item.name[lang]}</a>
-      </li>
-    ))
-  }
-</ul>
+{book.items && book.items.length > 0 && (
+  <>
+    <b>{item_translation[lang]}</b>
+    <ul class="two-column-list">
+      {book.items.map((item) => (
+        <li>
+          <a href={`/${game}/items/${item.id}/${lang}`}>{item.name[lang]}</a>
+        </li>
+      ))}
+    </ul>
+  </>
+)}

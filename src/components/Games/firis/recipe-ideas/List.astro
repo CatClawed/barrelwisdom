@@ -1,14 +1,23 @@
 ---
+import type { Item } from '@app/_content/schemas/firis_schema';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import ItemList from '@components/Games/_common/List/ItemList.astro';
 import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
 import RecipeIdeas from '@components/Games/firis/items/RecipeIdeas.astro';
 
+interface Props {
+  items: Item[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
+
 const { items, lang, title, game, section } = Astro.props;
 
-const final = items
+const sortedIdeas = items
   .filter((i) => i.ideas !== undefined)
-  .sort((a, b) => a.index - b.index);
+  .sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
 ---
 
 <PaneListWrapper title={title} section={section} game={game} lang={lang}>
@@ -16,7 +25,7 @@ const final = items
     <TextFilter gridSize={12} lang={lang} />
   </div>
   {
-    final.map((i, index) => (
+    sortedIdeas.map((i, index) => (
       <ItemList
         item={i}
         img={`/games/${game}/items/${i.id}.webp`}
@@ -25,7 +34,7 @@ const final = items
         lang={lang}
         game={game}
         data-id={i.id}
-        data-search={i.name[lang].toLowerCase()}
+        data-search={i.name?.[lang]}
         data-pane-section="items"
       >
         <RecipeIdeas

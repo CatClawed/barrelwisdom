@@ -1,16 +1,34 @@
 ---
+import type { Monster } from '@app/_content/schemas/sophie2_schema';
 import {
   item_translation,
   location_translation,
+  stat_translation,
 } from '@app/localization/translations/common-strings';
+
+interface Props {
+  item: Monster;
+  lang: string;
+  game: string;
+  section: string;
+}
 
 const { item, lang, game, section } = Astro.props;
 
+const charComments = [
+  { char: item.char1, desc: item.desc1?.[lang] },
+  { char: item.char2, desc: item.desc2?.[lang] },
+  { char: item.char3, desc: item.desc3?.[lang] },
+  { char: item.char4, desc: item.desc4?.[lang] },
+].filter((entry): entry is { char: NonNullable<Monster['char1']>; desc: string | undefined } =>
+  Boolean(entry.char),
+);
+
 const stats = [
-  { label: 'HP:', value: item.hp_rank ?? 0 },
-  { label: 'ATK:', value: item.str_rank ?? 0 },
-  { label: 'DEF:', value: item.def_rank ?? 0 },
-  { label: 'SPD:', value: item.spd_rank ?? 0 },
+  { label: `${stat_translation.hp[lang]}:`, value: item.hp_rank ?? 0 },
+  { label: `${stat_translation.atk[lang]}:`, value: item.str_rank ?? 0 },
+  { label: `${stat_translation.dfn[lang]}:`, value: item.def_rank ?? 0 },
+  { label: `${stat_translation.spd[lang]}:`, value: item.spd_rank ?? 0 },
 ];
 
 const elements = [
@@ -20,7 +38,7 @@ const elements = [
   { key: 'resist_ice', icon: 'element-ice', color: '#00B5DB', label: 'Ice' },
   { key: 'resist_thun', icon: 'element-lightning', color: '#E5BB08', label: 'Lightning' },
   { key: 'resist_wind', icon: 'element-wind', color: '#57991B', label: 'Wind' },
-];
+] as const;
 
 const resistMap: Record<string, { icon: string; count: number; label: string }> = {
   RESIST: { icon: 'fa-chevron-up', count: 1, label: 'Resist' },
@@ -34,9 +52,9 @@ const resistMap: Record<string, { icon: string; count: number; label: string }> 
 
 <div class="card">
   <div class="card-title">
-    <h4>{item.name?.[lang]}</h4>
+    <h3>{item.name?.[lang]}</h3>
     {item.kind && (
-      <svg class="medium-icon" aria-label={item.kind}>
+      <svg class="medium-icon" aria-label={item.kind} role="img">
         <use href={`/spritesheets/${game}.svg?v=1#race-${item.kind}`} />
       </svg>
     )}
@@ -46,35 +64,32 @@ const resistMap: Record<string, { icon: string; count: number; label: string }> 
     <img
       src={`/games/${game}/${section}/${item.id}.webp?v=1`}
       alt={item.name?.[lang] ?? item.id}
-      style="aspect-ratio: 1; width: 256px;"
+      class="monster-image"
     />
     <table class="tbl-transparent blabber-gabber">
       <tbody>
-        {[1, 2, 3, 4].map(
-          (i) =>
-            item[`char${i}`] && (
-              <tr>
-                <td>
-                  <img
-                    src={`/games/${game}/characters/${item[`char${i}`].id}.webp?v=1`}
-                    alt={item[`char${i}`].name?.[lang] ?? item[`char${i}`].id}
-                  />
-                </td>
-                <td>{item[`desc${i}`]?.[lang]}</td>
-              </tr>
-            ),
-        )}
+        {charComments.map((entry) => (
+          <tr>
+            <td>
+              <img
+                src={`/games/${game}/characters/${entry.char.id}.webp?v=1`}
+                alt={entry.char.name?.[lang] ?? entry.char.id}
+              />
+            </td>
+            <td>{entry.desc}</td>
+          </tr>
+        ))}
       </tbody>
     </table>
   </div>
 
   <div class="grid">
     <div class="grid-6">
-      {item.locations?.length > 0 && (
+      {item.locations && item.locations.length > 0 && (
         <>
           <b>{location_translation[lang]}</b>
           <ul>
-            {item.locations.map((loc: any) => (
+            {item.locations.map((loc) => (
               <li>
                 <a href={`/${game}/locations/${loc.id}/${lang}`}>
                   {loc.name?.[lang]}
@@ -84,11 +99,11 @@ const resistMap: Record<string, { icon: string; count: number; label: string }> 
           </ul>
         </>
       )}
-      {item.drops?.length > 0 && (
+      {item.drops && item.drops.length > 0 && (
         <>
           <b>{item_translation[lang]}</b>
           <ul>
-            {item.drops.map((drop: any) => (
+            {item.drops.map((drop) => (
               <li>
                 <a href={`/${game}/items/${drop.id}/${lang}`}>
                   {drop.name?.[lang]}
@@ -105,21 +120,17 @@ const resistMap: Record<string, { icon: string; count: number; label: string }> 
         <tbody>
           {stats.map((stat) => (
             <tr>
-              <td style="padding: 0;">
+              <td>
                 <b>{stat.label}</b>
               </td>
-              <td style="padding: 0; padding-left: 0.5em;">
+              <td>
                 {Array.from({ length: stat.value }, () => (
                   <svg class="standard-stat-star" aria-hidden="true">
                     <use href="/spritesheets/main.svg?v=1#fa-star" />
                   </svg>
                 ))}
                 {Array.from({ length: Math.max(0, 5 - stat.value) }, () => (
-                  <svg
-                    class="standard-stat-star"
-                    style="fill: black;"
-                    aria-hidden="true"
-                  >
+                  <svg class="standard-stat-star is-empty" aria-hidden="true">
                     <use href="/spritesheets/main.svg?v=1#fa-star" />
                   </svg>
                 ))}
@@ -137,9 +148,10 @@ const resistMap: Record<string, { icon: string; count: number; label: string }> 
         {elements.map((el) => (
           <td>
             <svg
-              class="resist-element-icon"
-              style={`fill: white;border-radius:50%;background-color:${el.color};padding:0.2em;`}
+              class="element-badge resist-element-icon"
+              style={`background-color:${el.color};`}
               aria-label={el.label}
+              role="img"
             >
               <use href={`/spritesheets/${game}.svg?v=1#${el.icon}`} />
             </svg>
@@ -153,7 +165,7 @@ const resistMap: Record<string, { icon: string; count: number; label: string }> 
             <td>
               {resist &&
                 Array.from({ length: resist.count }, () => (
-                  <svg class="resist-chevron-icon" aria-label={resist.label}>
+                  <svg class="resist-chevron-icon" aria-label={resist.label} role="img">
                     <use href={`/spritesheets/main.svg?v=1#${resist.icon}`} />
                   </svg>
                 ))}
@@ -166,6 +178,18 @@ const resistMap: Record<string, { icon: string; count: number; label: string }> 
 </div>
 
 <style>
+  .monster-image {
+    width: 256px;
+  }
+
+  .table-item-data td {
+    padding: 0;
+  }
+
+  .table-item-data td + td {
+    padding-left: 0.5em;
+  }
+
   .monster-resist-table {
     width: 100%;
     table-layout: fixed;
@@ -176,8 +200,7 @@ const resistMap: Record<string, { icon: string; count: number; label: string }> 
   }
 
   .resist-element-icon {
-    width: 2em;
-    height: 2em;
+    --element-badge-size: 2em;
   }
 
   .resist-chevron-icon {

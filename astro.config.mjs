@@ -1,6 +1,5 @@
 // @ts-check
 
-import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
 import path from 'path';
@@ -14,7 +13,7 @@ const siteUrl =
 // https://astro.build/config
 export default defineConfig({
 	site: siteUrl,
-  integrations: [mdx(), sitemap()],
+  integrations: [sitemap()],
   vite: {
     resolve: {
       alias: {

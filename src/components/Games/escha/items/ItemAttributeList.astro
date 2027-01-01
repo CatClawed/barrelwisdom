@@ -1,41 +1,77 @@
 ---
-import { itemElements } from '@app/components/Games/escha/escha_constants';
+import type { Item } from '@app/_content/schemas/escha_schema';
+import Elements from './Elements.astro';
 
-const { cats, lang, game, evalue, fire, water, wind, earth, mode = 'list' } = Astro.props;
-const activeElements = { fire, water, wind, earth };
+interface Props {
+  cats?: Item['categories'];
+  fire?: Item['fire'];
+  water?: Item['water'];
+  wind?: Item['wind'];
+  earth?: Item['earth'];
+  evalue?: Item['evalue'];
+  lang: string;
+  mode?: 'list' | 'detail';
+  game: string;
+}
+
+const {
+  cats = [],
+  lang,
+  mode = 'list',
+  fire,
+  water,
+  wind,
+  earth,
+  game,
+  evalue,
+} = Astro.props;
 ---
 
-<div class="two-column" style="height: 100%;">
-  {cats && cats.length > 0 && (
-    <ul style="padding-left: 0;">
-      {
-      cats?.map((cat: any) => (
+<div class="item-attributes">
+  {cats.length > 0 && (
+    <ul class="categories">
+      {cats.map((cat) => (
         <li class="neat-item-display">
-          <svg class="medium-icon" style={cat.add ? 'fill:var(--add-category-color);' : undefined}>
+          <svg
+            class={`medium-icon${cat.add ? ' is-add-category' : ''}`}
+            aria-hidden="true"
+          >
             <use href={`/spritesheets/${game}.svg?v=1#${cat.icon}`} />
           </svg>
-          {mode === 'list' ? (
-            cat.name[lang]
+          {mode === 'detail' ? (
+            <a href={`/${game}/categories/${cat.id}/${lang}`}>
+              {cat.name?.[lang]}
+            </a>
           ) : (
-          <a href={`/${game}/categories/${cat.id}/${lang}`}>
-            {cat.name[lang]}
-          </a>
+            cat.name?.[lang]
           )}
         </li>
-      ))
-    }
+      ))}
     </ul>
   )}
-  <div style="display: flex; line-height: 1.3em;">
-    {itemElements.map((element) => activeElements[element.id] && (
-      <svg
-        class="dusk-elements"
-        style={`background-color:${element.color};`}
-        aria-label={element.id}
-      >
-        <use href={`/spritesheets/${game}.svg?v=1#element-${element.id}`} />
-      </svg>
-    ))}
-    {evalue !== undefined && <span style="padding-left: 0.2em;">{evalue}</span>}
-  </div>
+  <Elements
+    fire={fire}
+    water={water}
+    wind={wind}
+    earth={earth}
+    evalue={evalue}
+    game={game}
+  />
 </div>
+
+<style>
+  .item-attributes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .categories {
+    padding-left: 0;
+    margin: 0;
+  }
+
+  .is-add-category {
+    fill: var(--add-category-color);
+  }
+</style>

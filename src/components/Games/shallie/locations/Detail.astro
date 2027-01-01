@@ -1,19 +1,27 @@
 ---
+import type { RegionData } from '@app/_content/schemas/shallie_schema';
 import {
   item_translation,
   monster_translation,
 } from '@app/localization/translations/common-strings';
 
-const { item, lang, game, section } = Astro.props as any;
+interface Props {
+  item: RegionData;
+  lang: string;
+  game: string;
+  section: string;
+}
+
+const { item, lang, game, section } = Astro.props;
 const fields = item.fields ?? [];
 ---
 
-<h1>{item.name[lang]}</h1>
+<h1>{item.name?.[lang]}</h1>
 
 {fields.length > 0 && (
   <div class="table-of-contents">
     <ol>
-      {fields.map((field: any) => (
+      {fields.map((field) => (
         <li>
           <a href={`/${game}/${section}/${item.id}/${lang}#${field.id}`}>
             {field.name?.[lang]}
@@ -24,13 +32,13 @@ const fields = item.fields ?? [];
   </div>
 )}
 
-{fields.map((field: any) => {
+{fields.map((field) => {
   const columns = [
-    { key: 'ingredients', label: item_translation[lang] },
-    { key: 'rare', label: 'Rare' },
-    { key: 'relics', label: 'Relic' },
-    { key: 'monsters', label: monster_translation[lang] },
-  ].filter(({ key }) => field[key]?.length > 0);
+    { key: 'ingredients', label: item_translation[lang], entries: field.ingredients },
+    { key: 'rare', label: 'Rare', entries: field.rare },
+    { key: 'relics', label: 'Relic', entries: field.relics },
+    { key: 'monsters', label: monster_translation[lang], entries: field.monsters },
+  ].filter((column) => column.entries && column.entries.length > 0);
 
   return (
     <>
@@ -41,7 +49,7 @@ const fields = item.fields ?? [];
           <div>
             <b>{column.label}</b>
             <ul>
-              {field[column.key].map((entry: any) => (
+              {column.entries?.map((entry) => (
                 <li>
                   <a
                     href={`/${game}/${column.key === 'monsters' ? 'monsters' : 'items'}/${entry.id}/${lang}`}
@@ -51,22 +59,9 @@ const fields = item.fields ?? [];
                 </li>
               ))}
             </ul>
-            </div>
+          </div>
         ))}
       </div>
     </>
   );
 })}
-
-<style>
-  .tbl td {
-    text-align: left;
-    vertical-align: top;
-  }
-  .hide-bullets {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    text-align: left;
-  }
-</style>

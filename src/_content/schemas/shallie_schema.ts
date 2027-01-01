@@ -1,7 +1,7 @@
 import { z } from 'astro/zod';
 import { languageSchema, nameLinkSchema } from './common_schema';
 
-const categoryItemSchema = nameLinkSchema.extend({
+export const categoryItemSchema = nameLinkSchema.extend({
   level: z.number().optional(),
   evalue: z.number().optional(),
   fire: z.boolean().optional(),
@@ -51,7 +51,7 @@ const effectLineSchema = z.object({
   order: z.number().optional(),
 });
 
-const advancedEffectSchema = z.object({
+export const advancedEffectSchema = z.object({
   actTag: z.string().optional(),
   actTag2: z.string().optional(),
   min: z.string().optional(),
@@ -66,7 +66,7 @@ const advancedEffectSchema = z.object({
   max_4: z.string().optional(),
 });
 
-const advancedDataSchema = z.object({
+export const advancedDataSchema = z.object({
   PotBase: z.string().optional(),
   PotBase2: z.string().optional(),
   min: z.string().optional(),
@@ -163,9 +163,11 @@ export const bookSchema = z.object({
   desc: languageSchema.optional(),
   items: z.array(nameLinkSchema).optional(),
   note: z.string().optional(),
+  isDLC: z.boolean().optional(),
+  isDX: z.boolean().optional(),
 });
 
-const fieldDataSchema = z.object({
+export const fieldDataSchema = z.object({
   id: z.string(),
   name: languageSchema.optional(),
   ingredients: z.array(nameLinkSchema).optional(),
@@ -180,6 +182,20 @@ export const regionDataSchema = z.object({
   name: languageSchema.optional(),
   fields: z.array(fieldDataSchema).optional(),
 });
+
+// --- Types -----------------------------------------------------------------
+
+export type Category = z.infer<typeof categorySchema>;
+export type CategoryItem = z.infer<typeof categoryItemSchema>;
+export type Item = z.infer<typeof itemSchema>;
+export type Effect = z.infer<typeof effectSchema>;
+export type Property = z.infer<typeof propertySchema>;
+export type Monster = z.infer<typeof monsterSchema>;
+export type Book = z.infer<typeof bookSchema>;
+export type RegionData = z.infer<typeof regionDataSchema>;
+export type FieldData = z.infer<typeof fieldDataSchema>;
+export type AdvancedEffect = z.infer<typeof advancedEffectSchema>;
+export type AdvancedData = z.infer<typeof advancedDataSchema>;
 
 export const shallieData = [
   { game: 'shallie', type: 'categories', schema: categorySchema },

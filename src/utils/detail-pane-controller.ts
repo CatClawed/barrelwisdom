@@ -66,6 +66,14 @@ export async function initPaneController({
       initMap = (el) => {
         if (el instanceof HTMLDivElement) mapClient.initMap(el);
       };
+    } else if (game === 'ryza') {
+      const mapClient = await import(
+        '@components/Games/ryza/items/map_client'
+      );
+      destroyMap = mapClient.destroyMap;
+      initMap = (el) => {
+        if (el instanceof HTMLDivElement) mapClient.initMap(el);
+      };
     } else {
       ({ destroyMap, initMap } = await import(
         `@components/Games/${game}/map/map_client.ts`
@@ -100,7 +108,11 @@ export async function initPaneController({
     );
     initMap?.(
       pane.querySelector(
-        game === 'ryza2' ? '.r2-map[data-areas]' : '.a26-map[data-points]',
+        game === 'ryza2'
+          ? '.r2-map[data-areas]'
+          : game === 'ryza'
+            ? '.ryza-map[data-areas]'
+            : '.a26-map[data-points]',
       ),
     );
     initSearchableSelects(pane);

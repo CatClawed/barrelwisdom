@@ -1,4 +1,18 @@
 ---
+import type { Item } from '@app/_content/schemas/bluereflection_schema';
+import {
+  effect_singular_translation,
+  location_translation,
+} from '@app/localization/translations/common-strings';
+
+interface Props {
+  item: Item;
+  lang: string;
+  mode: 'list' | 'detail';
+  game: string;
+  section: string;
+}
+
 const { item, lang, mode, game, section } = Astro.props;
 const isList = mode === 'list';
 ---
@@ -14,14 +28,14 @@ const isList = mode === 'list';
   </div>
   {item.desc?.[lang] && <p>{item.desc[lang]}</p>}
 
-  {item.effect?.[lang] && <p><b>Effect: </b>{item.effect[lang]}</p>}
+  {item.effect?.[lang] && <p><b>{effect_singular_translation[lang]}: </b>{item.effect[lang]}</p>}
   {item.acquisition?.[lang] && <p><b>Acquisition: </b>{item.acquisition[lang]}</p>}
 
-  {item.missions?.length > 0 && (
+  {item.missions && item.missions.length > 0 && (
     <>
       <b>Missions:</b>
       <ul>
-        {item.missions.map((mission: any) => (
+        {item.missions.map((mission) => (
           <li>
             <a href={`/${game}/missions/${lang}#${mission.id}`}>
               {mission.name?.[lang]}
@@ -32,29 +46,29 @@ const isList = mode === 'list';
     </>
   )}
 
-  {item.locations?.length > 0 && (
+  {item.locations && item.locations.length > 0 && (
     <>
-      <b>Locations:</b>
-      <ul>{item.locations.map((location: any) => <li>{location.name?.[lang]}</li>)}</ul>
+      <b>{location_translation[lang]}:</b>
+      <ul>{item.locations.map((location) => <li>{location.name?.[lang]}</li>)}</ul>
     </>
   )}
 
-  {item.demons?.length > 0 && (
+  {item.demons && item.demons.length > 0 && (
     <>
       <b>Demons:</b>
       <ul>
-        {item.demons.map((demon: any) => (
+        {item.demons.map((demon) => (
           <li><a href={`/${game}/demons/${demon.id}/${lang}`}>{demon.name?.[lang]}</a></li>
         ))}
       </ul>
     </>
   )}
 
-  {item.ingredient_set?.length > 0 && (
+  {item.ingredient_set && item.ingredient_set.length > 0 && (
     <>
       <b>Craft:</b>
       <ul>
-        {item.ingredient_set.map((ingredient: any) => (
+        {item.ingredient_set.map((ingredient) => (
           <li>
             <a href={`/${game}/items/${ingredient.item.id}/${lang}`}>
               {ingredient.item.name?.[lang]}

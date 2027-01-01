@@ -1,0 +1,96 @@
+---
+import type { Trait } from '@app/_content/schemas/ryza1_schema';
+import AdvancedDataDisplay from '@app/components/Games/_common/Detail/AdvancedDataDisplay.astro';
+import LevelPopover from '@app/components/Games/_common/Detail/LevelPopover.astro';
+import TraitCard from '@app/components/Games/_common/Detail/Trait.astro';
+import { traitIconsFor } from '@app/components/Games/_common/trait-filter-config';
+import Badge from '@app/components/Games/_common/Badge.astro';
+import AdvancedData from '@app/components/Games/ryza2/_common/AdvancedData.astro';
+
+interface Props {
+  item: Trait;
+  lang: string;
+  mode: 'list' | 'detail';
+  game: string;
+  section: string;
+}
+
+const { item, lang, mode, game, section } = Astro.props;
+
+const advancedRows = [
+  {
+    min: item.advanced?.min_0,
+    level99: item.advanced?.lv99_max_0,
+    subTag: item.advanced?.subTag_0,
+  },
+  {
+    min: item.advanced?.min_1,
+    level99: item.advanced?.lv99_max_1,
+    subTag: item.advanced?.subTag_1,
+  },
+].filter(({ min, level99, subTag }) => min || level99 || subTag);
+
+type TraitValue = NonNullable<Trait['advanced']>['min_0'];
+
+function formatValue(value: TraitValue): string {
+  return typeof value === 'string' ? value : value?.tag ?? '';
+}
+---
+
+<TraitCard
+  trait={item}
+  mode={mode}
+  game={game}
+  lang={lang}
+  section={section}
+  icons={traitIconsFor(game)}
+>
+  {item.grade != null && (
+    <div class="card-icon-position" slot="top-level">
+      <LevelPopover lang={lang} />
+      {item.grade}
+      {item.grade > 50 && <Badge text="DLC" />}
+    </div>
+  )}
+
+  {item.item && (
+    <a
+      href={`/${game}/items/${item.item.id}/${lang}`}
+      aria-label={item.item.name?.[lang]}
+      title={item.item.name?.[lang]}
+    >
+      <svg class="trait-item-icon" aria-hidden="true">
+        <use href="/spritesheets/main.svg?v=1#ryza2-material" />
+      </svg>
+      {item.item.name?.[lang]}
+    </a>
+  )}
+
+  {item.desc?.[lang] && <p>{item.desc[lang]}</p>}
+
+  {advancedRows.length > 0 && (
+    <AdvancedDataDisplay mode={mode} lang={lang}>
+      <ul>
+        {advancedRows.map((row, index) => (
+          <li>
+            <b>Effect {index + 1}</b>
+            {row.subTag && <> <code>{row.subTag}</code></>}
+            <ul>
+              {row.min && (
+                <li>
+                  <b>Minimum:</b> {formatValue(row.min)}
+                  {typeof row.min === 'object' && row.min.advanced && (
+                    <AdvancedData item={row.min.advanced} lang={lang} />
+                  )}
+                </li>
+              )}
+              {row.level99 && (
+                <li><b>Level 99 maximum:</b> {row.level99}</li>
+              )}
+            </ul>
+          </li>
+        ))}
+      </ul>
+    </AdvancedDataDisplay>
+  )}
+</TraitCard>

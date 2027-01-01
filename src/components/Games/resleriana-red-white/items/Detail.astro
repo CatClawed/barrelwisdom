@@ -1,63 +1,72 @@
 ---
+import type { Item } from '@app/_content/schemas/resleriana-red-white_schema';
 import {
-advanced_data_translation,
-effect_translation,
-location_translation,
-monster_translation,
-permalink_translation,
-recipebook_singular_translation,
-shop_translation,
-trait_translation
+  advanced_data_translation,
+  effect_translation,
+  location_translation,
+  monster_translation,
+  permalink_translation,
+  recipebook_singular_translation,
+  shop_translation,
+  trait_translation,
 } from '@app/localization/translations/common-strings';
+import {
+  item_mix_translation,
+  orders_translation,
+  recipe_tree_singular_translation,
+  required_ing_translation,
+  synthesis_recipe_translation,
+} from '@app/localization/translations/rw';
 import Badge from '@components/Games/_common/Badge.astro';
 import Popover from '@components/Games/_common/Popover.astro';
 import Tree from '@components/Games/resleriana-red-white/items/Tree.astro';
 import { colorHex } from '@components/Games/resleriana-red-white/rw_constants';
 import ItemAttributeList from './ItemAttributeList.astro';
 
-import {
-item_mix_translation,
-orders_translation,
-recipe_tree_singular_translation,
-required_ing_translation,
-synthesis_recipe_translation,
-} from '@app/localization/translations/rw';
+interface Props {
+  item: Item;
+  lang: string;
+  mode: 'list' | 'detail';
+  game: string;
+  section: string;
+}
 
 const { item, lang, mode, game, section } = Astro.props;
+
+const charComments = [
+  { char: item.char1?.[lang], desc: item.desc1?.[lang] },
+  { char: item.char2?.[lang], desc: item.desc2?.[lang] },
+  { char: item.char3?.[lang], desc: item.desc3?.[lang] },
+  { char: item.char4?.[lang], desc: item.desc4?.[lang] },
+].filter((entry): entry is { char: string; desc: string | undefined } => Boolean(entry.char));
 ---
 
 <div class="card">
   <div class="card-title">
-    <h4>{item.name[lang]}</h4>
-      {item.dlc && <Badge text="DLC" />}
-      <svg class="medium-icon">
-        <use href={`/spritesheets/${game}.svg?v=1#${item.icon}`}></use>
+    <h4>{item.name?.[lang]}</h4>
+    {item.dlc && <Badge text="DLC" />}
+    {item.icon && (
+      <svg class="medium-icon" aria-hidden="true">
+        <use href={`/spritesheets/${game}.svg?v=1#${item.icon}`} />
       </svg>
+    )}
   </div>
   <div class="image-desc-display">
     <img
       src={`/games/${game}/${section}/${item.id}.webp?v=1`}
-      alt={item.name[lang]}
-      style="aspect-ratio: 1; width: 200px;"
+      alt={item.name?.[lang] ?? ''}
+      class="item-image"
     />
     <table class="tbl-transparent">
       <tbody>
-        {
-          [1, 2, 3, 4].map((n) => {
-            const charKey = `char${n}`;
-            const descKey = `desc${n}`;
-            return (
-              item[charKey] && (
-                <tr>
-                  <td style="white-space: nowrap;">
-                    <b>{item[charKey][lang]}</b>
-                  </td>
-                  <td style="padding-left: 0.5em;">{item[descKey][lang]}</td>
-                </tr>
-              )
-            );
-          })
-        }
+        {charComments.map((entry) => (
+          <tr>
+            <td class="char-name">
+              <b>{entry.char}</b>
+            </td>
+            <td class="char-desc">{entry.desc}</td>
+          </tr>
+        ))}
       </tbody>
     </table>
   </div>
@@ -68,27 +77,25 @@ const { item, lang, mode, game, section } = Astro.props;
     game={game}
     mode={mode}
   />
-  {
-    item.trait && (
-      <p>
-        <b>{trait_translation[lang]}: </b>
-        <a href={`/${game}/traits/${item.trait.id}/${lang}`}>
-          {item.trait.name[lang]}
-        </a>
-      </p>
-    )
-  }
+  {item.trait && (
+    <p>
+      <b>{trait_translation[lang]}: </b>
+      <a href={`/${game}/traits/${item.trait.id}/${lang}`}>
+        {item.trait.name[lang]}
+      </a>
+    </p>
+  )}
 
-  {
-    item.shop && (
+  {item.shop && item.shop.length > 0 && (
+    <>
       <b>
-        <svg class="medium-icon svg-pad-right" style="vertical-align:middle;">
+        <svg class="medium-icon svg-pad-right shop-icon" aria-hidden="true">
           <use href={`/spritesheets/${game}.svg?v=1#shop`} />
         </svg>
         {shop_translation[lang]}
       </b>
       <ul>
-        {item.shop.map((shop: any) => (
+        {item.shop.map((shop) => (
           <li>
             <a href={`/${game}/shops/${lang}#${shop.name[lang]}`}>
               {shop.name[lang]}
@@ -96,249 +103,262 @@ const { item, lang, mode, game, section } = Astro.props;
           </li>
         ))}
       </ul>
-    )
-  }
+    </>
+  )}
 
-  {
-    item.quest && item.quest.length > 0 && (
-      <p>
-        <b>{orders_translation[lang]}</b> {item.quest[0].char[lang]} -{' '}
-        {item.quest[0].name[lang]}
-      </p>
-    )
-  }
+  {item.quest && item.quest.length > 0 && (
+    <p>
+      <b>{orders_translation[lang]}</b> {item.quest[0].char?.[lang]} -{' '}
+      {item.quest[0].name?.[lang]}
+    </p>
+  )}
 
-  {
-    item.drop && item.drop.length > 0 && (
-        <b>{monster_translation[lang]}</b>
-        <ul>
-          {item.drop.map((mon: any) => (
-            <li>
-              <a href={`/${game}/monsters/${mon.id}/${lang}`}>
-                {mon.name[lang]}
-              </a>
-            </li>
-          ))}
-        </ul>
-    )
-  }
-
-  {
-    item.book && (
-        <b>{recipebook_singular_translation[lang]}:</b>
-        <ul style="list-style: none;">
-          <li>{item.book.name[lang]}</li>
+  {item.drop && item.drop.length > 0 && (
+    <>
+      <b>{monster_translation[lang]}</b>
+      <ul>
+        {item.drop.map((mon) => (
           <li>
-            {item.book.shop && item.book.shop.length > 0 && (
-                <svg class="medium-icon svg-pad-right" style="vertical-align:middle;">
-                  <use href={`/spritesheets/${game}.svg?v=1#shop`} />
-                </svg>
-                <a href={`/${game}/shops/${lang}#${item.book.shop[0].name[lang]}`}>
-                  {item.book.shop[0].name[lang]}
-                </a>
-            )}
-            {item.book.areas && item.book.areas.length > 0 && (
-            <>
-                <svg class="medium-icon svg-pad-right" style="vertical-align:middle;">
-                  <use
-                    href={`/spritesheets/${game}.svg?v=1#${item.book.areas[0].tool}`}
-                  />
-                </svg>
-                {item.book.areas[0].area[lang]}
-                {item.book.areas[0].floor_max &&
-                  ` (${item.book.areas[0].floor_min} - ${item.book.areas[0].floor_max})`}
-            </>
-            )}
+            <a href={`/${game}/monsters/${mon.id}/${lang}`}>
+              {mon.name[lang]}
+            </a>
           </li>
-        </ul>
-    )
-  }
+        ))}
+      </ul>
+    </>
+  )}
 
-  {
-    item.areas && (
-      <table class="tbl">
-        <tbody>
+  {item.book && (
+    <>
+      <b>{recipebook_singular_translation[lang]}:</b>
+      <ul class="hide-bullets">
+        <li>{item.book.name?.[lang]}</li>
+        <li>
+          {item.book.shop && item.book.shop.length > 0 && (
+            <>
+              <svg class="medium-icon svg-pad-right shop-icon" aria-hidden="true">
+                <use href={`/spritesheets/${game}.svg?v=1#shop`} />
+              </svg>
+              <a href={`/${game}/shops/${lang}#${item.book.shop[0].name[lang]}`}>
+                {item.book.shop[0].name[lang]}
+              </a>
+            </>
+          )}
+          {item.book.areas && item.book.areas.length > 0 && (
+            <>
+              <svg class="medium-icon svg-pad-right shop-icon" aria-hidden="true">
+                <use
+                  href={`/spritesheets/${game}.svg?v=1#${item.book.areas[0].tool}`}
+                />
+              </svg>
+              {item.book.areas[0].area?.[lang]}
+              {item.book.areas[0].floor_max !== undefined &&
+                ` (${item.book.areas[0].floor_min} - ${item.book.areas[0].floor_max})`}
+            </>
+          )}
+        </li>
+      </ul>
+    </>
+  )}
+
+  {item.areas && item.areas.length > 0 && (
+    <table class="tbl">
+      <tbody>
+        <tr>
+          <th colspan="2">{location_translation[lang]}</th>
+        </tr>
+        {item.areas.map((area) => (
           <tr>
-            <th colspan="2">{location_translation[lang]}</th>
-          </tr>
-          {item.areas.map((area: any) => (
-            <tr>
-              <td style="width: 5.1em;">
-                {area.tool !== 'chest' ? (
-                  Array.from({ length: 3 }).map((_, index) => (
-                    <svg
-                      class={"medium-icon" + (area.rank >= index + 1 ? '' : ' a26rw-gather-icon-muted')}
-                    >
-                      <use
-                        href={`/spritesheets/${game}.svg?v=1#${area.tool}`}
-                      />
-                    </svg>
-                  ))
-                ) : (
-                  <svg class="medium-icon">
-                    <use href={`/spritesheets/${game}.svg?v=1#chest`} />
+            <td class="area-tools-cell">
+              {area.tool !== 'chest' ? (
+                Array.from({ length: 3 }).map((_, index) => (
+                  <svg
+                    class:list={[
+                      'medium-icon',
+                      { 'a26rw-gather-icon-muted': (area.rank ?? 0) < index + 1 },
+                    ]}
+                    aria-hidden="true"
+                  >
+                    <use href={`/spritesheets/${game}.svg?v=1#${area.tool}`} />
                   </svg>
-                )}
-              </td>
-              <td>
-                {area.area[lang]}{' '}
-                {area.floor_max && ` (${area.floor_min} - ${area.floor_max})`}
-              </td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    )
-  }
-
-  {
-    item.effects && item.effects.length > 0 && (
-      <table class="tbl">
-        <tbody>
-          <tr>
-            <th colspan="2">{effect_translation[lang]}</th>
-          </tr>
-          <tr>
+                ))
+              ) : (
+                <svg class="medium-icon" aria-hidden="true">
+                  <use href={`/spritesheets/${game}.svg?v=1#chest`} />
+                </svg>
+              )}
+            </td>
             <td>
-              <ol>
-                {item.effects.map((eff: any) => (
+              {area.area?.[lang]}{' '}
+              {area.floor_max !== undefined && ` (${area.floor_min} - ${area.floor_max})`}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )}
+
+  {item.effects && item.effects.length > 0 && (
+    <table class="tbl">
+      <tbody>
+        <tr>
+          <th colspan="2">{effect_translation[lang]}</th>
+        </tr>
+        <tr>
+          <td>
+            <ol>
+              {item.effects.map((eff) => {
+                const effValues = [
+                  { v1: eff.val1_1, v2: eff.val1_2 },
+                  { v1: eff.val2_1, v2: eff.val2_2 },
+                  { v1: eff.val3_1, v2: eff.val3_2 },
+                  { v1: eff.val4_1, v2: eff.val4_2 },
+                  { v1: eff.val5_1, v2: eff.val5_2 },
+                  { v1: eff.val6_1, v2: eff.val6_2 },
+                  { v1: eff.val7_1, v2: eff.val7_2 },
+                ];
+                return (
                   <li>
-                    {eff.id != 761 ? (
+                    {eff.id !== 761 ? (
                       <Popover
-                        title={eff.name[lang]}
+                        title={eff.name?.[lang]}
                         href={
                           eff.flag
                             ? `/${game}/effects/${eff.id}/${lang}`
                             : undefined
                         }
                       >
-                        <span slot="trigger">{eff.name[lang]}</span>
-                        <p>{eff.desc[lang]}</p>
-                        {eff.val1_1 && (
+                        <span slot="trigger">{eff.name?.[lang]}</span>
+                        {eff.desc?.[lang] && <p>{eff.desc[lang]}</p>}
+                        {eff.val1_1 !== undefined && (
+                          <>
                             <b>{advanced_data_translation[lang]}:</b>
                             <ul>
-                              {[1, 2, 3, 4, 5, 6, 7].map((n) => {
-                                const val1 = eff[`val${n}_1`];
-                                const val2 = eff[`val${n}_2`];
-                                return (
-                                  val1 && (
-                                    <li>
-                                      <b>Value {n}: </b>
-                                      {val1} {val2 && ` ~ ${val2}`}
-                                    </li>
-                                  )
-                                );
-                              })}
+                              {effValues.map((val, n) =>
+                                val.v1 !== undefined && (
+                                  <li>
+                                    <b>Value {n + 1}: </b>
+                                    {val.v1} {val.v2 !== undefined && ` ~ ${val.v2}`}
+                                  </li>
+                                ),
+                              )}
                             </ul>
+                          </>
                         )}
-                        {eff.flag && <a href={`/${game}/effects/${eff.id}/${lang}`}>{permalink_translation[lang]}</a>}
+                        {eff.flag && (
+                          <a href={`/${game}/effects/${eff.id}/${lang}`}>
+                            {permalink_translation[lang]}
+                          </a>
+                        )}
                       </Popover>
                     ) : (
-                      eff.name[lang]
+                      eff.name?.[lang]
                     )}
                   </li>
-                ))}
-              </ol>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    )
-  }
-  {
-    item.tree && (
-      <table class="tbl"><tbody>
+                );
+              })}
+            </ol>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  )}
+  {item.tree && (
+    <table class="tbl">
+      <tbody>
         <tr><th>{recipe_tree_singular_translation[lang]}</th></tr>
-        <tr><td>
-          <Tree tree={item.tree} game={game} lang={lang} />
-        </td></tr>
-      </tbody></table>
-    )
-  }
-  {
-    item.recipe && item.recipe.length > 0 && (
-      <table class="tbl recipe-table">
-        <tbody>
-          <tr>
-            <th colspan="2">{synthesis_recipe_translation[lang]}</th>
-          </tr>
-          <tr>
-            <td style="padding-top: 1.4em;">
-              {item.colors && item.colors.length > 0 && (
-                <div style="display: flex; margin: -1.5em auto 1.5em auto;">
-                  <svg
-                    style={`width:50%; aspect-ratio:1/2; max-width:100px; fill:${colorHex[item.colors[0].l] || 'gray'};`}
-                  >
-                    <use href={`/spritesheets/${game}.svg?v=1#color-l`} />
-                  </svg>
-                  <svg
-                    style={`width:50%; aspect-ratio:1/2; max-width:100px; fill:${colorHex[item.colors[0].r] || 'gray'};`}
-                  >
-                    <use href={`/spritesheets/${game}.svg?v=1#color-r`} />
-                  </svg>
-                </div>
-              )}
-              {item.recipe.map(
-                (ing: any) =>
-                  ing.cat && (
-                    <a
-                      href={`/${game}/categories/${ing.cat.id}/${lang}`}
+        <tr>
+          <td>
+            <Tree tree={item.tree} game={game} lang={lang} />
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  )}
+  {item.recipe && item.recipe.length > 0 && (
+    <table class="tbl recipe-table">
+      <tbody>
+        <tr>
+          <th colspan="2">{synthesis_recipe_translation[lang]}</th>
+        </tr>
+        <tr>
+          <td class="recipe-categories-cell">
+            {item.colors && item.colors.length > 0 && (
+              <div class="recipe-color-pair">
+                <svg
+                  class="recipe-color-half"
+                  style={`fill:${colorHex[item.colors[0].l ?? ''] || 'gray'};`}
+                  aria-hidden="true"
+                >
+                  <use href={`/spritesheets/${game}.svg?v=1#color-l`} />
+                </svg>
+                <svg
+                  class="recipe-color-half"
+                  style={`fill:${colorHex[item.colors[0].r ?? ''] || 'gray'};`}
+                  aria-hidden="true"
+                >
+                  <use href={`/spritesheets/${game}.svg?v=1#color-r`} />
+                </svg>
+              </div>
+            )}
+            {item.recipe.map(
+              (ing) =>
+                ing.cat && (
+                  <a href={`/${game}/categories/${ing.cat.id}/${lang}`}>
+                    <div class="recipe-cat-diamond">
+                      <svg class="recipe-cat-icon" aria-hidden="true">
+                        <use href={`/spritesheets/${game}.svg?v=1#category-${ing.cat.id}`} />
+                      </svg>
+                    </div>
+                    {ing.cat.name[lang]}
+                  </a>
+                ),
+            )}
+          </td>
+        </tr>
+        <tr>
+          <th colspan="2">{required_ing_translation[lang]}</th>
+        </tr>
+        <tr>
+          <td class="recipe-ingredients-cell">
+            {item.recipe.map(
+              (ing) =>
+                ing.ing && (
+                  <a href={`/${game}/items/${ing.ing.id}/${lang}`}>
+                    <div
+                      class="recipe-ing-circle"
+                      style={`background-image: url(/games/${game}/item-frame.svg);`}
                     >
-                      <div style="display: flex; aspect-ratio: 1; max-width: 200px; border: 3px solid #44444455; background: radial-gradient(circle,rgba(142, 148, 173, 1) 0%, rgba(210, 212, 213, 1) 100%); border-radius:12%; width:calc(100%/1.41421356237);  transform: rotate(45deg); margin-bottom: 1.5em;">
-                        <svg style="width: 70%; margin: auto; transform: rotate(-45deg); aspect-ratio:1; fill:white; filter: drop-shadow(4px 6px 8px gray);">
-                          <use
-                            href={`/spritesheets/${game}.svg?v=1#category-${ing.cat.id}`}
-                          />
-                        </svg>
-                      </div>
-                      {ing.cat.name[lang]}
-                    </a>
-                  ),
-              )}
-            </td>
-          </tr>
-          <tr>
-            <th colspan="2">{required_ing_translation[lang]}</th>
-          </tr>
-          <tr>
-            <td style="column-gap: 1em;">
-              {item.recipe.map(
-                (ing: any) =>
-                  ing.ing && (
-                    <a
-                      href={`/${game}/items/${ing.ing.id}/${lang}`}
-                    >
-                      <div style={`display: flex; aspect-ratio: 1; max-width: 200px; border-radius: 50%; background-image: url(/games/${game}/item-frame.svg); background-size: contain; background-repeat: no-repeat; background-color: #fff5cf; filter: drop-shadow(2px 4px 6px black); margin-bottom: 1.5em;`}>
-                        <img
-                          src={`/games/${game}/items/${ing.ing.id}.webp?v=1`}
-                          alt={ing.ing.name[lang]}
-                          style="aspect-ratio: 1; width: 90%; max-width: 200px; margin: auto;"
-                        />
-                      </div>
-                      {ing.ing.name[lang]}
-                    </a>
-                  ),
-              )}
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    )
-  }
+                      <img
+                        src={`/games/${game}/items/${ing.ing.id}.webp?v=1`}
+                        alt={ing.ing.name[lang]}
+                        class="recipe-ing-img"
+                        loading="lazy"
+                      />
+                    </div>
+                    {ing.ing.name[lang]}
+                  </a>
+                ),
+            )}
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  )}
 
-  {
-    item.mix && item.mix.length > 0 && (
-      <table class="tbl">
-        <tbody>
+  {item.mix && item.mix.length > 0 && (
+    <table class="tbl">
+      <tbody>
+        <tr>
+          <th colspan="2">{item_mix_translation[lang]}</th>
+        </tr>
+        {item.mix.map((m) => (
           <tr>
-            <th colspan="2">{item_mix_translation[lang]}</th>
-          </tr>
-          {item.mix.map((m: any) => (
-            <tr>
-              <td>{m.name[lang]}</td>
-              <td>
+            <td>{m.name?.[lang]}</td>
+            <td>
+              {m.combo && (
                 <ul>
-                  {m.combo.map((combo: any) => (
+                  {m.combo.map((combo) => (
                     <li>
                       <a href={`/${game}/items/${combo.id}/${lang}`}>
                         {combo.name[lang]}
@@ -346,33 +366,118 @@ const { item, lang, mode, game, section } = Astro.props;
                     </li>
                   ))}
                 </ul>
-              </td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    )
-  }
+              )}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )}
 </div>
+
 <style lang="scss">
-.recipe-table {
-  word-break: break-word;
-  hyphens: auto;
-
-  tr>td {
-    font-size: 0.9rem;
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
+  .item-image {
+    width: 200px;
   }
 
-  tr>td>a {
+  .char-name {
+    white-space: nowrap;
+  }
+
+  .char-desc {
+    padding-left: 0.5em;
+  }
+
+  .shop-icon {
+    vertical-align: middle;
+  }
+
+  .area-tools-cell {
+    width: 5.1em;
+  }
+
+  .a26rw-gather-icon-muted {
+    fill: var(--icon-muted-fill);
+  }
+
+  .recipe-table {
+    word-break: break-word;
+    hyphens: auto;
+
+    tr > td {
+      font-size: 0.9rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+
+    tr > td > a {
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      align-items: center;
+    }
+  }
+
+  .recipe-categories-cell {
+    padding-top: 1.4em;
+  }
+
+  .recipe-color-pair {
     display: flex;
-    flex-direction: column;
-    text-align: center;
-    align-items: center;
+    margin: -1.5em auto 1.5em auto;
   }
-}
-.a26rw-gather-icon-muted {
-  fill: var(--icon-muted-fill);
-}
+
+  .recipe-color-half {
+    width: 50%;
+    aspect-ratio: 1 / 2;
+    max-width: 100px;
+  }
+
+  .recipe-cat-diamond {
+    display: flex;
+    aspect-ratio: 1;
+    max-width: 200px;
+    border: 3px solid #44444455;
+    background: radial-gradient(
+      circle,
+      rgba(142, 148, 173, 1) 0%,
+      rgba(210, 212, 213, 1) 100%
+    );
+    border-radius: 12%;
+    width: calc(100% / 1.41421356237);
+    transform: rotate(45deg);
+    margin-bottom: 1.5em;
+  }
+
+  .recipe-cat-icon {
+    width: 70%;
+    margin: auto;
+    transform: rotate(-45deg);
+    aspect-ratio: 1;
+    fill: white;
+    filter: drop-shadow(4px 6px 8px gray);
+  }
+
+  .recipe-ingredients-cell {
+    column-gap: 1em;
+  }
+
+  .recipe-ing-circle {
+    display: flex;
+    aspect-ratio: 1;
+    max-width: 200px;
+    border-radius: 50%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: #fff5cf;
+    filter: drop-shadow(2px 4px 6px black);
+    margin-bottom: 1.5em;
+  }
+
+  .recipe-ing-img {
+    aspect-ratio: 1;
+    width: 90%;
+    max-width: 200px;
+    margin: auto;
+  }
 </style>

@@ -24,7 +24,7 @@ export const colorHex: Record<string, string> = {
   '--': 'gray',
 }
 
-export const colorNames = {
+export const colorNames: Record<string, Record<string, string>> = {
   'red':    {'en': 'Red',    'ja':'赤', 'tc':'紅', 'sc':'红', 'ko':'적'},
   'blue':   {'en': 'Blue',   'ja':'青', 'tc':'藍', 'sc':'蓝', 'ko':'청'},
   'green':  {'en': 'Green',  'ja':'緑', 'tc':'綠', 'sc':'绿', 'ko':'녹'},

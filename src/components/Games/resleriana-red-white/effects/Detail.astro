@@ -1,31 +1,47 @@
 ---
+import type { Effect as EffectData } from '@app/_content/schemas/resleriana-red-white_schema';
 import AdvancedDataDisplay from '@app/components/Games/_common/Detail/AdvancedDataDisplay.astro';
 import Effect from '@app/components/Games/_common/Detail/Effect.astro';
 import { item_translation } from '@app/localization/translations/common-strings';
 import AdvancedData from './AdvancedData.astro';
 
-const { item, lang, mode, game, section } = Astro.props;
+interface Props {
+  item: EffectData;
+  lang: string;
+  mode: 'list' | 'detail';
+  game: string;
+}
+
+const { item, lang, mode, game } = Astro.props;
 ---
 
 <Effect
-  name={item.name[lang]}
+  name={item.name?.[lang]}
   game={game}
   mode={mode}
-  desc={item.desc[lang]}
-  id={item.id}
+  desc={item.desc?.[lang]}
+  id={String(item.id)}
   lang={lang}
 >
-
-  {item.items?.length > 0 && (
-      <b style="margin-top: 1em;">{item_translation[lang]}:</b>
+  {item.items && item.items.length > 0 && (
+    <>
+      <b class="effect-items-label">{item_translation[lang]}:</b>
       <ul class="two-column-list">
-        {item.items.map((i: any) => (
-          <li><a href={`/${game}/items/${i.id}/${lang}`}>{i.name[lang]}</a></li>
+        {item.items.map((linkedItem) => (
+          <li><a href={`/${game}/items/${linkedItem.id}/${lang}`}>{linkedItem.name[lang]}</a></li>
         ))}
       </ul>
+    </>
   )}
 
   <AdvancedDataDisplay mode={mode} lang={lang}>
     <AdvancedData item={item} />
   </AdvancedDataDisplay>
 </Effect>
+
+<style>
+  .effect-items-label {
+    display: block;
+    margin-top: 1em;
+  }
+</style>

@@ -1,7 +1,7 @@
 import { z } from 'astro/zod';
 import { languageSchema, nameLinkSchema } from './common_schema';
 
-const categoryNameLinkSchema = nameLinkSchema.extend({
+export const categoryNameLinkSchema = nameLinkSchema.extend({
   isDLC: z.boolean().optional(),
   add: z.boolean().optional(),
 });
@@ -130,7 +130,15 @@ export const monsterSchema = z.object({
   locations: z.array(nameLinkSchema).optional(),
 });
 
-export const categorySchema: z.ZodType = z.lazy(() =>
+export interface Category {
+  id: string;
+  name?: z.infer<typeof languageSchema>;
+  icon?: string;
+  in_cat?: CategoryNameLink[];
+  used?: CategoryNameLink[];
+}
+
+export const categorySchema: z.ZodType<Category> = z.lazy(() =>
   z.object({
     id: z.string(),
     name: languageSchema.optional(),
@@ -194,7 +202,14 @@ export const synthItemSchema = z.object({
   item: nameLinkSchema.optional(),
 });
 
-export const ingredientSchema: z.ZodType = z.lazy(() =>
+export interface Ingredient {
+  quantity?: number;
+  cat?: Category;
+  item?: CategoryNameLink;
+  synth?: z.infer<typeof synthItemSchema>;
+}
+
+export const ingredientSchema: z.ZodType<Ingredient> = z.lazy(() =>
   z.object({
     quantity: z.number().optional(),
     cat: categorySchema.optional(),
@@ -203,7 +218,16 @@ export const ingredientSchema: z.ZodType = z.lazy(() =>
   }),
 );
 
-export const recipeIdeaSchema: z.ZodType = z.object({
+export interface RecipeIdea {
+  row?: number;
+  col?: number;
+  hor?: boolean;
+  ver?: boolean;
+  char?: z.infer<typeof nameLinkSchema>;
+  item?: Item;
+}
+
+export const recipeIdeaSchema: z.ZodType<RecipeIdea> = z.object({
   row: z.number().optional(),
   col: z.number().optional(),
   hor: z.boolean().optional(),
@@ -212,7 +236,48 @@ export const recipeIdeaSchema: z.ZodType = z.object({
   item: z.lazy(() => itemSchema).optional(),
 });
 
-export const itemSchema: z.ZodType = z.lazy(() =>
+export interface Item {
+  id: string;
+  name?: z.infer<typeof languageSchema>;
+  kind?: string;
+  level?: number;
+  price?: number;
+  wt?: number;
+  range?: string;
+  quantity?: number;
+  uses?: number;
+  categories?: Category[];
+  add?: Category[];
+  locations?: z.infer<typeof nameLinkSchema>[];
+  desc1?: z.infer<typeof languageSchema>;
+  desc2?: z.infer<typeof languageSchema>;
+  desc3?: z.infer<typeof languageSchema>;
+  desc4?: z.infer<typeof languageSchema>;
+  char1?: z.infer<typeof nameLinkSchema>;
+  char2?: z.infer<typeof nameLinkSchema>;
+  char3?: z.infer<typeof nameLinkSchema>;
+  char4?: z.infer<typeof nameLinkSchema>;
+  char?: z.infer<typeof nameLinkSchema>;
+  equip?: z.infer<typeof equipmentSchema>;
+  book?: z.infer<typeof bookSchema>[];
+  chars?: z.infer<typeof characterSchema>[];
+  monsters?: z.infer<typeof nameLinkSchema>[];
+  ideas?: z.infer<typeof recipeTextSchema>[];
+  ingredient?: Ingredient[];
+  effects?: z.infer<typeof effectLineSchema>[];
+  components?: z.infer<typeof componentSchema>[];
+  traits?: z.infer<typeof traitSchema>[];
+  ing?: z.infer<typeof nameOnly2Schema>[];
+  shop?: z.infer<typeof languageSchema>;
+  chest?: z.infer<typeof chestDataSchema>[];
+  seed?: z.infer<typeof nameLinkSchema>;
+  isDLC?: boolean;
+  isMaterial?: boolean;
+  isKeyItem?: boolean;
+  index?: number;
+}
+
+export const itemSchema: z.ZodType<Item> = z.lazy(() =>
   z.object({
     id: z.string(),
     name: languageSchema.optional(),
@@ -249,6 +314,8 @@ export const itemSchema: z.ZodType = z.lazy(() =>
     chest: z.array(chestDataSchema).optional(),
     seed: nameLinkSchema.optional(),
     isDLC: z.boolean().optional(),
+    isMaterial: z.boolean().optional(),
+    isKeyItem: z.boolean().optional(),
     index: z.number().optional(),
   }),
 );
@@ -272,8 +339,23 @@ export const majorGatherSchema = z.object({
 export const seedSchema = z.object({
   name: languageSchema.optional(),
   id: z.string(),
+  index: z.number().optional(),
   items: z.array(nameLinkSchema).optional(),
 });
+
+// --- Types -----------------------------------------------------------------
+
+export type CategoryNameLink = z.infer<typeof categoryNameLinkSchema>;
+export type Effect = z.infer<typeof effectSchema>;
+export type AdvancedEffect = z.infer<typeof advancedEffectSchema>;
+export type Trait = z.infer<typeof traitSchema>;
+export type Monster = z.infer<typeof monsterSchema>;
+export type Region = z.infer<typeof regionSchema>;
+export type Book = z.infer<typeof bookSchema>;
+export type ComponentData = z.infer<typeof componentSchema>;
+export type MajorGather = z.infer<typeof majorGatherSchema>;
+export type MajorGatherNode = z.infer<typeof majorGatherNodeSchema>;
+export type Seed = z.infer<typeof seedSchema>;
 
 export const sophie2Data = [
   { game: 'sophie2', type: 'traits', schema: traitSchema },

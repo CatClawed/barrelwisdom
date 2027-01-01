@@ -1,4 +1,5 @@
 ---
+import type { FacilitySet } from '@app/_content/schemas/second-light_schema';
 import { LanguageData } from '@app/localization/localization';
 import { facility_sets_translation } from '@app/localization/translations/br';
 import EffectList from '@components/Games/_common/List/EffectList.astro';
@@ -15,7 +16,7 @@ export function getStaticPaths() {
 
 const { lang } = Astro.props;
 const [itemsEntry] = await getCollection('second-light_facility-sets');
-const items = itemsEntry?.data ?? [];
+const items = (itemsEntry?.data ?? []) as FacilitySet[];
 const title = facility_sets_translation[lang];
 ---
 
@@ -27,11 +28,11 @@ const title = facility_sets_translation[lang];
     game="second-light"
     section="facilities/sets"
     DetailComponent={FacilitySetCard}
-    getSearchText={(data: any, language: string) =>
+    getSearchText={(data: FacilitySet, language: string) =>
       [
         data.effect?.name?.[language],
         data.effect?.desc?.[language],
-        ...(data.facilities ?? []).map((facility: any) => facility.name?.[language]),
+        ...(data.facilities ?? []).map((facility) => facility.name?.[language]),
       ]
         .filter(Boolean)
         .join(' ')}

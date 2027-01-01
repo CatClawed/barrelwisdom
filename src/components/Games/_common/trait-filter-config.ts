@@ -34,6 +34,15 @@ const traitFilters: Record<string, TraitFilterEntry[]> = {
     { field: 'arm', icon: 'type-armor' },
     { field: 'acc', icon: 'type-accessory' },
   ],
+  ryza: [
+    { field: 'atk', icon: 'type-attack' },
+    { field: 'heal', icon: 'type-heal' },
+    { field: 'buff', icon: 'type-buff' },
+    { field: 'debuff', icon: 'type-debuff' },
+    { field: 'wep', icon: 'type-weapon' },
+    { field: 'arm', icon: 'type-armor' },
+    { field: 'acc', icon: 'type-accessory' },
+  ],
   totori: [
     { field: 'synth', icon: 'synthesis', filterable: false },
     { field: 'usable', icon: 'bomb' },

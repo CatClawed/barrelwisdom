@@ -1,5 +1,13 @@
 ---
+import type { RecipeIdea } from '@app/_content/schemas/sophie2_schema';
 import Popover from '@app/components/Games/_common/Popover.astro';
+
+interface Props {
+  items: RecipeIdea[];
+  lang: string;
+  title: string;
+  game: string;
+}
 
 const { items, lang, title, game } = Astro.props;
 const columns = 5;
@@ -15,8 +23,8 @@ const recipeGroups = groups.map((group) => {
     .filter((entry) => entry.char?.id === group.character)
     .sort(
       (a, b) =>
-        a.row - b.row ||
-        a.col - b.col,
+        (a.row ?? 0) - (b.row ?? 0) ||
+        (a.col ?? 0) - (b.col ?? 0),
     );
   const firstRow = entries[0]?.row ?? 1;
   const lastRow = entries.at(-1)?.row ?? firstRow;
@@ -93,9 +101,9 @@ const initialTab = groups.some((group) => group.id === normalizedTab)
       >
         {group.rows.flatMap((row) =>
           row.map((entry) =>
-            entry ? (
+            entry?.item ? (
               <Popover
-                title={entry.item.name[lang]}
+                title={entry.item.name?.[lang] ?? ''}
                 cls="recipe-cell-trigger"
                 restrainWidth={false}
               >
@@ -103,7 +111,7 @@ const initialTab = groups.some((group) => group.id === normalizedTab)
                   <img
                     class="recipe-item-image"
                     src={`/games/${game}/items/${entry.item.id}.webp?v=1`}
-                    alt={entry.item.name[lang]}
+                    alt={entry.item.name?.[lang] ?? ''}
                     loading="lazy"
                   />
                   <svg

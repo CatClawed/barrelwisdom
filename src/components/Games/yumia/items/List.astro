@@ -13,31 +13,41 @@ import ItemList from '@components/Games/_common/List/ItemList.astro';
 import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
 import { getCollection } from 'astro:content';
 import ItemAttributeList from './ItemAttributeList.astro';
+import type { Category, Item } from '@app/_content/schemas/yumia_schema';
+import type { NameLink } from '@app/_content/schemas/common_schema';
+
+interface Props {
+  items: Item[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
 
 const { items, lang, title, game, section } = Astro.props;
 
 const [categoriesEntry] = await getCollection('yumia_categories');
-const categories = categoriesEntry?.data ?? [];
+const categories = (categoriesEntry?.data ?? []) as Category[];
 const [materialsEntry] = await getCollection('yumia_materials');
-const materials = materialsEntry?.data ?? [];
+const materials = (materialsEntry?.data ?? []) as NameLink[];
 
-const itemCategories = items.flatMap((item: any) => item.cats ?? []);
-const categoryOptions = categories.flatMap((cat: any) => {
+const itemCategories = items.flatMap((item) => item.cats ?? []);
+const categoryOptions = categories.flatMap((cat) => {
   const categoryId = itemCategories.find(
-    (category: any) => category.name?.en === cat.name?.en,
+    (category) => category.name?.en === cat.name?.en,
   )?.id;
   if (categoryId == null) return [];
 
   return [{
     id: String(categoryId),
-    label: cat.name[lang],
+    label: cat.name[lang] ?? '',
     icon: `/spritesheets/${game}.svg?v=1#${category_to_icon[categoryId]}`,
   }];
 });
 
 const materialOptions = materials.map((o) => ({
   id: o.id,
-  label: o.name[lang],
+  label: o.name?.[lang] ?? o.id,
   icon: `/spritesheets/${game}.svg?v=1#material-${o.id}`,
 }));
 
@@ -92,7 +102,7 @@ items.sort((a, b) =>
       item={i}
       cls="shrink-text"
       img={
-        i.cats[0].id != 38
+        i.cats?.[0]?.id !== '38'
           ? `/games/${game}/${section}/${i.id}.webp`
           : undefined
       }
@@ -101,8 +111,8 @@ items.sort((a, b) =>
       lang={lang}
       game={game}
       data-id={i.id}
-      data-search={i.name[lang]}
-      data-category={i.cats.map((c) => c.id).join(',')}
+      data-search={i.name?.[lang] ?? ''}
+      data-category={i.cats?.map((c) => c.id).join(',') ?? ''}
       data-material={i.mats?.map((c) => c.id).join(',')}
       data-elements={[
         i.fire && 'fire',

@@ -1,11 +1,23 @@
 ---
+import type { Property } from '@app/_content/schemas/escha_schema';
 import FilterButton from '@components/Games/_common/Filter/FilterButton.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
-import { traitFilterButtonsFor, traitFilterValues } from '@components/Games/_common/trait-filter-config';
+import {
+  traitFilterButtonsFor,
+  traitFilterValues,
+} from '@components/Games/_common/trait-filter-config';
 import Detail from './Detail.astro';
 
+interface Props {
+  items: Property[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
+
 const { items, lang, title, game, section } = Astro.props;
-items.sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
+const sortedItems = [...items].sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
 ---
 
 <h1>{title}</h1>
@@ -26,11 +38,11 @@ items.sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
   data-section={section}
 >
   {
-    items.map((i) => (
+    sortedItems.map((i) => (
       <li
         class="list-container"
         data-id={i.id}
-        data-search={`${i.name[lang].toLowerCase()} ^ ${i.desc?.[lang]?.toLowerCase() ?? ''}`}
+        data-search={[i.name?.[lang], i.desc?.[lang]].filter(Boolean).join(' ')}
         data-traits={traitFilterValues(i, game)}
       >
         <Detail

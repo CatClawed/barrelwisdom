@@ -1,4 +1,10 @@
 ---
+import type { Effect } from '@app/_content/schemas/resleriana-red-white_schema';
+
+interface Props {
+  item: Effect;
+}
+
 const { item } = Astro.props;
 
 const values = [
@@ -9,17 +15,17 @@ const values = [
   { v1: item.val5_1, v2: item.val5_2 },
   { v1: item.val6_1, v2: item.val6_2 },
   { v1: item.val7_1, v2: item.val7_2 },
-].filter((item) => item.v1);
+].filter((entry) => entry.v1 !== undefined);
 ---
 
 {
   values.length > 0 && (
     <ul>
-      {values.map((item, index) => (
+      {values.map((entry, index) => (
         <li>
           <b>Value {index + 1}: </b>
-          {item.v1}
-          {item.v2 && ` ~ ${item.v2}`}
+          {entry.v1}
+          {entry.v2 !== undefined && ` ~ ${entry.v2}`}
         </li>
       ))}
     </ul>

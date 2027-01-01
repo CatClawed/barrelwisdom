@@ -1,5 +1,14 @@
 ---
 import EvEffectDetail from '../_common/EvEffectDetail.astro';
+import type { EvEffect } from '@app/_content/schemas/ryza2_schema';
+
+interface Props {
+  item: EvEffect;
+  lang: string;
+  mode: 'list' | 'detail';
+  game: string;
+}
+
 const props = Astro.props;
 ---
 

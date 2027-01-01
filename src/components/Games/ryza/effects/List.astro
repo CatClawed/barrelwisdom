@@ -1,0 +1,48 @@
+---
+import type { Effect } from '@app/_content/schemas/ryza1_schema';
+import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
+import Detail from './Detail.astro';
+
+interface Props {
+  items: Effect[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
+
+const { items, lang, title, game, section } = Astro.props;
+const sortedItems = [...items].sort((a, b) => Number(a.id) - Number(b.id));
+---
+
+<h1>{title}</h1>
+<div class="filters">
+  <TextFilter gridSize={12} lang={lang} />
+</div>
+<ul
+  class="list"
+  id="item-list"
+  data-lang={lang}
+  data-game={game}
+  data-section={section}
+>
+  {sortedItems.map((item) => (
+    <li
+      class="list-container"
+      data-id={item.id}
+      data-search={[item.name?.[lang], item.desc?.[lang]].filter(Boolean).join(' ')}
+    >
+      <Detail
+        item={item}
+        lang={lang}
+        mode="list"
+        game={game}
+        section={section}
+      />
+    </li>
+  ))}
+</ul>
+<script>
+  import { initListFilters } from '@app/utils/filter-controller';
+  initListFilters({ searchAttr: 'search', filters: [] });
+</script>

@@ -1,28 +1,43 @@
 ---
+import type { Monster } from '@app/_content/schemas/resleriana-red-white_schema';
 import {
-item_translation,
-location_translation,
-stat_translation,
+  item_translation,
+  location_translation,
+  stat_translation,
 } from '@app/localization/translations/common-strings';
 import { chunkArray } from '@app/utils/chunk-array';
 import Badge from '@components/Games/_common/Badge.astro';
 import { elements } from '@components/Games/resleriana-red-white/rw_constants';
 
-const { item, lang, mode, game, section } = Astro.props;
+interface Props {
+  item: Monster;
+  lang: string;
+  game: string;
+  section: string;
+}
 
-const getStars = (value: number) => ({
+const { item, lang, game, section } = Astro.props;
+
+const getStars = (value = 0) => ({
   full: Math.floor(value / 2),
   half: value % 2 === 1,
 });
+
+const charComments = [
+  { char: item.char1?.[lang], desc: item.desc1?.[lang] },
+  { char: item.char2?.[lang], desc: item.desc2?.[lang] },
+  { char: item.char3?.[lang], desc: item.desc3?.[lang] },
+  { char: item.char4?.[lang], desc: item.desc4?.[lang] },
+].filter((entry): entry is { char: string; desc: string | undefined } => Boolean(entry.char));
 
 const stats = [
   { label: stat_translation.hp[lang], key: 'hp' },
   { label: stat_translation.atk[lang], key: 'atk' },
   { label: stat_translation.dfn[lang], key: 'dfn' },
   { label: stat_translation.spd[lang], key: 'spd' },
-];
+] as const;
 
-export const ailments = [
+const ailments = [
   'blind',
   'paralysis',
   'poison',
@@ -31,165 +46,169 @@ export const ailments = [
   'sleep',
   'daze',
   'frostbite',
-];
+] as const;
 
 const elementList = Object.entries(elements).map(([id, color]) => ({
-  id,
+  id: id as 'physical' | 'magic' | 'fire' | 'ice' | 'air' | 'bolt',
   color,
 }));
 
 const elementRows = chunkArray(elementList, 4);
-const ailmentRows = chunkArray(ailments, 4);
+const ailmentRows = chunkArray([...ailments], 4);
 ---
 
 <div class="card">
   <div class="card-title">
-    <h3>{item.name[lang]}</h3>
+    <h3>{item.name?.[lang]}</h3>
     <div class="card-icon-position">
-      {item.race[lang]}
+      {item.race?.[lang]}
       {item.dlc && <Badge text="DLC" />}
     </div>
   </div>
   <div class="image-desc-display">
     <img
       src={`/games/${game}/${section}/${item.id}.webp?v=1`}
-      alt={item.name[lang]}
-      style="aspect-ratio: 1; width: 256px;"
+      alt={item.name?.[lang] ?? ''}
+      class="monster-image"
     />
     <table class="tbl-transparent">
       <tbody>
-        {
-          [1, 2, 3, 4].map((n) => {
-            const charKey = `char${n}`;
-            const descKey = `desc${n}`;
-            if (item[charKey]) {
-              return (
-                <tr>
-                  <td style="white-space: nowrap;">
-                    <b>{item[charKey][lang]}</b>
-                  </td>
-                  <td style="padding-left: 0.5em;">{item[descKey][lang]}</td>
-                </tr>
-              );
-            }
-            return null;
-          })
-        }
+        {charComments.map((entry) => (
+          <tr>
+            <td class="char-name">
+              <b>{entry.char}</b>
+            </td>
+            <td class="char-desc">{entry.desc}</td>
+          </tr>
+        ))}
       </tbody>
     </table>
   </div>
 
   <div class="grid">
     <div class="grid-6">
-      {
-        item.areas && (
-          <>
-            <b>{location_translation[lang]}</b>
-            <ul>
-              {item.areas.map((loc) => (
-                <li>
-                  {loc.area[lang]}{' '}
-                  {loc.floor_min && `(${loc.floor_min} - ${loc.floor_max})`}
-                </li>
-              ))}
-            </ul>
-          </>
-        )
-      }
-      {
-        item.drops && (
-          <>
-            <b>{item_translation[lang]}</b>
-            <ul>
-              {item.drops.map((d) => (
-                <li>
-                  <a href={`/${game}/items/${d.id}/${lang}`}>{d.name[lang]}</a>
-                </li>
-              ))}
-            </ul>
-          </>
-        )
-      }
+      {item.areas && item.areas.length > 0 && (
+        <>
+          <b>{location_translation[lang]}</b>
+          <ul>
+            {item.areas.map((loc) => (
+              <li>
+                {loc.area?.[lang]}{' '}
+                {loc.floor_min !== undefined && `(${loc.floor_min} - ${loc.floor_max})`}
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      {item.drops && item.drops.length > 0 && (
+        <>
+          <b>{item_translation[lang]}</b>
+          <ul>
+            {item.drops.map((d) => (
+              <li>
+                <a href={`/${game}/items/${d.id}/${lang}`}>{d.name[lang]}</a>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
     </div>
 
     <div class="grid-6">
       <table class="table-item-data tbl-transparent">
         <tbody>
-          {
-            stats.map((s) => (
-              <tr>
-                <td>
-                  <b>{s.label}</b>
-                </td>
-                <td>
-                  {Array.from({ length: getStars(item[s.key]).full }).map(
-                    () => (
-                      <svg class="standard-stat-star">
-                        <use href="/spritesheets/main.svg#fa-star" />
-                      </svg>
-                    ),
-                  )}
-                  {getStars(item[s.key]).half && (
-                    <svg class="standard-stat-star">
-                      <use href="/spritesheets/main.svg#fa-half-star" />
-                    </svg>
-                  )}
-                </td>
-              </tr>
-            ))
-          }
+          {stats.map((s) => (
+            <tr>
+              <td>
+                <b>{s.label}</b>
+              </td>
+              <td>
+                {Array.from({ length: getStars(item[s.key]).full }).map(() => (
+                  <svg class="standard-stat-star" aria-hidden="true">
+                    <use href="/spritesheets/main.svg#fa-star" />
+                  </svg>
+                ))}
+                {getStars(item[s.key]).half && (
+                  <svg class="standard-stat-star" aria-hidden="true">
+                    <use href="/spritesheets/main.svg#fa-half-star" />
+                  </svg>
+                )}
+              </td>
+            </tr>
+          ))}
         </tbody>
       </table>
     </div>
   </div>
 
-  <table class="tbl noborder tbl-transparent" style="margin-left:0.2rem;">
+  <table class="tbl noborder tbl-transparent monster-resist-table">
     <tbody>
-      {
-        elementRows.map((row) => (
-          <tr>
-            {row.map((e) => (
-              <td style="padding:0;font-size:0.8em;">
-                <div class="a25rw-attribute">
-                  <div
-                    class="a25rw-element"
-                    style={`background-color:${e.color};`}
-                  >
-                    <svg>
-                      <use href={`/spritesheets/${game}.svg#element-${e.id}`} />
-                    </svg>
-                  </div>
-                  {item[e.id] ?? 0}%
+      {elementRows.map((row) => (
+        <tr>
+          {row.map((e) => (
+            <td class="resist-element-cell">
+              <div class="a25rw-attribute">
+                <div
+                  class="a25rw-element"
+                  style={`background-color:${e.color};`}
+                >
+                  <svg aria-label={e.id} role="img">
+                    <use href={`/spritesheets/${game}.svg#element-${e.id}`} />
+                  </svg>
                 </div>
-              </td>
-            ))}
-          </tr>
-        ))
-      }
+                {item[e.id] ?? 0}%
+              </div>
+            </td>
+          ))}
+        </tr>
+      ))}
 
-      {
-        ailmentRows.map((row) => (
-          <tr>
-            {row.map((a) => (
-              <td style="padding:0;">
-                <div class="a25rw-attribute">
-                  <div class="a25rw-ailment">
-                    <svg>
-                      <use href={`/spritesheets/${game}.svg#ailment-${a}`} />
-                    </svg>
-                  </div>
-                  {item[a] ?? 0}%
+      {ailmentRows.map((row) => (
+        <tr>
+          {row.map((a) => (
+            <td class="resist-ailment-cell">
+              <div class="a25rw-attribute">
+                <div class="a25rw-ailment">
+                  <svg aria-label={a} role="img">
+                    <use href={`/spritesheets/${game}.svg#ailment-${a}`} />
+                  </svg>
                 </div>
-              </td>
-            ))}
-          </tr>
-        ))
-      }
+                {item[a] ?? 0}%
+              </div>
+            </td>
+          ))}
+        </tr>
+      ))}
     </tbody>
   </table>
 </div>
 
 <style lang="scss">
+  .monster-image {
+    width: 256px;
+  }
+
+  .char-name {
+    white-space: nowrap;
+  }
+
+  .char-desc {
+    padding-left: 0.5em;
+  }
+
+  .monster-resist-table {
+    margin-left: 0.2rem;
+  }
+
+  .resist-element-cell {
+    padding: 0;
+    font-size: 0.8em;
+  }
+
+  .resist-ailment-cell {
+    padding: 0;
+  }
+
   .a25rw-attribute {
     display: flex;
     align-items: center;
@@ -224,26 +243,6 @@ const ailmentRows = chunkArray(ailments, 4);
 
     svg {
       transform: rotate(-45deg);
-    }
-  }
-
-  .element-icons {
-    td {
-      text-align: center;
-      padding: 0;
-      width: 20%;
-
-      svg {
-        height: 1.5em;
-        aspect-ratio: 1;
-        fill: black;
-        padding: 0.2em;
-      }
-      .colored-icon {
-        border: 1px solid #0004;
-        border-radius: 50%;
-        height: 3em;
-      }
     }
   }
 </style>

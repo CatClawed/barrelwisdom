@@ -1,11 +1,19 @@
 ---
+import type { TreeNode } from '@app/_content/schemas/resleriana-red-white_schema';
+
+interface Props {
+  tree: TreeNode[];
+  lang: string;
+  game: string;
+}
+
 const { tree, lang, game } = Astro.props;
 
 let max_width = 640;
 let columns = 5;
 
-for (let i = 0; i <= 5; i++) {
-  if (tree[i].row != 1) {
+for (let i = 0; i <= 5 && i < tree.length; i++) {
+  if (tree[i].row !== 1) {
     max_width = 120 * i + 10 * (i - 1);
     columns = i;
     break;
@@ -21,15 +29,13 @@ for (let i = 0; i <= 5; i++) {
     tree.map((node) =>
       !node.recipe ? (
         <div
-          class="norecipe"
-          style={node.row == 1 ? 'aspect-ratio: 1;' : 'aspect-ratio: 1/2.1;'}
+          class:list={['norecipe', node.row === 1 ? 'row-first' : 'row-other']}
         >
           {node.left && <div class="tree-left" />}
         </div>
       ) : (
         <div
-          class="hasrecipe"
-          style={node.row == 1 ? 'aspect-ratio: 1;' : 'aspect-ratio: 1/2.1;'}
+          class:list={['hasrecipe', node.row === 1 ? 'row-first' : 'row-other']}
         >
           {node.ing && (
             <a
@@ -41,6 +47,7 @@ for (let i = 0; i <= 5; i++) {
                   src={`/games/${game}/items/${node.ing.id}.webp?v=1`}
                   alt={node.ing.name[lang]}
                   class="tree-image"
+                  loading="lazy"
                 />
               </div>
               <div class="tree-up" />
@@ -56,13 +63,14 @@ for (let i = 0; i <= 5; i++) {
                 src={`/games/${game}/items/${node.recipe.id}.webp?v=1`}
                 alt={node.recipe.name[lang]}
                 class="tree-image"
+                loading="lazy"
               />
             </div>
             {node.left && <div class="tree-left" />}
             {node.down && <div class="tree-down" />}
             {node.ancient && (
               <div class="tree-ancient">
-                <svg>
+                <svg aria-hidden="true">
                   <use href={`/spritesheets/${game}.svg?v=1#pedestal-2`} />
                 </svg>
               </div>
@@ -71,6 +79,8 @@ for (let i = 0; i <= 5; i++) {
               <img
                 class="tree-char"
                 src={`/games/${game}/${node.char}.webp`}
+                alt={node.char}
+                loading="lazy"
               />
             )}
           </a>
@@ -79,6 +89,7 @@ for (let i = 0; i <= 5; i++) {
     )
   }
 </div>
+
 <style lang="scss">
   .tree-grid {
     display: grid;
@@ -86,16 +97,27 @@ for (let i = 0; i <= 5; i++) {
     margin: auto;
     padding-bottom: 2em;
   }
+
+  .row-first {
+    aspect-ratio: 1;
+  }
+
+  .row-other {
+    aspect-ratio: 1 / 2.1;
+  }
+
   .norecipe {
     max-width: 120px;
     position: relative;
   }
+
   .hasrecipe {
     display: flex;
     flex-direction: column;
     max-width: 120px;
     width: 100%;
   }
+
   .tree-left {
     position: absolute;
     z-index: 0;
@@ -105,6 +127,7 @@ for (let i = 0; i <= 5; i++) {
     left: -65%;
     top: calc(100% + 15px);
   }
+
   .tree-down {
     position: absolute;
     z-index: 0;
@@ -114,6 +137,7 @@ for (let i = 0; i <= 5; i++) {
     left: 42%;
     top: 100%;
   }
+
   .tree-up {
     position: absolute;
     z-index: 0;
@@ -123,6 +147,7 @@ for (let i = 0; i <= 5; i++) {
     left: 42%;
     top: -35px;
   }
+
   .tree-char {
     position: absolute;
     top: -25%;
@@ -135,6 +160,7 @@ for (let i = 0; i <= 5; i++) {
     display: flex;
     border: 1px solid black;
   }
+
   .tree-ancient {
     position: absolute;
     top: -25%;
@@ -153,6 +179,7 @@ for (let i = 0; i <= 5; i++) {
       margin: auto;
     }
   }
+
   .tree-image {
     aspect-ratio: 1;
     width: 90%;

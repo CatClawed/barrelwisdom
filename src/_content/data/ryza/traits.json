@@ -1,0 +1,5087 @@
+[
+  {
+    "id": 1,
+    "enum": "ITEM_POTENTIAL_QUALITY_UP_01",
+    "name": {
+      "en": "Quality",
+      "ja": "品質上昇",
+      "ko": "품질상승",
+      "sc": "品质上升",
+      "tc": "品質上升"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 15] Gain up to 15% additional Quality.",
+      "ja": "【特性レベルで強化：最大レベル１５】 特性引継ぎ時に選択するとアイテムの品質を最大で１５％増加する",
+      "ko": "【특성레벨로 강화：최대레벨15】 특성인계 시에 선택하면 아이템의 품질이 최대 15% 증가",
+      "sc": "【随特性等级提升而增强：最高等级15】 在继承特性时选择， 可使道具品质最多提升15%",
+      "tc": "【用特性等級強化：最高等級15】 選擇此特性繼承時，該道具的品質最多可增加15%"
+    },
+    "grade": 5,
+    "max_level": 15,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "wep": true,
+    "arm": true,
+    "acc": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "15",
+      "subTag_0": "ITEM_SUB_ITM_ADD_QUALITY"
+    }
+  },
+  {
+    "id": 2,
+    "enum": "ITEM_POTENTIAL_QUALITY_UP_02",
+    "name": {
+      "en": "Quality+",
+      "ja": "品質上昇＋",
+      "ko": "품질상승＋",
+      "sc": "品质上升+",
+      "tc": "品質上升+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 30] Gain up to 30% additional Quality.",
+      "ja": "【特性レベルで強化：最大レベル３０】 特性引継ぎ時に選択するとアイテムの品質を最大で３０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 특성인계 시에 선택하면 아이템의 품질이 최대 30% 증가",
+      "sc": "【随特性等级提升而增强：最高等级30】 在继承特性时选择， 可使道具品质最多提升30%",
+      "tc": "【用特性等級強化：最高等級30】 選擇此特性繼承時，該道具的品質最多可增加30%"
+    },
+    "grade": 22,
+    "max_level": 30,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "wep": true,
+    "arm": true,
+    "acc": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "30",
+      "subTag_0": "ITEM_SUB_ITM_ADD_QUALITY"
+    }
+  },
+  {
+    "id": 3,
+    "enum": "ITEM_POTENTIAL_QUALITY_UP_03",
+    "name": {
+      "en": "Quality++",
+      "ja": "品質上昇＋＋",
+      "ko": "품질상승＋＋",
+      "sc": "品质上升++",
+      "tc": "品質上升++"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 50] Gain up to 50% additional Quality.",
+      "ja": "【特性レベルで強化：最大レベル５０】 特性引継ぎ時に選択するとアイテムの品質を最大で５０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨50】 특성인계 시에 선택하면 아이템의 품질이 최대 50% 증가",
+      "sc": "【随特性等级提升而增强：最高等级50】 在继承特性时选择， 可使道具品质最多提升50%",
+      "tc": "【用特性等級強化：最高等級50】 選擇此特性繼承時，該道具的品質最多可增加50%"
+    },
+    "grade": 42,
+    "max_level": 50,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "wep": true,
+    "arm": true,
+    "acc": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_ITM_ADD_QUALITY"
+    }
+  },
+  {
+    "id": 4,
+    "enum": "ITEM_POTENTIAL_QUALITY_UP_04",
+    "name": {
+      "en": "High Quality",
+      "ja": "高品質",
+      "ko": "고품질",
+      "sc": "高品质",
+      "tc": "高品質"
+    },
+    "desc": {
+      "en": "Gain up to 10% additional Quality.",
+      "ja": "特性引継ぎ時に選択するとアイテムの品質を１０％上昇させる",
+      "ko": "특성인계 시에 선택하면 아이템의 품질이 10% 상승",
+      "sc": "在继承特性时选择，可使道具品质提升10%",
+      "tc": "選擇此特性繼承時，該道具的品質最多可增加10%"
+    },
+    "grade": 21,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "wep": true,
+    "arm": true,
+    "acc": true,
+    "advanced": {
+      "min_0": "10",
+      "lv99_max_0": "10",
+      "subTag_0": "ITEM_SUB_ITM_ADD_QUALITY"
+    }
+  },
+  {
+    "id": 5,
+    "enum": "ITEM_POTENTIAL_QUALITY_UP_05",
+    "name": {
+      "en": "Best Quality",
+      "ja": "最高品質",
+      "ko": "최고품질",
+      "sc": "最高品质",
+      "tc": "最高品質"
+    },
+    "desc": {
+      "en": "Gain up to 25% additional Quality.",
+      "ja": "特性引継ぎ時に選択するとアイテムの品質を２５％上昇させる",
+      "ko": "특성인계 시에 선택하면 아이템의 품질이 25% 상승",
+      "sc": "在继承特性时选择，可使道具品质提升25%",
+      "tc": "選擇此特性繼承時，該道具的品質最多可增加25%"
+    },
+    "grade": 33,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "wep": true,
+    "arm": true,
+    "acc": true,
+    "advanced": {
+      "min_0": "25",
+      "lv99_max_0": "25",
+      "subTag_0": "ITEM_SUB_ITM_ADD_QUALITY"
+    }
+  },
+  {
+    "id": 11,
+    "enum": "ITEM_POTENTIAL_PRICE_UP_01",
+    "name": {
+      "en": "Expensive",
+      "ja": "高値",
+      "ko": "고가",
+      "sc": "高价",
+      "tc": "高價"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max lv.15] Earn up to 30% extra when selling at a store, plus a guaranteed 5 extra Cole.",
+      "ja": "【特性レベルで強化：最大レベル１５】 お店への売却価格が最大で３０％増加し、 さらに５コール上乗せする",
+      "ko": "【특성레벨로 강화：최대레벨15】 상점에 매각 시 가격이 최대 30%증가. 추가로 5콜 상승",
+      "sc": "【特性等级强化：最高等级15】 给店铺的出售价格最多增加30%， 另外增加5克尔。",
+      "tc": "【特性等級強化：最高等級15】 給店鋪的出售價格最多增加30%， 另外增加5克隆"
+    },
+    "grade": 8,
+    "max_level": 15,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "wep": true,
+    "arm": true,
+    "acc": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "30",
+      "subTag_0": "ITEM_SUB_ITM_ADD_PRICE",
+      "min_1": "5",
+      "lv99_max_1": "5",
+      "subTag_1": "ITEM_SUB_ITM_ADD_PRICE_REAL"
+    }
+  },
+  {
+    "id": 12,
+    "enum": "ITEM_POTENTIAL_PRICE_UP_02",
+    "name": {
+      "en": "Expensive+",
+      "ja": "高値＋",
+      "ko": "고가＋",
+      "sc": "高价+",
+      "tc": "高價+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max lv.30] Earn up to 60% extra when selling at a store, plus a guaranteed 10 extra Cole.",
+      "ja": "【特性レベルで強化：最大レベル３０】 お店への売却価格が最大で６０％増加し、 さらに１０コール上乗せする",
+      "ko": "【특성레벨로 강화：최대레벨30】 상점에 매각 시 가격이 최대 60%증가. 추가로 10콜 상승",
+      "sc": "【特性等级强化：最高等级30】 给店铺的出售价格最多增加60%， 另外增加10克尔。",
+      "tc": "【特性等級強化：最高等級30】 給店鋪的出售價格最多增加60%， 另外增加10克隆 "
+    },
+    "grade": 26,
+    "max_level": 30,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "wep": true,
+    "arm": true,
+    "acc": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "60",
+      "subTag_0": "ITEM_SUB_ITM_ADD_PRICE",
+      "min_1": "10",
+      "lv99_max_1": "10",
+      "subTag_1": "ITEM_SUB_ITM_ADD_PRICE_REAL"
+    }
+  },
+  {
+    "id": 13,
+    "enum": "ITEM_POTENTIAL_PRICE_UP_03",
+    "name": {
+      "en": "Expensive++",
+      "ja": "高値＋＋",
+      "ko": "고가＋＋",
+      "sc": "高价++",
+      "tc": "高價++"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max lv.50] Earn up to 100% extra when selling at a store, plus a guaranteed 15 extra Cole.",
+      "ja": "【特性レベルで強化：最大レベル５０】 お店への売却価格が最大で１００％増加し、さらに１５コール上乗せする",
+      "ko": "【특성레벨로 강화：최대레벨50】 상점에 매각 시 가격이 최대 100%증가. 추가로 15콜 상승",
+      "sc": "【特性等级强化：最高等级50】 给店铺的出售价格最多增加100%， 另外增加15克尔。",
+      "tc": "【特性等級強化：最高等級50】 給店鋪的出售價格最多增加100%， 另外增加15克隆"
+    },
+    "grade": 41,
+    "max_level": 50,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "wep": true,
+    "arm": true,
+    "acc": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "100",
+      "subTag_0": "ITEM_SUB_ITM_ADD_PRICE",
+      "min_1": "15",
+      "lv99_max_1": "15",
+      "subTag_1": "ITEM_SUB_ITM_ADD_PRICE_REAL"
+    }
+  },
+  {
+    "id": 14,
+    "enum": "ITEM_POTENTIAL_PRICE_UP_04",
+    "name": {
+      "en": "Finest",
+      "ja": "高級品",
+      "ko": "고급품",
+      "sc": "高级品",
+      "tc": "高級品"
+    },
+    "desc": {
+      "en": "Earn up to 25% extra when selling at a store, plus a guaranteed 10 extra Cole.",
+      "ja": "お店への売却価格が２５％増加し、 さらに１０コール上乗せする",
+      "ko": "상점에 매각 시 가격이 25% 증가. 추가로 10콜 상승",
+      "sc": "给店铺的出售价格增加25%， 另外增加10克尔。",
+      "tc": "給店鋪的出售價格增加25%， 另外增加10克隆"
+    },
+    "grade": 25,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "wep": true,
+    "arm": true,
+    "acc": true,
+    "advanced": {
+      "min_0": "25",
+      "lv99_max_0": "25",
+      "subTag_0": "ITEM_SUB_ITM_ADD_PRICE",
+      "min_1": "10",
+      "lv99_max_1": "10",
+      "subTag_1": "ITEM_SUB_ITM_ADD_PRICE_REAL"
+    }
+  },
+  {
+    "id": 15,
+    "enum": "ITEM_POTENTIAL_PRICE_UP_05",
+    "name": {
+      "en": "Rarest",
+      "ja": "希少な一品",
+      "ko": "희소품",
+      "sc": "稀有逸品",
+      "tc": "稀少的逸品"
+    },
+    "desc": {
+      "en": "Earn up to 50% extra when selling at a store, plus a guaranteed 20 extra Cole.",
+      "ja": "お店への売却価格が５０％増加し、 さらに２０コール上乗せする",
+      "ko": "상점에 매각 시 가격이 50% 증가. 추가로 20콜 상승",
+      "sc": "给店铺的出售价格增加50%， 另外增加20克尔。",
+      "tc": "給店鋪的出售價格增加50%， 另外增加20克隆"
+    },
+    "grade": 37,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "wep": true,
+    "arm": true,
+    "acc": true,
+    "advanced": {
+      "min_0": "50",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_ITM_ADD_PRICE",
+      "min_1": "20",
+      "lv99_max_1": "20",
+      "subTag_1": "ITEM_SUB_ITM_ADD_PRICE_REAL"
+    }
+  },
+  {
+    "id": 16,
+    "enum": "ITEM_POTENTIAL_ADD_DMG_01",
+    "name": {
+      "en": "Destructive",
+      "ja": "破壊力上昇",
+      "ko": "파괴력상승",
+      "sc": "破坏力提升",
+      "tc": "破壞力上升"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 15] Increases item effects by up to 15%.",
+      "ja": "【特性レベルで強化：最大レベル１５】 アイテムの威力が最大で１５％増加する",
+      "ko": "【특성레벨로 강화：최대레벨15】 아이템 위력이 최대 15% 증가",
+      "sc": "【随特性等级提升而增强：最高等级15】 道具威力最多增加15%",
+      "tc": "【用特性等級強化：最高等級15】 道具的威力最多可增加15%"
+    },
+    "grade": 5,
+    "max_level": 15,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "15",
+      "subTag_0": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 17,
+    "enum": "ITEM_POTENTIAL_ADD_DMG_02",
+    "name": {
+      "en": "Destructive+",
+      "ja": "破壊力上昇＋",
+      "ko": "파괴력상승＋",
+      "sc": "破坏力提升+",
+      "tc": "破壞力上升+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 30] Increases item effects by up to 30%.",
+      "ja": "【特性レベルで強化：最大レベル３０】 アイテムの威力が最大で３０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 아이템 위력이 최대 30% 증가",
+      "sc": "【随特性等级提升而增强：最高等级30】 道具威力最多增加30%",
+      "tc": "【用特性等級強化：最高等級30】 道具的威力最多可增加30%"
+    },
+    "grade": 21,
+    "max_level": 30,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "30",
+      "subTag_0": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 18,
+    "enum": "ITEM_POTENTIAL_ADD_DMG_03",
+    "name": {
+      "en": "Destructive++",
+      "ja": "破壊力上昇＋＋",
+      "ko": "파괴력상승＋＋",
+      "sc": "破坏力提升++",
+      "tc": "破壞力上升++"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 50] Increases item effects by up to 50%.",
+      "ja": "【特性レベルで強化：最大レベル５０】 アイテムの威力が最大で５０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨50】 아이템 위력이 최대 50% 증가",
+      "sc": "【随特性等级提升而增强：最高等级50】 道具威力最多增加50%",
+      "tc": "【用特性等級強化：最高等級50】 道具的威力最多可增加50%"
+    },
+    "grade": 45,
+    "max_level": 50,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 21,
+    "enum": "ITEM_POTENTIAL_ADD_FIX_DMG_01",
+    "name": {
+      "en": "Rather Devastating",
+      "ja": "大きな破壊力",
+      "ko": "큰 파괴력",
+      "sc": "强大的破坏力",
+      "tc": "強大的破壞力"
+    },
+    "desc": {
+      "en": "Increases item effects by 10%.",
+      "ja": "アイテムの威力が１０％増加する",
+      "ko": "아이템 위력이 10% 증가",
+      "sc": "道具的威力增加10%",
+      "tc": "道具威力增加10%"
+    },
+    "grade": 15,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "10",
+      "lv99_max_0": "10",
+      "subTag_0": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 22,
+    "enum": "ITEM_POTENTIAL_ADD_FIX_DMG_02",
+    "name": {
+      "en": "Very Devastating",
+      "ja": "強力な破壊力",
+      "ko": "강력한 파괴력",
+      "sc": "强烈的破坏力",
+      "tc": "強烈的破壞力"
+    },
+    "desc": {
+      "en": "Increases item effects by 20%.",
+      "ja": "アイテムの威力が２０％増加する",
+      "ko": "아이템 위력이 20% 증가",
+      "sc": "道具的威力增加20%",
+      "tc": "道具威力增加20%"
+    },
+    "grade": 31,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "20",
+      "lv99_max_0": "20",
+      "subTag_0": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 23,
+    "enum": "ITEM_POTENTIAL_ADD_FIX_DMG_03",
+    "name": {
+      "en": "Extremely Devastating",
+      "ja": "猛烈な破壊力",
+      "ko": "맹렬한 파괴력",
+      "sc": "猛烈的破坏力",
+      "tc": "猛烈的破壞力"
+    },
+    "desc": {
+      "en": "Increases item effects by 30%.",
+      "ja": "アイテムの威力が３０％増加する",
+      "ko": "아이템 위력이 30% 증가",
+      "sc": "道具的威力增加30%",
+      "tc": "道具威力增加30%"
+    },
+    "grade": 48,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "30",
+      "lv99_max_0": "30",
+      "subTag_0": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 26,
+    "enum": "ITEM_POTENTIAL_ADD_HEAL_01",
+    "name": {
+      "en": "Healing",
+      "ja": "回復力上昇",
+      "ko": "회복력상승",
+      "sc": "恢复力提升",
+      "tc": "回復力上升"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 15] Increases item heal amount by up to 15%.",
+      "ja": "【特性レベルで強化：最大レベル１５】 アイテムの回復力が最大で１５％増加する",
+      "ko": "【특성레벨로 강화：최대레벨15】 아이템의 회복력이 최대 15% 증가",
+      "sc": "【随特性等级提升而增强：最高等级15】 道具恢复能力最多增加15%",
+      "tc": "【用特性等級強化：最高等級15】 道具的回復力最多可增加15%"
+    },
+    "grade": 6,
+    "max_level": 15,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "15",
+      "subTag_0": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 27,
+    "enum": "ITEM_POTENTIAL_ADD_HEAL_02",
+    "name": {
+      "en": "Healing+",
+      "ja": "回復力上昇＋",
+      "ko": "회복력상승＋",
+      "sc": "恢复力上升+",
+      "tc": "回復力上升+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 30] Increases item heal amount by up to 30%.",
+      "ja": "【特性レベルで強化：最大レベル３０】 アイテムの回復力が最大で３０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 아이템의 회복력이 최대 30% 증가",
+      "sc": "【随特性等级提升而增强：最高等级30】 道具恢复能力最多增加30%",
+      "tc": "【用特性等級強化：最高等級30】 道具的回復力最多可增加30%"
+    },
+    "grade": 22,
+    "max_level": 30,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "30",
+      "subTag_0": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 28,
+    "enum": "ITEM_POTENTIAL_ADD_HEAL_03",
+    "name": {
+      "en": "Healing++",
+      "ja": "回復力上昇＋＋",
+      "ko": "회복력상승＋＋",
+      "sc": "恢复力上升++",
+      "tc": "回復力上升++"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 50] Increases item heal amount by up to 50%.",
+      "ja": "【特性レベルで強化：最大レベル５０】 アイテムの回復力が最大で５０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨50】 아이템의 회복력이 최대 50% 증가",
+      "sc": "【随特性等级提升而增强：最高等级50】 道具恢复能力最多增加50%",
+      "tc": "【用特性等級強化：最高等級50】 道具的回復力最多可增加50%"
+    },
+    "grade": 44,
+    "max_level": 50,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 31,
+    "enum": "ITEM_POTENTIAL_ADD_FIX_HEAL_01",
+    "name": {
+      "en": "Ample Healing",
+      "ja": "大きな回復量",
+      "ko": "큰 회복량",
+      "sc": "强大的恢复量",
+      "tc": "強大的回復量"
+    },
+    "desc": {
+      "en": "Increases item heal amount by 10%.",
+      "ja": "アイテムの回復力が１０％増加する",
+      "ko": "아이템의 회복력이 10% 증가",
+      "sc": "道具恢复能力增加10%",
+      "tc": "道具的回復力增加10%"
+    },
+    "grade": 14,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": "10",
+      "lv99_max_0": "10",
+      "subTag_0": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 32,
+    "enum": "ITEM_POTENTIAL_ADD_FIX_HEAL_02",
+    "name": {
+      "en": "Terrific Healing",
+      "ja": "強力な回復量",
+      "ko": "강력한 회복량",
+      "sc": "强烈的恢复量",
+      "tc": "強烈的回復量"
+    },
+    "desc": {
+      "en": "Increases item heal amount by 20%.",
+      "ja": "アイテムの回復力が２０％増加する",
+      "ko": "아이템의 회복력이 20% 증가",
+      "sc": "道具恢复能力增加20%",
+      "tc": "道具的回復力增加20%"
+    },
+    "grade": 32,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": "20",
+      "lv99_max_0": "20",
+      "subTag_0": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 33,
+    "enum": "ITEM_POTENTIAL_ADD_FIX_HEAL_03",
+    "name": {
+      "en": "Tremendous Healing",
+      "ja": "猛烈な回復量",
+      "ko": "맹렬한 회복량",
+      "sc": "猛烈的恢复量",
+      "tc": "猛烈的回復量"
+    },
+    "desc": {
+      "en": "Increases item heal amount by 30%.",
+      "ja": "アイテムの回復力が３０％増加する",
+      "ko": "아이템의 회복력이 30% 증가",
+      "sc": "道具恢复能力增加30%",
+      "tc": "道具的回復力增加30%"
+    },
+    "grade": 46,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": "30",
+      "lv99_max_0": "30",
+      "subTag_0": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 36,
+    "enum": "ITEM_POTENTIAL_CRITICAL_01",
+    "name": {
+      "en": "Critical",
+      "ja": "クリティカル",
+      "ko": "크리티컬",
+      "sc": "重击",
+      "tc": "重擊"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 30] Increases item critical rate by up to 30%.",
+      "ja": "【特性レベルで強化：最大レベル３０】 アイテムの使用時にクリティカルになる確率が最大で３０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 아이템 사용 시 크리티컬이 될 확률 최대 30% 증가",
+      "sc": "【随特性等级提升而增强：最高等级30】 使用道具时，重击率最多提升30%",
+      "tc": "【用特性等級強化：最高等級30】 道具使用時發生重擊的機率最多可增加30%"
+    },
+    "grade": 10,
+    "max_level": 30,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "30",
+      "subTag_0": "ITEM_SUB_ITM_ADD_EFFCRIT"
+    }
+  },
+  {
+    "id": 37,
+    "enum": "ITEM_POTENTIAL_CRITICAL_02",
+    "name": {
+      "en": "Critical+",
+      "ja": "クリティカル＋",
+      "ko": "크리티컬＋",
+      "sc": "重击+",
+      "tc": "重擊+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 60] Increases item critical rate by up to 60%.",
+      "ja": "【特性レベルで強化：最大レベル６０】 アイテムの使用時にクリティカルになる確率が最大で６０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨60】 아이템 사용 시 크리티컬이 될 확률 최대 60% 증가",
+      "sc": "【随特性等级提升而增强：最高等级60】 使用道具时，重击率最多提升60%",
+      "tc": "【用特性等級強化：最高等級60】 道具使用時發生重擊的機率最多可增加60%"
+    },
+    "grade": 20,
+    "max_level": 60,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "60",
+      "subTag_0": "ITEM_SUB_ITM_ADD_EFFCRIT"
+    }
+  },
+  {
+    "id": 38,
+    "enum": "ITEM_POTENTIAL_CRITICAL_03",
+    "name": {
+      "en": "Critical++",
+      "ja": "クリティカル＋＋",
+      "ko": "크리티컬＋＋",
+      "sc": "重击++",
+      "tc": "重擊++"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 99] Increases item critical rate by up to 100%.",
+      "ja": "【特性レベルで強化：最大レベル９９】 アイテムの使用時にクリティカルになる確率が最大で１００％増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 아이템 사용 시 크리티컬이 될 확률 최대 100% 증가",
+      "sc": "【随特性等级提升而增强：最高等级99】 使用道具时，重击率最多提升100%",
+      "tc": "【用特性等級強化：最高等級99】 道具使用時發生重擊的機率最多可增加100%"
+    },
+    "grade": 41,
+    "max_level": 99,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "100",
+      "subTag_0": "ITEM_SUB_ITM_ADD_EFFCRIT"
+    }
+  },
+  {
+    "id": 39,
+    "enum": "ITEM_POTENTIAL_CRITICAL_04",
+    "name": {
+      "en": "Critical Finish",
+      "ja": "会心の出来",
+      "ko": "회심의 완성",
+      "sc": "爆击成品",
+      "tc": "重擊成果"
+    },
+    "desc": {
+      "en": "Increases item critical rate by 25%.",
+      "ja": "アイテムの使用時にクリティカルになる確率が２５％増加する",
+      "ko": "아이템 사용 시 크리티컬이 될 확률 25% 증가",
+      "sc": "使用道具时，重击率提升25%",
+      "tc": "道具使用時發生重擊的機率增加25%"
+    },
+    "grade": 26,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "25",
+      "lv99_max_0": "25",
+      "subTag_0": "ITEM_SUB_ITM_ADD_EFFCRIT"
+    }
+  },
+  {
+    "id": 40,
+    "enum": "ITEM_POTENTIAL_CRITICAL_05",
+    "name": {
+      "en": "Half Critical",
+      "ja": "半分クリティカル",
+      "ko": "절반 크리티컬",
+      "sc": "一半重击",
+      "tc": "半分重擊"
+    },
+    "desc": {
+      "en": "Increases item critical rate by 50%.",
+      "ja": "アイテムの使用時にクリティカルになる確率が５０％増加する",
+      "ko": "아이템 사용 시 크리티컬이 될 확률 50% 증가",
+      "sc": "使用道具时，重击率提升50%",
+      "tc": "道具使用時發生重擊的機率增加50%"
+    },
+    "grade": 31,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "50",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_ITM_ADD_EFFCRIT"
+    }
+  },
+  {
+    "id": 41,
+    "enum": "ITEM_POTENTIAL_ADD_BLESSING_ATK_01",
+    "name": {
+      "en": "Strong Blessing",
+      "ja": "力の祝福",
+      "ko": "힘의 축복",
+      "sc": "力量的祝福",
+      "tc": "力量的祝福"
+    },
+    "desc": {
+      "en": "Temporarily increases ATK slightly when using item.",
+      "ja": "アイテムに一定時間、攻撃力が少し増加する効果を付与する",
+      "ko": "아이템에 일정시간, 공격력 조금 증가 효과를 부여",
+      "sc": "为道具赋予一定时间内小幅提升攻击力的效果",
+      "tc": "賦予道具在一定時間內增加少量攻擊力的效果"
+    },
+    "grade": 20,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_001",
+        "advanced": {
+          "actTag_0": "ACT_PLUS_ATK",
+          "min_1_0": "4",
+          "min_2_0": "4"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_001",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 42,
+    "enum": "ITEM_POTENTIAL_ADD_BLESSING_ATK_02",
+    "name": {
+      "en": "Mighty Blessing",
+      "ja": "剛力の祝福",
+      "ko": "강력의 축복",
+      "sc": "刚力的祝福",
+      "tc": "剛力的祝福"
+    },
+    "desc": {
+      "en": "Temporarily increases ATK moderately when using item.",
+      "ja": "アイテムに一定時間、攻撃力が増加する効果を付与する",
+      "ko": "아이템에 일정시간, 공격력 증가 효과를 부여",
+      "sc": "为道具赋予一定时间内提升攻击力的效果",
+      "tc": "賦予道具在一定時間內增加攻擊力的效果"
+    },
+    "grade": 30,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_002",
+        "advanced": {
+          "actTag_0": "ACT_PLUS_ATK",
+          "min_1_0": "8",
+          "min_2_0": "8"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_002",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 43,
+    "enum": "ITEM_POTENTIAL_ADD_BLESSING_ATK_03",
+    "name": {
+      "en": "Herculean Blessing",
+      "ja": "剛力神の祝福",
+      "ko": "강력신의 축복",
+      "sc": "刚力神的祝福",
+      "tc": "剛力神的祝福"
+    },
+    "desc": {
+      "en": "Temporarily increases ATK greatly when using item.",
+      "ja": "アイテムに一定時間、攻撃力が大きく増加する効果を付与する",
+      "ko": "아이템에 일정시간, 공격력 크게 증가 효과를 부여",
+      "sc": "为道具赋予一定时间内大幅提升攻击力的效果",
+      "tc": "賦予道具在一定時間內增加大量攻擊力的效果"
+    },
+    "grade": 40,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_003",
+        "advanced": {
+          "actTag_0": "ACT_PLUS_ATK",
+          "min_1_0": "12",
+          "min_2_0": "12"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_003",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 44,
+    "enum": "ITEM_POTENTIAL_ADD_BLESSING_DEF_01",
+    "name": {
+      "en": "Steward's Blessing",
+      "ja": "守りの祝福",
+      "ko": "방어의 축복",
+      "sc": "守备的祝福",
+      "tc": "守備的祝福"
+    },
+    "desc": {
+      "en": "Temporarily increases DEF slightly when using item.",
+      "ja": "アイテムに一定時間、防御力が少し増加する効果を付与する",
+      "ko": "아이템에 일정시간, 방어력 조금 증가 효과를 부여",
+      "sc": "为道具赋予一定时间内小幅提升防御力的效果",
+      "tc": "賦予道具在一定時間內增加少量防禦力的效果"
+    },
+    "grade": 20,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_004",
+        "advanced": {
+          "actTag_0": "ACT_PLUS_DEF",
+          "min_1_0": "4",
+          "min_2_0": "4"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_004",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 45,
+    "enum": "ITEM_POTENTIAL_ADD_BLESSING_DEF_02",
+    "name": {
+      "en": "Guardian's Blessing",
+      "ja": "守護の祝福",
+      "ko": "수호의 축복",
+      "sc": "守护的祝福",
+      "tc": "守護的祝福"
+    },
+    "desc": {
+      "en": "Temporarily increases DEF moderately when using item.",
+      "ja": "アイテムに一定時間、防御力が増加する効果を付与する",
+      "ko": "아이템에 일정시간, 방어력 증가 효과를 부여",
+      "sc": "为道具赋予一定时间内提升防御力的效果",
+      "tc": "賦予道具在一定時間內增加防禦力的效果"
+    },
+    "grade": 30,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_005",
+        "advanced": {
+          "actTag_0": "ACT_PLUS_DEF",
+          "min_1_0": "8",
+          "min_2_0": "8"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_005",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 46,
+    "enum": "ITEM_POTENTIAL_ADD_BLESSING_DEF_03",
+    "name": {
+      "en": "Seraph's Blessing",
+      "ja": "守護神の祝福",
+      "ko": "수호신의 축복",
+      "sc": "守护神的祝福",
+      "tc": "守護神的祝福"
+    },
+    "desc": {
+      "en": "Temporarily increases DEF greatly when using item.",
+      "ja": "アイテムに一定時間、防御力が大きく増加する効果を付与する",
+      "ko": "아이템에 일정시간, 방어력 크게 증가 효과를 부여",
+      "sc": "为道具赋予一定时间内大幅提升防御力的效果",
+      "tc": "賦予道具在一定時間內增加大量防禦力的效果"
+    },
+    "grade": 40,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_006",
+        "advanced": {
+          "actTag_0": "ACT_PLUS_DEF",
+          "min_1_0": "12",
+          "min_2_0": "12"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_006",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 47,
+    "enum": "ITEM_POTENTIAL_ADD_BLESSING_SPD_01",
+    "name": {
+      "en": "Quick Blessing",
+      "ja": "速さの祝福",
+      "ko": "속도의 축복",
+      "sc": "速度的祝福",
+      "tc": "速度的祝福"
+    },
+    "desc": {
+      "en": "Temporarily increases SPD slightly when using item.",
+      "ja": "アイテムに一定時間、素早さを少し増加する効果を付与する",
+      "ko": "아이템에 일정시간, 민첩성 조금 증가 효과를 부여",
+      "sc": "为道具赋予一定时间内小幅提升敏捷的效果",
+      "tc": "賦予道具在一定時間內增加少量敏捷的效果"
+    },
+    "grade": 20,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_007",
+        "advanced": {
+          "actTag_0": "ACT_PLUS_SPD",
+          "min_1_0": "4",
+          "min_2_0": "4"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_007",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 48,
+    "enum": "ITEM_POTENTIAL_ADD_BLESSING_SPD_02",
+    "name": {
+      "en": "Light-Speed Blessing",
+      "ja": "疾風の祝福",
+      "ko": "질풍의 축복",
+      "sc": "疾风的祝福",
+      "tc": "疾風的祝福"
+    },
+    "desc": {
+      "en": "Temporarily increases SPD moderately when using item.",
+      "ja": "アイテムに一定時間、素早さを増加する効果を付与する",
+      "ko": "아이템에 일정시간, 민첩성 증가 효과를 부여",
+      "sc": "为道具赋予一定时间内提升敏捷的效果",
+      "tc": "賦予道具在一定時間內增加敏捷的效果"
+    },
+    "grade": 30,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_008",
+        "advanced": {
+          "actTag_0": "ACT_PLUS_SPD",
+          "min_1_0": "8",
+          "min_2_0": "8"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_008",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 49,
+    "enum": "ITEM_POTENTIAL_ADD_BLESSING_SPD_03",
+    "name": {
+      "en": "Hermes's Blessing",
+      "ja": "韋駄天の祝福",
+      "ko": "위타천의 축복",
+      "sc": "韦驮天的祝福",
+      "tc": "韋馱天的祝福"
+    },
+    "desc": {
+      "en": "Temporarily increases SPD greatly when using item.",
+      "ja": "アイテムに一定時間、素早さを大きく増加する効果を付与する",
+      "ko": "아이템에 일정시간, 민첩성 크게 증가 효과를 부여",
+      "sc": "为道具赋予一定时间内大幅提升敏捷的效果",
+      "tc": "賦予道具在一定時間內增加大量敏捷的效果"
+    },
+    "grade": 40,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_009",
+        "advanced": {
+          "actTag_0": "ACT_PLUS_SPD",
+          "min_1_0": "12",
+          "min_2_0": "12"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_009",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 50,
+    "enum": "ITEM_POTENTIAL_CURE_DEBUFF_01",
+    "name": {
+      "en": "Sleep Cure",
+      "ja": "眠りを治療",
+      "ko": "수면 치료",
+      "sc": "治疗睡眠",
+      "tc": "治療睡眠"
+    },
+    "desc": {
+      "en": "Adds Sleep recovery to item.",
+      "ja": "アイテムに眠りを治療する効果を付与する",
+      "ko": "아이템에 수면치료 효과를 부여",
+      "sc": "为道具赋予治疗睡眠的效果",
+      "tc": "賦予道具治療睡眠的效果"
+    },
+    "grade": 12,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_HEAL_GENERAL_032",
+        "advanced": {
+          "actTag_0": "ACT_CURE_SLEEP"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_HEAL_GENERAL_032",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 51,
+    "enum": "ITEM_POTENTIAL_CURE_DEBUFF_02",
+    "name": {
+      "en": "Poison Cure",
+      "ja": "毒を治療",
+      "ko": "독 치료",
+      "sc": "治疗中毒",
+      "tc": "治療中毒"
+    },
+    "desc": {
+      "en": "Adds Poison and Envenom recovery to item.",
+      "ja": "アイテムに毒、猛毒を治療する効果を付与する",
+      "ko": "아이템에 독, 맹독치료 효과를 부여",
+      "sc": "为道具赋予治疗中毒、剧毒的效果",
+      "tc": "賦予道具治療中毒與猛毒的效果"
+    },
+    "grade": 14,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_HEAL_GENERAL_033",
+        "advanced": {
+          "actTag_0": "ACT_CURE_POISON"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_HEAL_GENERAL_033",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 52,
+    "enum": "ITEM_POTENTIAL_CURE_DEBUFF_03",
+    "name": {
+      "en": "Burn Cure",
+      "ja": "火傷を治療",
+      "ko": "화상 치료",
+      "sc": "治疗烧伤",
+      "tc": "治療燒傷"
+    },
+    "desc": {
+      "en": "Adds Burn recovery to item.",
+      "ja": "アイテムに火傷を治療する効果を付与する",
+      "ko": "아이템에 화상치료 효과를 부여",
+      "sc": "为道具赋予治疗烧伤的效果",
+      "tc": "賦予道具治療燒傷的效果"
+    },
+    "grade": 16,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_HEAL_GENERAL_035",
+        "advanced": {
+          "actTag_0": "ACT_CURE_BURN"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_HEAL_GENERAL_035",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 53,
+    "enum": "ITEM_POTENTIAL_CURE_DEBUFF_04",
+    "name": {
+      "en": "Frostbite Cure",
+      "ja": "凍傷を治療",
+      "ko": "동상 치료",
+      "sc": "治疗冻伤",
+      "tc": "治療凍傷"
+    },
+    "desc": {
+      "en": "Adds Frostbite recovery to item.",
+      "ja": "アイテムに凍傷を治療する効果を付与する",
+      "ko": "아이템에 동상치료 효과를 부여",
+      "sc": "为道具赋予治疗冻伤的效果",
+      "tc": "賦予道具治療凍傷的效果"
+    },
+    "grade": 18,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_HEAL_GENERAL_036",
+        "advanced": {
+          "actTag_0": "ACT_CURE_FROSTBITE"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_HEAL_GENERAL_036",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 54,
+    "enum": "ITEM_POTENTIAL_CURE_DEBUFF_05",
+    "name": {
+      "en": "Blind Cure",
+      "ja": "暗闇を治療",
+      "ko": "암흑 치료",
+      "sc": "治疗盲目",
+      "tc": "治療盲目"
+    },
+    "desc": {
+      "en": "Adds Blind recovery to item.",
+      "ja": "アイテムに暗闇を治療する効果を付与する",
+      "ko": "아이템에 암흑치료 효과를 부여",
+      "sc": "为道具赋予治疗盲目的效果",
+      "tc": "賦予道具治療盲目的效果"
+    },
+    "grade": 15,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_HEAL_GENERAL_037",
+        "advanced": {
+          "actTag_0": "ACT_CURE_BLIND"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_HEAL_GENERAL_037",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 55,
+    "enum": "ITEM_POTENTIAL_CURE_DEBUFF_06",
+    "name": {
+      "en": "Seal Cure",
+      "ja": "封印を治療",
+      "ko": "봉인 치료",
+      "sc": "治疗封印",
+      "tc": "治療封印"
+    },
+    "desc": {
+      "en": "Adds Seal recovery to item.",
+      "ja": "アイテムに封印を治療する効果を付与する",
+      "ko": "아이템에 봉인치료 효과를 부여",
+      "sc": "为道具赋予治疗封印的效果",
+      "tc": "賦予道具治療封印的效果"
+    },
+    "grade": 30,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_HEAL_GENERAL_038",
+        "advanced": {
+          "actTag_0": "ACT_CURE_SEAL"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_HEAL_GENERAL_038",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 56,
+    "enum": "ITEM_POTENTIAL_CURE_DEBUFF_07",
+    "name": {
+      "en": "Slow Cure",
+      "ja": "スロウを治療",
+      "ko": "슬로 치료",
+      "sc": "治疗迟缓",
+      "tc": "治療遲緩"
+    },
+    "desc": {
+      "en": "Adds Slow recovery to item.",
+      "ja": "アイテムにスロウを治療する効果を付与する",
+      "ko": "아이템에 슬로치료 효과를 부여",
+      "sc": "为道具赋予治疗迟缓的效果",
+      "tc": "賦予道具治療遲緩的效果"
+    },
+    "grade": 24,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_HEAL_GENERAL_039",
+        "advanced": {
+          "actTag_0": "ACT_CURE_SLOW"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_HEAL_GENERAL_039",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 57,
+    "enum": "ITEM_POTENTIAL_CURE_DEBUFF_08",
+    "name": {
+      "en": "Curse Cure",
+      "ja": "呪いを治療",
+      "ko": "저주 치료",
+      "sc": "治疗诅咒",
+      "tc": "治療詛咒"
+    },
+    "desc": {
+      "en": "Adds Curse recovery to item.",
+      "ja": "アイテムに呪いを治療する効果を付与する",
+      "ko": "아이템에 저주치료 효과를 부여",
+      "sc": "为道具赋予治疗诅咒的效果",
+      "tc": "賦予道具治療詛咒的效果"
+    },
+    "grade": 32,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_HEAL_GENERAL_040",
+        "advanced": {
+          "actTag_0": "ACT_CURE_CURSE"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_HEAL_GENERAL_040",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 59,
+    "enum": "ITEM_POTENTIAL_CURE_DEBUFF_10",
+    "name": {
+      "en": "Paralyze Cure",
+      "ja": "麻痺を治療",
+      "ko": "마비 치료",
+      "sc": "治疗麻痹",
+      "tc": "治療麻痺"
+    },
+    "desc": {
+      "en": "Adds Paralyze recovery to item.",
+      "ja": "アイテムに麻痺を治療する効果を付与する",
+      "ko": "아이템에 마비치료 효과를 부여",
+      "sc": "为道具赋予治疗麻痹的效果",
+      "tc": "賦予道具治療麻痺的效果"
+    },
+    "grade": 32,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_HEAL_GENERAL_042",
+        "advanced": {
+          "actTag_0": "ACT_CURE_PARALYSIS"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_HEAL_GENERAL_042",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 60,
+    "enum": "ITEM_POTENTIAL_ADD_ATK_CURSE_01",
+    "name": {
+      "en": "Curse Strength",
+      "ja": "力の呪い",
+      "ko": "힘의 저주",
+      "sc": "力量的诅咒",
+      "tc": "力量的詛咒"
+    },
+    "desc": {
+      "en": "Temporarily reduces ATK slightly when using item.",
+      "ja": "アイテムに一定時間、攻撃力が少し減少する効果を付与する",
+      "ko": "아이템에 일정시간, 공격력 조금 감소 효과를 부여",
+      "sc": "为道具赋予一定时间内小幅降低攻击力的效果",
+      "tc": "賦予道具在一定時間內減少少量攻擊力的效果"
+    },
+    "grade": 20,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_010",
+        "advanced": {
+          "actTag_0": "ACT_MINUS_ATK",
+          "min_1_0": "4",
+          "min_2_0": "4"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_010",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 61,
+    "enum": "ITEM_POTENTIAL_ADD_ATK_CURSE_02",
+    "name": {
+      "en": "Banish Strength",
+      "ja": "無力の呪詛",
+      "ko": "무력의 저주",
+      "sc": "无力的诅咒",
+      "tc": "無力的詛咒"
+    },
+    "desc": {
+      "en": "Temporarily reduces ATK moderately when using item.",
+      "ja": "アイテムに一定時間、攻撃力が減少する効果を付与する",
+      "ko": "아이템에 일정시간, 공격력 감소 효과를 부여",
+      "sc": "为道具赋予一定时间内降低攻击力的效果",
+      "tc": "賦予道具在一定時間內減少攻擊力的效果"
+    },
+    "grade": 30,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_011",
+        "advanced": {
+          "actTag_0": "ACT_MINUS_ATK",
+          "min_1_0": "8",
+          "min_2_0": "8"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_011",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 62,
+    "enum": "ITEM_POTENTIAL_ADD_ATK_CURSE_03",
+    "name": {
+      "en": "Banish All Strength",
+      "ja": "無力の神罰",
+      "ko": "무력의 신벌",
+      "sc": "无力的神罚",
+      "tc": "無力的神罰"
+    },
+    "desc": {
+      "en": "Temporarily reduces ATK greatly when using item.",
+      "ja": "アイテムに一定時間、攻撃力が大きく減少する効果を付与する",
+      "ko": "아이템에 일정시간, 공격력 크게 감소 효과를 부여",
+      "sc": "为道具赋予一定时间内大幅降低攻击力的效果",
+      "tc": "賦予道具在一定時間內減少大量攻擊力的效果"
+    },
+    "grade": 40,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_012",
+        "advanced": {
+          "actTag_0": "ACT_MINUS_ATK",
+          "min_1_0": "12",
+          "min_2_0": "12"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_012",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 63,
+    "enum": "ITEM_POTENTIAL_ADD_DEF_CURSE_01",
+    "name": {
+      "en": "Curse Protection",
+      "ja": "守りの呪い",
+      "ko": "방어의 저주",
+      "sc": "守备的诅咒",
+      "tc": "守備的詛咒"
+    },
+    "desc": {
+      "en": "Temporarily reduces DEF slightly when using item.",
+      "ja": "アイテムに一定時間、防御力が少し減少する効果を付与する",
+      "ko": "아이템에 일정시간, 방어력 조금 감소 효과를 부여",
+      "sc": "为道具赋予一定时间内小幅降低防御力的效果",
+      "tc": "賦予道具在一定時間內減少少量防禦力的效果"
+    },
+    "grade": 20,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_013",
+        "advanced": {
+          "actTag_0": "ACT_MINUS_DEF",
+          "min_1_0": "4",
+          "min_2_0": "4"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_013",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 64,
+    "enum": "ITEM_POTENTIAL_ADD_DEF_CURSE_02",
+    "name": {
+      "en": "Banish Protection",
+      "ja": "無守の呪詛",
+      "ko": "무수의 저주",
+      "sc": "无守诅咒",
+      "tc": "無守的詛咒"
+    },
+    "desc": {
+      "en": "Temporarily reduces DEF moderately when using item.",
+      "ja": "アイテムに一定時間、防御力が減少する効果を付与する",
+      "ko": "아이템에 일정시간, 방어력 감소 효과를 부여",
+      "sc": "为道具赋予一定时间内降低防御力的效果",
+      "tc": "賦予道具在一定時間內減少防禦力的效果"
+    },
+    "grade": 30,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_014",
+        "advanced": {
+          "actTag_0": "ACT_MINUS_DEF",
+          "min_1_0": "8",
+          "min_2_0": "8"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_014",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 65,
+    "enum": "ITEM_POTENTIAL_ADD_DEF_CURSE_03",
+    "name": {
+      "en": "Banish All Protection",
+      "ja": "無守の神罰",
+      "ko": "무수의 신벌",
+      "sc": "无守的神罚",
+      "tc": "無守的神罰"
+    },
+    "desc": {
+      "en": "Temporarily reduces DEF greatly when using item.",
+      "ja": "アイテムに一定時間、防御力が大きく減少する効果を付与する",
+      "ko": "아이템에 일정시간, 방어력 크게 감소 효과를 부여",
+      "sc": "为道具赋予一定时间内大幅降低防御力的效果",
+      "tc": "賦予道具在一定時間內減少大量防禦力的效果"
+    },
+    "grade": 40,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_015",
+        "advanced": {
+          "actTag_0": "ACT_MINUS_DEF",
+          "min_1_0": "12",
+          "min_2_0": "12"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_015",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 66,
+    "enum": "ITEM_POTENTIAL_ADD_SPD_CURSE_01",
+    "name": {
+      "en": "Curse Speed",
+      "ja": "速さの呪い",
+      "ko": "속도의 저주",
+      "sc": "速度的诅咒",
+      "tc": "速度的詛咒"
+    },
+    "desc": {
+      "en": "Temporarily reduces SPD slightly when using item.",
+      "ja": "アイテムに一定時間、素早さが少し減少する効果を付与する",
+      "ko": "아이템에 일정시간, 민첩성 조금 감소 효과를 부여",
+      "sc": "为道具赋予一定时间内小幅降低敏捷的效果",
+      "tc": "賦予道具在一定時間內減少少量敏捷的效果"
+    },
+    "grade": 20,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_016",
+        "advanced": {
+          "actTag_0": "ACT_MINUS_SPD",
+          "min_1_0": "4",
+          "min_2_0": "4"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_016",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 67,
+    "enum": "ITEM_POTENTIAL_ADD_SPD_CURSE_02",
+    "name": {
+      "en": "Banish Speed",
+      "ja": "無速の呪詛",
+      "ko": "무속의 저주",
+      "sc": "无速的诅咒",
+      "tc": "無速的詛咒"
+    },
+    "desc": {
+      "en": "Temporarily reduces SPD moderately when using item.",
+      "ja": "アイテムに一定時間、素早さが減少する効果を付与する",
+      "ko": "아이템에 일정시간, 민첩성 감소 효과를 부여",
+      "sc": "为道具赋予一定时间内降低敏捷的效果",
+      "tc": "賦予道具在一定時間內減少敏捷的效果"
+    },
+    "grade": 30,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_017",
+        "advanced": {
+          "actTag_0": "ACT_MINUS_SPD",
+          "min_1_0": "8",
+          "min_2_0": "8"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_017",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 68,
+    "enum": "ITEM_POTENTIAL_ADD_SPD_CURSE_03",
+    "name": {
+      "en": "Banish All Speed",
+      "ja": "無速の神罰",
+      "ko": "무속의 신벌",
+      "sc": "无速的神罚",
+      "tc": "無速的神罰"
+    },
+    "desc": {
+      "en": "Temporarily reduces SPD greatly when using item.",
+      "ja": "アイテムに一定時間、素早さが大きく減少する効果を付与する",
+      "ko": "아이템에 일정시간, 민첩성 크게 감소 효과를 부여",
+      "sc": "为道具赋予一定时间内大幅降低敏捷的效果",
+      "tc": "賦予道具在一定時間內減少大量敏捷的效果"
+    },
+    "grade": 40,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_018",
+        "advanced": {
+          "actTag_0": "ACT_MINUS_SPD",
+          "min_1_0": "12",
+          "min_2_0": "12"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_018",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 79,
+    "enum": "ITEM_POTENTIAL_MULTI_UP_01",
+    "name": {
+      "en": "Area Bonus",
+      "ja": "範囲ボーナス",
+      "ko": "범위 보너스",
+      "sc": "范围奖励",
+      "tc": "範圍獎勵"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 10] Increases item power and heal rate with more targets. Effect is up to [targets x 10%].",
+      "ja": "【特性レベルで強化：最大レベル１０】 アイテムの威力、回復力が対象の数が多いほど増加する。増加量は最大で【対象の数× １０％】",
+      "ko": "【특성레벨로 강화：최대레벨10】 아이템 위력, 회복력이 대상의 수가 많을수록 증가. 최대 증가량은 【대상의 수× 10%】",
+      "sc": "【随特性等级提升而增强：最高等级10】 道具的威力、恢复能力随目标数量的增多而增加。增加量最多为【目标数量 × 10%】",
+      "tc": "【用特性等級強化：最高等級10】 目標數量越多，道具的威力和回復力越為增加增加量最多為【目標數量×10%】"
+    },
+    "grade": 16,
+    "max_level": 10,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "10",
+      "subTag_0": "ITEM_SUB_BTL_LARGE_ENEMYBONUS"
+    }
+  },
+  {
+    "id": 80,
+    "enum": "ITEM_POTENTIAL_MULTI_UP_02",
+    "name": {
+      "en": "Area Bonus+",
+      "ja": "範囲ボーナス＋",
+      "ko": "범위 보너스＋",
+      "sc": "范围奖励+",
+      "tc": "範圍獎勵+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 15] Increases item power and heal rate with more targets. Effect is up to [targets x 15%].",
+      "ja": "【特性レベルで強化：最大レベル１５】 アイテムの威力、回復力が対象の数が多いほど増加する。増加量は最大で【対象の数× １５％】",
+      "ko": "【특성레벨로 강화：최대레벨15】 아이템 위력, 회복력이 대상의 수가 많을수록 증가. 최대 증가량은 【대상의 수× 15%】",
+      "sc": "【随特性等级提升而增强：最高等级15】 道具的威力、恢复能力随目标数量的增多而增加。增加量最多为【目标数量 × 15%】",
+      "tc": "【用特性等級強化：最高等級15】 目標數量越多，道具的威力和回復力越為增加增加量最多為【目標數量×15%】"
+    },
+    "grade": 28,
+    "max_level": 15,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "15",
+      "subTag_0": "ITEM_SUB_BTL_LARGE_ENEMYBONUS"
+    }
+  },
+  {
+    "id": 81,
+    "enum": "ITEM_POTENTIAL_MULTI_UP_03",
+    "name": {
+      "en": "Area Bonus++",
+      "ja": "範囲ボーナス＋＋",
+      "ko": "범위 보너스＋＋",
+      "sc": "范围奖励++",
+      "tc": "範圍獎勵++"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 20] Increases item power and heal rate with more targets. Effect is up to [targets x 20%].",
+      "ja": "【特性レベルで強化：最大レベル２０】 アイテムの威力、回復力が対象の数が多いほど増加する。増加量は最大で【対象の数× ２０％】",
+      "ko": "【특성레벨로 강화：최대레벨20】 아이템 위력, 회복력이 대상의 수가 많을수록 증가. 최대 증가량은 【대상의 수× 20%】",
+      "sc": "【随特性等级提升而增强：最高等级20】 道具的威力、恢复能力随目标数量的增多而增加。增加量最多为【目标数量×20%】",
+      "tc": "【用特性等級強化：最高等級20】 目標數量越多，道具的威力和回復力越為增加增加量最多為【目標數量×20%】"
+    },
+    "grade": 50,
+    "max_level": 20,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "20",
+      "subTag_0": "ITEM_SUB_BTL_LARGE_ENEMYBONUS"
+    }
+  },
+  {
+    "id": 82,
+    "enum": "ITEM_POTENTIAL_MULTI_UP_04",
+    "name": {
+      "en": "Multi Bonus",
+      "ja": "マルチボーナス",
+      "ko": "멀티 보너스",
+      "sc": "团体奖励",
+      "tc": "團體獎勵"
+    },
+    "desc": {
+      "en": "Increases item power and heal rate with more targets. Effect is [targets x 10%].",
+      "ja": "アイテムの威力、回復力が対象の数が多いほど増加する。増加量は【対象の数×１０％】",
+      "ko": "아이템 위력, 회복력이 대상의 수가 많을수록 증가. 증가량은 【대상의 수×10%】",
+      "sc": "道具的威力、恢复能力随目标数量的增多而增加。增加量为【目标数量 × 10%】",
+      "tc": "目標數量越多，道具的威力和回復力越為增加增加量為【目標數量×10%】"
+    },
+    "grade": 31,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "10",
+      "lv99_max_0": "10",
+      "subTag_0": "ITEM_SUB_BTL_LARGE_ENEMYBONUS"
+    }
+  },
+  {
+    "id": 83,
+    "enum": "ITEM_POTENTIAL_MULTI_UP_05",
+    "name": {
+      "en": "Multi Burst",
+      "ja": "マルチバースト",
+      "ko": "멀티 버스트",
+      "sc": "团体爆发",
+      "tc": "團體爆發"
+    },
+    "desc": {
+      "en": "Increases item power and heal rate with more targets. Effect is [targets x 15%].",
+      "ja": "アイテムの威力、回復力が対象の数が多いほど増加する。増加量は【対象の数×１５％】",
+      "ko": "아이템 위력, 회복력이 대상의 수가 많을수록 증가. 증가량은 【대상의 수×15%】",
+      "sc": "道具的威力、恢复能力随目标数量的增多而增加。增加量为【目标数量 × 15%】",
+      "tc": "目標數量越多，道具的威力和回復力越為增加增加量為【目標數量×15%】"
+    },
+    "grade": 42,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "15",
+      "lv99_max_0": "15",
+      "subTag_0": "ITEM_SUB_BTL_LARGE_ENEMYBONUS"
+    }
+  },
+  {
+    "id": 84,
+    "enum": "ITEM_POTENTIAL_SINGLE_UP_01",
+    "name": {
+      "en": "Few Bonus",
+      "ja": "少数ボーナス",
+      "ko": "소수 보너스",
+      "sc": "少数奖励",
+      "tc": "少數獎勵"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 10] Increases item power and heal rate with fewer targets. Effect is up to [30/targets]%.",
+      "ja": "【特性レベルで強化：最大レベル１０】 アイテムの威力、回復力が対象の数が少ないほど増加する。増加量は最大で【３０÷対象の数】％増加する",
+      "ko": "【특성레벨로 강화：최대레벨10】 아이템 위력, 회복력이 대상의 수가 적을수록 증가. 최대 증가량은 【30÷대상의 수】%",
+      "sc": "【随特性等级提升而增强：最高等级10】 道具的威力、恢复能力随目标数量的减少而增加。增加量最多为【30 ÷ 目标数量】%",
+      "tc": "【用特性等級強化：最高等級10】 目標數量越少，道具的威力和回復力越為增加增加量最多為【30÷目標數量】%"
+    },
+    "grade": 16,
+    "max_level": 10,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "2",
+      "lv99_max_0": "30",
+      "subTag_0": "ITEM_SUB_BTL_SHORT_ENEMYBONUS"
+    }
+  },
+  {
+    "id": 85,
+    "enum": "ITEM_POTENTIAL_SINGLE_UP_02",
+    "name": {
+      "en": "Few Bonus+",
+      "ja": "少数ボーナス＋",
+      "ko": "소수 보너스＋",
+      "sc": "少数奖励+",
+      "tc": "少數獎勵+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 15] Increases item power and heal rate with fewer targets. Effect is up to [45/targets]%.",
+      "ja": "【特性レベルで強化：最大レベル１５】 アイテムの威力、回復力が対象の数が少ないほど増加する。増加量は最大で【４５÷対象の数】％増加する",
+      "ko": "【특성레벨로 강화：최대레벨15】 아이템 위력, 회복력이 대상의 수가 적을수록 증가. 최대 증가량은 【45÷대상의 수】%",
+      "sc": "【随特性等级提升而增强：最高等级15】 道具的威力、恢复能力随目标数量的减少而增加。增加量最多为【45 ÷ 目标数量】%",
+      "tc": "【用特性等級強化：最高等級15】 目標數量越少，道具的威力和回復力越為增加增加量最多為【45÷目標數量】%"
+    },
+    "grade": 28,
+    "max_level": 15,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "4",
+      "lv99_max_0": "45",
+      "subTag_0": "ITEM_SUB_BTL_SHORT_ENEMYBONUS"
+    }
+  },
+  {
+    "id": 86,
+    "enum": "ITEM_POTENTIAL_SINGLE_UP_03",
+    "name": {
+      "en": "Few Bonus++",
+      "ja": "少数ボーナス＋＋",
+      "ko": "소수 보너스＋＋",
+      "sc": "少数奖励++",
+      "tc": "少數獎勵++"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 20] Increases item power and heal rate with fewer targets. Effect is up to [60/targets]%.",
+      "ja": "【特性レベルで強化：最大レベル２０】 アイテムの威力、回復力が対象の数が少ないほど増加する。増加量は最大で【６０÷対象の数】％増加する",
+      "ko": "【특성레벨로 강화：최대레벨20】 아이템 위력, 회복력이 대상의 수가 적을수록 증가. 최대 증가량은 【60÷대상의 수】%",
+      "sc": "【随特性等级提升而增强：最高等级20】 道具的威力、恢复能力随目标数量的减少而增加。增加量最多为【60 ÷ 目标数量】%",
+      "tc": "【用特性等級強化：最高等級20】 目標數量越少，道具的威力和回復力越為增加增加量最多為【60÷目標數量】%"
+    },
+    "grade": 50,
+    "max_level": 20,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "6",
+      "lv99_max_0": "60",
+      "subTag_0": "ITEM_SUB_BTL_SHORT_ENEMYBONUS"
+    }
+  },
+  {
+    "id": 87,
+    "enum": "ITEM_POTENTIAL_SINGLE_UP_04",
+    "name": {
+      "en": "Single Bonus",
+      "ja": "シングルボーナス",
+      "ko": "싱글 보너스",
+      "sc": "单体奖励",
+      "tc": "單體獎勵"
+    },
+    "desc": {
+      "en": "Increases item power and heal rate with fewer targets. Effect is [30/targets]%.",
+      "ja": "アイテムの威力、回復力が対象の数が少ないほど増加する。増加量は【３０÷対象の数】％増加する",
+      "ko": "아이템 위력, 회복력이 대상의 수가 적을수록 증가. 증가량은 【30÷대상의 수】%",
+      "sc": "道具的威力、恢复能力随目标数量的减少而增加。增加量为【30 ÷ 目标数量】%",
+      "tc": "目標數量越少，道具的威力和回復力越為增加增加量為【30÷目標數量】%"
+    },
+    "grade": 31,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "30",
+      "lv99_max_0": "30",
+      "subTag_0": "ITEM_SUB_BTL_SHORT_ENEMYBONUS"
+    }
+  },
+  {
+    "id": 88,
+    "enum": "ITEM_POTENTIAL_SINGLE_UP_05",
+    "name": {
+      "en": "Single Blast",
+      "ja": "シングルブラスト",
+      "ko": "싱글 블라스트",
+      "sc": "单体风暴",
+      "tc": "單體風暴"
+    },
+    "desc": {
+      "en": "Increases item power and heal rate with fewer targets. Effect is [45/targets]%.",
+      "ja": "アイテムの威力、回復力が対象の数が少ないほど増加する。増加量は【４５÷対象の数】％増加する",
+      "ko": "아이템 위력, 회복력이 대상의 수가 적을수록 증가. 증가량은 【45÷대상의 수】%",
+      "sc": "道具的威力、恢复能力随目标数量的减少而增加。增加量为【45 ÷ 目标数量】%",
+      "tc": "目標數量越少，道具的威力和回復力越為增加增加量為【45÷目標數量】%"
+    },
+    "grade": 42,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "45",
+      "lv99_max_0": "45",
+      "subTag_0": "ITEM_SUB_BTL_SHORT_ENEMYBONUS"
+    }
+  },
+  {
+    "id": 94,
+    "enum": "ITEM_POTENTIAL_QUICK_USE_01",
+    "name": {
+      "en": "Rapid",
+      "ja": "高速使用",
+      "ko": "고속 사용",
+      "sc": "高速使用",
+      "tc": "高速使用"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 10] Reduces WT by 10%, but also reduces power and heal amount. Amount decreased reduces with trait level.",
+      "ja": "【特性レベルで強化：最大レベル１０】 アイテム使用時のＷＴを１０％短縮する代わりに威力、回復力が少し減少する。減少量は特性レベルで緩和する",
+      "ko": "【특성레벨로 강화：최대레벨10】 아이템 사용 시 WT가 10% 단축되는 대신 위력, 회복력이 조금 감소. 감소량은 특성레벨에 따라 완화",
+      "sc": "【随特性等级提升而增强：最高等级10】 使用道具时的WT缩短10%，但威力、恢复能力小幅减少。减少量随特性等级的提升而缩小",
+      "tc": "【用特性等級強化：最高等級10】 道具使用時的WT縮短10%，但威力與回復力少量減少。特性等級越高減少量越低"
+    },
+    "grade": 16,
+    "max_level": 10,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "10",
+      "lv99_max_0": "10",
+      "subTag_0": "ITEM_SUB_BTL_QUICK_USE",
+      "min_1": "-10",
+      "lv99_max_1": "0",
+      "subTag_1": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 95,
+    "enum": "ITEM_POTENTIAL_QUICK_USE_02",
+    "name": {
+      "en": "Rapid+",
+      "ja": "高速使用＋",
+      "ko": "고속 사용＋",
+      "sc": "高速使用+",
+      "tc": "高速使用+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 20] Reduces WT by 20%, but also reduces power and heal amount. Amount decreased reduces with trait level.",
+      "ja": "【特性レベルで強化：最大レベル２０】 アイテム使用時のＷＴを２０％短縮する代わりに威力、回復力が減少する。減少量は特性レベルで緩和する",
+      "ko": "【특성레벨로 강화：최대레벨20】 아이템 사용 시 WT가 20% 단축되는 대신 위력, 회복력이 감소. 감소량은 특성레벨에 따라 완화",
+      "sc": "【随特性等级提升而增强：最高等级20】 使用道具时的WT缩短20%，但威力、恢复能力减少。减少量随特性等级的提升而缩小",
+      "tc": "【用特性等級強化：最高等級20】 道具使用時的WT縮短20%，但威力與回復力減少。特性等級越高減少量越低"
+    },
+    "grade": 24,
+    "max_level": 20,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "20",
+      "lv99_max_0": "20",
+      "subTag_0": "ITEM_SUB_BTL_QUICK_USE",
+      "min_1": "-20",
+      "lv99_max_1": "-5",
+      "subTag_1": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 96,
+    "enum": "ITEM_POTENTIAL_QUICK_USE_03",
+    "name": {
+      "en": "Rapid++",
+      "ja": "高速使用＋＋",
+      "ko": "고속 사용＋＋",
+      "sc": "高速使用++",
+      "tc": "高速使用++"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 30] Reduces WT by 45%, but also reduces power and heal amount. Amount decreased reduces with trait level.",
+      "ja": "【特性レベルで強化：最大レベル３０】 アイテム使用時のＷＴを４５％短縮する代わりに威力、回復力が大きく減少する。減少量は特性レベルで緩和する",
+      "ko": "【특성레벨로 강화：최대레벨30】 아이템 사용 시 WT가 45% 단축되는 대신 위력, 회복력이 크게 감소. 감소량은 특성레벨에 따라 완화",
+      "sc": "【随特性等级提升而增强：最高等级30】 使用道具时的WT缩短45%，但威力、恢复能力大幅减少。减少量随特性等级的提升而缩小",
+      "tc": "【用特性等級強化：最高等級30】 道具使用時的WT縮短45%，但威力與回復力大量減少。特性等級越高減少量越低"
+    },
+    "grade": 42,
+    "max_level": 30,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "45",
+      "lv99_max_0": "45",
+      "subTag_0": "ITEM_SUB_BTL_QUICK_USE",
+      "min_1": "-45",
+      "lv99_max_1": "-10",
+      "subTag_1": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 97,
+    "enum": "ITEM_POTENTIAL_QUICK_USE_04",
+    "name": {
+      "en": "Sonic Throw",
+      "ja": "ソニックスロー",
+      "ko": "소닉 스로",
+      "sc": "音速投掷",
+      "tc": "音速投擲"
+    },
+    "desc": {
+      "en": "Reduces WT by 15%, but also reduces power and heal amount by 15%.",
+      "ja": "アイテム使用時のＷＴを１５％短縮され、代わりに威力、回復力が１５％減少する",
+      "ko": "아이템 사용 시 WT가 15% 단축되는 대신 위력, 회복력이 15% 감소",
+      "sc": "使用道具时的WT缩短15%，但威力、恢复能力减少15%。",
+      "tc": "道具使用時的WT縮短15%，但威力與回復力減少15%"
+    },
+    "grade": 28,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "15",
+      "lv99_max_0": "15",
+      "subTag_0": "ITEM_SUB_BTL_QUICK_USE",
+      "min_1": "-15",
+      "lv99_max_1": "-15",
+      "subTag_1": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 98,
+    "enum": "ITEM_POTENTIAL_QUICK_USE_05",
+    "name": {
+      "en": "Lightning Throw",
+      "ja": "ライトニングスロー",
+      "ko": "라이트닝 스로",
+      "sc": "闪电投掷",
+      "tc": "閃電投擲"
+    },
+    "desc": {
+      "en": "Reduces WT by 30%, but also reduces power and heal amount by 30%.",
+      "ja": "アイテム使用時のＷＴを３０％短縮され、代わりに威力、回復力が３０％減少する",
+      "ko": "아이템 사용 시 WT가 30% 단축되는 대신 위력, 회복력이 30% 감소",
+      "sc": "使用道具时的WT缩短30%，但威力、恢复能力减少30%。",
+      "tc": "道具使用時的WT縮短30%，但威力與回復力減少30%"
+    },
+    "grade": 36,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "30",
+      "lv99_max_0": "30",
+      "subTag_0": "ITEM_SUB_BTL_QUICK_USE",
+      "min_1": "-30",
+      "lv99_max_1": "-30",
+      "subTag_1": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 99,
+    "enum": "ITEM_POTENTIAL_POWER_USE_01",
+    "name": {
+      "en": "Power Throw",
+      "ja": "パワースロー",
+      "ko": "파워 스로",
+      "sc": "力量投掷",
+      "tc": "力量投擲"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 10] Slightly extends WT when using item, but also increases power and heal amount by 10%.",
+      "ja": "【特性レベルで強化：最大レベル１０】 アイテム使用時のＷＴを少し延長する代わりに威力、回復力を最大で１０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨10】 아이템 사용 시 WT가 조금 연장되는 대신 위력, 회복력이 최대 10% 증가",
+      "sc": "【随特性等级提升而增强：最高等级10】 使用道具时的WT小幅延长，但威力、恢复能力最多增加10%",
+      "tc": "【用特性等級強化：最高等級10】 道具使用時的WT少量延長，但威力與回復力最多可增加10%"
+    },
+    "grade": 16,
+    "max_level": 10,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "-10",
+      "lv99_max_0": "-10",
+      "subTag_0": "ITEM_SUB_BTL_QUICK_USE",
+      "min_1": "1",
+      "lv99_max_1": "10",
+      "subTag_1": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 100,
+    "enum": "ITEM_POTENTIAL_POWER_USE_02",
+    "name": {
+      "en": "Power Throw+",
+      "ja": "パワースロー＋",
+      "ko": "파워 스로＋",
+      "sc": "力量投掷+",
+      "tc": "力量投擲+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 20] Moderately extends WT when using item, but also increases power and heal amount by 20%.",
+      "ja": "【特性レベルで強化：最大レベル２０】 アイテム使用時のＷＴを延長する代わりに威力、回復力を最大で２０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨20】 아이템 사용 시 WT가 연장되는 대신 위력, 회복력이 최대 20% 증가",
+      "sc": "【随特性等级提升而增强：最高等级20】 使用道具时的WT小幅延长，但威力、恢复能力最多增加20%",
+      "tc": "【用特性等級強化：最高等級20】 道具使用時的WT少量延長，但威力與回復力最多可增加20%"
+    },
+    "grade": 24,
+    "max_level": 20,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "-20",
+      "lv99_max_0": "-20",
+      "subTag_0": "ITEM_SUB_BTL_QUICK_USE",
+      "min_1": "5",
+      "lv99_max_1": "20",
+      "subTag_1": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 101,
+    "enum": "ITEM_POTENTIAL_POWER_USE_03",
+    "name": {
+      "en": "Power Throw++",
+      "ja": "パワースロー＋＋",
+      "ko": "파워 스로＋＋",
+      "sc": "力量投掷++",
+      "tc": "力量投擲++"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 30] Greatly extends WT when using item, but also increases power and heal amount by 45%.",
+      "ja": "【特性レベルで強化：最大レベル３０】 アイテム使用時のＷＴを大きく延長する代わりに威力、回復力を最大で４５％増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 아이템 사용 시 WT가 크게 연장되는 대신 위력, 회복력이 최대 45% 증가",
+      "sc": "【随特性等级提升而增强：最高等级30】 使用道具时的WT小幅延长，但威力、恢复能力最多增加45%",
+      "tc": "【用特性等級強化：最高等級30】 道具使用時的WT少量延長，但威力與回復力最多可增加45%"
+    },
+    "grade": 46,
+    "max_level": 30,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "-45",
+      "lv99_max_0": "-45",
+      "subTag_0": "ITEM_SUB_BTL_QUICK_USE",
+      "min_1": "10",
+      "lv99_max_1": "45",
+      "subTag_1": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 102,
+    "enum": "ITEM_POTENTIAL_POWER_USE_04",
+    "name": {
+      "en": "Strong Throw",
+      "ja": "ストロングスロー",
+      "ko": "스트롱 스로",
+      "sc": "强力投掷",
+      "tc": "全力投擲"
+    },
+    "desc": {
+      "en": "Extends WT by 15% when using item, but also increases power and heal amount by 15%.",
+      "ja": "アイテム使用時のＷＴを１５％延長され、代わりに威力、回復力が１５％増加する",
+      "ko": "아이템 사용 시 WT가 15% 연장되는 대신 위력, 회복력이 최대 15% 증가",
+      "sc": "使用道具时的WT延长15%，但威力、恢复能力增加15%",
+      "tc": "道具使用時的WT延長15%，但威力與回復力增加15%"
+    },
+    "grade": 28,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "-15",
+      "lv99_max_0": "-15",
+      "subTag_0": "ITEM_SUB_BTL_QUICK_USE",
+      "min_1": "15",
+      "lv99_max_1": "15",
+      "subTag_1": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 103,
+    "enum": "ITEM_POTENTIAL_POWER_USE_05",
+    "name": {
+      "en": "God Throw",
+      "ja": "ゴッドスロー",
+      "ko": "갓 슬로",
+      "sc": "神之投掷",
+      "tc": "神之投擲"
+    },
+    "desc": {
+      "en": "Extends WT by 30% when using item, but also increases power and heal amount by 30%.",
+      "ja": "アイテム使用時のＷＴを３０％延長され、代わりに威力、回復力が３０％増加する",
+      "ko": "아이템 사용 시 WT가 30% 연장되는 대신 위력, 회복력이 최대 30% 증가",
+      "sc": "使用道具时的WT延长30%，但威力、恢复能力增加30%",
+      "tc": "道具使用時的WT延長30%，但威力與回復力增加30%"
+    },
+    "grade": 41,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "-30",
+      "lv99_max_0": "-30",
+      "subTag_0": "ITEM_SUB_BTL_QUICK_USE",
+      "min_1": "30",
+      "lv99_max_1": "30",
+      "subTag_1": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 104,
+    "enum": "ITEM_POTENTIAL_ADD_BREAK_DMG_01",
+    "name": {
+      "en": "Enhance Finisher",
+      "ja": "追い討ち強化",
+      "ko": "추격 강화",
+      "sc": "追击强化",
+      "tc": "追擊強化"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 10] Deals 20% additional damage to stunned targets.",
+      "ja": "【特性レベルで強化：最大レベル１０】 ブレイク中の対象に与えるダメージが最大で２０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨10】 브레이크 상태의 대상에게 주는 대미지가 최대 20% 증가",
+      "sc": "【随特性等级提升而增强：最高等级10】 对破防状态的目标造成的伤害最多增加20%",
+      "tc": "【用特性等級強化：最高等級10】 對處於破防狀態的對象增加傷害，最多可增加20%"
+    },
+    "grade": 12,
+    "max_level": 10,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "3",
+      "lv99_max_0": "20",
+      "subTag_0": "ITEM_SUB_BREAKING_BONUS"
+    }
+  },
+  {
+    "id": 105,
+    "enum": "ITEM_POTENTIAL_ADD_BREAK_DMG_02",
+    "name": {
+      "en": "Enhance Finisher+",
+      "ja": "追い討ち強化＋",
+      "ko": "추격 강화＋",
+      "sc": "追击强化+",
+      "tc": "追擊強化+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 20] Deals 35% additional damage to stunned targets.",
+      "ja": "【特性レベルで強化：最大レベル２０】 ブレイク中の対象に与えるダメージが最大で３５％増加する",
+      "ko": "【특성레벨로 강화：최대레벨20】 브레이크 상태의 대상에게 주는 대미지가 최대 35% 증가",
+      "sc": "【随特性等级提升而增强：最高等级20】 对破防状态的目标造成的伤害最多增加35%",
+      "tc": "【用特性等級強化：最高等級20】 對處於破防狀態的對象增加傷害，最多可增加35%"
+    },
+    "grade": 24,
+    "max_level": 20,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "6",
+      "lv99_max_0": "35",
+      "subTag_0": "ITEM_SUB_BREAKING_BONUS"
+    }
+  },
+  {
+    "id": 106,
+    "enum": "ITEM_POTENTIAL_ADD_BREAK_DMG_03",
+    "name": {
+      "en": "Enhance Finisher++",
+      "ja": "追い討ち強化＋＋",
+      "ko": "추격 강화＋＋",
+      "sc": "追击强化++",
+      "tc": "追擊強化++"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 30] Deals 50% additional damage to stunned targets.",
+      "ja": "【特性レベルで強化：最大レベル３０】 ブレイク中の対象に与えるダメージが最大で５０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 브레이크 상태의 대상에게 주는 대미지가 최대 50% 증가",
+      "sc": "【随特性等级提升而增强：最高等级30】 对破防状态的目标造成的伤害最多增加50%",
+      "tc": "【用特性等級強化：最高等級30】 對處於破防狀態的對象增加傷害，最多可增加50%"
+    },
+    "grade": 45,
+    "max_level": 30,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "10",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_BREAKING_BONUS"
+    }
+  },
+  {
+    "id": 107,
+    "enum": "ITEM_POTENTIAL_ADD_BREAK_DMG_04",
+    "name": {
+      "en": "Ruthless Strike",
+      "ja": "情け無用の一撃",
+      "ko": "인정없는 일격",
+      "sc": "无怜悯的一击",
+      "tc": "無憐憫的一擊"
+    },
+    "desc": {
+      "en": "Deals 25% additional damage to stunned targets.",
+      "ja": "ブレイク中の対象に与えるダメージが２５％増加する",
+      "ko": "브레이크 상태의 대상에게 주는 대미지가 25% 증가",
+      "sc": "对破防状态的目标造成的伤害增加25%",
+      "tc": "對處於破防狀態的對象增加25%傷害"
+    },
+    "grade": 26,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "25",
+      "lv99_max_0": "25",
+      "subTag_0": "ITEM_SUB_BREAKING_BONUS"
+    }
+  },
+  {
+    "id": 108,
+    "enum": "ITEM_POTENTIAL_ADD_BREAK_DMG_05",
+    "name": {
+      "en": "Merciless Strike",
+      "ja": "無慈悲な一撃",
+      "ko": "무자비한 일격",
+      "sc": "冷酷无赦的一击",
+      "tc": "冷酷無赦的一擊"
+    },
+    "desc": {
+      "en": "Deals 40% additional damage to stunned targets.",
+      "ja": "ブレイク中の対象に与えるダメージが４０％増加する",
+      "ko": "브레이크 상태의 대상에게 주는 대미지가 40% 증가",
+      "sc": "对破防状态的目标造成的伤害增加40%",
+      "tc": "對處於破防狀態的對象增加40%傷害"
+    },
+    "grade": 39,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "40",
+      "lv99_max_0": "40",
+      "subTag_0": "ITEM_SUB_BREAKING_BONUS"
+    }
+  },
+  {
+    "id": 109,
+    "enum": "ITEM_POTENTIAL_MAXHP_01",
+    "name": {
+      "en": "HP Charge",
+      "ja": "ＨＰ強化",
+      "ko": "HP강화",
+      "sc": "HP强化",
+      "tc": "HP強化"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 30] Slightly increases maximum HP.",
+      "ja": "【特性レベルで強化：最大レベル３０】 最大ＨＰが少し増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 최대HP가 조금 증가",
+      "sc": "【随特性等级提升而增强：最高等级30】 HP上限小幅提升",
+      "tc": "【用特性等級強化：最高等級30】 最大HP少量增加"
+    },
+    "grade": 8,
+    "max_level": 30,
+    "arm": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "30",
+      "subTag_0": "ITEM_SUB_EQI_ADD_MAXHP"
+    }
+  },
+  {
+    "id": 110,
+    "enum": "ITEM_POTENTIAL_MAXHP_02",
+    "name": {
+      "en": "HP Charge+",
+      "ja": "ＨＰ強化＋",
+      "ko": "HP강화＋",
+      "sc": "HP强化+",
+      "tc": "HP強化+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 99] Moderately increases maximum HP.",
+      "ja": "【特性レベルで強化：最大レベル６０】 最大ＨＰが増加する",
+      "ko": "【특성레벨로 강화：최대레벨60】 최대HP가 증가",
+      "sc": "【随特性等级提升而增强：最高等级60】 提升HP上限",
+      "tc": "【用特性等級強化：最高等級60】 最大HP增加"
+    },
+    "grade": 21,
+    "max_level": 60,
+    "arm": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "60",
+      "subTag_0": "ITEM_SUB_EQI_ADD_MAXHP"
+    }
+  },
+  {
+    "id": 111,
+    "enum": "ITEM_POTENTIAL_MAXHP_03",
+    "name": {
+      "en": "HP Charge++",
+      "ja": "ＨＰ強化＋＋",
+      "ko": "HP강화＋＋",
+      "sc": "HP强化++",
+      "tc": "HP強化++"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 99] Greatly increases maximum HP.",
+      "ja": "【特性レベルで強化：最大レベル９９】 最大ＨＰが大きく増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 최대HP가 크게 증가",
+      "sc": "【随特性等级提升而增强：最高等级99】 HP上限大幅提升",
+      "tc": "【用特性等級強化：最高等級99】 最大HP大量增加"
+    },
+    "grade": 36,
+    "max_level": 99,
+    "arm": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "100",
+      "subTag_0": "ITEM_SUB_EQI_ADD_MAXHP"
+    }
+  },
+  {
+    "id": 112,
+    "enum": "ITEM_POTENTIAL_MAXHP_04",
+    "name": {
+      "en": "Swelling Power",
+      "ja": "みなぎる力",
+      "ko": "가득차는 힘",
+      "sc": "洋溢之力",
+      "tc": "洋溢之力"
+    },
+    "desc": {
+      "en": "Increases maximum HP.",
+      "ja": "最大ＨＰが固定で増加する",
+      "ko": "최대HP가 고정수치로 증가",
+      "sc": "HP上限固定值提升",
+      "tc": "最大HP增加，增加值固定"
+    },
+    "grade": 30,
+    "arm": true,
+    "advanced": {
+      "min_0": "25",
+      "lv99_max_0": "25",
+      "subTag_0": "ITEM_SUB_EQI_ADD_MAXHP"
+    }
+  },
+  {
+    "id": 113,
+    "enum": "ITEM_POTENTIAL_MAXHP_05",
+    "name": {
+      "en": "Life Force",
+      "ja": "生命の力",
+      "ko": "생명의 힘",
+      "sc": "生命之力",
+      "tc": "生命之力"
+    },
+    "desc": {
+      "en": "Greatly increases maximum HP.",
+      "ja": "最大ＨＰが固定で大きく増加する",
+      "ko": "최대HP가 고정수치로 크게 증가",
+      "sc": "HP上限固定值大幅提升",
+      "tc": "最大HP大量增加，增加值固定"
+    },
+    "grade": 42,
+    "arm": true,
+    "advanced": {
+      "min_0": "50",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_EQI_ADD_MAXHP"
+    }
+  },
+  {
+    "id": 114,
+    "enum": "ITEM_POTENTIAL_ATK_01",
+    "name": {
+      "en": "Attack Charge",
+      "ja": "攻撃強化",
+      "ko": "공격 강화",
+      "sc": "攻击强化",
+      "tc": "攻擊強化"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 15] Slightly increases ATK.",
+      "ja": "【特性レベルで強化：最大レベル１５】 攻撃力が少し増加する",
+      "ko": "【특성레벨로 강화：최대레벨15】 공격력이 조금 증가",
+      "sc": "【随特性等级提升而增强：最高等级15】 攻击力小幅提升",
+      "tc": "【用特性等級強化：最高等級15】 攻擊力少量增加"
+    },
+    "grade": 8,
+    "max_level": 15,
+    "wep": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "15",
+      "subTag_0": "ITEM_SUB_EQI_ADD_ATTACK"
+    }
+  },
+  {
+    "id": 115,
+    "enum": "ITEM_POTENTIAL_ATK_02",
+    "name": {
+      "en": "Attack Charge+",
+      "ja": "攻撃強化＋",
+      "ko": "공격 강화＋",
+      "sc": "攻击强化+",
+      "tc": "攻擊強化+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 30] Moderately increases ATK.",
+      "ja": "【特性レベルで強化：最大レベル３０】 攻撃力が増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 공격력이 증가",
+      "sc": "【随特性等级提升而增强：最高等级30】 攻击力提升",
+      "tc": "【用特性等級強化：最高等級30】 攻擊力增加"
+    },
+    "grade": 21,
+    "max_level": 30,
+    "wep": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "30",
+      "subTag_0": "ITEM_SUB_EQI_ADD_ATTACK"
+    }
+  },
+  {
+    "id": 116,
+    "enum": "ITEM_POTENTIAL_ATK_03",
+    "name": {
+      "en": "Attack Charge++",
+      "ja": "攻撃強化＋＋",
+      "ko": "공격 강화＋＋",
+      "sc": "攻击强化++",
+      "tc": "攻擊強化++"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 50] Greatly increases ATK.",
+      "ja": "【特性レベルで強化：最大レベル５０】 攻撃力が大きく増加する",
+      "ko": "【특성레벨로 강화：최대레벨50】 공격력이 크게 증가",
+      "sc": "【随特性等级提升而增强：最高等级50】 攻击力大幅提升",
+      "tc": "【用特性等級強化：最高等級50】 攻擊力大量增加"
+    },
+    "grade": 36,
+    "max_level": 50,
+    "wep": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_EQI_ADD_ATTACK"
+    }
+  },
+  {
+    "id": 117,
+    "enum": "ITEM_POTENTIAL_ATK_04",
+    "name": {
+      "en": "Beastly Power",
+      "ja": "猛獣の力",
+      "ko": "맹수의 힘",
+      "sc": "猛兽之力",
+      "tc": "猛獸之力"
+    },
+    "desc": {
+      "en": "Increases ATK.",
+      "ja": "攻撃力が固定で増加する",
+      "ko": "공격력이 고정수치로 증가",
+      "sc": "攻击力固定值提升",
+      "tc": "攻擊力增加，增加值固定"
+    },
+    "grade": 30,
+    "wep": true,
+    "advanced": {
+      "min_0": "10",
+      "lv99_max_0": "10",
+      "subTag_0": "ITEM_SUB_EQI_ADD_ATTACK"
+    }
+  },
+  {
+    "id": 118,
+    "enum": "ITEM_POTENTIAL_ATK_05",
+    "name": {
+      "en": "War God's Power",
+      "ja": "軍神の力",
+      "ko": "군신의 힘",
+      "sc": "军神之力",
+      "tc": "軍神之力"
+    },
+    "desc": {
+      "en": "Greatly increases ATK.",
+      "ja": "攻撃力が固定で大きく増加する",
+      "ko": "공격력이 고정수치로 크게 증가",
+      "sc": "攻击力固定值大幅提升",
+      "tc": "攻擊力大量增加，增加值固定"
+    },
+    "grade": 42,
+    "wep": true,
+    "advanced": {
+      "min_0": "25",
+      "lv99_max_0": "25",
+      "subTag_0": "ITEM_SUB_EQI_ADD_ATTACK"
+    }
+  },
+  {
+    "id": 119,
+    "enum": "ITEM_POTENTIAL_DEF_01",
+    "name": {
+      "en": "Defense Charge",
+      "ja": "防御強化",
+      "ko": "방어 강화",
+      "sc": "防御强化",
+      "tc": "防禦強化"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 15] Slightly increases DEF.",
+      "ja": "【特性レベルで強化：最大レベル１５】 防御力が少し増加する",
+      "ko": "【특성레벨로 강화：최대레벨15】 방어력이 조금 증가",
+      "sc": "【随特性等级提升而增强：最高等级15】 防御力小幅提升",
+      "tc": "【用特性等級強化：最高等級15】 防禦力少量增加"
+    },
+    "grade": 8,
+    "max_level": 15,
+    "arm": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "15",
+      "subTag_0": "ITEM_SUB_EQI_ADD_DEFENSE"
+    }
+  },
+  {
+    "id": 120,
+    "enum": "ITEM_POTENTIAL_DEF_02",
+    "name": {
+      "en": "Defense Charge+",
+      "ja": "防御強化＋",
+      "ko": "방어 강화＋",
+      "sc": "防御强化+",
+      "tc": "防禦強化+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 30] Moderately increases DEF.",
+      "ja": "【特性レベルで強化：最大レベル３０】 防御力が増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 방어력이 증가",
+      "sc": "【随特性等级提升而增强：最高等级30】 防御力提升",
+      "tc": "【用特性等級強化：最高等級30】 防禦力增加"
+    },
+    "grade": 21,
+    "max_level": 30,
+    "arm": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "30",
+      "subTag_0": "ITEM_SUB_EQI_ADD_DEFENSE"
+    }
+  },
+  {
+    "id": 121,
+    "enum": "ITEM_POTENTIAL_DEF_03",
+    "name": {
+      "en": "Defense Charge++",
+      "ja": "防御強化＋＋",
+      "ko": "방어 강화＋＋",
+      "sc": "防御强化++",
+      "tc": "防禦強化++"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 50] Greatly increases DEF.",
+      "ja": "【特性レベルで強化：最大レベル５０】 防御力が大きく増加する",
+      "ko": "【특성레벨로 강화：최대레벨50】 방어력이 크게 증가",
+      "sc": "【随特性等级提升而增强：最高等级50】 防御力大幅提升",
+      "tc": "【用特性等級強化：最高等級50】 防禦力大量增加"
+    },
+    "grade": 36,
+    "max_level": 50,
+    "arm": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_EQI_ADD_DEFENSE"
+    }
+  },
+  {
+    "id": 122,
+    "enum": "ITEM_POTENTIAL_DEF_04",
+    "name": {
+      "en": "Steel Protection",
+      "ja": "鋼鉄の守り",
+      "ko": "강철의 수호",
+      "sc": "钢铁守备",
+      "tc": "鋼鐵守備"
+    },
+    "desc": {
+      "en": "Increases DEF.",
+      "ja": "防御力が固定で増加する",
+      "ko": "방어력이 고정수치로 증가",
+      "sc": "防御力固定值提升",
+      "tc": "防禦力增加，增加值固定"
+    },
+    "grade": 30,
+    "arm": true,
+    "advanced": {
+      "min_0": "10",
+      "lv99_max_0": "10",
+      "subTag_0": "ITEM_SUB_EQI_ADD_DEFENSE"
+    }
+  },
+  {
+    "id": 123,
+    "enum": "ITEM_POTENTIAL_DEF_05",
+    "name": {
+      "en": "Dragonscale Protection",
+      "ja": "竜鱗の守り",
+      "ko": "용린의 수호",
+      "sc": "龙鳞守备",
+      "tc": "龍鱗守備"
+    },
+    "desc": {
+      "en": "Greatly increases DEF.",
+      "ja": "防御力が固定で大きく増加する",
+      "ko": "방어력이 고정수치로 크게 증가",
+      "sc": "防御力固定值大幅提升",
+      "tc": "防禦力大量增加，增加值固定"
+    },
+    "grade": 42,
+    "arm": true,
+    "advanced": {
+      "min_0": "25",
+      "lv99_max_0": "25",
+      "subTag_0": "ITEM_SUB_EQI_ADD_DEFENSE"
+    }
+  },
+  {
+    "id": 124,
+    "enum": "ITEM_POTENTIAL_SPD_01",
+    "name": {
+      "en": "Speed Charge",
+      "ja": "素早さ強化",
+      "ko": "민첩성 강화",
+      "sc": "敏捷强化",
+      "tc": "敏捷強化"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 15] Slightly increases SPD.",
+      "ja": "【特性レベルで強化：最大レベル１５】 素早さが少し増加する",
+      "ko": "【특성레벨로 강화：최대레벨15】 민첩성이 조금 증가",
+      "sc": "【随特性等级提升而增强：最高等级15】 敏捷小幅提升",
+      "tc": "【用特性等級強化：最高等級15】 敏捷少量增加"
+    },
+    "grade": 8,
+    "max_level": 15,
+    "acc": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "15",
+      "subTag_0": "ITEM_SUB_EQI_ADD_SPEED"
+    }
+  },
+  {
+    "id": 125,
+    "enum": "ITEM_POTENTIAL_SPD_02",
+    "name": {
+      "en": "Speed Charge+",
+      "ja": "素早さ強化＋",
+      "ko": "민첩성 강화＋",
+      "sc": "敏捷强化+",
+      "tc": "敏捷強化+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 30] Moderately increases SPD.",
+      "ja": "【特性レベルで強化：最大レベル３０】 素早さが増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 민첩성이 증가",
+      "sc": "【随特性等级提升而增强：最高等级30】 敏捷提升",
+      "tc": "【用特性等級強化：最高等級30】 敏捷增加"
+    },
+    "grade": 21,
+    "max_level": 30,
+    "acc": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "30",
+      "subTag_0": "ITEM_SUB_EQI_ADD_SPEED"
+    }
+  },
+  {
+    "id": 126,
+    "enum": "ITEM_POTENTIAL_SPD_03",
+    "name": {
+      "en": "Speed Charge++",
+      "ja": "素早さ強化＋＋",
+      "ko": "민첩성 강화＋＋",
+      "sc": "敏捷强化++",
+      "tc": "敏捷強化++"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 50] Greatly increases SPD.",
+      "ja": "【特性レベルで強化：最大レベル５０】 素早さが大きく増加する",
+      "ko": "【특성레벨로 강화：최대레벨50】 민첩성이 크게 증가",
+      "sc": "【随特性等级提升而增强：最高等级50】 敏捷大幅提升",
+      "tc": "【用特性等級強化：最高等級50】 敏捷大量增加"
+    },
+    "grade": 36,
+    "max_level": 50,
+    "acc": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_EQI_ADD_SPEED"
+    }
+  },
+  {
+    "id": 127,
+    "enum": "ITEM_POTENTIAL_SPD_04",
+    "name": {
+      "en": "Supersonic",
+      "ja": "音速の脚力",
+      "ko": "음속의 각력",
+      "sc": "音速脚力",
+      "tc": "音速的腳力"
+    },
+    "desc": {
+      "en": "Increases SPD.",
+      "ja": "素早さが固定で増加する",
+      "ko": "민첩성이 고정수치로 증가",
+      "sc": "敏捷固定值提升",
+      "tc": "敏捷增加，增加值固定"
+    },
+    "grade": 30,
+    "acc": true,
+    "advanced": {
+      "min_0": "10",
+      "lv99_max_0": "10",
+      "subTag_0": "ITEM_SUB_EQI_ADD_SPEED"
+    }
+  },
+  {
+    "id": 128,
+    "enum": "ITEM_POTENTIAL_SPD_05",
+    "name": {
+      "en": "Speed of Light",
+      "ja": "光速の脚力",
+      "ko": "광속의 각력",
+      "sc": "光速的脚力",
+      "tc": "光速的腳力"
+    },
+    "desc": {
+      "en": "Greatly increases SPD.",
+      "ja": "素早さが固定で大きく増加する",
+      "ko": "민첩성이 고정수치로 크게 증가",
+      "sc": "敏捷固定值大幅提升",
+      "tc": "敏捷大量增加，增加值固定"
+    },
+    "grade": 42,
+    "acc": true,
+    "advanced": {
+      "min_0": "25",
+      "lv99_max_0": "25",
+      "subTag_0": "ITEM_SUB_EQI_ADD_SPEED"
+    }
+  },
+  {
+    "id": 129,
+    "enum": "ITEM_POTENTIAL_ATK_AND_DEF",
+    "name": {
+      "en": "ATK & DEF Charge",
+      "ja": "攻防強化",
+      "ko": "공방 강화",
+      "sc": "攻防强化",
+      "tc": "攻防強化"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 40] Slightly increases ATK and DEF.",
+      "ja": "【特性レベルで強化：最大レベル４０】 攻撃力と防御力が増加する",
+      "ko": "【특성레벨로 강화：최대레벨40】 공격력과 방어력이 증가",
+      "sc": "【随特性等级提升而增强：最高等级40】 攻击力和防御力提升",
+      "tc": "【用特性等級強化：最高等級40】 攻擊力與防禦力增加"
+    },
+    "grade": 21,
+    "max_level": 40,
+    "wep": true,
+    "arm": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "20",
+      "subTag_0": "ITEM_SUB_EQI_ADD_ATTACK",
+      "min_1": "1",
+      "lv99_max_1": "20",
+      "subTag_1": "ITEM_SUB_EQI_ADD_DEFENSE"
+    }
+  },
+  {
+    "id": 130,
+    "enum": "ITEM_POTENTIAL_ATK_AND_SPD",
+    "name": {
+      "en": "ATK & SPD Charge",
+      "ja": "攻速強化",
+      "ko": "공속 강화",
+      "sc": "攻速强化",
+      "tc": "攻速強化"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 40] Moderately increases ATK and SPD.",
+      "ja": "【特性レベルで強化：最大レベル４０】 攻撃力と素早さが増加する",
+      "ko": "【특성레벨로 강화：최대레벨40】 공격력과 민첩성이 증가",
+      "sc": "【随特性等级提升而增强：最高等级40】 攻击力和敏捷提升",
+      "tc": "【用特性等級強化：最高等級40】 攻擊力與敏捷增加"
+    },
+    "grade": 21,
+    "max_level": 40,
+    "wep": true,
+    "acc": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "20",
+      "subTag_0": "ITEM_SUB_EQI_ADD_ATTACK",
+      "min_1": "1",
+      "lv99_max_1": "20",
+      "subTag_1": "ITEM_SUB_EQI_ADD_SPEED"
+    }
+  },
+  {
+    "id": 131,
+    "enum": "ITEM_POTENTIAL_SPD_AND_DEF",
+    "name": {
+      "en": "DEF & SPD Charge",
+      "ja": "防速強化",
+      "ko": "방속 강화",
+      "sc": "防速强化",
+      "tc": "防速強化"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 40] Greatly increases DEF and SPD.",
+      "ja": "【特性レベルで強化：最大レベル４０】 防御力と素早さが増加する",
+      "ko": "【특성레벨로 강화：최대레벨40】 방어력과 민첩성이 증가",
+      "sc": "【随特性等级提升而增强：最高等级40】 防御力和敏捷提升",
+      "tc": "【用特性等級強化：最高等級40】 防禦力與敏捷增加"
+    },
+    "grade": 21,
+    "max_level": 40,
+    "arm": true,
+    "acc": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "20",
+      "subTag_0": "ITEM_SUB_EQI_ADD_DEFENSE",
+      "min_1": "1",
+      "lv99_max_1": "20",
+      "subTag_1": "ITEM_SUB_EQI_ADD_SPEED"
+    }
+  },
+  {
+    "id": 132,
+    "enum": "ITEM_POTENTIAL_ALL_PRM_01",
+    "name": {
+      "en": "Stats Charge",
+      "ja": "全能力強化",
+      "ko": "전능력 강화",
+      "sc": "全能力强化",
+      "tc": "全能力強化"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 30] Increases all stats.",
+      "ja": "【特性レベルで強化：最大レベル３０】 全ての能力値が増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 모든 능력치가 증가",
+      "sc": "【随特性等级提升而增强：最高等级30】 全能力值提升",
+      "tc": "【用特性等級強化：最高等級30】 全部能力值增加"
+    },
+    "grade": 32,
+    "max_level": 30,
+    "wep": true,
+    "arm": true,
+    "acc": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "10",
+      "subTag_0": "ITEM_SUB_EQI_ADD_ALLPARAM"
+    }
+  },
+  {
+    "id": 133,
+    "enum": "ITEM_POTENTIAL_ALL_PRM_02",
+    "name": {
+      "en": "Stats Power",
+      "ja": "全能の力",
+      "ko": "전능의 힘",
+      "sc": "全能之力",
+      "tc": "全能之力"
+    },
+    "desc": {
+      "en": "Greatly increases all stats.",
+      "ja": "全ての能力値が増加する",
+      "ko": "모든 능력치가 증가",
+      "sc": "全能力值提升",
+      "tc": "全部能力值增加"
+    },
+    "grade": 50,
+    "wep": true,
+    "arm": true,
+    "acc": true,
+    "advanced": {
+      "min_0": "5",
+      "lv99_max_0": "5",
+      "subTag_0": "ITEM_SUB_EQI_ADD_ALLPARAM"
+    }
+  },
+  {
+    "id": 135,
+    "enum": "ITEM_POTENTIAL_SKILL_BOOST_01",
+    "name": {
+      "en": "Skill Charge",
+      "ja": "スキル強化",
+      "ko": "스킬 강화",
+      "sc": "技能强化",
+      "tc": "技能強化"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 15] Increases skill power by up to 15%.",
+      "ja": "【特性レベルで強化：最大レベル１５】 スキルの威力が最大１５％増加する",
+      "ko": "【특성레벨로 강화：최대레벨15】 스킬 위력이 최대 15% 증가",
+      "sc": "【随特性等级提升而增强：最高等级15】 技能威力最多增加15%",
+      "tc": "【用特性等級強化：最高等級15】 技能的威力最多可增加15%"
+    },
+    "grade": 8,
+    "max_level": 15,
+    "wep": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "15",
+      "subTag_0": "ITEM_SUB_EQI_ADD_SKILLPOWER"
+    }
+  },
+  {
+    "id": 136,
+    "enum": "ITEM_POTENTIAL_SKILL_BOOST_02",
+    "name": {
+      "en": "Skill Charge+",
+      "ja": "スキル強化＋",
+      "ko": "스킬 강화＋",
+      "sc": "技能强化+",
+      "tc": "技能強化+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 30] Increases skill power by up to 30%.",
+      "ja": "【特性レベルで強化：最大レベル３０】 スキルの威力が最大３０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨30】 스킬 위력이 최대 30% 증가",
+      "sc": "【随特性等级提升而增强：最高等级30】 技能威力最多增加30%",
+      "tc": "【用特性等級強化：最高等級30】 技能的威力最多可增加30%"
+    },
+    "grade": 21,
+    "max_level": 30,
+    "wep": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "30",
+      "subTag_0": "ITEM_SUB_EQI_ADD_SKILLPOWER"
+    }
+  },
+  {
+    "id": 137,
+    "enum": "ITEM_POTENTIAL_SKILL_BOOST_03",
+    "name": {
+      "en": "Skill Charge++",
+      "ja": "スキル強化＋＋",
+      "ko": "스킬 강화＋＋",
+      "sc": "技能强化++",
+      "tc": "技能強化++"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 50] Increases skill power by up to 50%.",
+      "ja": "【特性レベルで強化：最大レベル５０】 スキルの威力が最大５０％増加する",
+      "ko": "【특성레벨로 강화：최대레벨50】 스킬 위력이 최대 50% 증가",
+      "sc": "【随特性等级提升而增强：最高等级50】 技能威力最多增加50%",
+      "tc": "【用特性等級強化：最高等級50】 技能的威力最多可增加50%"
+    },
+    "grade": 37,
+    "max_level": 50,
+    "wep": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_EQI_ADD_SKILLPOWER"
+    }
+  },
+  {
+    "id": 138,
+    "enum": "ITEM_POTENTIAL_SKILL_BOOST_04",
+    "name": {
+      "en": "Skill Boost",
+      "ja": "スキルブースト",
+      "ko": "스킬 부스트",
+      "sc": "技能加成",
+      "tc": "技能加成"
+    },
+    "desc": {
+      "en": "Increases skill power by up to 15%.",
+      "ja": "スキルの威力が１５％増加する",
+      "ko": "스킬 위력이 15% 증가",
+      "sc": "技能威力增加15%",
+      "tc": "技能威力增加15%"
+    },
+    "grade": 31,
+    "wep": true,
+    "advanced": {
+      "min_0": "15",
+      "lv99_max_0": "15",
+      "subTag_0": "ITEM_SUB_EQI_ADD_SKILLPOWER"
+    }
+  },
+  {
+    "id": 139,
+    "enum": "ITEM_POTENTIAL_SKILL_BOOST_05",
+    "name": {
+      "en": "Super Skill",
+      "ja": "スーパースキル",
+      "ko": "슈퍼 스킬",
+      "sc": "超级技能",
+      "tc": "超級技能"
+    },
+    "desc": {
+      "en": "Increases skill power by up to 25%.",
+      "ja": "スキルの威力が２５％増加する",
+      "ko": "스킬 위력이 25% 증가",
+      "sc": "技能威力增加25%",
+      "tc": "技能威力增加25%"
+    },
+    "grade": 45,
+    "wep": true,
+    "advanced": {
+      "min_0": "25",
+      "lv99_max_0": "25",
+      "subTag_0": "ITEM_SUB_EQI_ADD_SKILLPOWER"
+    }
+  },
+  {
+    "id": 140,
+    "enum": "ITEM_POTENTIAL_RACE_CRITICAL_01",
+    "name": {
+      "en": "Puni Slayer",
+      "ja": "ぷに特攻",
+      "ko": "푸니 특공",
+      "sc": "噗尼特攻",
+      "tc": "噗尼特攻"
+    },
+    "desc": {
+      "en": "Race: Always deal critical damage to Punis.",
+      "ja": "種族：ぷにに対して必ずクリティカルが発生するようになる",
+      "ko": "종족：푸니에 대해 반드시 크리티컬이 발생",
+      "sc": "种族：对噗尼必定造成重击",
+      "tc": "種族：對噗尼必定造成重擊"
+    },
+    "grade": 10,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_019",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_ADD_ELEMENT",
+          "min_1_0": "RACE_PUNI",
+          "min_2_0": "RACE_PUNI"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_019",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 141,
+    "enum": "ITEM_POTENTIAL_RACE_CRITICAL_02",
+    "name": {
+      "en": "Weasel Slayer",
+      "ja": "イタチ特攻",
+      "ko": "족제비 특공",
+      "sc": "鼬特攻",
+      "tc": "鼬特攻"
+    },
+    "desc": {
+      "en": "Race: Always deal critical damage to Weasels.",
+      "ja": "種族：イタチに対して必ずクリティカルが発生するようになる",
+      "ko": "종족：족제비에 대해 반드시 크리티컬이 발생",
+      "sc": "种族：对鼬必定造成重击",
+      "tc": "種族：對鼬必定造成重擊"
+    },
+    "grade": 13,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_020",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_ADD_ELEMENT",
+          "min_1_0": "RACE_WEASEL",
+          "min_2_0": "RACE_WEASEL"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_020",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 142,
+    "enum": "ITEM_POTENTIAL_RACE_CRITICAL_03",
+    "name": {
+      "en": "Phantom Slayer",
+      "ja": "スピリット特攻",
+      "ko": "스피릿 특공",
+      "sc": "妖精特攻",
+      "tc": "妖精特攻"
+    },
+    "desc": {
+      "en": "Race: Always deal critical damage to Spirits.",
+      "ja": "種族：スピリットに対して必ずクリティカルが発生するようになる",
+      "ko": "종족：스피릿에 대해 반드시 크리티컬이 발생",
+      "sc": "种族：对妖精必定造成重击",
+      "tc": "種族：對妖精必定造成重擊"
+    },
+    "grade": 15,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_021",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_ADD_ELEMENT",
+          "min_1_0": "RACE_SPIRIT",
+          "min_2_0": "RACE_SPIRIT"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_021",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 143,
+    "enum": "ITEM_POTENTIAL_RACE_CRITICAL_04",
+    "name": {
+      "en": "Golem Slayer",
+      "ja": "ゴーレム特攻",
+      "ko": "골렘 특공",
+      "sc": "魔巨人特攻",
+      "tc": "魔巨人特攻"
+    },
+    "desc": {
+      "en": "Race: Always deal critical damage to Golems.",
+      "ja": "種族：ゴーレムに対して必ずクリティカルが発生するようになる",
+      "ko": "종족：골렘에 대해 반드시 크리티컬이 발생",
+      "sc": "种族：对魔巨人必定造成重击",
+      "tc": "種族：對魔巨人必定造成重擊"
+    },
+    "grade": 16,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_022",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_ADD_ELEMENT",
+          "min_1_0": "RACE_MINIGOLEM",
+          "min_2_0": "RACE_MINIGOLEM"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_022",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 144,
+    "enum": "ITEM_POTENTIAL_RACE_CRITICAL_05",
+    "name": {
+      "en": "Knight Slayer",
+      "ja": "騎士特攻",
+      "ko": "기사 특공",
+      "sc": "骑士特攻",
+      "tc": "騎士特攻"
+    },
+    "desc": {
+      "en": "Race: Always deal critical damage to Knights.",
+      "ja": "種族：騎士に対して必ずクリティカルが発生するようになる",
+      "ko": "종족：기사에 대해 반드시 크리티컬이 발생",
+      "sc": "种族：对骑士必定造成重击",
+      "tc": "種族：對騎士必定造成重擊"
+    },
+    "grade": 18,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_023",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_ADD_ELEMENT",
+          "min_1_0": "RACE_KNIGHT",
+          "min_2_0": "RACE_KNIGHT"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_023",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 145,
+    "enum": "ITEM_POTENTIAL_RACE_CRITICAL_06",
+    "name": {
+      "en": "Scorpion Slayer",
+      "ja": "サソリ特攻",
+      "ko": "전갈 특공",
+      "sc": "蝎子特攻",
+      "tc": "蠍子特攻"
+    },
+    "desc": {
+      "en": "Race: Always deal critical damage to Scorpions.",
+      "ja": "種族：サソリに対して必ずクリティカルが発生するようになる",
+      "ko": "종족：전갈에 대해 반드시 크리티컬이 발생",
+      "sc": "种族：对蝎子必定造成重击",
+      "tc": "種族：對蠍子必定造成重擊"
+    },
+    "grade": 22,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_024",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_ADD_ELEMENT",
+          "min_1_0": "RACE_SCORPION",
+          "min_2_0": "RACE_SCORPION"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_024",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 146,
+    "enum": "ITEM_POTENTIAL_RACE_CRITICAL_07",
+    "name": {
+      "en": "Hedgehog Slayer",
+      "ja": "ハリネズミ特攻",
+      "ko": "고슴도치 특공",
+      "sc": "刺猬特攻",
+      "tc": "刺蝟特攻"
+    },
+    "desc": {
+      "en": "Race: Always deal critical damage to Hedgehogs.",
+      "ja": "種族：ハリネズミに対して必ずクリティカルが発生するようになる",
+      "ko": "종족：고슴도치에 대해 반드시 크리티컬이 발생",
+      "sc": "种族：对刺猬必定造成重击",
+      "tc": "種族：對刺蝟必定造成重擊"
+    },
+    "grade": 23,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_025",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_ADD_ELEMENT",
+          "min_1_0": "RACE_RAT",
+          "min_2_0": "RACE_RAT"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_025",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 147,
+    "enum": "ITEM_POTENTIAL_RACE_CRITICAL_08",
+    "name": {
+      "en": "Dragon Slayer",
+      "ja": "翼竜特攻",
+      "ko": "익룡 특공",
+      "sc": "翼龙特攻",
+      "tc": "翼龍特攻"
+    },
+    "desc": {
+      "en": "Race: Always deal critical damage to Dragons.",
+      "ja": "種族：翼竜に対して必ずクリティカルが発生するようになる",
+      "ko": "종족：익룡에 대해 반드시 크리티컬이 발생",
+      "sc": "种族：对翼龙必定造成重击",
+      "tc": "種族：對翼龍必定造成重擊"
+    },
+    "grade": 26,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_026",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_ADD_ELEMENT",
+          "min_1_0": "RACE_MINIDRAGON",
+          "min_2_0": "RACE_MINIDRAGON"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_026",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 148,
+    "enum": "ITEM_POTENTIAL_RACE_CRITICAL_09",
+    "name": {
+      "en": "Shark Slayer",
+      "ja": "サメ特攻",
+      "ko": "상어 특공",
+      "sc": "鲨类特攻",
+      "tc": "鯊魚特攻"
+    },
+    "desc": {
+      "en": "Race: Always deal critical damage to Sharks.",
+      "ja": "種族：サメに対して必ずクリティカルが発生するようになる",
+      "ko": "종족：상어에 대해 반드시 크리티컬이 발생",
+      "sc": "种族：对鲨类必定造成重击",
+      "tc": "種族：對鯊魚必定造成重擊"
+    },
+    "grade": 25,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_027",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_ADD_ELEMENT",
+          "min_1_0": "RACE_SHARK",
+          "min_2_0": "RACE_SHARK"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_027",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 149,
+    "enum": "ITEM_POTENTIAL_RACE_CRITICAL_10",
+    "name": {
+      "en": "Beetle Slayer",
+      "ja": "甲虫特攻",
+      "ko": "갑충 특공",
+      "sc": "甲虫特攻",
+      "tc": "甲蟲特攻"
+    },
+    "desc": {
+      "en": "Race: Always deal critical damage to Beetles.",
+      "ja": "種族：甲虫に対して必ずクリティカルが発生するようになる",
+      "ko": "종족：갑충에 대해 반드시 크리티컬이 발생",
+      "sc": "种族：对甲虫必定造成重击",
+      "tc": "種族：對甲蟲必定造成重擊"
+    },
+    "grade": 27,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_028",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_ADD_ELEMENT",
+          "min_1_0": "RACE_BEETLE",
+          "min_2_0": "RACE_BEETLE"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_028",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 150,
+    "enum": "ITEM_POTENTIAL_RACE_CRITICAL_11",
+    "name": {
+      "en": "Wyvern Slayer",
+      "ja": "ワイバーン特攻",
+      "ko": "와이번 특공",
+      "sc": "双足飞龙特攻",
+      "tc": "雙足飛龍特攻"
+    },
+    "desc": {
+      "en": "Race: Always deal critical damage to Wyverns.",
+      "ja": "種族：ワイバーンに対して必ずクリティカルが発生するようになる",
+      "ko": "종족：와이번에 대해 반드시 크리티컬이 발생",
+      "sc": "种族：对双足飞龙必定造成重击",
+      "tc": "種族：對雙足飛龍必定造成重擊"
+    },
+    "grade": 31,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_029",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_ADD_ELEMENT",
+          "min_1_0": "RACE_WYVERN",
+          "min_2_0": "RACE_WYVERN"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_029",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 151,
+    "enum": "ITEM_POTENTIAL_RACE_CRITICAL_12",
+    "name": {
+      "en": "Spirit Slayer",
+      "ja": "精霊特攻",
+      "ko": "정령 특공",
+      "sc": "精灵特攻",
+      "tc": "精靈特攻"
+    },
+    "desc": {
+      "en": "Race: Always deal critical damage to Elementals.",
+      "ja": "種族：精霊に対して必ずクリティカルが発生するようになる",
+      "ko": "종족：정령에 대해 반드시 크리티컬이 발생",
+      "sc": "种族：对精灵必定造成重击",
+      "tc": "種族：對精靈必定造成重擊"
+    },
+    "grade": 38,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_030",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_ADD_ELEMENT",
+          "min_1_0": "RACE_ELEMENT",
+          "min_2_0": "RACE_ELEMENT"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_030",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 160,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_01",
+    "name": {
+      "en": "Light Glow",
+      "ja": "ほのかな灯り",
+      "ko": "은은한 불빛",
+      "sc": "朦胧亮光",
+      "tc": "散發微光"
+    },
+    "desc": {
+      "en": "Slightly increases ATK.",
+      "ja": "攻撃力を少し増加する効果を付与する",
+      "ko": "공격력 조금 증가 효과 부여",
+      "sc": "赋予攻击力小幅提升的效果",
+      "tc": "賦予攻擊力少量增加的效果"
+    },
+    "item": {
+      "id": 28,
+      "name": {
+        "en": "Lantern Grass",
+        "ja": "ランタン草",
+        "ko": "랜턴초",
+        "sc": "灯笼草",
+        "tc": "燈籠草"
+      }
+    },
+    "grade": 8,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_039",
+        "advanced": {
+          "actTag_0": "ACT_PLUS_ATK",
+          "min_1_0": "7",
+          "min_2_0": "5"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_039",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 161,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_02",
+    "name": {
+      "en": "Leaf Membrane",
+      "ja": "葉の膜",
+      "ko": "잎맥",
+      "sc": "叶膜",
+      "tc": "葉膜"
+    },
+    "desc": {
+      "en": "Slightly increases DEF.",
+      "ja": "防御力を少し増加する効果を付与する",
+      "ko": "방어력 조금 증가 효과 부여",
+      "sc": "赋予防御力小幅提升的效果",
+      "tc": "賦予防禦力少量增加的效果"
+    },
+    "item": {
+      "id": 29,
+      "name": {
+        "en": "Bubble Grass",
+        "ja": "シャボン草",
+        "ko": "방울초",
+        "sc": "肥皂草",
+        "tc": "肥皂草"
+      }
+    },
+    "grade": 9,
+    "arm": true,
+    "advanced": {
+      "min_0": "8",
+      "lv99_max_0": "8",
+      "subTag_0": "ITEM_SUB_EQI_ADD_DEFENSE"
+    }
+  },
+  {
+    "id": 162,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_03",
+    "name": {
+      "en": "Natural Medicine",
+      "ja": "自然生薬",
+      "ko": "자연생약",
+      "sc": "天然药物",
+      "tc": "自然生藥"
+    },
+    "desc": {
+      "en": "Slightly recovers HP and Stun Gauge.",
+      "ja": "ＨＰとブレイク値を少し回復する",
+      "ko": "HP와 브레이크치를 조금 회복",
+      "sc": "恢复少量HP和破防值",
+      "tc": "HP與破防值少量回復"
+    },
+    "item": {
+      "id": 36,
+      "name": {
+        "en": "Mutant Taun",
+        "ja": "変異トーン",
+        "ko": "변이 톤",
+        "sc": "变异草",
+        "tc": "變異通草"
+      }
+    },
+    "grade": 14,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_041",
+        "advanced": {
+          "actTag_0": "ACT_HEAL_HP_COMPARE",
+          "min_1_0": "15",
+          "min_2_0": "20",
+          "actTag_1": "ACT_HEAL_STUN",
+          "min_1_1": "56",
+          "max_1_1": "70"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_041",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 163,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_04",
+    "name": {
+      "en": "Flowing Wisdom",
+      "ja": "湧出する賢智",
+      "ko": "샘솟는 지혜",
+      "sc": "智慧涌现",
+      "tc": "湧出賢智"
+    },
+    "desc": {
+      "en": "Slightly recovers HP and grants HP regen.",
+      "ja": "ＨＰを少し回復し、ＨＰ継続回復状態にする",
+      "ko": "HP를 조금 회복하고 HP지속회복 부여",
+      "sc": "恢复少量HP，赋予HP持续恢复状态",
+      "tc": "回復少量HP，並且賦予HP持續回復狀態"
+    },
+    "item": {
+      "id": 50,
+      "name": {
+        "en": "Forest Sage",
+        "ja": "森の賢人",
+        "ko": "숲의 현자",
+        "sc": "森林智草",
+        "tc": "森林智草"
+      }
+    },
+    "grade": 24,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_042",
+        "advanced": {
+          "actTag_0": "ACT_ADD_GOOD_TURN_HP_HEAL",
+          "min_1_0": "4",
+          "max_1_0": "6"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_042",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT",
+      "min_1": "4",
+      "lv99_max_1": "4",
+      "subTag_1": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 164,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_05",
+    "name": {
+      "en": "Divine Petal",
+      "ja": "神気の花弁",
+      "ko": "신비한 꽃잎",
+      "sc": "神气花卉",
+      "tc": "神氣花瓣"
+    },
+    "desc": {
+      "en": "Greatly heals HP and Stun Gauge.",
+      "ja": "ＨＰとブレイク値を大きく回復する",
+      "ko": "HP와 브레이크치를 크게 회복",
+      "sc": "恢复大量HP和破防值",
+      "tc": "HP與破防值大量回復"
+    },
+    "item": {
+      "id": 51,
+      "name": {
+        "en": "Dunkelheit",
+        "ja": "ドンケルハイト",
+        "ko": "던켈하이트",
+        "sc": "一夜花",
+        "tc": "一夜花"
+      }
+    },
+    "grade": 45,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_043",
+        "advanced": {
+          "actTag_0": "ACT_HEAL_HP_COMPARE",
+          "min_1_0": "25",
+          "min_2_0": "40",
+          "actTag_1": "ACT_HEAL_STUN",
+          "min_1_1": "88",
+          "max_1_1": "110"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_043",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 165,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_06",
+    "name": {
+      "en": "Secret Rainbow",
+      "ja": "秘めたる七源光",
+      "ko": "숨겨진 칠원광",
+      "sc": "秘密七源光",
+      "tc": "蘊藏七源光"
+    },
+    "desc": {
+      "en": "Gain resistance to all elements.",
+      "ja": "全属性の耐性が少し増加する効果を付与する",
+      "ko": "모든 속성의 내성이 조금 증가하는 효과 부여",
+      "sc": "赋予全属性耐性小幅提升的效果",
+      "tc": "賦予全屬性耐性少量增加的效果"
+    },
+    "item": {
+      "id": 87,
+      "name": {
+        "en": "Rainbow Gemstone",
+        "ja": "七煌原石",
+        "ko": "칠황 원석",
+        "sc": "七煌原石",
+        "tc": "七煌原石"
+      }
+    },
+    "grade": 38,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_044",
+        "advanced": {
+          "actTag_0": "ACT_UP_RESIST_RANK_ALL",
+          "min_1_0": "0",
+          "min_2_0": "1"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_044",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 166,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_07",
+    "name": {
+      "en": "Sponge",
+      "ja": "ナナヒカリ",
+      "ko": "일곱개의 빛",
+      "sc": "七光",
+      "tc": "七光"
+    },
+    "desc": {
+      "en": "Slightly heals HP.",
+      "ja": "ＨＰをわずかに回復する",
+      "ko": "HP를 약간 회복",
+      "sc": "恢复微量HP",
+      "tc": "HP微量回復"
+    },
+    "item": {
+      "id": 102,
+      "name": {
+        "en": "Rainbow Grape",
+        "ja": "七色葡萄",
+        "ko": "무지갯빛 포도",
+        "sc": "七色葡萄",
+        "tc": "七色葡萄"
+      }
+    },
+    "grade": 5,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_045",
+        "advanced": {
+          "actTag_0": "ACT_HEAL_HP",
+          "min_1_0": "10",
+          "max_1_0": "12"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_045",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 167,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_08",
+    "name": {
+      "en": "Fantasy Spore",
+      "ja": "幻想胞子",
+      "ko": "환상포자",
+      "sc": "幻想孢子",
+      "tc": "幻想胞子"
+    },
+    "desc": {
+      "en": "Cures Blind and Sleep.",
+      "ja": "暗闇、睡眠を治療する",
+      "ko": "암흑, 수면을 치료",
+      "sc": "治疗盲目、睡眠",
+      "tc": "治療盲目、睡眠"
+    },
+    "item": {
+      "id": 113,
+      "name": {
+        "en": "Jupitonion",
+        "ja": "ユピトピニオン",
+        "ko": "유피토니언",
+        "sc": "尤皮特齿菇",
+        "tc": "尤皮特齒菇"
+      }
+    },
+    "grade": 12,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_046",
+        "advanced": {
+          "actTag_0": "ACT_CURE_BLIND",
+          "actTag_1": "ACT_CURE_SLEEP"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_046",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 168,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_09",
+    "name": {
+      "en": "Brewing Authority",
+      "ja": "醸す王権",
+      "ko": "왕권조성",
+      "sc": "酝酿王权",
+      "tc": "醞釀王權"
+    },
+    "desc": {
+      "en": "Slightly increases all stats and grants AP by chance.",
+      "ja": "全能力が増加し、ＡＰ獲得時低確率で獲得量が増加する",
+      "ko": "모든 능력이 증가하고, AP획득 시 저확률로 획득량 증가",
+      "sc": "所有能力增加，获得AP时，低机率增加获得量",
+      "tc": "所有能力增加，獲得AP時，有低機率可增加獲得量"
+    },
+    "item": {
+      "id": 114,
+      "name": {
+        "en": "Golden Crown",
+        "ja": "ゴールデンクラウン",
+        "ko": "골든 크라운",
+        "sc": "金色王冠",
+        "tc": "金色王冠"
+      }
+    },
+    "grade": 32,
+    "acc": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_047",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_ADD_PARAM_ALL",
+          "min_1_0": "5",
+          "actTag_1": "ACT_PASSIVE_AP_BONUS",
+          "min_1_1": "10",
+          "min_2_1": "2"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_047",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 169,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_10",
+    "name": {
+      "en": "Underworld Pilgrim Beard",
+      "ja": "異界歩きのヒゲ",
+      "ko": "이계를 거니는 수염",
+      "sc": "行走异界的胡子",
+      "tc": "漫步異界之鬚"
+    },
+    "desc": {
+      "en": "Inflicts Curse on target and reduces DEF.",
+      "ja": "対象を確率で呪い状態にし、防御力を減少させる効果を付与する",
+      "ko": "대상을 일정확률에 따라 저주상태로 만들고, 방어력을 감소시키는 효과 부여",
+      "sc": "一定概率让目标陷入诅咒状态，赋予防御力降低的效果",
+      "tc": "使目標一定機率陷入詛咒狀態，並賦予減少防禦力的效果"
+    },
+    "item": {
+      "id": 127,
+      "name": {
+        "en": "Underworld Master",
+        "ja": "異界のぬし",
+        "ko": "이계의 지배자",
+        "sc": "异界之主",
+        "tc": "異界之主"
+      }
+    },
+    "grade": 40,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_048",
+        "advanced": {
+          "actTag_0": "ACT_MINUS_DEF",
+          "min_1_0": "9",
+          "max_1_0": "11",
+          "min_2_0": "9",
+          "actTag_1": "ACT_BAD_CURSE",
+          "min_1_1": "40"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_048",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 170,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_11",
+    "name": {
+      "en": "Gold Trident",
+      "ja": "金色の三叉槍",
+      "ko": "황금빛 삼지창",
+      "sc": "金色三叉戟",
+      "tc": "金色的三叉槍"
+    },
+    "desc": {
+      "en": "Increases ATK and increases Stun Gauge.",
+      "ja": "攻撃力が増加し、攻撃時のブレイク値を増加する",
+      "ko": "공격력이 증가하고 공격 시의 브레이크치를 증가",
+      "sc": "攻击力增加，攻击时的破防值增加",
+      "tc": "攻擊力增加，攻擊時的破防值增加"
+    },
+    "item": {
+      "id": 138,
+      "name": {
+        "en": "Trihorn",
+        "ja": "トライホーン",
+        "ko": "트라이혼",
+        "sc": "三角甲虫",
+        "tc": "三角甲蟲"
+      }
+    },
+    "grade": 28,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_049",
+        "advanced": {
+          "actTag_0": "ACT_EQUIP_ADD_PARAM_ATK",
+          "min_1_0": "15",
+          "actTag_1": "ACT_PASSIVE_ADD_STUN",
+          "min_1_1": "30"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_049",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 171,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_12",
+    "name": {
+      "en": "Heap of Knowledge",
+      "ja": "堆積した知識",
+      "ko": "축적된 지식",
+      "sc": "累积的知识",
+      "tc": "累積知識"
+    },
+    "desc": {
+      "en": "Adds effect that increases SPD.",
+      "ja": "素早さが増加する効果を付与する",
+      "ko": "민첩성 증가 효과 부여",
+      "sc": "赋予敏捷提升的效果",
+      "tc": "賦予增加敏捷的效果"
+    },
+    "item": {
+      "id": 147,
+      "name": {
+        "en": "Fossil Tree",
+        "ja": "化石樹",
+        "ko": "화석나무",
+        "sc": "化石树",
+        "tc": "化石樹"
+      }
+    },
+    "grade": 18,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_050",
+        "advanced": {
+          "actTag_0": "ACT_PLUS_SPD",
+          "min_1_0": "4",
+          "max_1_0": "5",
+          "min_2_0": "4"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_050",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 172,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_13",
+    "name": {
+      "en": "Dripping Dew",
+      "ja": "滴るみつ汁",
+      "ko": "뚝뚝 떨어지는 꿀",
+      "sc": "滴落蜜汁",
+      "tc": "涓滴蜜汁"
+    },
+    "desc": {
+      "en": "Recovers HP and reduces WT.",
+      "ja": "ＨＰを回復し、ＷＴを短縮する",
+      "ko": "HP를 회복하고 WT를 단축",
+      "sc": "恢复HP，缩短WT",
+      "tc": "回復HP並縮短WT"
+    },
+    "item": {
+      "id": 148,
+      "name": {
+        "en": "Fragrant Honey Tree",
+        "ja": "香る蜜木",
+        "ko": "향기로운 꿀나무",
+        "sc": "香蜜木",
+        "tc": "香蜜木"
+      }
+    },
+    "grade": 24,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_051",
+        "advanced": {
+          "actTag_0": "ACT_HEAL_HP",
+          "min_1_0": "24",
+          "max_1_0": "30",
+          "actTag_1": "ACT_ACCELARATE_WT",
+          "min_1_1": "80",
+          "max_1_1": "100"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_051",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 173,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_14",
+    "name": {
+      "en": "Mystic Life",
+      "ja": "霊妙なる生命",
+      "ko": "영묘한 생명",
+      "sc": "奇妙生命",
+      "tc": "靈妙生命"
+    },
+    "desc": {
+      "en": "Recovers HP and Stun Gauge.",
+      "ja": "ＨＰとブレイク値を回復する",
+      "ko": "HP와 브레이크치를 회복",
+      "sc": "恢复HP和破防值",
+      "tc": "回復HP和破防值"
+    },
+    "item": {
+      "id": 163,
+      "name": {
+        "en": "Mythical Hide",
+        "ja": "幻獣の毛皮",
+        "ko": "환수 모피",
+        "sc": "幻兽毛皮",
+        "tc": "幻獸毛皮"
+      }
+    },
+    "grade": 34,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_052",
+        "advanced": {
+          "actTag_0": "ACT_HEAL_HP",
+          "min_1_0": "40",
+          "max_1_0": "50",
+          "actTag_1": "ACT_HEAL_STUN",
+          "min_1_1": "40",
+          "max_1_1": "50"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_052",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 174,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_15",
+    "name": {
+      "en": "Primordial Power",
+      "ja": "原初の力",
+      "ko": "원초의 힘",
+      "sc": "原初之力",
+      "tc": "原初之力"
+    },
+    "desc": {
+      "en": "Increases ATK and SPD.",
+      "ja": "攻撃力と素早さを増加する",
+      "ko": "공격력과 민첩성 증가",
+      "sc": "增加攻击力和敏捷",
+      "tc": "增加攻擊力和敏捷"
+    },
+    "item": {
+      "id": 166,
+      "name": {
+        "en": "Beast Fossil",
+        "ja": "巨獣の化石",
+        "ko": "거대 짐승의 화석",
+        "sc": "巨兽化石",
+        "tc": "巨獸化石"
+      }
+    },
+    "grade": 26,
+    "wep": true,
+    "advanced": {
+      "min_0": "9",
+      "lv99_max_0": "9",
+      "subTag_0": "ITEM_SUB_EQI_ADD_ATTACK",
+      "min_1": "9",
+      "lv99_max_1": "9",
+      "subTag_1": "ITEM_SUB_EQI_ADD_SPEED"
+    }
+  },
+  {
+    "id": 175,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_16",
+    "name": {
+      "en": "Smoldering Lunacy",
+      "ja": "狂熱の燻り",
+      "ko": "광열의 연기",
+      "sc": "狂热熏烟",
+      "tc": "狂熱煙燻"
+    },
+    "desc": {
+      "en": "Deals fire damage to target with a chance to inflict Burn.",
+      "ja": "攻撃時に火属性の追加ダメージ、火傷を確率で与える効果を付与する",
+      "ko": "공격 시 화속성 추가대미지, 일정확률에 따라 화상 효과 부여",
+      "sc": "在攻击时给予火属性的追加伤害，有机率赋予烧伤效果",
+      "tc": "在攻擊時給予火屬性的追加傷害，有機率賦予燒傷效果"
+    },
+    "item": {
+      "id": 188,
+      "name": {
+        "en": "Fire Core",
+        "ja": "エレメントコア・火",
+        "ko": "엘리먼트 코어 화",
+        "sc": "元素核心·火",
+        "tc": "元素核心‧火"
+      }
+    },
+    "grade": 42,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_054",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_PROBABLY_INVOKE",
+          "min_1_0": "SKILL_POTENTIAL_FIRE",
+          "min_2_0": "50"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_054",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 176,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_17",
+    "name": {
+      "en": "Icy Echo",
+      "ja": "氷塊の反響",
+      "ko": "빙괴의 반향",
+      "sc": "冰块回声",
+      "tc": "冰塊反響"
+    },
+    "desc": {
+      "en": "Deals ice damage to target with a chance to inflict Frostbite.",
+      "ja": "攻撃時に氷属性の追加ダメージ、凍傷を確率で与える効果を付与する",
+      "ko": "공격 시 빙속성 추가대미지, 일정확률에 따라 동상 효과 부여",
+      "sc": "在攻击时给予冰属性的追加伤害，有机率赋予冻伤效果",
+      "tc": "在攻擊時給予冰屬性的追加傷害，有機率賦予凍傷效果"
+    },
+    "item": {
+      "id": 189,
+      "name": {
+        "en": "Ice Core",
+        "ja": "エレメントコア・氷",
+        "ko": "엘리먼트 코어 빙",
+        "sc": "元素核心·冰",
+        "tc": "元素核心‧冰"
+      }
+    },
+    "grade": 42,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_055",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_PROBABLY_INVOKE",
+          "min_1_0": "SKILL_POTENTIAL_ICE",
+          "min_2_0": "50"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_055",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 177,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_18",
+    "name": {
+      "en": "Thunder Burn",
+      "ja": "封雷の摩擦",
+      "ko": "봉뢰의 마찰",
+      "sc": "封雷摩擦",
+      "tc": "封雷摩擦"
+    },
+    "desc": {
+      "en": "Deals bolt damage to target with a chance to inflict Paralyze.",
+      "ja": "攻撃時に雷属性の追加ダメージ、麻痺を確率で与える効果を付与する",
+      "ko": "공격 시 뇌속성 추가대미지, 일정확률에 따라 마비 효과 부여",
+      "sc": "在攻击时给予雷属性的追加伤害，有机率赋予麻痹效果",
+      "tc": "在攻擊時給予雷屬性的追加傷害，有機率賦予麻痺效果"
+    },
+    "item": {
+      "id": 190,
+      "name": {
+        "en": "Bolt Core",
+        "ja": "エレメントコア・雷",
+        "ko": "엘리먼트 코어 뇌",
+        "sc": "元素核心·雷",
+        "tc": "元素核心‧雷"
+      }
+    },
+    "grade": 42,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_056",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_PROBABLY_INVOKE",
+          "min_1_0": "SKILL_POTENTIAL_THUN",
+          "min_2_0": "50"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_056",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 178,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_19",
+    "name": {
+      "en": "Turbulent Birth",
+      "ja": "地風の胎動",
+      "ko": "지풍의 태동",
+      "sc": "地风胎动",
+      "tc": "地風胎動"
+    },
+    "desc": {
+      "en": "Deals air damage to target with a chance to inflict Thorn.",
+      "ja": "攻撃時に風属性の追加ダメージ、刺傷を確率で与える効果を付与する",
+      "ko": "공격 시 풍속성 추가대미지, 일정확률에 따라 자상 효과 부여",
+      "sc": "在攻击时给予风属性的追加伤害，有机率赋予刺伤效果",
+      "tc": "在攻擊時給予風屬性的追加傷害，有機率賦予刺傷效果"
+    },
+    "item": {
+      "id": 191,
+      "name": {
+        "en": "Air Core",
+        "ja": "エレメントコア・風",
+        "ko": "엘리먼트 코어 풍",
+        "sc": "元素核心·风",
+        "tc": "元素核心‧風"
+      }
+    },
+    "grade": 42,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_057",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_PROBABLY_INVOKE",
+          "min_1_0": "SKILL_POTENTIAL_WIND",
+          "min_2_0": "50"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_057",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 179,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_20",
+    "name": {
+      "en": "Glittering Darkness",
+      "ja": "闇冥の煌き",
+      "ko": "어둠의 빛",
+      "sc": "暗冥煌烁",
+      "tc": "闇冥幽煌"
+    },
+    "desc": {
+      "en": "Deals non-elemental damage to target with chance for an instant KO.",
+      "ja": "攻撃時に無属性の追加ダメージ、呪いを確率で与える効果を付与する",
+      "ko": "공격 시 무속성 추가대미지, 일정확률에 따라 저주 효과 부여",
+      "sc": "在攻击时给予无属性的追加伤害，有机率赋予诅咒效果",
+      "tc": "在攻擊時給予無屬性的追加傷害，有機率賦予詛咒效果"
+    },
+    "item": {
+      "id": 192,
+      "name": {
+        "en": "Dark Core",
+        "ja": "エレメントコア・闇",
+        "ko": "엘리먼트 코어 암",
+        "sc": "元素核心·暗",
+        "tc": "元素核心‧暗"
+      }
+    },
+    "grade": 45,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_058",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_PROBABLY_INVOKE",
+          "min_1_0": "SKILL_POTENTIAL_DARK",
+          "min_2_0": "50"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_058",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 180,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_21",
+    "name": {
+      "en": "Mostly Puni",
+      "ja": "ほぼぷに",
+      "ko": "대체로 푸니",
+      "sc": "近似噗尼",
+      "tc": "近似噗尼"
+    },
+    "desc": {
+      "en": "Raises target's physical damage resistance but extends WT.",
+      "ja": "対象の物理属性の耐性を上げ、代わりにＷＴを延長する",
+      "ko": "대상의 물리속성 내성을 높이는 대신 WT 연장",
+      "sc": "提升物理耐性，但WT延长",
+      "tc": "提高目標的物理耐性，但延長WT"
+    },
+    "item": {
+      "id": 197,
+      "name": {
+        "en": "Giant Puniball",
+        "ja": "大ぷに玉",
+        "ko": "왕 푸니 구슬",
+        "sc": "大噗尼珠",
+        "tc": "大噗尼珠"
+      }
+    },
+    "grade": 24,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_059",
+        "advanced": {
+          "actTag_0": "ACT_UP_RESIST_RANK",
+          "min_1_0": "ATT_A_PHY",
+          "min_2_0": "2",
+          "actTag_1": "ACT_RETURN_WT",
+          "min_1_1": "80",
+          "max_1_1": "100",
+          "min_2_1": "100"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_059",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 181,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_22",
+    "name": {
+      "en": "Meat Hook",
+      "ja": "肉裂きの鉤",
+      "ko": "고기를 찢는 갈고리",
+      "sc": "裂肉之钩",
+      "tc": "撕肉鉤"
+    },
+    "desc": {
+      "en": "Raises target's skill effect, but shortens WT.",
+      "ja": "スキルの威力を少し増加させ、ＷＴを少し短縮する",
+      "ko": "스킬 위력이 조금 증가하고 WT가 조금 단축",
+      "sc": "技能威力增加少许，WT少量缩短",
+      "tc": "技能威力少量增加，WT少量縮短"
+    },
+    "item": {
+      "id": 198,
+      "name": {
+        "en": "Giant Claw",
+        "ja": "巨大なツメ",
+        "ko": "거대한 발톱",
+        "sc": "巨大的爪子",
+        "tc": "巨大的爪子"
+      }
+    },
+    "grade": 26,
+    "wep": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_060",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_POWER_UP",
+          "min_1_0": "10",
+          "actTag_1": "ACT_PASSIVE_REDUCE_WT_SKILL",
+          "min_1_1": "5"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_060",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 182,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_23",
+    "name": {
+      "en": "Free Soul",
+      "ja": "自由な魂",
+      "ko": "자유로운 혼",
+      "sc": "自由灵魂",
+      "tc": "自由之魂"
+    },
+    "desc": {
+      "en": "Increases item's heal amount, and increases evasion.",
+      "ja": "アイテムの回復量が増加し、回避率が増加する効果を付与する",
+      "ko": "아이템의 회복량이 증가하고 회피율이 증가하는 효과 부여",
+      "sc": "赋予道具的恢复量增加和回避率增加的效果",
+      "tc": "賦予道具的回復量增加和迴避率增加的效果"
+    },
+    "item": {
+      "id": 199,
+      "name": {
+        "en": "Fairy Segment",
+        "ja": "フェアリーピース",
+        "ko": "페어리 피스",
+        "sc": "妖精的碎片",
+        "tc": "妖精的碎片"
+      }
+    },
+    "grade": 28,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_061",
+        "advanced": {
+          "actTag_0": "ACT_ADD_EVADE",
+          "min_1_0": "7",
+          "max_1_0": "8",
+          "min_2_0": "3"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_061",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT",
+      "min_1": "15",
+      "lv99_max_1": "15",
+      "subTag_1": "ITEM_SUB_ITM_CHANGE_POWER"
+    }
+  },
+  {
+    "id": 183,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_24",
+    "name": {
+      "en": "Infinite Energy",
+      "ja": "無尽の精気",
+      "ko": "무한한 정기",
+      "sc": "无尽精气",
+      "tc": "無盡精氣"
+    },
+    "desc": {
+      "en": "Increases target's maximum HP and increases Stun resistance.",
+      "ja": "最大ＨＰを増加し、ブレイク耐性を増加する",
+      "ko": "최대HP를 증가시키고 브레이크 내성도 증가",
+      "sc": "最大HP增加，破防耐性增加。",
+      "tc": "最大HP增加，破防耐性增加"
+    },
+    "item": {
+      "id": 200,
+      "name": {
+        "en": "Golem Core",
+        "ja": "ゴーレムのコア",
+        "ko": "골렘 코어",
+        "sc": "魔巨人之核",
+        "tc": "魔巨人之核"
+      }
+    },
+    "grade": 22,
+    "arm": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_062",
+        "advanced": {
+          "actTag_0": "ACT_EQUIP_ADD_PARAM_HP",
+          "min_1_0": "20",
+          "actTag_1": "ACT_PASSIVE_ADD_STUN_RESIST",
+          "min_1_1": "50"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_062",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 184,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_25",
+    "name": {
+      "en": "Overflowing Courage",
+      "ja": "みなぎる胆力",
+      "ko": "넘쳐흐르는 담력",
+      "sc": "迸发胆气",
+      "tc": "渾身是膽"
+    },
+    "desc": {
+      "en": "Increases target's critical rate and reduces WT.",
+      "ja": "対象のクリティカル率を増加する効果を付与し、ＷＴを短縮する",
+      "ko": "대상에게 크리티컬률 증가 효과 부여. WT 단축",
+      "sc": "赋予重击率提升的效果，缩短WT",
+      "tc": "賦予目標重擊率增加的效果，並縮短WT"
+    },
+    "item": {
+      "id": 201,
+      "name": {
+        "en": "Heroic Spirit",
+        "ja": "英霊の魂",
+        "ko": "영령의 혼",
+        "sc": "英灵之魂",
+        "tc": "英靈之魂"
+      }
+    },
+    "grade": 31,
+    "heal": true,
+    "buff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_063",
+        "advanced": {
+          "actTag_0": "ACT_CHANGE_CRITICAL",
+          "min_1_0": "12",
+          "max_1_0": "15",
+          "actTag_1": "ACT_ACCELARATE_WT",
+          "min_1_1": "80",
+          "max_1_1": "100"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_063",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 185,
+    "enum": "ITEM_POTENTIAL_ITEM_FIXED_26",
+    "name": {
+      "en": "Glorious Soul",
+      "ja": "孤高なる魂",
+      "ko": "고고한 혼",
+      "sc": "孤傲之魂",
+      "tc": "孤高之魂"
+    },
+    "desc": {
+      "en": "Reduces magic damage resistance and raises physical damage resistance by 1 level. Also grants a chance of increased AP gain on regular attacks.",
+      "ja": "魔法耐性が１段階下がる代わりに、物理耐性が１段階上がり、通常攻撃で得られるＡＰが一定確率で増加する",
+      "ko": "마법내성이 1단계 하락하는 대신 물리내성이 1단계 상승하고, 통상공격으로 얻는 AP가 일정확률로 증가",
+      "sc": "魔法耐性降低1个阶段，则物理耐性将上升1个阶段，在通常攻击中能够获得的AP将按照一定概率增加",
+      "tc": "魔法耐性下降1階段、物理耐性上升1階段，有一定機率增加普通攻擊可獲得之AP。"
+    },
+    "item": {
+      "id": 720,
+      "name": {
+        "en": "Dragon of Light Eye",
+        "ja": "光竜の瞳",
+        "ko": "광룡의 눈",
+        "sc": "光龙之瞳",
+        "tc": "光龍之瞳"
+      }
+    },
+    "grade": 48,
+    "arm": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_064",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_RESIST_RANK_UP",
+          "min_1_0": "ATT_A_PHY",
+          "min_2_0": "1",
+          "actTag_1": "ACT_PASSIVE_AP_BONUS",
+          "min_1_1": "10",
+          "min_2_1": "1"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_064",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT",
+      "min_1": {
+        "tag": "ITEM_EFF_POTENTIAL_065",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_RESIST_RANK_UP",
+          "min_1_0": "ATT_A_MAGIC",
+          "min_2_0": "-1"
+        }
+      },
+      "lv99_max_1": "ITEM_EFF_POTENTIAL_065",
+      "subTag_1": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 240,
+    "enum": "ITEM_POTENTIAL_ADD_DLC_01",
+    "name": {
+      "en": "ATK & DEF Charge+",
+      "ja": "攻防強化＋",
+      "ko": "공방 강화＋",
+      "sc": "攻防强化+",
+      "tc": "攻防強化+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 99] Increases ATK and DEF by up to 50.",
+      "ja": "【特性レベルで強化：最大レベル９９】 攻撃力と防御力が最大で５０増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 공격력과 방어력이 최대 50 증가",
+      "sc": "【随特性等级提升而增强：最高等级99】 攻击力和防御力最多增加50",
+      "tc": "【用特性等級強化：最高等級99】 攻擊力與防禦力最多可增加50"
+    },
+    "grade": 52,
+    "max_level": 99,
+    "wep": true,
+    "arm": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_EQI_ADD_ATTACK",
+      "min_1": "1",
+      "lv99_max_1": "50",
+      "subTag_1": "ITEM_SUB_EQI_ADD_DEFENSE"
+    }
+  },
+  {
+    "id": 241,
+    "enum": "ITEM_POTENTIAL_ADD_DLC_02",
+    "name": {
+      "en": "ATK & SPD Charge+",
+      "ja": "攻速強化＋",
+      "ko": "공속 강화＋",
+      "sc": "攻速强化+",
+      "tc": "攻速強化+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 99] Increases ATK and SPD by up to 50.",
+      "ja": "【特性レベルで強化：最大レベル９９】 攻撃力と素早さが最大で５０増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 공격력과 민첩성이 최대 50 증가",
+      "sc": "【随特性等级提升而增强：最高等级99】 攻击力和敏捷最多增加50",
+      "tc": "【用特性等級強化：最高等級99】 攻擊力與敏捷最多可增加50"
+    },
+    "grade": 54,
+    "max_level": 99,
+    "wep": true,
+    "acc": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_EQI_ADD_ATTACK",
+      "min_1": "1",
+      "lv99_max_1": "50",
+      "subTag_1": "ITEM_SUB_EQI_ADD_SPEED"
+    }
+  },
+  {
+    "id": 242,
+    "enum": "ITEM_POTENTIAL_ADD_DLC_03",
+    "name": {
+      "en": "DEF & SPD Charge+",
+      "ja": "防速強化＋",
+      "ko": "방속 강화＋",
+      "sc": "防速强化+",
+      "tc": "防速強化+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 99] Increases DEF and SPD by up to 50.",
+      "ja": "【特性レベルで強化：最大レベル９９】 防御力と素早さが最大で５０増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 방어력과 민첩성이 최대 50 증가",
+      "sc": "【随特性等级提升而增强：最高等级99】 防御力和敏捷最多增加50",
+      "tc": "【用特性等級強化：最高等級99】 防禦力與敏捷最多可增加50"
+    },
+    "grade": 52,
+    "max_level": 99,
+    "arm": true,
+    "acc": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_EQI_ADD_DEFENSE",
+      "min_1": "1",
+      "lv99_max_1": "50",
+      "subTag_1": "ITEM_SUB_EQI_ADD_SPEED"
+    }
+  },
+  {
+    "id": 243,
+    "enum": "ITEM_POTENTIAL_ADD_DLC_04",
+    "name": {
+      "en": "Stats Charge+",
+      "ja": "全能力強化＋",
+      "ko": "전능력 강화＋",
+      "sc": "全能力强化+",
+      "tc": "全能力強化+"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 99] Increases all stats by up to 50.",
+      "ja": "【特性レベルで強化：最大レベル９９】 全ての能力値が最大で３０増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 모든 능력치가 최대 30 증가",
+      "sc": "【随特性等级提升而增强：最高等级99】 全能力值最多增加30",
+      "tc": "【用特性等級強化：最高等級99】 全部能力值最多可增加30"
+    },
+    "grade": 55,
+    "max_level": 99,
+    "wep": true,
+    "arm": true,
+    "acc": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "30",
+      "subTag_0": "ITEM_SUB_EQI_ADD_ALLPARAM"
+    }
+  },
+  {
+    "id": 244,
+    "enum": "ITEM_POTENTIAL_ADD_DLC_05",
+    "name": {
+      "en": "Critical Destruction",
+      "ja": "会心の破壊力",
+      "ko": "회심의 파괴력",
+      "sc": "重击的破坏力",
+      "tc": "重擊的破壞力"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 99] Increases item effects by up to 50% and critical rate by up to 100%.",
+      "ja": "【特性レベルで強化：最大レベル９９】 アイテムの威力が最大で５０％増加し、クリティカルになる確率が最大で１００％増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 아이템 위력이 최대 50% 증가하고 크리티컬이 될 확률이 최대 100% 증가",
+      "sc": "【随特性等级提升而增强：最高等级99】 道具威力最多增加50%， 重击率最多提升100%",
+      "tc": "【用特性等級強化：最高等級99】 道具的威力最多可增加50%，發生重擊的機率最多可增加100%"
+    },
+    "grade": 56,
+    "max_level": 99,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_ITM_CHANGE_POWER",
+      "min_1": "1",
+      "lv99_max_1": "100",
+      "subTag_1": "ITEM_SUB_ITM_ADD_EFFCRIT"
+    }
+  },
+  {
+    "id": 245,
+    "enum": "ITEM_POTENTIAL_ADD_DLC_06",
+    "name": {
+      "en": "Fatal Pursuit",
+      "ja": "致命的な追撃",
+      "ko": "치명적인 추격",
+      "sc": "致命的追击",
+      "tc": "致命追擊"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 99] Increases damage to stunned enemies by up to 50% and critical rate by up to 100%.",
+      "ja": "【特性レベルで強化：最大レベル９９】 ブレイク中の対象に与えるダメージが最大で５０％増加し、クリティカルになる確率が最大で１００％増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 브레이크 상태의 대상에게 주는 대미지가 최대 50% 증가하고 크리티컬이 될 확률이 최대 100% 증가",
+      "sc": "【随特性等级提升而增强：最高等级99】 对破防状态的目标造成的伤害最多增加50%，重击率最多提升100%",
+      "tc": "【用特性等級強化：最高等級99】 對處於破防狀態的對象增加傷害最多可增加 50%，發生重擊的機率最多可增加100%"
+    },
+    "grade": 57,
+    "max_level": 99,
+    "atk": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": "10",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_BREAKING_BONUS",
+      "min_1": "1",
+      "lv99_max_1": "100",
+      "subTag_1": "ITEM_SUB_ITM_ADD_EFFCRIT"
+    }
+  },
+  {
+    "id": 246,
+    "enum": "ITEM_POTENTIAL_ADD_DLC_07",
+    "name": {
+      "en": "Quick Art",
+      "ja": "クイックアーツ",
+      "ko": "퀵 아츠",
+      "sc": "快速施法",
+      "tc": "快速施法"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 99] Increases skill damage by up to 50%. Also grants a chance for increased AP gain.",
+      "ja": "【特性レベルで強化：最大レベル９９】 スキルの威力が最大５０％増加する。 さらに通常攻撃で得られるＡＰが一定確率で増加する",
+      "ko": "【특성레벨로 강화：최대레벨99】 스킬 위력이 최대 50% 증가하고 통상공격으로 얻는 AP가 일정확률로 증가",
+      "sc": "【随特性等级提升而增强：最高等级99】 技能威力最多增加50%,在通常攻击中能够获得的AP将按照一定概率增加",
+      "tc": "【用特性等級強化：最高等級99】 技能的威力最多可增加50%， 並且有一定機率增加普通攻擊可獲得之AP"
+    },
+    "grade": 60,
+    "max_level": 99,
+    "wep": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_EQI_ADD_SKILLPOWER",
+      "min_1": {
+        "tag": "ITEM_EFF_POTENTIAL_068",
+        "advanced": {
+          "actTag_0": "ACT_PASSIVE_AP_BONUS",
+          "min_1_0": "10",
+          "min_2_0": "1"
+        }
+      },
+      "lv99_max_1": "ITEM_EFF_POTENTIAL_068",
+      "subTag_1": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 247,
+    "enum": "ITEM_POTENTIAL_ADD_DLC_08",
+    "name": {
+      "en": "Super Body",
+      "ja": "スーパーボディ",
+      "ko": "슈퍼 보디",
+      "sc": "超级身体",
+      "tc": "超級肉體"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 99] Increases DEF by up to 50 and greatly heals HP with each action.",
+      "ja": "【特性レベルで強化：最大レベル９９】 防御力が最大で５０増加する。 さらに行動するごとにＨＰを大きく回復する",
+      "ko": "【특성레벨로 강화：최대레벨99】 방어력이 최대 50 증가하고 행동할 때마다 HP를 크게 회복",
+      "sc": "【随特性等级提升而增强：最高等级99】 防御力最多增加50， 并且每次行动可大幅恢复HP",
+      "tc": "【用特性等級強化：最高等級99】 防禦力最多可增加50， 並且每次行動可大幅回復HP"
+    },
+    "grade": 55,
+    "max_level": 99,
+    "arm": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_EQI_ADD_DEFENSE",
+      "min_1": {
+        "tag": "ITEM_EFF_POTENTIAL_069",
+        "advanced": {
+          "actTag_0": "ACT_AUTO_HP_TURN",
+          "min_1_0": "20"
+        }
+      },
+      "lv99_max_1": "ITEM_EFF_POTENTIAL_069",
+      "subTag_1": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 248,
+    "enum": "ITEM_POTENTIAL_ADD_DLC_09",
+    "name": {
+      "en": "Dodge Step",
+      "ja": "ドッジムーブ",
+      "ko": "도지 무브",
+      "sc": "躲避移动",
+      "tc": "迴避傳送"
+    },
+    "desc": {
+      "en": "[Effect increases with trait level: Max level 99] Increases SPD by up to 50 and greatly increases evasion.",
+      "ja": "【特性レベルで強化：最大レベル９９】 素早さが最大で５０増加する。 さらに回避率が大きく上昇する",
+      "ko": "【특성레벨로 강화：최대레벨99】 민첩성이 최대 50 증가하고 회피율이 크게 상승",
+      "sc": "【随特性等级提升而增强：最高等级99】 敏捷最多增加50， 并且可大幅提升回避率",
+      "tc": "【用特性等級強化：最高等級99】 敏捷最多可增加50， 並且可大幅提升迴避率"
+    },
+    "grade": 59,
+    "max_level": 99,
+    "acc": true,
+    "advanced": {
+      "min_0": "1",
+      "lv99_max_0": "50",
+      "subTag_0": "ITEM_SUB_EQI_ADD_SPEED",
+      "min_1": {
+        "tag": "ITEM_EFF_POTENTIAL_070",
+        "advanced": {
+          "actTag_0": "ACT_AUTO_DODGE",
+          "min_1_0": "5"
+        }
+      },
+      "lv99_max_1": "ITEM_EFF_POTENTIAL_070",
+      "subTag_1": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 258,
+    "enum": "ITEM_POTENTIAL_ADD_DLC_19",
+    "name": {
+      "en": "Economy Core",
+      "ja": "エコノミーコア",
+      "ko": "이코노미 코어",
+      "sc": "经济核心",
+      "tc": "經濟核心"
+    },
+    "desc": {
+      "en": "Reduces CC consumption by 1.",
+      "ja": "アイテムの消費ＣＣが１減少する",
+      "ko": "아이템 소비CC가 1 감소",
+      "sc": "道具的消费CC减少1",
+      "tc": "道具的消費CC減少1"
+    },
+    "item": {
+      "id": 763,
+      "name": {
+        "en": "Serene Spirit Water",
+        "ja": "静穏の精霊水",
+        "ko": "정온의 정령수",
+        "sc": "静谧的精灵水",
+        "tc": "靜謐的精靈水"
+      }
+    },
+    "grade": 56,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_066",
+        "advanced": {
+          "actTag_0": "ACT_ITEM_CHANGE_CC",
+          "min_1_0": "-1"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_066",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  },
+  {
+    "id": 259,
+    "enum": "ITEM_POTENTIAL_ADD_DLC_20",
+    "name": {
+      "en": "Boost Core",
+      "ja": "ブーストコア",
+      "ko": "부스트 코어",
+      "sc": "提升核心",
+      "tc": "加速核心"
+    },
+    "desc": {
+      "en": "Increases CC consumption by 3, but increases item effects by 100%.",
+      "ja": "アイテムの消費ＣＣが３増加する代わりに、威力が１００％増加する",
+      "ko": "아이템 소비CC가 3 증가하는 대신 위력이 100% 증가",
+      "sc": "道具的消费CC增加3， 取而代之威力增加100%",
+      "tc": "道具的消費CC增加3， 但威力可增加100%"
+    },
+    "item": {
+      "id": 761,
+      "name": {
+        "en": "Lost Material",
+        "ja": "ロスト・マテリアル",
+        "ko": "로스트 머티리얼",
+        "sc": "遗失的材料",
+        "tc": "失落的材料"
+      }
+    },
+    "grade": 58,
+    "atk": true,
+    "heal": true,
+    "buff": true,
+    "debuff": true,
+    "advanced": {
+      "min_0": {
+        "tag": "ITEM_EFF_POTENTIAL_067",
+        "advanced": {
+          "actTag_0": "ACT_ITEM_CHANGE_CC",
+          "min_1_0": "3",
+          "actTag_1": "ACT_ITEM_FORCE_RATE_CHANGE",
+          "min_1_1": "100"
+        }
+      },
+      "lv99_max_0": "ITEM_EFF_POTENTIAL_067",
+      "subTag_0": "ITEM_SUB_BTL_ADD_USEEFFECT"
+    }
+  }
+]

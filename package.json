@@ -14,13 +14,14 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/check": "^0.9.12",
     "@astrojs/rss": "^4.0.19",
     "@astrojs/sitemap": "^3.7.6",
     "@fontsource/merriweather": "^5.3.0",
     "astro": "^7.4.13",
     "leaflet": "^1.9.4",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.5",
+    "typescript": "^6.0.3"
   },
   "devDependencies": {
     "sass-embedded": "^1.108.2",
@@ -28,6 +29,7 @@
   },
   "allowScripts": {
     "@parcel/watcher@2.6.0": true,
-    "esbuild@0.28.2": true
+    "esbuild@0.28.2": true,
+    "workerd@1.20261217.1": true
   }
 }

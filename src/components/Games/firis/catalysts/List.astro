@@ -1,14 +1,23 @@
 ---
+import type { Item } from '@app/_content/schemas/firis_schema';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import ItemList from '@components/Games/_common/List/ItemList.astro';
 import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
 import ItemAttributeList from '@components/Games/firis/items/ItemAttributeList.astro';
 
+interface Props {
+  items: Item[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
+
 const { items, lang, title, game, section } = Astro.props;
 
-const final = items
+const sortedCatalysts = items
   .filter((i) => i.catalyst !== undefined)
-  .sort((a, b) => a.index - b.index);
+  .sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
 ---
 
 <PaneListWrapper title={title} section={section} game={game} lang={lang}>
@@ -16,7 +25,7 @@ const final = items
     <TextFilter gridSize={12} lang={lang} />
   </div>
   {
-    final.map((i, index) => (
+    sortedCatalysts.map((i, index) => (
       <ItemList
         item={i}
         img={`/games/${game}/items/${i.id}.webp`}
@@ -26,12 +35,11 @@ const final = items
         game={game}
         data-id={i.id}
         data-pane-section="items"
-        data-search={`${i.name[lang].toLowerCase()}
-            ${i.categories
-              .map((c) => c.name[lang].toLowerCase())
-              .join(' ')}
-            ${i.catalyst.action[lang].map((a) => a.toLowerCase()).join(' ')}
-          `}
+        data-search={[
+          i.name?.[lang],
+          ...(i.categories ?? []).map((c) => c.name?.[lang]),
+          ...(i.catalyst?.action?.[lang] ?? []),
+        ].filter(Boolean).join(' ')}
       >
         <span slot="title-matter">
           {i.catalyst.size} x {i.catalyst.size}

@@ -1,9 +1,15 @@
 ---
+import type { AdvancedEffect } from '@app/_content/schemas/sophie2_schema';
+
+interface Props {
+  item: AdvancedEffect[];
+}
+
 const { item } = Astro.props;
 ---
 
 <ul>
-  {item.map((data: any) => (
+  {item.map((data) => (
     <li>
       {data.baseAtt && <span>{data.baseAtt} / </span>}
       {data.attTag0 && <span>{data.attTag0} /</span>}

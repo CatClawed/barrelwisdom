@@ -1,5 +1,6 @@
 import * as L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
+import { bindTrackedMarker } from '@app/utils/map_client';
 
 interface MapPoint {
   x: number;
@@ -40,14 +41,14 @@ function makeIcon(d: MapPoint, tracker: boolean) {
 
   if (!entry) {
     return L.divIcon({
-      html: '<div class="circle"></div>',
-      className: 'a26-marker',
+      html: '<div class="bw-map-marker-dot"></div>',
+      className: 'bw-map-marker a26-marker',
     });
   }
 
   return L.divIcon({
-    html: `<svg class="map-icon${entry.white ? ' white-icon' : ''}"><use href="${SPRITESHEET}#${entry.symbol}"></use></svg>`,
-    className: 'a26-marker',
+    html: `<svg class="bw-map-marker-icon map-icon${entry.white ? ' white-icon' : ''}"><use href="${SPRITESHEET}#${entry.symbol}"></use></svg>`,
+    className: 'bw-map-marker a26-marker',
   });
 }
 
@@ -56,7 +57,7 @@ export function initMap(el: HTMLDivElement) {
 
   const tracker = el.dataset.tracker === 'true';
   const data: MapPoint[] = JSON.parse(el.dataset.points ?? '[]');
-  const countEl = el.closest('.a26-map-wrapper')?.querySelector('[data-found]');
+  const countEl = el.closest('.a26-map-wrapper')?.querySelector<HTMLElement>('[data-found]');
   const found = new Set<number>();
 
   const map = L.map(el, {
@@ -85,17 +86,12 @@ export function initMap(el: HTMLDivElement) {
   data.forEach((d, index) => {
     const marker = L.marker([-HEIGHT * d.z, WIDTH * d.x], {
       icon: makeIcon(d, tracker),
+      interactive: tracker,
+      keyboard: tracker,
     }).addTo(map);
 
     if (tracker) {
-      const paint = () =>
-        marker.getElement()?.classList.toggle('is-found', found.has(index));
-      marker.on('add', paint);
-      marker.on('click', () => {
-        if (!found.delete(index)) found.add(index);
-        paint();
-        if (countEl) countEl.textContent = String(found.size);
-      });
+      bindTrackedMarker(marker, index, found, countEl);
     }
   });
 }

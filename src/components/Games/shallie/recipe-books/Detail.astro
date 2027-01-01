@@ -1,22 +1,29 @@
 ---
+import type { Book } from '@app/_content/schemas/shallie_schema';
 import Badge from '@components/Games/_common/Badge.astro';
 import StandardData from './StandardData.astro';
-const { item, lang, mode, game, section } = Astro.props;
+
+interface Props {
+  item: Book;
+  lang: string;
+  game: string;
+}
+
+const { item, lang, game } = Astro.props;
 ---
 
 <div class="card">
   <div class="card-title">
-    <h4>{item.name[lang]}</h4>
+    <h4>{item.name?.[lang]}</h4>
     {item.isDLC && <Badge text="DLC" />}
     {item.isDX && <Badge text="DX" />}
   </div>
   <div class="image-desc-display">
     <img
       src={`/games/${game}/items/${item.id}.webp?v=1`}
-      alt={item.name[lang]}
-      style="aspect-ratio: 1; width: 200px;"
+      alt={item.name?.[lang] ?? ''}
     />
-    {item.desc && <p>{item.desc[lang]}</p>}
+    {item.desc?.[lang] && <p>{item.desc[lang]}</p>}
   </div>
   <StandardData book={item} lang={lang} game={game} />
 </div>

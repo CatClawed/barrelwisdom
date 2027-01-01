@@ -1,7 +1,7 @@
 import { z } from 'astro/zod';
 import { languageSchema, nameLinkSchema } from './common_schema';
 
-const catItemSchema = nameLinkSchema.extend({
+export const catItemSchema = nameLinkSchema.extend({
   level: z.number().optional(),
   evalue: z.number().optional(),
   fire: z.boolean().optional(),
@@ -56,7 +56,7 @@ export const effectLineSchema = z.object({
 });
 
 
-const advancedEffectSchema = z.object({
+export const advancedEffectSchema = z.object({
   actTag: z.string().optional(),
   actTag2: z.string().optional(),
   min: z.string().optional(),
@@ -71,7 +71,7 @@ const advancedEffectSchema = z.object({
   max_4: z.string().optional(),
 });
 
-const advancedDataSchema = z.object({
+export const advancedDataSchema = z.object({
   PotBase: z.string().optional(),
   PotBase2: z.string().optional(),
   min: z.string().optional(),
@@ -81,6 +81,11 @@ const advancedDataSchema = z.object({
   effects: z.array(z.object({
     advanced: advancedEffectSchema,
   })).optional(),
+});
+
+export const homunculusSchema = z.object({
+  days: z.string().optional(),
+  sweet: nameLinkSchema.optional(),
 });
 
 // ---------- top-level content types ----------
@@ -172,16 +177,20 @@ export const itemSchema = z.object({
   isDX: z.boolean().optional(),
   traits: z.array(languageSchema).optional(),
   shop: languageSchema.optional(),
+  homunculus: homunculusSchema.optional(),
 });
 
 export const bookSchema = z.object({
   id: z.string(),
+  enum: z.string().optional(),
   name: languageSchema.optional(),
   desc: languageSchema.optional(),
   items: z.array(nameLinkSchema).optional(),
   acquisition: z.string().optional(),
   shop: languageSchema.optional(),
   index: z.number().optional(),
+  isDLC: z.boolean().optional(),
+  isDX: z.boolean().optional(),
 });
 
 const locationAreaLinkSchema = nameLinkSchema.extend({
@@ -219,6 +228,23 @@ export const regionDataSchema = z.object({
   note: z.string().optional(),
   grade: z.string().optional(),
 });
+
+// --- Types -----------------------------------------------------------------
+
+export type Category = z.infer<typeof categorySchema>;
+export type CatItem = z.infer<typeof catItemSchema>;
+export type Item = z.infer<typeof itemSchema>;
+export type Effect = z.infer<typeof effectSchema>;
+export type Property = z.infer<typeof propertySchema>;
+export type Monster = z.infer<typeof monsterSchema>;
+export type Book = z.infer<typeof bookSchema>;
+export type RegionData = z.infer<typeof regionDataSchema>;
+export type AreaData = z.infer<typeof areaDataSchema>;
+export type Relic = z.infer<typeof relicSchema>;
+export type AdvancedEffect = z.infer<typeof advancedEffectSchema>;
+export type AdvancedData = z.infer<typeof advancedDataSchema>;
+export type Equipment = z.infer<typeof equipmentSchema>;
+export type Homunculus = z.infer<typeof homunculusSchema>;
 
 export const eschaData = [
   { game: 'escha', type: 'categories', schema: categorySchema },

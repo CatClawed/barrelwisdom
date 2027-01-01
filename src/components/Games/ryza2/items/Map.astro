@@ -1,7 +1,7 @@
 ---
 import type { z } from 'astro/zod';
 import type { itemCoordinatesSchema } from '@app/_content/schemas/ryza2_schema';
-import { buildAreas } from './ryza2_map_data';
+import { buildAreas, STAR_SVG } from './ryza2_map_data';
 import { location_translation, rank_translation } from '@app/localization/translations/common-strings';
 
 interface Props {
@@ -10,15 +10,9 @@ interface Props {
   tracker?: boolean;
 }
 
-/* Stuff Undone?
-Shops, Fairy Statue reward, event aquisition, lamb roast maybe?
-*/
-
 const { coordinates, lang = 'en', tracker = false } = Astro.props;
 const areas = buildAreas(coordinates, lang);
 const hasRank = areas.some((a) => a.points.some((p) => p.rank));
-const star =
-  '<svg class="r2-star" viewBox="0 0 10 10" aria-hidden="true"><path d="M5 .4l1.4 3.2 3.4.3-2.6 2.3.8 3.4L5 7.8 2 9.6l.8-3.4L.2 3.9l3.4-.3z"/></svg>';
 ---
 
 {
@@ -27,16 +21,16 @@ const star =
       <label class="r2-controls">
         <b>{location_translation[lang]} </b>
         <select class="r2-area">
-          {areas.map((area) => <option value={area.id}>{area.name}</option>)}
+          {areas.map((area) => <option value={area.id}>{area.label}</option>)}
         </select>
       </label>
 
       {hasRank && (
         <p class="r2-legend">
           <b>{rank_translation[lang]} </b>
-          <span class="rank-1"><Fragment set:html={star} /></span>
-          <span class="rank-2"><Fragment set:html={star.repeat(2)} /></span>
-          <span class="rank-3"><Fragment set:html={star.repeat(3)} /></span>
+          <span class="rank-1"><Fragment set:html={STAR_SVG} /></span>
+          <span class="rank-2"><Fragment set:html={STAR_SVG.repeat(2)} /></span>
+          <span class="rank-3"><Fragment set:html={STAR_SVG.repeat(3)} /></span>
         </p>
       )}
 
@@ -47,7 +41,7 @@ const star =
       )}
 
       <div
-        class="r2-map"
+        class="r2-map bw-map"
         data-tracker={tracker ? 'true' : 'false'}
         data-areas={JSON.stringify(areas)}
       />
@@ -57,13 +51,8 @@ const star =
   )
 }
 
-<style is:global>
-  .r2-map {
-    height: max(50vh, 600px);
-    width: 100%;
-    margin-top: 1em;
-    border-radius: 10px;
-  }
+<style is:global lang="scss">
+  @use '@styles/components/map.scss';
   /* The map textures are partly transparent and expect a dark backdrop. */
   .r2-map.leaflet-container {
     background: #c5a058;
@@ -71,26 +60,15 @@ const star =
     background-position: center;
   }
 
+  .r2-map .bw-map-marker-icon {
+    fill: white;
+  }
+
   /* Rank colors. Star count is the real signal; the tint is a bonus. */
   .rank-1 { --rank: #cd7f32; } /* bronze */
   .rank-2 { --rank: #d6dee6; } /* silver */
   .rank-3 { --rank: #ffd23f; } /* gold */
 
-  .r2-glyph {
-    display: block;
-    height: 100%;
-    width: 100%;
-    fill: white;
-  }
-  .r2-dot {
-    display: block;
-    box-sizing: border-box;
-    height: 100%;
-    width: 100%;
-    border: 2px solid black;
-    border-radius: 50%;
-    background: white;
-  }
   .r2-stars {
     position: absolute;
     left: 50%;
@@ -108,8 +86,6 @@ const star =
     height: 11px;
     fill: var(--rank);
   }
-  .r2-marker.is-found .r2-glyph { fill: yellow; }
-  .r2-marker.is-found .r2-dot { background: yellow; }
 
   .r2-legend { display: flex; gap: 0.75em; align-items: center; margin: 0.5em 0 0; }
   .r2-legend span {

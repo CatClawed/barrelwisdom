@@ -1,11 +1,21 @@
 ---
+import type { Skills } from '@app/_content/schemas/bluereflection_schema';
+
+interface Props {
+  items: Skills[];
+  lang: string;
+  title: string;
+}
+
 const { items, lang, title } = Astro.props;
 const skillsByCharacter = items[0] ?? {};
 const characters = [
   { id: 'hinako', name: 'Hinako', data: skillsByCharacter.Hinako },
   { id: 'yuzu', name: 'Yuzu', data: skillsByCharacter.Yuzu },
   { id: 'lime', name: 'Lime', data: skillsByCharacter.Lime },
-].filter((character) => character.data);
+].filter((character): character is { id: string; name: string; data: NonNullable<typeof character.data> } =>
+  Boolean(character.data),
+);
 ---
 
 <h1>{title}</h1>
@@ -24,7 +34,7 @@ const characters = [
     <table class="tbl-min borders">
       <tbody>
         <tr><th>Name</th><th>Description</th></tr>
-        {data.levelUp.map((skill: any) => (
+        {data.levelUp.map((skill) => (
           <tr>
             <td>
               <b>{skill.name?.[lang]}</b> (LV{skill.lvl})
@@ -32,9 +42,9 @@ const characters = [
             </td>
             <td>
               {skill.effect?.[lang]}<br />
-              <span style="margin-right: 1.5rem;"><b>MP: </b>{skill.mp}</span>
-              <span style="margin-right: 1.5rem;"><b>WT: </b>{skill.wt}</span>
-              <span style="margin-right: 1.5rem;"><b>Slots: </b>{skill.slots}</span>
+              <span class="skill-stat"><b>MP: </b>{skill.mp}</span>
+              <span class="skill-stat"><b>WT: </b>{skill.wt}</span>
+              <span class="skill-stat"><b>Slots: </b>{skill.slots}</span>
               <span><b>Range: </b>{skill.rng?.[lang]}</span>
             </td>
           </tr>
@@ -48,7 +58,7 @@ const characters = [
         <tr>
           <th>Name</th><th>Description</th><th>A</th><th>D</th><th>S</th><th>T</th>
         </tr>
-        {data.adst.map((skill: any) => (
+        {data.adst.map((skill) => (
           <tr>
             <td>
               <b>{skill.name?.[lang]}</b>
@@ -56,18 +66,40 @@ const characters = [
             </td>
             <td>
               {skill.effect?.[lang]}<br />
-              <span style="margin-right: 1.5rem;"><b>MP: </b>{skill.mp}</span>
-              <span style="margin-right: 1.5rem;"><b>WT: </b>{skill.wt}</span>
-              <span style="margin-right: 1.5rem;"><b>Slots: </b>{skill.slots}</span>
+              <span class="skill-stat"><b>MP: </b>{skill.mp}</span>
+              <span class="skill-stat"><b>WT: </b>{skill.wt}</span>
+              <span class="skill-stat"><b>Slots: </b>{skill.slots}</span>
               <span><b>Range: </b>{skill.rng?.[lang]}</span>
             </td>
-            <td style="background-color: rgba(227, 143, 183, 0.3);">{skill.atk}</td>
-            <td style="background-color: rgba(151, 191, 230, 0.3);">{skill.dfn}</td>
-            <td style="background-color: rgba(120, 226, 159, 0.3);">{skill.sup}</td>
-            <td style="background-color: rgba(205, 197, 116, 0.3);">{skill.tec}</td>
+            <td class="adst-atk">{skill.atk}</td>
+            <td class="adst-dfn">{skill.dfn}</td>
+            <td class="adst-sup">{skill.sup}</td>
+            <td class="adst-tec">{skill.tec}</td>
           </tr>
         ))}
       </tbody>
     </table>
   </section>
 ))}
+
+<style>
+  .skill-stat {
+    margin-right: 1.5rem;
+  }
+
+  .adst-atk {
+    background-color: rgba(227, 143, 183, 0.3);
+  }
+
+  .adst-dfn {
+    background-color: rgba(151, 191, 230, 0.3);
+  }
+
+  .adst-sup {
+    background-color: rgba(120, 226, 159, 0.3);
+  }
+
+  .adst-tec {
+    background-color: rgba(205, 197, 116, 0.3);
+  }
+</style>

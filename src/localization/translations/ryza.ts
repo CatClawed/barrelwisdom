@@ -73,6 +73,14 @@ export const none_translation: Record<string, string> = {
     en: 'None',
 };
 
+export const bottle_translation: Record<string, string> = {
+    en: 'Bottle',
+    ja: 'ボトル',
+    ko: '보틀',
+    sc: '瓶',
+    tc: '瓶',
+};
+
 export const shop_develop_bonus_translation: Record<string, string> = {
     en: 'Bonus',
     fr: 'Bonus',
@@ -90,3 +98,26 @@ export const shop_develop_translation: Record<string, string> = {
     sc: '开发',
     tc: '開發',
 };
+export const offense_lv: Record<string, string> = {
+  en: "Offense Lv.",
+  ja: "アタッカーＬｖ",
+  ko: "어태커Lv",
+  sc: "攻击者Lv",
+  tc: "攻擊者Lv",
+}
+
+export const defense_lv: Record<string, string> = {
+  en: "Defense Lv.",
+  ja: "ディフェンダーＬｖ",
+  ko: "디펜더Lv",
+  sc: "防御者Lv",
+  tc: "防禦者Lv",
+}
+
+export const support_lv: Record<string, string> = {
+  en: "Support Lv.",
+  ja: "サポーターＬｖ",
+  ko: "서포터Lv",
+  sc: "支援者Lv",
+  tc: "支援者Lv",
+}

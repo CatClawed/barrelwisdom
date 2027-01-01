@@ -1,60 +1,91 @@
 ---
+import type { Item } from '@app/_content/schemas/resleriana-red-white_schema';
 import { colorHex } from '@components/Games/resleriana-red-white/rw_constants';
 
 interface Props {
-  cats: { id: string; name: string }[];
-  add?: { id: string; name: string }[];
+  cats?: Item['categories'];
   lang: string;
   game: string;
-  colors?: any;
-  mode?: string;
+  colors?: Item['colors'];
+  mode?: 'list' | 'detail';
 }
 
 const {
-  cats,
-  add,
+  cats = [],
   lang,
   game,
   colors,
   mode = 'list',
 } = Astro.props;
-
 ---
-<div class="two-column" style="height:100%;">
-  {
-    colors && (
-      <div style="display: flex; line-height: 1.8em;">
-        {colors.map((c: any) => (
+
+<div class="two-column item-attributes">
+  {colors && colors.length > 0 && (
+    <div class="color-list">
+      {colors.map((c) => (
+        <>
           <svg
-            style={`width:0.9em;height:1.8em;fill:${colorHex[c.l] || 'gray'};`}
+            class="color-frame"
+            style={`fill:${colorHex[c.l ?? ''] || 'gray'};`}
+            aria-hidden="true"
           >
             <use href={`/spritesheets/${game}.svg?v=1#color-l`} />
           </svg>
           <svg
-            style={`width:0.9em;height:1.8em;fill:${colorHex[c.r] || 'gray'};`}
+            class="color-frame"
+            style={`fill:${colorHex[c.r ?? ''] || 'gray'};`}
+            aria-hidden="true"
           >
             <use href={`/spritesheets/${game}.svg?v=1#color-r`} />
           </svg>
-        ))}
-      </div>
-    )
-  }
-  <ul style="padding-left: 0;">
-    {
-      cats?.map((cat: any) => (
+        </>
+      ))}
+    </div>
+  )}
+  {cats.length > 0 && (
+    <ul class="categories">
+      {cats.map((cat) => (
         <li class="neat-item-display">
-          <svg class="medium-icon" style={cat.add ? 'fill:var(--add-category-color);' : undefined}>
+          <svg
+            class={`medium-icon${cat.add ? ' is-add-category' : ''}`}
+            aria-hidden="true"
+          >
             <use href={`/spritesheets/${game}.svg?v=1#category-${cat.id}`} />
           </svg>
           {mode === 'list' ? (
             cat.name[lang]
           ) : (
-          <a href={`/${game}/categories/${cat.id}/${lang}`}>
-            {cat.name[lang]}
-          </a>
+            <a href={`/${game}/categories/${cat.id}/${lang}`}>
+              {cat.name[lang]}
+            </a>
           )}
         </li>
-      ))
-    }
-  </ul>
+      ))}
+    </ul>
+  )}
 </div>
+
+<style>
+  .item-attributes {
+    height: 100%;
+  }
+
+  .color-list {
+    display: flex;
+    line-height: 1.8em;
+  }
+
+  .color-frame {
+    width: 0.9em;
+    height: 1.8em;
+  }
+
+  .categories {
+    padding-left: 0;
+    margin: 0;
+  }
+
+  .is-add-category {
+    fill: var(--add-category-color);
+  }
+</style>

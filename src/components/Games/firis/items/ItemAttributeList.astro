@@ -1,46 +1,71 @@
 ---
-import { colors } from '@components/Games/firis/firis_constants.ts';
+import type { Item } from '@app/_content/schemas/firis_schema';
+import { colors } from '@components/Games/firis/firis_constants';
+
 interface Props {
-  cats?: { id: string; name: string; add: boolean }[];
-  catalyst?: any;
+  cats?: Item['categories'];
+  catalyst?: Item['catalyst'];
   lang: string;
   game: string;
-  mode?: string;
+  mode?: 'list' | 'detail';
 }
 
 const { cats, catalyst, lang, game, mode = 'list' } = Astro.props;
+const colorInfo = (color?: string) =>
+  color && color in colors ? colors[color as keyof typeof colors] : undefined;
 ---
 
-<ul style="padding-left: 0;height:100%;columns:2;">
-  {
-    cats?.map((cat: any) => (
+{cats && cats.length > 0 && (
+  <ul class="attribute-list">
+    {cats.map((cat) => (
       <li class="neat-item-display">
         <svg
-          class="medium-icon"
-          style={cat.add ? 'fill:var(--add-category-color);' : undefined}
+          class={`medium-icon${cat.add ? ' is-add-category' : ''}`}
+          aria-hidden="true"
         >
           <use href={`/spritesheets/${game}.svg?v=1#category-${cat.id}`} />
         </svg>
         {mode === 'list' ? (
-          cat.name[lang]
+          cat.name?.[lang]
         ) : (
-          <a href={`/${game}/categories/${cat.id}/${lang}`}>{cat.name[lang]}</a>
+          <a href={`/${game}/categories/${cat.id}/${lang}`}>{cat.name?.[lang]}</a>
         )}
       </li>
-    ))
-  }
-</ul>
+    ))}
+  </ul>
+)}
 {
   catalyst && (
-    <ul style="padding-left: 0;height:100%;columns:2;">
-      {catalyst?.color.map((color, i) => (
-        <li class="neat-item-display">
-          <svg style={`fill:${colors[color][1]}`} class="medium-icon">
-            <use href={`/spritesheets/${game}.svg?v=1#${colors[color][0]}`} />
-          </svg>
-          {catalyst.action[lang][i]}
-        </li>
-      ))}
+    <ul class="attribute-list">
+      {catalyst.color?.map((color: string, i: number) => {
+        const icon = colorInfo(color);
+        return (
+          <li class="neat-item-display">
+            {icon && (
+              <svg
+                style={icon[1] ? `fill:${icon[1]}` : undefined}
+                class="medium-icon"
+                aria-hidden="true"
+              >
+                <use href={`/spritesheets/${game}.svg?v=1#${icon[0]}`} />
+              </svg>
+            )}
+            {catalyst.action?.[lang]?.[i]}
+          </li>
+        );
+      })}
     </ul>
   )
 }
+
+<style>
+  .attribute-list {
+    padding-left: 0;
+    height: 100%;
+    columns: 2;
+  }
+
+  .is-add-category {
+    fill: var(--add-category-color);
+  }
+</style>

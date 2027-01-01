@@ -1,5 +1,15 @@
 ---
 import EffectList from '../_common/EffectList.astro';
+import type { Effect, EvEffect } from '@app/_content/schemas/ryza2_schema';
+
+interface Props {
+  items: (Effect | EvEffect)[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
+
 const props = Astro.props;
 ---
 

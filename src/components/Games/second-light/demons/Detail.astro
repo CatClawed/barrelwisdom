@@ -1,6 +1,17 @@
 ---
-import { item_translation, location_translation } from '@app/localization/translations/common-strings';
+import type { Demon } from '@app/_content/schemas/second-light_schema';
+import {
+  item_translation,
+  location_translation,
+} from '@app/localization/translations/common-strings';
 import Badge from '@components/Games/_common/Badge.astro';
+
+interface Props {
+  item: Demon;
+  lang: string;
+  game?: string;
+  section?: string;
+}
 
 const { item, lang, game = 'second-light', section = 'demons' } = Astro.props;
 
@@ -15,7 +26,7 @@ const resistances = [
   { key: 'shock', label: 'Shock' },
   { key: 'tremor', label: 'Tremor' },
   { key: 'warp', label: 'Warp' },
-];
+] as const;
 ---
 
 <div class="card">
@@ -28,25 +39,25 @@ const resistances = [
     <img
       src={`/games/${game}/${section}/${item.id}.webp?v=1`}
       alt={item.name?.[lang] ?? item.id}
-      style="aspect-ratio: 1; width: 256px;"
+      class="demon-image"
     />
     <p>{item.desc?.[lang]}</p>
     {item.char && (
       <img
         src={`/games/${game}/characters/${item.char}.webp?v=1`}
-        alt=""
-        style="aspect-ratio: 189 / 150; width: 189px; min-width: 100px;"
+        alt={item.char}
+        class="char-portrait"
       />
     )}
   </div>
 
   <div class="grid">
     <div class="grid-6">
-      {item.region_set?.length > 0 && (
+      {item.region_set && item.region_set.length > 0 && (
         <>
           <b>{location_translation[lang]}</b>
           <ul>
-            {item.region_set.map((location: any) => (
+            {item.region_set.map((location) => (
               <li>
                 <a href={`/${game}/locations/${location.id}/${lang}`}>
                   {location.name?.[lang]}
@@ -56,11 +67,11 @@ const resistances = [
           </ul>
         </>
       )}
-      {item.drops?.length > 0 && (
+      {item.drops && item.drops.length > 0 && (
         <>
           <b>{item_translation[lang]}</b>
           <ul>
-            {item.drops.map((drop: any) => (
+            {item.drops.map((drop) => (
               <li>
                 <a href={`/${game}/items/${drop.id}/${lang}`}>
                   {drop.name?.[lang]}
@@ -73,12 +84,12 @@ const resistances = [
     </div>
 
     <div class="grid-6">
-      <table class="tbl-transparent">
+      <table class="tbl-transparent stat-table">
         <tbody>
           {stats.map((stat) => (
             <tr>
-              <td style="padding: 0;"><b>{stat.label}:</b></td>
-              <td style="padding: 0 0 0 0.5em;">
+              <td><b>{stat.label}:</b></td>
+              <td>
                 {Array.from({ length: Math.max(0, Math.min(5, stat.value)) }, () => (
                   <svg class="small-icon" aria-hidden="true">
                     <use href="/spritesheets/bluereflection.svg?v=1#fa-square" />
@@ -101,11 +112,11 @@ const resistances = [
     <tbody>
       <tr>
         {resistances.map((resistance) => (
-          <td style="text-align: center; padding-bottom: 0; width: 20%;">
+          <td class="resist-header-cell">
             <img
               src={`/games/${game}/icons/${resistance.key}.webp`}
               alt={`${resistance.label} attribute`}
-              style="max-width: 120px; width: 100%; aspect-ratio: 1;"
+              class="resist-icon"
             />
           </td>
         ))}
@@ -114,14 +125,14 @@ const resistances = [
         {resistances.map((resistance) => {
           const value = item[resistance.key];
           return (
-            <td style="text-align: center; padding: 0;">
+            <td class="resist-value-cell">
               {value === 'HALF' && (
-                <svg class="medium-icon" aria-label="Resisted">
+                <svg class="medium-icon" aria-label="Resisted" role="img">
                   <use href="/spritesheets/main.svg?v=1#fa-arrow-down" />
                 </svg>
               )}
               {value === 'WEAK' && (
-                <svg class="medium-icon" aria-label="Weak">
+                <svg class="medium-icon" aria-label="Weak" role="img">
                   <use href="/spritesheets/main.svg?v=1#fa-arrow-up" />
                 </svg>
               )}
@@ -132,3 +143,40 @@ const resistances = [
     </tbody>
   </table>
 </div>
+
+<style>
+  .demon-image {
+    width: 256px;
+  }
+
+  .char-portrait {
+    aspect-ratio: 189 / 150;
+    width: 189px;
+    min-width: 100px;
+  }
+
+  .stat-table td {
+    padding: 0;
+  }
+
+  .stat-table td + td {
+    padding-left: 0.5em;
+  }
+
+  .resist-header-cell {
+    text-align: center;
+    padding-bottom: 0;
+    width: 20%;
+  }
+
+  .resist-icon {
+    max-width: 120px;
+    width: 100%;
+    aspect-ratio: 1;
+  }
+
+  .resist-value-cell {
+    text-align: center;
+    padding: 0;
+  }
+</style>

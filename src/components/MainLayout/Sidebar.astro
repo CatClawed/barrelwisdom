@@ -1,13 +1,14 @@
 ---
 import type { NavItem } from '@app/localization/localization';
-import { getNavForGame } from '@app/utils/navigation';
+import { getNavForGame, parseUrl } from '@app/utils/navigation';
 
 /*
   NOTE: Data columns can still be tight at very large browser font sizes (e.g. 33px+).
 */
 
 const navItems = await getNavForGame(Astro.url.pathname);
-const globalItems = await getNavForGame('global');
+const { lang } = parseUrl(Astro.url.pathname);
+const globalItems = await getNavForGame('global', lang);
 ---
 
 <aside class="sidebar" id="sidebar">

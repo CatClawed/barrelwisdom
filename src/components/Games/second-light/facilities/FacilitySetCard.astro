@@ -1,17 +1,27 @@
 ---
+import type { FacilitySet } from '@app/_content/schemas/second-light_schema';
+
+interface Props {
+  item: FacilitySet;
+  lang: string;
+  game?: string;
+}
+
 const { item, lang, game = 'second-light' } = Astro.props;
 ---
 
 <div class="card">
   <h4>{item.effect?.name?.[lang]}</h4>
   <p>{item.effect?.desc?.[lang]}</p>
-  <ul>
-    {item.facilities?.map((facility: any) => (
-      <li>
-        <a href={`/${game}/facilities/${facility.id}/${lang}`}>
-          {facility.name?.[lang]}
-        </a>
-      </li>
-    ))}
-  </ul>
+  {item.facilities && item.facilities.length > 0 && (
+    <ul>
+      {item.facilities.map((facility) => (
+        <li>
+          <a href={`/${game}/facilities/${facility.id}/${lang}`}>
+            {facility.name?.[lang]}
+          </a>
+        </li>
+      ))}
+    </ul>
+  )}
 </div>

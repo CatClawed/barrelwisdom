@@ -1,0 +1,59 @@
+---
+import type { z } from 'astro/zod';
+import type { itemCoordinatesSchema } from '@app/_content/schemas/ryza1_schema';
+import { buildAreas } from './map_data';
+import { location_translation } from '@app/localization/translations/common-strings';
+
+interface Props {
+  coordinates?: z.infer<typeof itemCoordinatesSchema>[];
+  lang?: string;
+  markerMode?: 'item' | 'monster';
+}
+
+const { coordinates, lang = 'en', markerMode = 'item' } = Astro.props;
+const areas = buildAreas(coordinates, lang);
+---
+
+{areas.length > 0 && (
+  <div class="ryza-map-wrapper">
+    <label class="ryza-map-controls">
+      <b>{location_translation[lang]} </b>
+      <select class="ryza-area">
+        {areas.map((area) => <option value={area.id}>{area.label}</option>)}
+      </select>
+    </label>
+
+    <div
+      class="ryza-map bw-map"
+      data-marker-mode={markerMode}
+      data-areas={JSON.stringify(areas)}
+    />
+  </div>
+)}
+
+<style is:global lang="scss">
+  @use '@styles/components/map.scss';
+
+  .ryza-map.leaflet-container {
+    background: #c5a058;
+    background-image: url(/games/ryza2/mapbg.webp);
+    background-position: center;
+  }
+
+  .ryza-map .bw-map-marker-icon {
+    fill: white;
+  }
+
+  .ryza-map .bw-map-marker-icon.unique-marker-icon {
+    fill: currentColor;
+  }
+
+  .ryza-map .moon-marker-icon {
+    color: #dce6f2;
+  }
+
+</style>
+
+<script>
+  import './map_client';
+</script>

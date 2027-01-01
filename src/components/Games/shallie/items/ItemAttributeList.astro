@@ -1,42 +1,64 @@
 ---
-import { itemElements } from '@app/components/Games/escha/escha_constants';
+import type { Item } from '@app/_content/schemas/shallie_schema';
+import Elements from '@app/components/Games/shallie/items/Elements.astro';
 import SlotIcons from '@app/components/Games/shallie/items/SlotIcons.astro';
 
-const { cats, lang, game, evalue, slots, fire, water, wind, earth, mode = 'list' } = Astro.props;
-const activeElements = { fire, water, wind, earth };
+interface Props {
+  cats?: Item['categories'];
+  fire?: Item['fire'];
+  water?: Item['water'];
+  wind?: Item['wind'];
+  earth?: Item['earth'];
+  evalue?: Item['evalue'];
+  slots?: Item['slots'];
+  lang: string;
+  mode?: 'list' | 'detail';
+  game: string;
+}
+
+const {
+  cats = [],
+  lang,
+  mode = 'list',
+  fire,
+  water,
+  wind,
+  earth,
+  game,
+  evalue,
+  slots,
+} = Astro.props;
 ---
 
 <div class="item-attributes">
-  <ul class="categories">
-    {cats?.map((category: any) => (
-      <li class="neat-item-display">
-        <svg class="medium-icon">
-          <use href={`/spritesheets/${game}.svg?v=1#${category.icon}`} />
-        </svg>
-        {mode === 'detail' ? (
-          <a href={`/${game}/categories/${category.id}/${lang}`}>
-            {category.name[lang]}
-          </a>
-        ) : (
-          category.name[lang]
-        )}
-      </li>
-    ))}
-  </ul>
-  <div class="attributes">
-    <div>
-      {itemElements.map((element) => activeElements[element.id] && (
-        <svg
-          class="dusk-elements"
-          style={`background-color:${element.color};`}
-          aria-label={element.id}
-        >
-          <use href={`/spritesheets/${game}.svg?v=1#element-${element.id}`} />
-        </svg>
+  {cats.length > 0 && (
+    <ul class="categories">
+      {cats.map((category) => (
+        <li class="neat-item-display">
+          <svg class="medium-icon" aria-hidden="true">
+            <use href={`/spritesheets/${game}.svg?v=1#${category.icon}`} />
+          </svg>
+          {mode === 'detail' ? (
+            <a href={`/${game}/categories/${category.id}/${lang}`}>
+              {category.name?.[lang]}
+            </a>
+          ) : (
+            category.name?.[lang]
+          )}
+        </li>
       ))}
-      {evalue !== undefined && <span class="evalue">{evalue}</span>}
-    </div>
-    <SlotIcons count={slots} game={game} />
+    </ul>
+  )}
+  <div class="attributes-right">
+    <Elements
+      fire={fire}
+      water={water}
+      wind={wind}
+      earth={earth}
+      evalue={evalue}
+      game={game}
+    />
+    <SlotIcons count={slots} />
   </div>
 </div>
 
@@ -46,14 +68,16 @@ const activeElements = { fire, water, wind, earth };
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.75rem;
   }
+
   .categories {
     padding-left: 0;
     margin: 0;
   }
-  .attributes {
+
+  .attributes-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
     break-inside: avoid;
-  }
-  .evalue {
-    padding-left: 0.2em;
   }
 </style>

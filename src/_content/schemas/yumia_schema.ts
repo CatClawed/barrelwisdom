@@ -167,6 +167,11 @@ export const categorySchema = z.object({
   used: z.array(itemSchema).optional(),
 });
 
+export type Item = z.infer<typeof itemSchema>;
+export type Trait = z.infer<typeof traitSchema>;
+export type Monster = z.infer<typeof monsterSchema>;
+export type Category = z.infer<typeof categorySchema>;
+
 export const yumiaData = [
   { game: 'yumia', type: 'effects',  schema: effectSchema },
   { game: 'yumia', type: 'items', schema: itemSchema },

@@ -1,28 +1,27 @@
 ---
+import type { ComponentData } from '@app/_content/schemas/sophie2_schema';
 import { effectColors } from '@components/Games/sophie2/sophie2_constants';
+
 interface Props {
-  components: any[];
+  components?: ComponentData[];
   game: string;
 }
 
-const {
-  components = [],
-  game,
-} = Astro.props;
+const { components = [], game } = Astro.props;
 ---
 
 {components.length > 0 && (
   <div class="component-grid">
-    {components.map((component: any) => (
+    {components.map((component) => (
       <div class="component">
         {component.code && (
           <span class="component-icon" aria-hidden="true">
             {Array.from({ length: 9 }, (_, index) => {
-              const value = Number(component.code[index + 1] ?? 0);
+              const value = Number(component.code![index + 1] ?? 0);
               const color =
                 value === 0
                   ? '635552'
-                  : (effectColors[component.code[0]] ?? '777');
+                  : (effectColors[component.code![0]] ?? '777');
               return (
                 <svg style={`fill:#${color}; color:#${color};`}>
                   <use

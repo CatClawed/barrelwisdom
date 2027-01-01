@@ -1,8 +1,17 @@
 ---
+import type { Facility } from '@app/_content/schemas/second-light_schema';
 import Badge from '@components/Games/_common/Badge.astro';
 import TextFilter from '@components/Games/_common/Filter/TextFilter.astro';
 import ItemList from '@components/Games/_common/List/ItemList.astro';
 import PaneListWrapper from '@components/Games/_common/List/PaneListWrapper.astro';
+
+interface Props {
+  items: Facility[];
+  lang: string;
+  title: string;
+  game: string;
+  section: string;
+}
 
 const { items, lang, title, game, section } = Astro.props;
 const sortedItems = [...items].sort((a, b) =>

@@ -3,7 +3,7 @@ import { LanguageData } from '@app/localization/localization';
 import { parseUrl } from '@app/utils/navigation';
 
 const { pathname } = Astro.url;
-const { gameId, lang: currentLang, languages: availableLangs } = parseUrl(pathname);
+const { lang: currentLang, languages: availableLangs } = parseUrl(pathname);
 const hasMultipleLangs = availableLangs.length > 1;
 
 // Helper to generate the URL for a different language

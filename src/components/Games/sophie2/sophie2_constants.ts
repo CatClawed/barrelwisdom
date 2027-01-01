@@ -27,3 +27,10 @@ export const effectIcons: Record<string, string> = {
   '4': 'fire',
   '5': 'light',
 };
+
+export const weatherIcons: Record<string, { icon: string; label: string }> = {
+  sun: { icon: 'fa-sun', label: 'Sun' },
+  rain: { icon: 'fa-rain', label: 'Rain' },
+  snow: { icon: 'fa-snow', label: 'Snow' },
+  thunder: { icon: 'fa-lightning', label: 'Thunder' },
+};

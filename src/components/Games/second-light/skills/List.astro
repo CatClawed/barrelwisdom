@@ -1,5 +1,13 @@
 ---
+import type { Character } from '@app/_content/schemas/second-light_schema';
 import { skills_translation } from '@app/localization/translations/br';
+
+interface Props {
+  items: Character[];
+  lang: string;
+  title?: string;
+  game: string;
+}
 
 const { items, lang, title, game } = Astro.props;
 const characters = [...items].sort((a, b) => {
@@ -7,7 +15,9 @@ const characters = [...items].sort((a, b) => {
   if (b.id === 'fragment') return 1;
   return (a.index ?? Number.MAX_SAFE_INTEGER) - (b.index ?? Number.MAX_SAFE_INTEGER);
 });
-const skillsCharacters = characters.filter((character) => character.skill_set?.length);
+const skillsCharacters = characters.filter(
+  (character) => character.skill_set && character.skill_set.length > 0,
+);
 ---
 
 <h1>{title ?? skills_translation[lang]}</h1>
@@ -29,17 +39,17 @@ const skillsCharacters = characters.filter((character) => character.skill_set?.l
       <h2 id={character.id}>{character.name?.[lang] ?? character.id}</h2>
       <table class="tbl borders">
         <tbody>
-          {character.skill_set.map((data) => (
+          {character.skill_set!.map((data) => (
             <tr>
               <td><b>{data.name?.[lang]}</b></td>
               <td>
                 [{data.range ?? ''}]<br />
-                {data.desc && <p>{data.desc[lang]}</p>}
-                <div style="column-count: 2; margin-bottom: 1rem;">
-                  {data.ether && <><b>Ether: </b>{data.ether}<br /></>}
-                  {data.ether_rec && <><b>Ether Recovery: </b>{data.ether_rec}<br /></>}
+                {data.desc?.[lang] && <p>{data.desc[lang]}</p>}
+                <div class="skill-meta">
+                  {data.ether !== undefined && <><b>Ether: </b>{data.ether}<br /></>}
+                  {data.ether_rec !== undefined && <><b>Ether Recovery: </b>{data.ether_rec}<br /></>}
                   {data.level && <><b>Gear: </b>{data.level}<br /></>}
-                  {data.knockback && <><b>Knockback: </b>{data.knockback}<br /></>}
+                  {data.knockback !== undefined && <><b>Knockback: </b>{data.knockback}<br /></>}
                 </div>
 
                 {data.actTag0 && (
@@ -67,3 +77,10 @@ const skillsCharacters = characters.filter((character) => character.skill_set?.l
     </section>
   ))}
 </div>
+
+<style>
+  .skill-meta {
+    column-count: 2;
+    margin-bottom: 1rem;
+  }
+</style>
