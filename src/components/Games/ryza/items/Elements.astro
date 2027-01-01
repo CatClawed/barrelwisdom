@@ -3,6 +3,7 @@ import type { Item } from '@app/_content/schemas/ryza1_schema';
 import { element_map } from '@app/components/Games/ryza/ryza_constants';
 
 interface Props {
+  game: string;
   fire?: Item['fire'];
   ice?: Item['ice'];
   bolt?: Item['bolt'];
@@ -11,6 +12,7 @@ interface Props {
 }
 
 const {
+  game,
   fire,
   ice,
   bolt,
@@ -29,7 +31,7 @@ const activeElements = { fire, ice, bolt, air };
         aria-label={element}
         role="img"
       >
-        <use href={`/spritesheets/ryza2.svg?v=1#${element}`} />
+        <use href={`/spritesheets/${game}.svg?v=1#${element}`} />
       </svg>
     ))}
   </div>

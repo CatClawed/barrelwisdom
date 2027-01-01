@@ -21,7 +21,7 @@ const hasRank = areas.some((a) => a.points.some((p) => p.rank));
       <label class="r2-controls">
         <b>{location_translation[lang]} </b>
         <select class="r2-area">
-          {areas.map((area) => <option value={area.id}>{area.name}</option>)}
+          {areas.map((area) => <option value={area.id}>{area.label}</option>)}
         </select>
       </label>
 

@@ -84,8 +84,9 @@ export function parseUrl(pathname: string) {
   };
 }
 
-export async function getNavForGame(pathname: string) {
-  const { lang, gameId } = parseUrl(pathname)
+export async function getNavForGame(pathname: string, languageOverride?: string) {
+  const { lang: pageLang, gameId } = parseUrl(pathname);
+  const lang = languageOverride ?? pageLang;
 
   try {
     const navModule = await import(`@app/localization/navigation/${gameId}.ts`);

@@ -161,6 +161,14 @@ export const character_translation: Record<string, string> = {
     "ko": "캐릭터",
 }
 
+export const character_singular_translation: Record<string, string> = {
+    "en": "Character",
+    "ja": "キャラクター",
+    "sc": "角色",
+    "tc": "角色",
+    "ko": "캐릭터",
+}
+
 export const ingredient_translation: Record<string, string> = {
     "en": "Ingredients",
     "ja": "材料",
@@ -193,6 +201,14 @@ export const recipebook_translation: Record<string, string> = {
     "sc": "配方书",
     "tc": "配方書",
     "ko": "레시피책",
+}
+
+export const book_translation: Record<string, string> = {
+    "en": "Book",
+    "ja": "書",
+    "sc": "书",
+    "tc": "書",
+    "ko": "책",
 }
 
 export const shop_translation: Record<string, string> = {

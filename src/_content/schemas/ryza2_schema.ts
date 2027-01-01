@@ -197,6 +197,7 @@ export const itemPositionSchema = z.object({
 export const itemCoordinatesSchema = z.object({
   map: z.string(), // map/data-area identifier, such as "005"
   name: languageSchema, // localized map or area name
+  area: languageSchema.optional(),
   positions: z.array(itemPositionSchema),
 });
 

@@ -1,13 +1,19 @@
 export const gameNames: Record<string, Record<string, string>> = {
   totori: { "en": "Atelier Totori", "ja": "トトリのアトリエ" },
+  lulua: { "en": "Atelier Lulua" },
   escha: { "en": "Atelier Escha & Logy", "ja": "エスカ＆ロジーのアトリエ" },
   shallie: { "en": "Atelier Shallie", "ja": "シャリーのアトリエ" },
   firis: { "en": "Atelier Firis", "ja": "フィリスのアトリエ", "sc": "菲利丝的炼金工房", "tc": "菲莉絲的鍊金工房" },
-  lulua: { "en": "Atelier Lulua" },
-  ryza: {"en":"Atelier Ryza"},
+  sophie2: { "en": "Atelier Sophie 2", "ja": "ソフィーのアトリエ２", "ko": "소피의 아틀리에2", "sc": "苏菲的炼金工房２", "tc": "蘇菲的鍊金工房２" },
+  ryza: {
+    en: "Atelier Ryza",
+    ja: "ライザのアトリエ",
+    ko: "라이자의 아틀리에",
+    sc: "莱莎的炼金工房",
+    tc: "萊莎的鍊金工房",
+  },
   ryza2: { "en": "Atelier Ryza 2", "fr": "Atelier Ryza 2", "ja": "ライザのアトリエ２", "ko": "라이자의 아틀리에2", "sc": "莱莎的炼金工房２", "tc": "萊莎的鍊金工房２" },
   ryza3: {"en":"Atelier Ryza 3"},
-  sophie2: { "en": "Atelier Sophie 2", "ja": "ソフィーのアトリエ２", "ko": "소피의 아틀리에2", "sc": "苏菲的炼金工房２", "tc": "蘇菲的鍊金工房２" },
   /*
   resleri: {
     "en": "Atelier Resleriana",

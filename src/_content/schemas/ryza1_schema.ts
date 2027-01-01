@@ -30,6 +30,21 @@ const itemElementLinkSchema = nameLinkSchema.extend({
   ...elementFlags,
 });
 
+// Map coordinates are shared by item gathering spots and monster locations.
+export const itemPositionSchema = z.object({
+  x: z.number(),
+  z: z.number(),
+  tool: str(),
+  unique: z.literal('night').optional(),
+});
+
+export const itemCoordinatesSchema = z.object({
+  map: z.string(),
+  name: languageSchema,
+  area: languageSchema.optional(),
+  positions: z.array(itemPositionSchema),
+});
+
 // Raw effect parameters copied from effects.tsv.
 export const effectAdvancedSchema = z.object({
   attTag_0: str(),
@@ -82,19 +97,32 @@ export const categorySchema = z.object({
 
 // --- monsters.json ---------------------------------------------------------
 
+const monsterResistanceSchema = z.enum(['WEAK', 'HALF', 'NOEFFECT']).optional();
+
 export const monsterSchema = z.object({
   id: z.coerce.string(),
   enum: z.string(),
   name: languageSchema,
   desc: languageSchema,
   drops: z.array(nameLinkSchema),
+  exp: z.number(),
+  money: z.number(),
+  lv: z.number(),
   hp: z.number(),
   atk: z.number(),
   def: z.number(),
   spd: z.number(),
+  isDLC: flag(),
   race: z.number(),
   size: z.string(),
   boss: flag(),
+  coordinates: z.array(itemCoordinatesSchema).optional(),
+  physical: monsterResistanceSchema,
+  magic: monsterResistanceSchema,
+  fire: monsterResistanceSchema,
+  ice: monsterResistanceSchema,
+  thunder: monsterResistanceSchema,
+  wind: monsterResistanceSchema,
 });
 
 // --- effects.json ----------------------------------------------------------
@@ -133,20 +161,6 @@ export const traitSchema = z.object({
 
 // --- items.json ------------------------------------------------------------
 
-// One gathering spot. These are raw world coordinates, not 0-1 fractions.
-export const itemPositionSchema = z.object({
-  x: z.number(),
-  z: z.number(),
-  tool: str(),
-  index: num(),
-});
-
-export const itemCoordinatesSchema = z.object({
-  map: z.string(),
-  name: languageSchema,
-  positions: z.array(itemPositionSchema),
-});
-
 // One effect in a recipe line: either a blank slot (`none`) or a named effect.
 const effectLineEffectSchema = z.object({
   none: flag(),
@@ -166,11 +180,16 @@ export const ingredientSchema = nameLinkSchema.extend({
   num: num(),
 });
 
+const bottleCodeSchema = z.object({
+  code: z.string(),
+  primary: flag(),
+});
+
 // A synthesis (alchemy) node.
 export const synthNodeSchema = z.object({
   element: z.string(),
   type: z.string(),
-  ex_material: nameLinkSchema.optional(),
+  material: nameLinkSchema.extend({ cat: flag() }).optional(),
   recipe: nameLinkSchema.optional(),
   values: z
     .array(
@@ -187,12 +206,29 @@ const itemCategoryLinkSchema = nameLinkSchema.extend({
   add: flag(),
 });
 
+const recipeBookSchema = z.object({
+  enum: z.string(),
+  name: languageSchema,
+  acquisition: z.discriminatedUnion('type', [
+    z.object({
+      type: z.literal('shop'),
+      name: languageSchema,
+    }),
+    z.object({
+      type: z.literal('quest'),
+      giver: languageSchema,
+      title: languageSchema,
+    }),
+  ]),
+});
+
 export const itemSchema = z.object({
   id: z.coerce.string(),
   pc: z.array(z.string()).optional(),
   enum: z.string(),
   name: languageSchema,
   desc: languageSchema,
+  lv: num(),
   atk: num(),
   def: num(),
   spd: num(),
@@ -208,6 +244,17 @@ export const itemSchema = z.object({
   dmgMax: num(),
   effrange: str(),
   categories: z.array(itemCategoryLinkSchema),
+  recipeBooks: z.array(recipeBookSchema).optional(),
+  traits: z.array(nameLinkSchema).optional(),
+  bottle_codes: z
+    .object({
+      '1': z.array(bottleCodeSchema).optional(),
+      '2': z.array(bottleCodeSchema).optional(),
+      '3': z.array(bottleCodeSchema).optional(),
+      '4': z.array(bottleCodeSchema).optional(),
+      '5': z.array(bottleCodeSchema).optional(),
+    })
+    .optional(),
   monsters: z.array(nameLinkSchema).optional(),
   effectLines: z.array(effectLineSchema).optional(),
   ingredients: z.array(ingredientSchema).optional(),

@@ -79,6 +79,11 @@ export const pathData: PathConfig[] = [
   { game: 'sophie2', section: 'seeds', detailPath: false, mainClass: "medium-page" },
   { game: 'sophie2', section: 'locations', listPath: false },
 
+  { game: 'ryza', section: 'monsters', image: true },
+  { game: 'ryza', section: 'traits' },
+  { game: 'ryza', section: 'effects' },
+  { game: 'ryza', section: 'items', image: true },
+
   { game: 'ryza2', section: 'items', image: true },
   { game: 'ryza2', section: 'traits' },
   { game: 'ryza2', section: 'monsters', image: true },
